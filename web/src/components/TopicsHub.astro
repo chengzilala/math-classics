@@ -73,10 +73,15 @@ const searchIndex = curriculum.flatMap((section) =>
               const chapterDone = chapter.topics.filter((topic) => written.has(topic.slug)).length;
               return (
                 <li>
-                  <span>{chapter.title}</span>
-                  <span class="mc-section-card__meta">
-                    {chapterDone}/{chapter.topics.length} 已上线
-                  </span>
+                  <a
+                    class="mc-section-card__chapter"
+                    href={`/topics/${section.slug}/#ch-${chapter.slug}`}
+                  >
+                    <span>{chapter.title}</span>
+                    <span class="mc-section-card__meta">
+                      {chapterDone}/{chapter.topics.length} 已上线
+                    </span>
+                  </a>
                 </li>
               );
             })}
