@@ -958,3 +958,9 @@
 - **要求**：用户明确「这是数学网站，背景流星没必要；后续要设计数学元素融进内容里」。
 - **改动**：删除 `web/src/scripts/stars.js`，移除首页 `.mc-stars` canvas 与脚本引用；撤掉 `tokens.css` 的 `--star-rgb` / `--star-warm-rgb`、`global.css` 的 `.mc-stars` 与 `html.mc-html--home body` 透明规则、`Base.astro` 的 `mc-html--home` class；`DESIGN.md` 扩展登记补撤销行。
 - **验证**：`npm run build` 通过，线上首页不再含 `mc-stars`；版本 `0.26.2 → 0.26.3`，已提交双推并 rsync。
+
+## 2026-12-14 会话条目：深浅双模式布局统一，只换颜色（v0.26.4）
+
+- **要求**：用户对比深浅两种模式，指样式有不一致（如底部页脚深色居中单栏、浅色左对齐双栏），要求「只是颜色不一样，所有布局一模一样」。
+- **改动**：`tokens.css` 的 `html[data-style="a"]` 只保留颜色 token（`--accent*` / `--bg*` / `--panel*` / `--fg*` / `--muted` / `--line*` / `--topbar-*` / `--info` / `--ok` / `--wrong` / `--on-accent`），删除原 A 段的字体、骨架、排版、首页版式、卡片、按钮、步骤、页脚覆盖；`DESIGN.md` 升级 v0.5 并同步各节与扩展登记。
+- **验证**：`npm run build` 通过；版本 `0.26.3 → 0.26.4`，已提交双推并 rsync。
