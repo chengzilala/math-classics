@@ -1,0 +1,242 @@
+---
+// 度量衡换算：按《孙子算经》卷上原文的进位关系，在度、量、衡三套单位之间换算。
+// 纯 DOM，不引 JSXGraph；换算表只从原文的「几十几为一某」抄下来。
+---
+
+<div class="mc-interactive mc-duliang" data-mc-duliang>
+  <div class="mc-duliang__tabs" role="tablist" aria-label="选择度量衡">
+    <button type="button" class="mc-duliang__tab" role="tab" aria-selected="true" data-tab="du">
+      度 · 长度
+    </button>
+    <button type="button" class="mc-duliang__tab" role="tab" aria-selected="false" data-tab="liang">
+      量 · 容量
+    </button>
+    <button type="button" class="mc-duliang__tab" role="tab" aria-selected="false" data-tab="heng">
+      衡 · 重量
+    </button>
+  </div>
+
+  <div class="mc-controls">
+    <label for="mc-duliang-num">数量</label>
+    <input id="mc-duliang-num" type="number" min="0" step="any" value="1" data-num />
+    <label for="mc-duliang-unit">单位</label>
+    <select id="mc-duliang-unit" data-unit></select>
+  </div>
+
+  <ul class="mc-duliang__list" data-list></ul>
+
+  <p class="mc-readout" data-readout aria-live="polite"></p>
+</div>
+
+<style is:global>
+  .mc-duliang__tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .mc-duliang__tab {
+    min-height: 40px;
+    padding: 0 0.9rem;
+    border: 1px solid var(--mc-line-strong);
+    border-radius: var(--r-control);
+    background: transparent;
+    color: var(--mc-muted);
+    font: inherit;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    cursor: pointer;
+    transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+  }
+
+  .mc-duliang__tab.is-active {
+    border-color: var(--mc-accent);
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    color: var(--mc-accent);
+  }
+
+  .mc-duliang input[type="number"],
+  .mc-duliang select {
+    min-height: 44px;
+    padding: 0 0.6rem;
+    border: 1px solid var(--mc-line-strong);
+    border-radius: var(--r-sm);
+    background: transparent;
+    color: var(--mc-ink);
+    font: inherit;
+    font-size: 14px;
+  }
+
+  .mc-duliang input[type="number"] {
+    width: 7rem;
+  }
+
+  .mc-duliang__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(158px, 1fr));
+    gap: 1px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+    border: 1px solid var(--mc-line);
+    background: var(--mc-line);
+  }
+
+  .mc-duliang__list li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 9px 12px;
+    background: var(--panel-2);
+    font-size: 13px;
+  }
+
+  .mc-duliang__list li.is-current {
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+  }
+
+  .mc-duliang__list span {
+    color: var(--mc-muted);
+    letter-spacing: 0.08em;
+  }
+
+  .mc-duliang__list b {
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    color: var(--mc-ink);
+  }
+
+  .mc-duliang__list li.is-current b {
+    color: var(--mc-accent);
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-mc-duliang]');
+
+  if (root) {
+    type Unit = { name: string; factor: number };
+    type System = { base: string; units: Unit[]; tip: string };
+
+    // factor = 1 个该单位等于多少个最小单位（忽 / 粟 / 黍），全部按原文进位推算
+    const SYSTEMS: Record<string, System> = {
+      du: {
+        base: '忽',
+        units: [
+          { name: '忽', factor: 1 },
+          { name: '丝', factor: 10 },
+          { name: '毫', factor: 100 },
+          { name: '牦', factor: 1000 },
+          { name: '分', factor: 10000 },
+          { name: '寸', factor: 100000 },
+          { name: '尺', factor: 1000000 },
+          { name: '丈', factor: 10000000 },
+          { name: '引', factor: 100000000 },
+          { name: '端', factor: 5000000000 },
+          { name: '匹', factor: 40000000 },
+          { name: '步', factor: 6000000 },
+          { name: '里', factor: 1800000000 },
+        ],
+        tip: '长度里最不整齐的一段是量地：六尺为一步、三百步为一里；一亩则是 240 平方步，合 8640 平方尺——亩是面积，不在这条长度尺上。',
+      },
+      liang: {
+        base: '粟',
+        units: [
+          { name: '粟', factor: 1 },
+          { name: '圭', factor: 6 },
+          { name: '撮', factor: 60 },
+          { name: '抄', factor: 600 },
+          { name: '勺', factor: 6000 },
+          { name: '合', factor: 60000 },
+          { name: '升', factor: 600000 },
+          { name: '斗', factor: 6000000 },
+          { name: '斛', factor: 60000000 },
+        ],
+        tip: '容量从圭往上都是十进，只有开头「六粟为一圭」是六进。',
+      },
+      heng: {
+        base: '黍',
+        units: [
+          { name: '黍', factor: 1 },
+          { name: '絫', factor: 10 },
+          { name: '铢', factor: 100 },
+          { name: '两', factor: 2400 },
+          { name: '斤', factor: 38400 },
+          { name: '钧', factor: 1152000 },
+          { name: '石', factor: 4608000 },
+        ],
+        tip: '重量有三处不是十进：二十四铢为一两、十六两为一斤、三十斤为一钧。',
+      },
+    };
+
+    const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-tab]'));
+    const numberInput = root.querySelector<HTMLInputElement>('[data-num]');
+    const unitSelect = root.querySelector<HTMLSelectElement>('[data-unit]');
+    const list = root.querySelector<HTMLElement>('[data-list]');
+    const readout = root.querySelector<HTMLElement>('[data-readout]');
+
+    if (tabs.length && numberInput && unitSelect && list && readout) {
+      let active = 'du';
+
+      const format = (value: number) =>
+        value.toLocaleString('zh-CN', { maximumFractionDigits: 6 });
+
+      const fillUnits = () => {
+        unitSelect.replaceChildren(
+          ...SYSTEMS[active].units.map((unit) => {
+            const option = document.createElement('option');
+            option.value = unit.name;
+            option.textContent = unit.name;
+            return option;
+          }),
+        );
+      };
+
+      const render = () => {
+        const system = SYSTEMS[active];
+        const amount = Number(numberInput.value);
+        const current = system.units.find((unit) => unit.name === unitSelect.value) ?? system.units[0];
+        const safeAmount = Number.isFinite(amount) && amount >= 0 ? amount : 0;
+        const inBase = safeAmount * current.factor;
+
+        list.replaceChildren(
+          ...system.units.map((unit) => {
+            const item = document.createElement('li');
+            if (unit.name === current.name) item.classList.add('is-current');
+            const label = document.createElement('span');
+            label.textContent = unit.name;
+            const value = document.createElement('b');
+            value.textContent = format(inBase / unit.factor);
+            item.append(label, value);
+            return item;
+          }),
+        );
+
+        readout.innerHTML =
+          `${format(safeAmount)} ${current.name} = <strong>${format(inBase)}</strong> ${system.base}。` +
+          system.tip;
+      };
+
+      const switchTo = (key: string) => {
+        active = key;
+        tabs.forEach((tab) => {
+          const isActive = tab.dataset.tab === key;
+          tab.classList.toggle('is-active', isActive);
+          tab.setAttribute('aria-selected', String(isActive));
+        });
+        fillUnits();
+        render();
+      };
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => switchTo(tab.dataset.tab ?? 'du'));
+      });
+      numberInput.addEventListener('input', render);
+      unitSelect.addEventListener('change', render);
+
+      switchTo('du');
+    }
+  }
+</script>

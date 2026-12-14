@@ -1,6 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="算经小课">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="数学乐">
   <rect width="64" height="64" rx="12" fill="#070b16"/>
-  <rect x="6" y="6" width="52" height="52" rx="6" fill="none" stroke="#d9b25f" stroke-opacity="0.55" stroke-width="2"/>
-  <path d="M18 44 L32 16 L46 44 Z" fill="none" stroke="#d9b25f" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M18 50 h28" fill="none" stroke="#ece6d6" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+  <rect x="7" y="7" width="50" height="50" rx="11" fill="none" stroke="#d9b25f" stroke-opacity="0.55" stroke-width="2.4"/>
+  <g fill="none" stroke="#ece6d6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31 14.5 L21 22"/>
+    <path d="M20 24.5 V33 H48"/>
+    <path d="M34.5 33 V50.5 L28 48"/>
+    <path d="M24.5 41 L18 49.5"/>
+    <path d="M44.5 41 L49.5 48"/>
+  </g>
 </svg>

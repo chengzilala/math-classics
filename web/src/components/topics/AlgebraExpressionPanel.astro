@@ -1,0 +1,42 @@
+---
+// 组合页：用字母表示数 / 代入求值。滑块改 x，读数把 x 代进 ax + b 里算一遍。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  a?: number;
+  b?: number;
+  x?: number;
+}
+
+const { a = 3, b = 0, x = 4 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-algebra-expr data-a={a} data-b={b}>
+  <SliderControl label="x 的值" min={1} max={10} step={1} value={x} />
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动 x，看式子的值怎么变</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-algebra-expr]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const input = panel.querySelector<HTMLInputElement>('input[data-range]');
+    if (!out || !input) return;
+
+    const a = Number(panel.dataset.a ?? 3);
+    const b = Number(panel.dataset.b ?? 0);
+    const expr = b === 0 ? `${a}x` : `${a}x + ${b}`;
+
+    const show = () => {
+      const x = Number(input.value);
+      const product = a * x;
+      const value = product + b;
+      out.innerHTML =
+        b === 0
+          ? `式子 <strong>${expr}</strong> 表示 ${a} 个 x 相加：x = ${x} 时，${a} × ${x} = <strong>${value}</strong>。`
+          : `式子 <strong>${expr}</strong>：把 x = ${x} 代进去，先算 ${a} × ${x} = ${product}，再加 ${b}，得 <strong>${value}</strong>。`;
+    };
+
+    panel.addEventListener('input', show);
+    show();
+  });
+</script>

@@ -13,8 +13,9 @@
   margin: 0 0 16px;
   font-family: var(--mc-serif);
   font-size: clamp(32px, 4.4vw, 56px);
+  font-weight: var(--head-weight);
   line-height: 1.2;
-  letter-spacing: 0.04em;
+  letter-spacing: var(--head-track);
 }
 
 .mc-lab__head p {
@@ -28,7 +29,8 @@
   margin: 0 0 clamp(28px, 4vh, 44px);
   padding: 14px 18px;
   border-left: 3px solid var(--mc-accent);
-  background: rgb(255 255 255 / 4%);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
   color: var(--mc-ink-soft);
   font-size: 14px;
   line-height: 1.7;
@@ -66,7 +68,8 @@
   margin: 0 0 8px;
   font-family: var(--mc-serif);
   font-size: clamp(20px, 2.4vw, 27px);
-  letter-spacing: 0.06em;
+  font-weight: var(--head-weight);
+  letter-spacing: var(--head-track);
 }
 
 .mc-lab__section-title span {
@@ -95,9 +98,9 @@
   display: flex;
   flex-direction: column;
   gap: 14px;
-  padding: 20px;
+  padding: 22px 24px;
   border: 1px solid var(--mc-line);
-  border-radius: 4px;
+  border-radius: var(--r);
   background: var(--mc-panel);
 }
 
@@ -112,7 +115,8 @@
   margin: 0;
   font-family: var(--mc-serif);
   font-size: 19px;
-  letter-spacing: 0.05em;
+  font-weight: var(--head-weight);
+  letter-spacing: var(--head-track);
 }
 
 .mc-lab-card__tag {
@@ -136,8 +140,8 @@
   margin: 10px 0 0;
   padding: 8px 12px;
   border-left: 2px solid var(--mc-line-strong);
-  border-radius: 0 3px 3px 0;
-  background: rgba(255, 255, 255, 0.02);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  background: color-mix(in srgb, var(--fg) 3%, transparent);
   color: var(--mc-ink-soft);
   font-size: 13px;
   line-height: 1.7;
@@ -175,12 +179,12 @@
 }
 
 .mc-lab-grid-line {
-  stroke: rgba(236, 230, 214, 0.07);
+  stroke: color-mix(in srgb, var(--fg) 8%, transparent);
   stroke-width: 1;
 }
 
 .mc-lab-axis {
-  stroke: rgba(236, 230, 214, 0.3);
+  stroke: color-mix(in srgb, var(--fg) 32%, transparent);
   stroke-width: 1.2;
 }
 
@@ -191,7 +195,7 @@
 }
 
 .mc-lab-shape {
-  fill: rgba(217, 178, 95, 0.12);
+  fill: color-mix(in srgb, var(--accent) 14%, transparent);
   stroke: var(--mc-accent);
   stroke-width: 1.4;
   stroke-linejoin: round;
@@ -265,17 +269,17 @@
 }
 
 .mc-lab-numline__base {
-  stroke: rgba(236, 230, 214, 0.35);
+  stroke: color-mix(in srgb, var(--fg) 36%, transparent);
   stroke-width: 1.4;
 }
 
 .mc-lab-numline__tick {
-  stroke: rgba(236, 230, 214, 0.28);
+  stroke: color-mix(in srgb, var(--fg) 28%, transparent);
   stroke-width: 1;
 }
 
 .mc-lab-numline__tick--major {
-  stroke: rgba(236, 230, 214, 0.55);
+  stroke: color-mix(in srgb, var(--fg) 55%, transparent);
 }
 
 .mc-lab-numline__label {
@@ -317,17 +321,17 @@
 }
 
 .mc-lab-frac__part {
-  fill: rgba(236, 230, 214, 0.07);
+  fill: color-mix(in srgb, var(--fg) 7%, transparent);
   stroke: var(--mc-bg-2);
   stroke-width: 1.5;
 }
 
 .mc-lab-frac__part.is-on {
-  fill: rgba(217, 178, 95, 0.72);
+  fill: color-mix(in srgb, var(--accent) 72%, transparent);
 }
 
 .mc-lab-frac__part.is-on.is-blue {
-  fill: rgba(106, 168, 255, 0.62);
+  fill: color-mix(in srgb, var(--info) 62%, transparent);
 }
 
 .mc-lab-frac__actions {
@@ -359,18 +363,18 @@
 }
 
 .mc-lab-proto__arc {
-  fill: rgba(255, 255, 255, 0.02);
-  stroke: rgba(236, 230, 214, 0.3);
+  fill: color-mix(in srgb, var(--fg) 3%, transparent);
+  stroke: color-mix(in srgb, var(--fg) 32%, transparent);
   stroke-width: 1.2;
 }
 
 .mc-lab-proto__tick {
-  stroke: rgba(236, 230, 214, 0.25);
+  stroke: color-mix(in srgb, var(--fg) 25%, transparent);
   stroke-width: 1;
 }
 
 .mc-lab-proto__tick--major {
-  stroke: rgba(236, 230, 214, 0.5);
+  stroke: color-mix(in srgb, var(--fg) 50%, transparent);
 }
 
 .mc-lab-proto__label {
@@ -399,9 +403,9 @@
 }
 
 .mc-lab-demo {
-  padding: 22px;
+  padding: 22px 24px;
   border: 1px solid var(--mc-line);
-  border-radius: 4px;
+  border-radius: var(--r);
   background: var(--mc-panel);
 }
 

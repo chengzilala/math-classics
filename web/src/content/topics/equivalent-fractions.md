@@ -1,6 +1,7 @@
 ---
 id: equivalent-fractions
 title: 等值分数
+seo_title: "等值分数是什么？分子分母同乘图文讲解 + 在线练习"
 section: numbers
 chapter: fractions
 category: 数

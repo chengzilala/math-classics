@@ -1,0 +1,72 @@
+---
+// 组合页：分数加减。两条分数条各自可拖，读数先通分再相加。
+import FractionBar from '../lab/FractionBar.astro';
+
+interface Props {
+  leftN?: number;
+  leftD?: number;
+  rightN?: number;
+  rightD?: number;
+}
+
+const { leftN = 3, leftD = 4, rightN = 1, rightD = 8 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-fraction-sum>
+  <div class="mc-lab-demo__grid">
+    <FractionBar label={`第一个分数（分母 ${leftD}）`} numerator={leftN} denominator={leftD} />
+    <FractionBar
+      label={`第二个分数（分母 ${rightD}）`}
+      numerator={rightN}
+      denominator={rightD}
+      tone="blue"
+    />
+  </div>
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动两条色条，看它们怎么通分相加</p>
+</div>
+
+<script>
+  const gcd = (a: number, b: number): number => (b === 0 ? a : gcd(b, a % b));
+  const lcm = (a: number, b: number) => (a * b) / gcd(a, b);
+  const trim = (value: number) => String(Math.round(value * 1000) / 1000);
+
+  type Part = { n: number; d: number };
+
+  document.querySelectorAll<HTMLElement>('[data-fraction-sum]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const bars = Array.from(panel.querySelectorAll<HTMLElement>('[data-fraction-bar]'));
+    if (!out || bars.length < 2) return;
+
+    const values: Part[] = bars.map((bar) => ({
+      n: Number(bar.dataset.numerator ?? 0),
+      d: Number(bar.dataset.denominator ?? 1),
+    }));
+
+    const render = () => {
+      const [a, b] = values;
+      const common = lcm(a.d, b.d);
+      const left = a.n * (common / a.d);
+      const right = b.n * (common / b.d);
+      const total = left + right;
+      const divisor = gcd(Math.abs(total) || common, common) || 1;
+      const simple = divisor > 1 ? ` = <strong>${total / divisor}/${common / divisor}</strong>` : '';
+      const value = trim(total / common);
+
+      out.innerHTML =
+        a.d === b.d
+          ? `<strong>${a.n}/${a.d} + ${b.n}/${b.d} = ${total}/${common}</strong>${simple} ≈ ${value}；分母不变，分子相加。`
+          : `先通分到分母 ${common}：<strong>${a.n}/${a.d} + ${b.n}/${b.d} = ${left}/${common} + ${right}/${common} = ${total}/${common}</strong>${simple} ≈ ${value}。`;
+    };
+
+    panel.addEventListener('mc:fraction', (event) => {
+      const detail = (event as CustomEvent<{ numerator: number; denominator: number }>).detail;
+      const source = event.target as HTMLElement;
+      const index = bars.findIndex((bar) => bar.contains(source) || bar === source);
+      if (index < 0) return;
+      values[index] = { n: detail.numerator, d: detail.denominator };
+      render();
+    });
+
+    render();
+  });
+</script>

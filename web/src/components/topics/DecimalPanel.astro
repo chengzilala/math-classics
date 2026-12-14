@@ -1,0 +1,50 @@
+---
+// 组合页：小数入门。拖动 0 到 1 之间的数轴，读数读出十分位、百分位与分数写法。
+import NumberLine from '../lab/NumberLine.astro';
+
+interface Props {
+  value?: number;
+}
+
+const { value = 0.35 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-decimal-place data-value={value}>
+  <NumberLine label="0 到 1 之间" min={0} max={1} step={0.01} value={value} />
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动游标，看小数每一位在说什么</p>
+</div>
+
+<script>
+  const gcd = (a: number, b: number): number => (b === 0 ? a : gcd(b, a % b));
+
+  document.querySelectorAll<HTMLElement>('[data-decimal-place]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const line = panel.querySelector<HTMLElement>('[data-number-line]');
+    if (!out || !line) return;
+
+    const show = (raw: number) => {
+      const value = Math.round(raw * 100) / 100;
+      const hundredths = Math.round(value * 100);
+      const tenths = Math.floor(hundredths / 10);
+      const unit = hundredths % 10;
+      const divisor = gcd(hundredths, 100) || 1;
+      const fraction =
+        hundredths === 0
+          ? '0'
+          : hundredths === 100
+            ? '1'
+            : `${hundredths / divisor}/${100 / divisor}`;
+      out.innerHTML =
+        `<strong>${value}</strong>：十分位是 ${tenths}，百分位是 ${unit}；写成分数是 ${hundredths}/100 = <strong>${fraction}</strong>。`;
+    };
+
+    panel.addEventListener('mc:line', (event) => {
+      const detail = (event as CustomEvent<{ value: number }>).detail;
+      show(detail.value);
+    });
+
+    const start = () => show(Number(line.dataset.value ?? panel.dataset.value ?? 0.35));
+    if (document.readyState === 'complete') start();
+    else window.addEventListener('load', start, { once: true });
+  });
+</script>

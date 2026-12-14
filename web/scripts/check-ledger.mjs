@@ -1,4 +1,4 @@
-// 构建前校验：每个命题都必须在 plan/版权台账.csv 里登记，且 source / source_license 不为空。
+// 构建前校验：每个命题都必须在 plan/内容来源与核验台账.csv 里登记，且 source / source_license 不为空。
 // 用法：node scripts/check-ledger.mjs（npm run build 会自动先跑这一步）
 import { readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const here = dirname(fileURLToPath(import.meta.url));
 const projectRoot = join(here, '..', '..');
 const contentDir = join(projectRoot, 'web', 'src', 'content', 'propositions');
-const ledgerPath = join(projectRoot, 'plan', '版权台账.csv');
+const ledgerPath = join(projectRoot, 'plan', '内容来源与核验台账.csv');
 
 function parseCsv(text) {
   const rows = [];
@@ -71,7 +71,7 @@ const header = ledgerRows.shift() ?? [];
 const idIndex = header.findIndex((cell) => cell.trim() === 'id');
 
 if (idIndex === -1) {
-  console.error('[版权台账] 找不到 id 列，请检查 plan/版权台账.csv 的表头。');
+  console.error('[来源台账] 找不到 id 列，请检查 plan/内容来源与核验台账.csv 的表头。');
   process.exit(1);
 }
 
@@ -92,7 +92,7 @@ for (const fileName of readdirSync(contentDir).filter((f) => f.endsWith('.md')))
 
   const row = registered.get(id);
   if (!row) {
-    problems.push(`${id}：未在 plan/版权台账.csv 登记`);
+    problems.push(`${id}：未在 plan/内容来源与核验台账.csv 登记`);
     continue;
   }
 
@@ -101,9 +101,9 @@ for (const fileName of readdirSync(contentDir).filter((f) => f.endsWith('.md')))
 }
 
 if (problems.length > 0) {
-  console.error('[版权台账] 校验未通过：');
+  console.error('[来源台账] 校验未通过：');
   for (const problem of problems) console.error(`  - ${problem}`);
   process.exit(1);
 }
 
-console.log(`[版权台账] 通过：${registered.size} 条登记，内容来源字段齐全。`);
+console.log(`[来源台账] 通过：${registered.size} 条登记，内容来源字段齐全。`);

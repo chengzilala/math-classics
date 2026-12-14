@@ -81,7 +81,7 @@
   }
 
   .mc-loop__grid line {
-    stroke: rgba(236, 230, 214, 0.08);
+    stroke: color-mix(in srgb, var(--fg) 9%, transparent);
     stroke-width: 1;
     stroke-dasharray: 3 10;
     vector-effect: non-scaling-stroke;
@@ -108,29 +108,29 @@
   .mc-loop__seg {
     stroke: var(--mc-accent);
     stroke-width: 1.5;
-    filter: drop-shadow(0 0 6px rgba(217, 178, 95, 0.28));
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--accent) 28%, transparent));
   }
 
   .mc-loop__arc {
     stroke: var(--mc-blue);
     stroke-width: 1.1;
     opacity: 0.8;
-    filter: drop-shadow(0 0 6px rgba(106, 168, 255, 0.28));
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--info) 28%, transparent));
   }
 
   .mc-loop__angle {
-    stroke: rgba(217, 178, 95, 0.7);
+    stroke: color-mix(in srgb, var(--accent) 70%, transparent);
     stroke-width: 1.2;
   }
 
   .mc-loop__dots circle {
     fill: var(--mc-accent);
-    filter: drop-shadow(0 0 5px rgba(217, 178, 95, 0.6));
+    filter: drop-shadow(0 0 5px color-mix(in srgb, var(--accent) 60%, transparent));
   }
 
   .mc-loop__dots circle.is-blue {
     fill: var(--mc-blue);
-    filter: drop-shadow(0 0 5px rgba(106, 168, 255, 0.6));
+    filter: drop-shadow(0 0 5px color-mix(in srgb, var(--info) 60%, transparent));
   }
 
   .mc-loop__labels text {
@@ -181,7 +181,7 @@
     position: absolute;
     inset: 0 auto 0 0;
     width: 0;
-    background: linear-gradient(90deg, var(--mc-accent), rgba(217, 178, 95, 0.2));
+    background: linear-gradient(90deg, var(--mc-accent), color-mix(in srgb, var(--accent) 20%, transparent));
   }
 
   .mc-loop__title {
@@ -193,7 +193,7 @@
     margin-left: auto;
     font-size: 10px;
     letter-spacing: 0.18em;
-    color: rgba(236, 230, 214, 0.3);
+    color: color-mix(in srgb, var(--fg) 34%, transparent);
     white-space: nowrap;
   }
 
@@ -205,13 +205,13 @@
   .mc-loop__beats span {
     width: 18px;
     height: 2px;
-    background: rgba(236, 230, 214, 0.14);
+    background: color-mix(in srgb, var(--fg) 14%, transparent);
     transition: background 0.3s ease, box-shadow 0.3s ease;
   }
 
   .mc-loop__beats span.is-on {
     background: var(--mc-accent);
-    box-shadow: 0 0 8px rgba(217, 178, 95, 0.55);
+    box-shadow: 0 0 8px color-mix(in srgb, var(--accent) 55%, transparent);
   }
 </style>
 

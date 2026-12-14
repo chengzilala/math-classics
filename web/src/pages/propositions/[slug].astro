@@ -12,6 +12,10 @@ import ShanggongBox from '../../components/ShanggongBox.astro';
 import JunshuPursuit from '../../components/JunshuPursuit.astro';
 import FangchengTrial from '../../components/FangchengTrial.astro';
 import JituCage from '../../components/JituCage.astro';
+import DuliangConvert from '../../components/DuliangConvert.astro';
+import DashuLadder from '../../components/DashuLadder.astro';
+import ChousuanRods from '../../components/ChousuanRods.astro';
+import ZhouSanJingYi from '../../components/ZhouSanJingYi.astro';
 import { site } from '../../site';
 
 export async function getStaticPaths() {
@@ -36,6 +40,10 @@ const interactionMap = {
   'junshu-pursuit': JunshuPursuit,
   'fangcheng-trial': FangchengTrial,
   'jitu-cage': JituCage,
+  'duliang-convert': DuliangConvert,
+  'dashu-ladder': DashuLadder,
+  'chousuan-rods': ChousuanRods,
+  'zhousanjingyi': ZhouSanJingYi,
 } as const;
 
 const Interaction = interactionMap[p.interaction as keyof typeof interactionMap];

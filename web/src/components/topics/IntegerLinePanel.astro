@@ -1,0 +1,41 @@
+---
+// 组合页：整数与数轴。拖动数轴上的整数，读数给出相反数与到 0 的距离（绝对值）。
+import NumberLine from '../lab/NumberLine.astro';
+
+interface Props {
+  value?: number;
+}
+
+const { value = -3 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-integer-line data-value={value}>
+  <NumberLine label="整数" min={-10} max={10} step={1} value={value} />
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动游标，看它和 0 的关系</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-integer-line]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const line = panel.querySelector<HTMLElement>('[data-number-line]');
+    if (!out || !line) return;
+
+    const show = (n: number) => {
+      const opposite = n === 0 ? 0 : -n;
+      const abs = Math.abs(n);
+      const side = n > 0 ? '在 0 的右边（正数）' : n < 0 ? '在 0 的左边（负数）' : '就是 0 本身';
+      const oppositeText = n === 0 ? '0 的相反数还是 0' : `${n} 的相反数是 <strong>${opposite}</strong>`;
+      out.innerHTML =
+        `<strong>${n}</strong> ${side}；${oppositeText}；它到 0 的距离是 <strong>${abs}</strong>，也就是 |${n}| = ${abs}。`;
+    };
+
+    panel.addEventListener('mc:line', (event) => {
+      const detail = (event as CustomEvent<{ value: number }>).detail;
+      show(detail.value);
+    });
+
+    const start = () => show(Number(line.dataset.value ?? panel.dataset.value ?? -3));
+    if (document.readyState === 'complete') start();
+    else window.addEventListener('load', start, { once: true });
+  });
+</script>

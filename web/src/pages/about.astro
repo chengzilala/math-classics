@@ -1,0 +1,154 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/topics.css';
+import { ORIGIN } from '../data/sources';
+
+// 声明页（关于本站 / 创作手记）：口径以 plan/设计思想_定位与合规立场.md 为准。
+const dimensions = [
+  ['体系骨架', '大类 → 章 → 主题与学习顺序，按原站目录排'],
+  ['主题范围', '原站有的主题不挑着做，逐个补齐'],
+  ['页面组织', '定义 → 例子 → 自己试试看 → 分步讲解 → 做练习'],
+  ['讲解深度与顺序', '按原站的讲解线索铺开，不写成摘要'],
+  ['例题类型与数量', '覆盖对应页面的例题类型，数量相当'],
+  ['交互形态', '可拖动、可切换、即时反馈，对应原站玩法'],
+  ['练习量', '题量与题型对齐，不只出两三题'],
+];
+---
+
+<Base
+  title="关于本站 · 声明与立场"
+  description="数学乐（MathsIsFun / Shuxuele.com）中文 1:1 复刻站的公开声明：非官方、非商业、完全免费，只对齐课程骨架与交互形态，不搬运原文文字、图片、代码与音频。"
+  full
+>
+  <article class="mc-section-page mc-about-page">
+    <nav class="mc-topic__crumbs" aria-label="面包屑">
+      <a href="/">首页</a>
+      <span aria-hidden="true">/</span>
+      <span>关于本站</span>
+    </nav>
+
+    <header class="mc-topic__head">
+      <p class="mc-kicker">ABOUT · 创作手记 / 声明</p>
+      <h1>关于本站与复刻立场</h1>
+      <p class="mc-lead">{ORIGIN.statement}</p>
+      <p class="mc-topic__source">
+        <span class="mc-topic__source-tag">公开声明</span>
+        本站是 <a href={ORIGIN.zhHome} target="_blank" rel="noopener">{ORIGIN.zhName} ↗</a> /
+        <a href={ORIGIN.enHome} target="_blank" rel="noopener">{ORIGIN.enName} ↗</a> 的非官方中文复刻站。
+      </p>
+    </header>
+
+    <div class="mc-about-page__body">
+      <section class="mc-about-page__block">
+        <h2>这是什么站</h2>
+        <p>
+          不藏着掖着：本站就是数学乐（MathsIsFun 中文版 shuxuele.com / mathsisfun.com）的中文 1:1 复刻站，按原站的九大类目录、主题范围、页面顺序与交互形态逐页对齐重做。完全免费、零广告、不登录也能用，进度只存在你自己的浏览器里。
+        </p>
+      </section>
+
+      <section class="mc-about-page__block">
+        <h2>我们怎么「1:1」</h2>
+        <p>对齐的是原站已经成熟的骨架与形态，共 7 个维度：</p>
+        <ul class="mc-about-page__list">
+          {
+            dimensions.map(([name, desc]) => (
+              <li>
+                <b>{name}</b>
+                <span>{desc}</span>
+              </li>
+            ))
+          }
+        </ul>
+        <p>只对齐这 7 项的骨架与形态；讲解文字、例题数据、图示（自绘 SVG）、交互代码全部原创重写。</p>
+      </section>
+
+      <section class="mc-about-page__block">
+        <h2>我们不做的事</h2>
+        <ul class="mc-about-page__list">
+          <li><b>不搬运</b><span>原站的讲解文字、图片、代码与音频，不批量翻译对方正文。</span></li>
+          <li><b>不收费</b><span>不做会员、不做付费墙、不接广告。</span></li>
+          <li><b>不打包</b><span>不提供整站下载、离线全文包、全文 API。</span></li>
+          <li><b>不采集</b><span>不做账号体系（登录可选），不收集个人信息，统计不用 Cookie。</span></li>
+        </ul>
+      </section>
+
+      <section class="mc-about-page__block">
+        <h2>与原站的关系</h2>
+        <p>
+          非官方、非商业、可随时下架：本站会主动联系原作者说明公益用途，按其意见调整；保留降级能力——单篇可隐藏或下线，全站可切为「摘要 + 原文外链」，收到下架通知 72 小时内响应。
+        </p>
+        <p>
+          遇到新内容或新素材先问三句：是不是原站公开免费的？是不是原站本人发布的？有没有更权威的原文地址？三条都是「是」才对齐收录；任一条否，就只做外链或简介。
+        </p>
+      </section>
+
+      <section class="mc-about-page__block">
+        <h2>勘误与联系</h2>
+        <p>
+          发现内容错漏，或你是权利人希望调整、下架某部分内容，请走<a href="/#errata">勘误入口</a>。
+        </p>
+        <p>
+          <a href="/fun/">← 回到课程目录</a>
+        </p>
+      </section>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .mc-about-page__body {
+    max-width: 46rem;
+    margin-top: clamp(30px, 5vh, 46px);
+  }
+
+  .mc-about-page__block {
+    margin-top: clamp(28px, 5vh, 44px);
+  }
+
+  .mc-about-page__block:first-child {
+    margin-top: 0;
+  }
+
+  .mc-about-page__block h2 {
+    margin: 0 0 12px;
+    font-family: var(--mc-serif);
+    font-size: clamp(20px, 2.2vw, 25px);
+    font-weight: var(--head-weight);
+    letter-spacing: var(--head-track);
+  }
+
+  .mc-about-page__block p {
+    margin: 0 0 12px;
+    color: var(--mc-ink-soft);
+    font-size: 15px;
+    line-height: 1.95;
+  }
+
+  .mc-about-page__list {
+    display: grid;
+    gap: 8px;
+    margin: 0 0 14px;
+    padding: 0;
+    list-style: none;
+  }
+
+  .mc-about-page__list li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    padding: 10px 14px;
+    border: 1px solid var(--mc-line);
+    border-radius: var(--r);
+    background: var(--mc-panel);
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--mc-ink-soft);
+  }
+
+  .mc-about-page__list b {
+    flex: 0 0 auto;
+    min-width: 7.5em;
+    color: var(--mc-ink);
+    font-weight: 600;
+  }
+</style>

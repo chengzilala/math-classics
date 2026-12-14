@@ -1,6 +1,7 @@
 ---
 id: rectangle-area
 title: 长方形面积
+seo_title: "长方形面积怎么算？长乘宽公式图文讲解 + 在线练习"
 section: geometry
 chapter: perimeter-area
 category: 几何

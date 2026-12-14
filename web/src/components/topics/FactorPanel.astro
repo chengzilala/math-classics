@@ -1,0 +1,37 @@
+---
+// 组合页：因数与倍数。选一个数，读数列出它的全部因数与前几个倍数。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  value?: number;
+}
+
+const { value = 6 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-factors-multiples>
+  <SliderControl label="选一个数" min={1} max={20} step={1} value={value} />
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动滑块，看因数和倍数一起变</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-factors-multiples]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const input = panel.querySelector<HTMLInputElement>('input[data-range]');
+    if (!out || !input) return;
+
+    const show = (n: number) => {
+      const factors: number[] = [];
+      for (let d = 1; d <= n; d += 1) {
+        if (n % d === 0) factors.push(d);
+      }
+      const multiples = Array.from({ length: 6 }, (_, i) => n * (i + 1));
+      out.innerHTML =
+        `<strong>${n}</strong> 的因数（能整除它的数）：${factors.join('、')}，共 ${factors.length} 个；` +
+        `前 6 个倍数：${multiples.join('、')}……`;
+    };
+
+    panel.addEventListener('input', () => show(Number(input.value)));
+    show(Number(input.value));
+  });
+</script>

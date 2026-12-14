@@ -1,0 +1,40 @@
+---
+// 组合页：单位换算。拖动长度滑块，读数把同一段长度换成千米 / 米 / 分米 / 厘米 / 毫米。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  meters?: number;
+}
+
+const { meters = 1.5 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-unit-convert>
+  <SliderControl label="长度" min={0} max={5} step={0.05} value={meters} unit=" 米" />
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动滑块，看同一段长度换几种写法</p>
+</div>
+
+<script>
+  const trim = (value: number) => String(Math.round(value * 1e6) / 1e6);
+
+  document.querySelectorAll<HTMLElement>('[data-unit-convert]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const input = panel.querySelector<HTMLInputElement>('input[data-range]');
+    if (!out || !input) return;
+
+    const render = () => {
+      const meter = Number(input.value);
+      const km = meter / 1000;
+      const dm = meter * 10;
+      const cm = meter * 100;
+      const mm = meter * 1000;
+
+      out.innerHTML =
+        `<strong>${trim(meter)} 米</strong> = ${trim(dm)} 分米 = ${trim(cm)} 厘米 = ${trim(mm)} 毫米 = ${trim(km)} 千米；` +
+        `口诀：1 米 = 10 分米 = 100 厘米 = 1000 毫米。`;
+    };
+
+    panel.addEventListener('input', render);
+    render();
+  });
+</script>

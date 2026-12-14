@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import '../../styles/topics.css';
 import { curriculum } from '../../data/curriculum';
+import { topicSource, sectionSource } from '../../data/sources';
 
 export async function getStaticPaths() {
   return curriculum.map((section) => ({
@@ -28,17 +29,24 @@ const next = index < curriculum.length - 1 ? curriculum[index + 1] : null;
 <Base title={`${section.title} · 全部主题`} description={section.tagline} full>
   <article class="mc-section-page">
     <nav class="mc-topic__crumbs" aria-label="面包屑">
-      <a href="/fun/">趣味数学</a>
+      <a href="/fun/">课程目录</a>
       <span aria-hidden="true">/</span>
       <span>{section.title}</span>
     </nav>
 
     <header class="mc-topic__head">
       <p class="mc-kicker">
-        {section.chapters.length} 章 · {topicCount} 个主题 · 已完成 {doneCount}
+        {section.chapters.length} 章 · {topicCount} 个主题 · 已上线 {doneCount} · 待上线 {topicCount - doneCount}
       </p>
       <h1>{section.title}</h1>
       <p class="mc-lead">{section.tagline}</p>
+      <p class="mc-topic__source">
+        <span class="mc-topic__source-tag">1:1 复刻 · 原文对照</span>
+        本大类对应数学乐原站栏目：
+        <a href={sectionSource(section.slug)} target="_blank" rel="noopener">
+          数学乐原文 · {section.title} ↗
+        </a>
+      </p>
     </header>
 
     <div class="mc-section-page__body">
@@ -55,13 +63,25 @@ const next = index < curriculum.length - 1 ? curriculum[index + 1] : null;
               </header>
               <ul class="mc-chapter__list">
                 {chapter.topics.map((topic) => (
-                  <li>
+                  <li class="mc-chapter__item">
                     <a
                       href={`/topics/${section.slug}/${topic.slug}/`}
                       class:list={['mc-chapter__link', { 'is-done': written.has(topic.slug) }]}
                     >
                       <span class="mc-chapter__dot" aria-hidden="true" />
                       {topic.title}
+                      {!written.has(topic.slug) && <span class="mc-chapter__badge">待上线</span>}
+                      <span class="mc-chapter__level">{topic.level}</span>
+                    </a>
+                    <a
+                      class="mc-chapter__source"
+                      href={topicSource(topic.slug, section.slug)}
+                      target="_blank"
+                      rel="noopener"
+                      aria-label={`${topic.title} 的数学乐原文`}
+                      title={`数学乐原文：${topic.title}`}
+                    >
+                      原文↗
                     </a>
                   </li>
                 ))}

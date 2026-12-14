@@ -1,0 +1,41 @@
+---
+// 组合页：质数与合数。选一个数，读数判断它是不是质数，合数再给出最小的因数。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  value?: number;
+}
+
+const { value = 7 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-prime-check>
+  <SliderControl label="选一个数" min={2} max={50} step={1} value={value} />
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动滑块，看看它是不是质数</p>
+</div>
+
+<script>
+  const smallestFactor = (n: number): number | null => {
+    for (let d = 2; d * d <= n; d += 1) {
+      if (n % d === 0) return d;
+    }
+    return null;
+  };
+
+  document.querySelectorAll<HTMLElement>('[data-prime-check]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const input = panel.querySelector<HTMLInputElement>('input[data-range]');
+    if (!out || !input) return;
+
+    const show = (n: number) => {
+      const factor = smallestFactor(n);
+      out.innerHTML =
+        factor === null
+          ? `<strong>${n}</strong> 只有 1 和它自己两个因数，是<strong>质数</strong>。`
+          : `<strong>${n}</strong> = ${factor} × ${n / factor}，除了 1 和它自己还有别的因数，是<strong>合数</strong>。`;
+    };
+
+    panel.addEventListener('input', () => show(Number(input.value)));
+    show(Number(input.value));
+  });
+</script>

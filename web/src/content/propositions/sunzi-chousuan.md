@@ -35,9 +35,9 @@ exercises:
   - kind: calc
     question: 十位上摆一根筹，它代表多少？
     options:
-      - 1
-      - 10
-      - 100
+      - "1"
+      - "10"
+      - "100"
     answer: 1
     hint: 「先识其位」——先看它站在哪一位。
     note: 同一根筹，个位值 1、十位值 10、百位值 100，这就是位值制。
@@ -62,5 +62,5 @@ checks:
     expect: "305"
 proofreader: 待定（发布前须外部审校）
 updated: "2026-10-30"
-order: 13
+order: 12
 ---

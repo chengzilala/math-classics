@@ -1,8 +1,9 @@
 ---
-// 趣味数学的总览：搜索 + 六个大类（章节 → 主题数）+ 进度。
+// 课程目录总览：搜索 + 九大类（章节 → 主题数）+ 进度（首页与 /fun/ 共用）。
 // 原来单独在 /topics/ 有一份同样的页面，和 /fun/ 撞车；现在只留这一处，/topics/ 跳到这里。
 import { getCollection } from 'astro:content';
 import { curriculum } from '../data/curriculum';
+import { sectionSource, topicSource } from '../data/sources';
 import '../styles/topics.css';
 
 const written = new Set((await getCollection('topics')).map((entry) => entry.data.id));
@@ -23,6 +24,7 @@ const searchIndex = curriculum.flatMap((section) =>
       h: `/topics/${section.slug}/${topic.slug}/`,
       s: `${section.title} · ${chapter.title}`,
       d: written.has(topic.slug) ? 1 : 0,
+      o: topicSource(topic.slug, section.slug),
     })),
   ),
 );
@@ -41,6 +43,11 @@ const searchIndex = curriculum.flatMap((section) =>
     <ul class="mc-topics__results" data-topic-results hidden></ul>
   </div>
 
+  <p class="mc-topics__legend">
+    <span class="mc-chapter__badge">待上线</span>
+    还没写完的主题，点开是占位页；没标的是已上线。
+  </p>
+
   <div class="mc-topics__sections">
     {
       sections.map((section) => (
@@ -52,7 +59,7 @@ const searchIndex = curriculum.flatMap((section) =>
               </h2>
               <p>{section.tagline}</p>
             </div>
-            <div class="mc-section-card__progress" aria-label={`已完成 ${section.done}/${section.topicCount}`}>
+            <div class="mc-section-card__progress" aria-label={`已上线 ${section.done}/${section.topicCount}`}>
               <span>
                 {section.done}/{section.topicCount}
               </span>
@@ -62,16 +69,31 @@ const searchIndex = curriculum.flatMap((section) =>
             </div>
           </header>
           <ul class="mc-section-card__chapters">
-            {section.chapters.map((chapter) => (
-              <li>
-                <span>{chapter.title}</span>
-                <span class="mc-section-card__meta">{chapter.topics.length} 个主题</span>
-              </li>
-            ))}
+            {section.chapters.map((chapter) => {
+              const chapterDone = chapter.topics.filter((topic) => written.has(topic.slug)).length;
+              return (
+                <li>
+                  <span>{chapter.title}</span>
+                  <span class="mc-section-card__meta">
+                    {chapterDone}/{chapter.topics.length} 已上线
+                  </span>
+                </li>
+              );
+            })}
           </ul>
-          <a class="mc-section-card__more" href={`/topics/${section.slug}/`}>
-            进入「{section.title}」→
-          </a>
+          <div class="mc-section-card__links">
+            <a class="mc-section-card__more" href={`/topics/${section.slug}/`}>
+              进入「{section.title}」→
+            </a>
+            <a
+              class="mc-section-card__src"
+              href={sectionSource(section.slug)}
+              target="_blank"
+              rel="noopener"
+            >
+              原站栏目 ↗
+            </a>
+          </div>
         </section>
       ))
     }
@@ -96,6 +118,7 @@ const searchIndex = curriculum.flatMap((section) =>
       h: string;
       s: string;
       d: number;
+      o: string;
     }[];
 
     const render = () => {
@@ -119,7 +142,7 @@ const searchIndex = curriculum.flatMap((section) =>
       list.innerHTML = hits
         .map(
           (topic) =>
-            `<li><a href="${topic.h}"><span>${topic.t}</span><em>${topic.s}${topic.d ? ' · 已写完' : ''}</em></a></li>`,
+            `<li class="mc-topics__row"><a href="${topic.h}"><span>${topic.t}</span><em>${topic.s} · ${topic.d ? '已上线' : '待上线'}</em></a><a class="mc-topics__src" href="${topic.o}" target="_blank" rel="noopener">原文↗</a></li>`,
         )
         .join('');
     };
@@ -134,10 +157,46 @@ const searchIndex = curriculum.flatMap((section) =>
 </script>
 
 <style>
-  /* 嵌在「趣味数学」栏目页里：去掉 topics.css 给独立页面留的上下大留白与限宽 */
+  /* 嵌在首页 / 课程目录栏目页里：去掉 topics.css 给独立页面留的上下大留白与限宽 */
   .mc-topics--embed {
     max-width: none;
     margin: 0;
     padding: clamp(24px, 4vw, 40px) 0 0;
+  }
+
+  .mc-section-card__links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 14px;
+  }
+
+  .mc-section-card__src,
+  .mc-topics__src {
+    font-size: 12px;
+    color: var(--mc-muted);
+    white-space: nowrap;
+  }
+
+  .mc-section-card__src:hover,
+  .mc-topics__src:hover {
+    color: var(--mc-accent);
+  }
+
+  .mc-topics__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .mc-topics__legend {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 14px 0 0;
+    font-size: 12px;
+    color: var(--mc-muted);
   }
 </style>

@@ -1,0 +1,101 @@
+---
+// 组合页：分数乘法。整块切成 aD×bD 格，先按下标涂列（第一个分数），再涂行（第二个分数），
+// 重叠的格子就是积——分子乘分子、分母乘分母。
+interface Props {
+  aN?: number;
+  aD?: number;
+  bN?: number;
+  bD?: number;
+}
+
+const { aN = 2, aD = 3, bN = 3, bD = 4 } = Astro.props;
+---
+
+<div
+  class="mc-topic-panel"
+  data-fraction-product
+  data-an={aN}
+  data-ad={aD}
+  data-bn={bN}
+  data-bd={bD}
+>
+  <div class="mc-mulgrid" data-grid style={`--cols:${aD}`}></div>
+  <div class="mc-stepper">
+    <span class="mc-stepper__label">沿横向取</span>
+    <button type="button" class="mc-btn" data-a-dec aria-label="横向少取一格">−</button>
+    <span class="mc-stepper__value" data-a-out>{aN}/{aD}</span>
+    <button type="button" class="mc-btn" data-a-inc aria-label="横向多取一格">+</button>
+    <span class="mc-stepper__label">沿纵向取</span>
+    <button type="button" class="mc-btn" data-b-dec aria-label="纵向少取一格">−</button>
+    <span class="mc-stepper__value" data-b-out>{bN}/{bD}</span>
+    <button type="button" class="mc-btn" data-b-inc aria-label="纵向多取一格">+</button>
+  </div>
+  <p class="mc-lab-readout" data-out aria-live="polite">两种颜色重叠的格子，就是两个分数相乘的结果</p>
+</div>
+
+<script>
+  const gcd = (a: number, b: number): number => (b === 0 ? a : gcd(b, a % b));
+
+  document.querySelectorAll<HTMLElement>('[data-fraction-product]').forEach((panel) => {
+    const grid = panel.querySelector<HTMLElement>('[data-grid]');
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const aOut = panel.querySelector<HTMLElement>('[data-a-out]');
+    const bOut = panel.querySelector<HTMLElement>('[data-b-out]');
+    if (!grid || !out || !aOut || !bOut) return;
+
+    const aD = Number(panel.dataset.ad ?? 3) || 3;
+    const bD = Number(panel.dataset.bd ?? 4) || 4;
+    const state = {
+      aN: Math.min(aD, Math.max(0, Number(panel.dataset.an ?? 1))),
+      bN: Math.min(bD, Math.max(0, Number(panel.dataset.bn ?? 1))),
+    };
+
+    grid.style.setProperty('--cols', String(aD));
+    const cells: HTMLElement[] = [];
+    for (let row = 0; row < bD; row += 1) {
+      for (let col = 0; col < aD; col += 1) {
+        const cell = document.createElement('span');
+        cell.className = 'mc-mulgrid__cell';
+        cell.dataset.row = String(row);
+        cell.dataset.col = String(col);
+        grid.appendChild(cell);
+        cells.push(cell);
+      }
+    }
+
+    const render = () => {
+      cells.forEach((cell) => {
+        const col = Number(cell.dataset.col);
+        const row = Number(cell.dataset.row);
+        const inA = col < state.aN;
+        const inB = row < state.bN;
+        cell.classList.toggle('is-col', inA && !inB);
+        cell.classList.toggle('is-row', inB && !inA);
+        cell.classList.toggle('is-both', inA && inB);
+      });
+
+      aOut.textContent = `${state.aN}/${aD}`;
+      bOut.textContent = `${state.bN}/${bD}`;
+
+      const product = state.aN * state.bN;
+      const total = aD * bD;
+      const divisor = gcd(product, total) || 1;
+      const simple = divisor > 1 ? ` = <strong>${product / divisor}/${total / divisor}</strong>` : '';
+
+      out.innerHTML = `<strong>${state.aN}/${aD} × ${state.bN}/${bD} = ${product}/${total}</strong>${simple}；重叠 ${product} 格，整块 ${total} 格。`;
+    };
+
+    const step = (key: 'aN' | 'bN', delta: number) => {
+      const limit = key === 'aN' ? aD : bD;
+      state[key] = Math.min(limit, Math.max(0, state[key] + delta));
+      render();
+    };
+
+    panel.querySelector('[data-a-dec]')?.addEventListener('click', () => step('aN', -1));
+    panel.querySelector('[data-a-inc]')?.addEventListener('click', () => step('aN', 1));
+    panel.querySelector('[data-b-dec]')?.addEventListener('click', () => step('bN', -1));
+    panel.querySelector('[data-b-inc]')?.addEventListener('click', () => step('bN', 1));
+
+    render();
+  });
+</script>

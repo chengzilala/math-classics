@@ -26,9 +26,9 @@ exercises:
   - kind: concept
     question: 「周三径一」相当于把圆周率取成多少？
     options:
-      - 3
-      - 3.14
-      - 22/7
+      - "3"
+      - "3.14"
+      - "22/7"
     answer: 0
     hint: 周是径的三倍，周长除以直径就是 3。
     note: 3 比真值 3.14159 小约 4.5%；22/7 是后来更准的分数近似。
@@ -68,5 +68,5 @@ checks:
     expect: "0.98"
 proofreader: 待定（发布前须外部审校）
 updated: "2026-10-30"
-order: 14
+order: 13
 ---

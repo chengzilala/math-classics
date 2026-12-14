@@ -1,0 +1,93 @@
+---
+// 组合页：四边形。点按钮切换长方形 / 正方形 / 平行四边形 / 梯形，看图形和它的边角特点。
+const shapes = [
+  { key: 'rect', name: '长方形', note: '四个角都是直角，对边平行且相等。' },
+  { key: 'square', name: '正方形', note: '四条边都相等，四个角都是直角；它也是特殊的长方形。' },
+  { key: 'parallelogram', name: '平行四边形', note: '两组对边分别平行且相等，对角相等。' },
+  { key: 'trapezoid', name: '梯形', note: '只有一组对边平行（这两条叫上底和下底）。' },
+];
+---
+
+<div class="mc-topic-panel" data-quad-shapes data-active="rect">
+  <div class="mc-stepper" role="group" aria-label="选择四边形">
+    {
+      shapes.map((shape, index) => (
+        <button
+          type="button"
+          class="mc-btn"
+          data-shape-btn={shape.key}
+          aria-pressed={index === 0 ? 'true' : 'false'}
+        >
+          {shape.name}
+        </button>
+      ))
+    }
+  </div>
+
+  <div class="mc-quadstage">
+    <svg viewBox="0 0 240 150" aria-hidden="true">
+      <rect data-shape-svg="rect" x="40" y="30" width="160" height="90" class="mc-lab-shape" />
+      <rect data-shape-svg="square" x="65" y="20" width="110" height="110" class="mc-lab-shape" hidden />
+      <polygon data-shape-svg="parallelogram" points="70,30 210,30 170,120 30,120" class="mc-lab-shape" hidden />
+      <polygon data-shape-svg="trapezoid" points="75,30 165,30 210,120 30,120" class="mc-lab-shape" hidden />
+    </svg>
+  </div>
+
+  <p class="mc-lab-readout" data-out aria-live="polite">点上面的按钮换一个四边形看看</p>
+</div>
+
+<script>
+  const NAMES: Record<string, string> = {
+    rect: '长方形',
+    square: '正方形',
+    parallelogram: '平行四边形',
+    trapezoid: '梯形',
+  };
+  const NOTES: Record<string, string> = {
+    rect: '四个角都是直角，对边平行且相等。',
+    square: '四条边都相等，四个角都是直角；它也是特殊的长方形。',
+    parallelogram: '两组对边分别平行且相等，对角相等。',
+    trapezoid: '只有一组对边平行（这两条叫上底和下底）。',
+  };
+
+  document.querySelectorAll<HTMLElement>('[data-quad-shapes]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const buttons = Array.from(panel.querySelectorAll<HTMLButtonElement>('[data-shape-btn]'));
+    const svgs = Array.from(panel.querySelectorAll<SVGElement>('[data-shape-svg]'));
+    if (!out || buttons.length === 0) return;
+
+    const show = (key: string) => {
+      panel.dataset.active = key;
+      buttons.forEach((button) => {
+        button.setAttribute('aria-pressed', button.dataset.shapeBtn === key ? 'true' : 'false');
+      });
+      svgs.forEach((svg) => {
+        svg.toggleAttribute('hidden', svg.dataset.shapeSvg !== key);
+      });
+      out.innerHTML = `<strong>${NAMES[key] ?? key}</strong>：${NOTES[key] ?? ''}`;
+    };
+
+    buttons.forEach((button) => {
+      button.addEventListener('click', () => show(button.dataset.shapeBtn ?? 'rect'));
+    });
+
+    show(panel.dataset.active ?? 'rect');
+  });
+</script>
+
+<style>
+  .mc-quadstage {
+    display: flex;
+    justify-content: center;
+    margin: 14px 0 6px;
+  }
+
+  .mc-quadstage svg {
+    width: min(280px, 100%);
+    height: auto;
+  }
+
+  .mc-quadstage svg [hidden] {
+    display: none;
+  }
+</style>

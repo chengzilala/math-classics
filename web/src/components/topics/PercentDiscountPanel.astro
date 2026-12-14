@@ -1,0 +1,51 @@
+---
+// 组合页：百分数与折扣。原价 + 折扣两条滑块，读数给出折后价、省下的钱与现价占原价的百分比。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  price?: number;
+  /** 几折：8 表示 8 折（现价是原价的 80%） */
+  discount?: number;
+}
+
+const { price = 200, discount = 8 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-percent-discount>
+  <div class="mc-panel-row">
+    <div data-key="price">
+      <SliderControl label="原价" min={10} max={500} step={10} value={price} unit=" 元" />
+    </div>
+    <div data-key="discount">
+      <SliderControl label="折扣" min={1} max={10} step={0.5} value={discount} unit=" 折" />
+    </div>
+  </div>
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动滑块，看看打几折要付多少钱</p>
+</div>
+
+<script>
+  const trim = (value: number) => String(Math.round(value * 100) / 100);
+
+  document.querySelectorAll<HTMLElement>('[data-percent-discount]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const priceInput = panel.querySelector<HTMLInputElement>('[data-key="price"] input');
+    const discountInput = panel.querySelector<HTMLInputElement>('[data-key="discount"] input');
+    if (!out || !priceInput || !discountInput) return;
+
+    const render = () => {
+      const price = Number(priceInput.value);
+      const discount = Number(discountInput.value);
+      const sale = (price * discount) / 10;
+      const saved = price - sale;
+      const percent = discount * 10;
+
+      out.innerHTML =
+        `原价 <strong>${price} 元</strong>，打 <strong>${discount} 折</strong>：` +
+        `现价 = ${price} × ${discount}/10 = <strong>${trim(sale)} 元</strong>，` +
+        `省了 ${trim(saved)} 元（现价是原价的 <strong>${trim(percent)}%</strong>）。`;
+    };
+
+    panel.addEventListener('input', render);
+    render();
+  });
+</script>

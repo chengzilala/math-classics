@@ -1,0 +1,44 @@
+---
+// 组合页：周长。长、宽两条滑块，读数给出周长算式，也顺带算面积方便对照。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  width?: number;
+  height?: number;
+}
+
+const { width = 6, height = 4 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-perimeter>
+  <div class="mc-panel-row">
+    <div data-key="width">
+      <SliderControl label="长" min={1} max={12} step={1} value={width} unit=" 厘米" />
+    </div>
+    <div data-key="height">
+      <SliderControl label="宽" min={1} max={12} step={1} value={height} unit=" 厘米" />
+    </div>
+  </div>
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动长和宽，看周长怎么变</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-perimeter]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const inputW = panel.querySelector<HTMLInputElement>('[data-key="width"] input');
+    const inputH = panel.querySelector<HTMLInputElement>('[data-key="height"] input');
+    if (!out || !inputW || !inputH) return;
+
+    const show = () => {
+      const w = Number(inputW.value);
+      const h = Number(inputH.value);
+      const perimeter = 2 * (w + h);
+      out.innerHTML =
+        `周长 = 2 ×（${w} + ${h}）= <strong>${perimeter} 厘米</strong>，也就是四条边绕一圈的长度；` +
+        `面积 = ${w} × ${h} = ${w * h} 平方厘米（单位不一样，别弄混）。`;
+    };
+
+    panel.addEventListener('input', show);
+    show();
+  });
+</script>

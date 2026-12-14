@@ -1,6 +1,7 @@
 ---
 id: fraction-decimal
 title: 分数与小数互化
+seo_title: "分数怎么化成小数？互化方法与对照表图文讲解 + 在线练习"
 section: numbers
 chapter: fractions
 category: 数

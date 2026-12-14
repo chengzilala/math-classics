@@ -1,0 +1,143 @@
+---
+// 组合页：平行四边形 / 梯形 / 圆的面积。按 shape 切换滑块与公式，图形随数值缩放。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  shape?: 'parallelogram' | 'trapezoid' | 'circle';
+  base?: number;
+  top?: number;
+  height?: number;
+  radius?: number;
+}
+
+const { shape = 'parallelogram', base = 6, top = 4, height = 4, radius = 4 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-area-shape data-shape={shape} data-base={base} data-top={top} data-height={height} data-radius={radius}>
+  <div class="mc-area-stage">
+    <svg viewBox="0 0 240 150" aria-hidden="true">
+      <polygon data-svg-poly hidden={shape !== 'parallelogram' && shape !== 'trapezoid'} points="" class="mc-lab-shape" />
+      <circle data-svg-circle hidden={shape !== 'circle'} cx="120" cy="75" r="40" class="mc-lab-shape" />
+    </svg>
+  </div>
+
+  {
+    shape === 'circle' ? (
+      <div data-key="radius">
+        <SliderControl label="半径 r" min={1} max={10} step={0.5} value={radius} unit=" 厘米" />
+      </div>
+    ) : (
+      <div class="mc-panel-row">
+        <div data-key="base">
+          <SliderControl
+            label={shape === 'trapezoid' ? '下底' : '底'}
+            min={1}
+            max={12}
+            step={1}
+            value={base}
+            unit=" 厘米"
+          />
+        </div>
+        {shape === 'trapezoid' && (
+          <div data-key="top">
+            <SliderControl label="上底" min={1} max={12} step={1} value={top} unit=" 厘米" />
+          </div>
+        )}
+        <div data-key="height">
+          <SliderControl label="高" min={1} max={10} step={1} value={height} unit=" 厘米" />
+        </div>
+      </div>
+    )
+  }
+
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动滑块，看图形和面积一起变</p>
+</div>
+
+<script>
+  const trim = (value: number) => String(Math.round(value * 100) / 100);
+
+  document.querySelectorAll<HTMLElement>('[data-area-shape]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const polygon = panel.querySelector<SVGPolygonElement>('[data-svg-poly]');
+    const circle = panel.querySelector<SVGCircleElement>('[data-svg-circle]');
+    if (!out) return;
+
+    const valueOf = (key: string, fallback: number) => {
+      const input = panel.querySelector<HTMLInputElement>(`[data-key="${key}"] input`);
+      return input ? Number(input.value) : fallback;
+    };
+
+    const shape = panel.dataset.shape ?? 'parallelogram';
+    const SCALE = 10;
+
+    const show = () => {
+      if (shape === 'circle') {
+        const r = valueOf('radius', Number(panel.dataset.radius ?? 4));
+        const area = 3.14 * r * r;
+        const circumference = 2 * 3.14 * r;
+        if (circle) circle.setAttribute('r', String(Math.min(r * SCALE, 68)));
+        out.innerHTML =
+          `半径 <strong>${trim(r)} 厘米</strong>：周长 = 2 × 3.14 × ${trim(r)} = <strong>${trim(circumference)} 厘米</strong>；` +
+          `面积 = 3.14 × ${trim(r)}² = <strong>${trim(area)} 平方厘米</strong>。`;
+        return;
+      }
+
+      const base = valueOf('base', Number(panel.dataset.base ?? 6));
+      const height = valueOf('height', Number(panel.dataset.height ?? 4));
+
+      if (shape === 'trapezoid') {
+        const top = valueOf('top', Number(panel.dataset.top ?? 4));
+        const area = ((top + base) * height) / 2;
+        if (polygon) {
+          const offset = (base - top) / 2;
+          const xBottom = 120 - (base * SCALE) / 2;
+          const yBottom = 130;
+          const xTop = 120 - (top * SCALE) / 2;
+          const yTop = 130 - height * SCALE;
+          polygon.setAttribute(
+            'points',
+            `${xTop},${yTop} ${xTop + top * SCALE},${yTop} ${xBottom + base * SCALE},${yBottom} ${xBottom},${yBottom}`,
+          );
+        }
+        out.innerHTML =
+          `面积 =（上底 ${top} + 下底 ${base}）× 高 ${height} ÷ 2 = <strong>${trim(area)} 平方厘米</strong>。`;
+        return;
+      }
+
+      const area = base * height;
+      if (polygon) {
+        const lean = height * SCALE * 0.4;
+        const width = base * SCALE;
+        const left = 120 - width / 2 - lean / 2;
+        const yBottom = 130;
+        const yTop = 130 - height * SCALE;
+        polygon.setAttribute(
+          'points',
+          `${left + lean},${yTop} ${left + width + lean},${yTop} ${left + width},${yBottom} ${left},${yBottom}`,
+        );
+      }
+      out.innerHTML =
+        `面积 = 底 ${base} × 高 ${height} = <strong>${trim(area)} 平方厘米</strong>；高要和底垂直，斜边不是高。`;
+    };
+
+    panel.addEventListener('input', show);
+    show();
+  });
+</script>
+
+<style>
+  .mc-area-stage {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+  }
+
+  .mc-area-stage svg {
+    width: min(300px, 100%);
+    height: auto;
+  }
+
+  .mc-area-stage svg [hidden] {
+    display: none;
+  }
+</style>

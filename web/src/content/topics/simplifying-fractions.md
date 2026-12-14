@@ -1,6 +1,7 @@
 ---
 id: simplifying-fractions
 title: 约分与最简分数
+seo_title: "约分怎么约？最大公因数与最简分数图文讲解 + 在线练习"
 section: numbers
 chapter: fractions
 category: 数

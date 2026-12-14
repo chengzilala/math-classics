@@ -1,0 +1,53 @@
+---
+// 组合页：一元一次方程 / 方程应用题。滑块试 x，读数比较左右两边，找出方程的解。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  a?: number;
+  b?: number;
+  c?: number;
+  max?: number;
+}
+
+const { a = 2, b = 3, c = 11, max = 10 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-equation-balance data-a={a} data-b={b} data-c={c}>
+  <SliderControl label="试 x =" min={0} max={max} step={1} value={0} />
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动滑块，让左右两边相等</p>
+</div>
+
+<script>
+  const trim = (value: number) => String(Math.round(value * 100) / 100);
+
+  document.querySelectorAll<HTMLElement>('[data-equation-balance]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const input = panel.querySelector<HTMLInputElement>('input[data-range]');
+    if (!out || !input) return;
+
+    const a = Number(panel.dataset.a ?? 2);
+    const b = Number(panel.dataset.b ?? 3);
+    const c = Number(panel.dataset.c ?? 11);
+    const equation = b === 0 ? `${a}x = ${c}` : `${a}x + ${b} = ${c}`;
+
+    const show = () => {
+      const x = Number(input.value);
+      const left = a * x + b;
+      const leftText = b === 0 ? `${a} × ${x}` : `${a} × ${x} + ${b}`;
+
+      if (left === c) {
+        out.innerHTML =
+          `方程 <strong>${equation}</strong>：x = ${x} 时，左边 = ${leftText} = ${trim(left)} = 右边，<strong>x = ${x} 就是解</strong>。`;
+      } else if (left < c) {
+        out.innerHTML =
+          `方程 ${equation}：x = ${x} 时，左边 = ${leftText} = ${trim(left)}，比右边 ${c} 小，<strong>x 再大一些</strong>。`;
+      } else {
+        out.innerHTML =
+          `方程 ${equation}：x = ${x} 时，左边 = ${leftText} = ${trim(left)}，比右边 ${c} 大，<strong>x 往小调</strong>。`;
+      }
+    };
+
+    panel.addEventListener('input', show);
+    show();
+  });
+</script>

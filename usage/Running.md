@@ -27,7 +27,7 @@ python3 -V   # 期望 3.10 或更高
 ## 1. 第一次跑（装依赖 + 开开发模式）
 
 ```bash
-cd /Users/Admin/Knowledge/Coding/math-classics/web
+cd /Users/Admin/Knowledge/Coding/01-自有产品/math-classics/web
 npm install      # 只第一次需要，会装 astro 和 jsxgraph
 python3 -m venv .venv && .venv/bin/pip install sympy pyyaml   # 只第一次，审核闸用
 npm run dev
@@ -43,7 +43,7 @@ npm run dev
 ## 2. 看构建后的成品
 
 ```bash
-cd /Users/Admin/Knowledge/Coding/math-classics/web
+cd /Users/Admin/Knowledge/Coding/01-自有产品/math-classics/web
 npm run build      # 台账校验 → sympy 审核闸 → 生成 web/dist/
 npm run preview    # 起一个本地静态服务预览产物
 ```
@@ -52,6 +52,8 @@ npm run preview    # 起一个本地静态服务预览产物
 
 交互原语实验台：开发模式看 <http://localhost:4321/lab/>，构建产物是 `dist/lab/index.html`。
 
+> 看两套风格：任意页面加 `?style=c` 或 `?style=a` 可直接指定（如 <http://localhost:4321/?style=a>，旧 `?theme=light|dark` 仍兼容）——**C =「素笺极简」（`#fafaf7` + 朱红，默认白天）**，**A =「墨蓝金线」（`#070b16` + 米金）**；平时点顶栏右上角的圆形图标按钮（月亮/太阳）切换，选择存在 `localStorage('mc-design-style')`，默认 C。设计规则见项目根 `DESIGN.md`，颜色真源是 `web/src/styles/tokens.css`。
+
 ---
 
 ## 3. 常用命令
@@ -59,7 +61,7 @@ npm run preview    # 起一个本地静态服务预览产物
 | 目的 | 命令 | 在哪跑 |
 |---|---|---|
 | 开发模式（改完自动刷新） | `npm run dev` | `web/` |
-| 只校验版权台账 | `npm run check` | `web/` |
+| 只校验来源台账 | `npm run check` | `web/` |
 | 只跑 sympy 审核闸 | `npm run check:math` | `web/` |
 | 构建静态产物 | `npm run build` | `web/` |
 | 预览构建结果 | `npm run preview` | `web/` |
@@ -83,7 +85,7 @@ npm run preview    # 起一个本地静态服务预览产物
 | 首页五段（含关于） | `web/src/pages/index.astro` | 首页上下滚动 |
 | 全局样式（配色 / 字体） | `web/src/styles/global.css` | 全站 |
 | 内容字段规则 | `web/src/content.config.ts` | 构建时校验 |
-| 版权台账 | `plan/版权台账.csv` | 构建前校验 |
+| 内容来源与核验台账 | `plan/内容来源与核验台账.csv` | 构建前校验 |
 
 **改内容的顺序**：先改 Markdown 数据 → 再看页面 → 最后才动样式或交互。
 
@@ -91,7 +93,7 @@ npm run preview    # 起一个本地静态服务预览产物
 
 ## 5. 加一个新命题（阶段 2 用）
 
-1. 在 `plan/版权台账.csv` 里加一行（id 必须和文件名一致）。
+1. 在 `plan/内容来源与核验台账.csv` 里加一行（id 必须和文件名一致）。
 2. 在 `web/src/content/propositions/` 新建 `<id>.md`，照盈不足的字段填。
 3. 给新题写至少 1 条 `checks:`（机器验算断言），格式如下：
 
@@ -124,12 +126,12 @@ checks:
 站点已上线：<https://math.chesterlee.cn>（2026-10-28 起为 10 题版本；腾讯云轻量 + Caddy，目录 `/srv/chesterlee/math`）。
 
 ```bash
-cd /Users/Admin/Knowledge/Coding/math-classics/web
+cd /Users/Admin/Knowledge/Coding/01-自有产品/math-classics/web
 npm run build        # 台账 + sympy 审核闸 + 构建，任一步失败都不产出
 rsync -az --delete -e "ssh -i ~/.ssh/chesterlee_web" \
   dist/ ubuntu@43.136.92.125:/srv/chesterlee/math/
 ```
 
 不用重启服务，Caddy 直接读静态文件；刷新页面即可看到新内容。
-**发布前必须确认**：版权台账齐、出处齐全；域名 / 备案 / 页脚 / 体检口径以
-[部署上线备案/README.md](../../部署上线备案/README.md) 为准。
+**发布前必须确认**：内容来源与核验台账齐、出处齐全；域名 / 备案 / 页脚 / 体检口径以
+[部署上线备案/README.md](../../../04-资产中心/部署上线备案/README.md) 为准。

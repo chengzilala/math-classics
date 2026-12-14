@@ -1,6 +1,7 @@
 ---
 id: fractions
 title: 分数
+seo_title: "分数是什么意思？分子分母读法图文讲解 + 在线练习"
 section: numbers
 chapter: fractions
 category: 数

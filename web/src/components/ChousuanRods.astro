@@ -1,0 +1,231 @@
+---
+// 算筹记数：把 1–9999 的每个数位摆成算筹，个位竖、十位横，交替排列。
+// 纯 DOM + CSS，不引第三方库；「五」的筹横着压在竖筹上方，正是原文的摆法。
+---
+
+<div class="mc-interactive mc-chousuan" data-mc-chousuan>
+  <div class="mc-controls">
+    <label for="mc-chousuan-num">摆一个数</label>
+    <input
+      id="mc-chousuan-num"
+      type="number"
+      min="1"
+      max="9999"
+      step="1"
+      value="365"
+      data-num
+    />
+    <button type="button" class="mc-btn" data-reset>复位</button>
+  </div>
+
+  <div class="mc-chousuan__board" data-board aria-hidden="true"></div>
+
+  <div class="mc-legend">
+    <span class="mc-legend__item">竖筹 · 个位、百位</span>
+    <span class="mc-legend__item mc-legend__item--blue">横筹 · 十位、千位</span>
+  </div>
+
+  <p class="mc-readout" data-readout aria-live="polite"></p>
+</div>
+
+<style is:global>
+  .mc-chousuan input[type="number"] {
+    width: 8rem;
+    min-height: 44px;
+    padding: 0 0.6rem;
+    border: 1px solid var(--mc-line-strong);
+    border-radius: var(--r-sm);
+    background: transparent;
+    color: var(--mc-ink);
+    font: inherit;
+    font-size: 14px;
+  }
+
+  .mc-chousuan__board {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin: 18px 0 4px;
+    padding: 18px 10px;
+    border: 1px solid var(--mc-line);
+    border-radius: var(--r-sm);
+    background: color-mix(in srgb, var(--fg) 3%, transparent);
+  }
+
+  .mc-chousuan__col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-width: 46px;
+  }
+
+  .mc-chousuan__place {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    color: var(--mc-muted);
+  }
+
+  .mc-chousuan__cell {
+    --rod-color: var(--mc-accent);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 46px;
+    min-height: 76px;
+    border: 1px solid var(--mc-line);
+    border-radius: var(--r-sm);
+  }
+
+  .mc-chousuan__cell.is-horizontal {
+    --rod-color: var(--mc-blue);
+    flex-direction: row;
+  }
+
+  .mc-chousuan__cell.is-empty {
+    border-style: dashed;
+    color: var(--mc-muted);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+  }
+
+  .mc-chousuan__row {
+    display: flex;
+    gap: 4px;
+  }
+
+  .mc-chousuan__cell.is-horizontal .mc-chousuan__row {
+    flex-direction: column;
+  }
+
+  .mc-chousuan__rod {
+    display: block;
+    width: 4px;
+    height: 30px;
+    border-radius: 2px;
+    background: var(--rod-color);
+  }
+
+  .mc-chousuan__cell.is-horizontal .mc-chousuan__rod {
+    width: 30px;
+    height: 4px;
+  }
+
+  .mc-chousuan__rod--five {
+    width: 30px;
+    height: 4px;
+  }
+
+  .mc-chousuan__cell.is-horizontal .mc-chousuan__rod--five {
+    width: 4px;
+    height: 30px;
+  }
+
+  .mc-chousuan__digit {
+    font-family: var(--mc-serif);
+    font-size: 15px;
+    color: var(--mc-ink-soft);
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-mc-chousuan]');
+
+  if (root) {
+    const PLACES = ['个位', '十位', '百位', '千位'];
+
+    const input = root.querySelector<HTMLInputElement>('[data-num]');
+    const reset = root.querySelector<HTMLButtonElement>('[data-reset]');
+    const board = root.querySelector<HTMLElement>('[data-board]');
+    const readout = root.querySelector<HTMLElement>('[data-readout]');
+
+    if (input && reset && board && readout) {
+      const buildCell = (digit: number, horizontal: boolean) => {
+        const cell = document.createElement('div');
+        cell.className = 'mc-chousuan__cell';
+        if (horizontal) cell.classList.add('is-horizontal');
+
+        if (digit === 0) {
+          cell.classList.add('is-empty');
+          cell.textContent = '空位';
+          return cell;
+        }
+
+        // 五以上先摆一根「五」筹，余数再一根根摆
+        if (digit >= 6) {
+          const five = document.createElement('span');
+          five.className = 'mc-chousuan__rod mc-chousuan__rod--five';
+          cell.append(five);
+        }
+
+        const row = document.createElement('span');
+        row.className = 'mc-chousuan__row';
+        const rest = digit >= 6 ? digit - 5 : digit;
+        for (let i = 0; i < rest; i += 1) {
+          const rod = document.createElement('span');
+          rod.className = 'mc-chousuan__rod';
+          row.append(rod);
+        }
+        cell.append(row);
+        return cell;
+      };
+
+      const describe = (index: number, digit: number) => {
+        const place = PLACES[index];
+        if (digit === 0) return `${place}空着，表示这一位是零`;
+        if (index % 2 === 0) {
+          return digit >= 6
+            ? `${place}「${digit}」——一根横筹当五，下面再竖摆 ${digit - 5} 根`
+            : `${place}「${digit}」——竖着摆 ${digit} 根`;
+        }
+        return digit >= 6
+          ? `${place}「${digit}」——一根竖筹当五，右边再横摆 ${digit - 5} 根`
+          : `${place}「${digit}」——横着摆 ${digit} 根`;
+      };
+
+      const render = () => {
+        const raw = Math.trunc(Number(input.value));
+        const value = Number.isFinite(raw) ? Math.min(9999, Math.max(1, raw)) : 1;
+        const digits = String(value).split('').map(Number);
+        const height = digits.length - 1;
+
+        board.replaceChildren(
+          ...digits.map((digit, order) => {
+            // order 从最高位往个位排，算筹的位号要从右往左数
+            const index = height - order;
+            const column = document.createElement('div');
+            column.className = 'mc-chousuan__col';
+
+            const place = document.createElement('span');
+            place.className = 'mc-chousuan__place';
+            place.textContent = PLACES[index];
+
+            const digitLabel = document.createElement('span');
+            digitLabel.className = 'mc-chousuan__digit';
+            digitLabel.textContent = String(digit);
+
+            column.append(place, buildCell(digit, index % 2 === 1), digitLabel);
+            return column;
+          }),
+        );
+
+        const description = digits
+          .map((digit, order) => describe(height - order, digit))
+          .join('；');
+
+        readout.innerHTML = `摆 <strong>${value}</strong>：${description}。`;
+      };
+
+      input.addEventListener('input', render);
+      reset.addEventListener('click', () => {
+        input.value = '365';
+        render();
+      });
+
+      render();
+    }
+  }
+</script>

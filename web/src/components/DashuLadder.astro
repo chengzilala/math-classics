@@ -1,0 +1,131 @@
+---
+// 大数阶梯：点「亿」到「载」里的任意一级，看它是 1 后面多少个 0。
+// 数值用字符串拼，不交给浮点数——10 的 80 次方超出 Number 的精度。
+---
+
+<div class="mc-interactive mc-dashu" data-mc-dashu>
+  <div class="mc-dashu__ladder" data-ladder role="group" aria-label="大数十级阶梯"></div>
+  <div class="mc-dashu__digits" data-digits></div>
+  <p class="mc-readout" data-readout aria-live="polite"></p>
+</div>
+
+<style is:global>
+  .mc-dashu__ladder {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .mc-dashu__step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    min-width: 58px;
+    min-height: 52px;
+    padding: 6px 8px;
+    border: 1px solid var(--mc-line-strong);
+    border-radius: var(--r-sm);
+    background: transparent;
+    color: var(--mc-ink);
+    font: inherit;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+  }
+
+  .mc-dashu__step b {
+    font-family: var(--mc-serif);
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+  }
+
+  .mc-dashu__step em {
+    font-style: normal;
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    color: var(--mc-muted);
+  }
+
+  .mc-dashu__step.is-active {
+    border-color: var(--mc-accent);
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+  }
+
+  .mc-dashu__step.is-active b,
+  .mc-dashu__step.is-active em {
+    color: var(--mc-accent);
+  }
+
+  .mc-dashu__digits {
+    overflow-x: auto;
+    padding: 10px 12px;
+    border: 1px solid var(--mc-line);
+    border-radius: var(--r-sm);
+    background: color-mix(in srgb, var(--fg) 3%, transparent);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px;
+    line-height: 1.7;
+    white-space: nowrap;
+    color: var(--mc-ink-soft);
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-mc-dashu]');
+
+  if (root) {
+    const NAMES = ['亿', '兆', '京', '陔', '秭', '穰', '沟', '涧', '正', '载'];
+    const STEP = 8;
+
+    const ladder = root.querySelector<HTMLElement>('[data-ladder]');
+    const digits = root.querySelector<HTMLElement>('[data-digits]');
+    const readout = root.querySelector<HTMLElement>('[data-readout]');
+
+    if (ladder && digits && readout) {
+      const buttons = NAMES.map((name, index) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'mc-dashu__step';
+        button.dataset.index = String(index);
+
+        const label = document.createElement('b');
+        label.textContent = name;
+        const power = document.createElement('em');
+        power.textContent = `10^${(index + 1) * STEP}`;
+        button.append(label, power);
+
+        button.addEventListener('click', () => select(index));
+        return button;
+      });
+      ladder.replaceChildren(...buttons);
+
+      const group = (raw: string) => raw.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+
+      const select = (index: number) => {
+        const name = NAMES[index];
+        const zeros = (index + 1) * STEP;
+
+        buttons.forEach((button, i) => {
+          button.classList.toggle('is-active', i === index);
+          button.setAttribute('aria-pressed', String(i === index));
+        });
+
+        digits.textContent = `${name} = ${group('1' + '0'.repeat(zeros))}`;
+
+        const total = '10 的 ' + zeros + ' 次方';
+        const upper =
+          index < NAMES.length - 1
+            ? `再上一级是「${NAMES[index + 1]}」，还要乘一万万。`
+            : '「载」是这套阶梯的顶，原文到此为止。';
+        const ratio =
+          index === 0 ? '' : `它比「亿」大 <strong>10 的 ${zeros - STEP} 次方</strong> 倍。`;
+
+        readout.innerHTML = `<strong>${name}</strong> 是 ${total}，写作 1 后面 <strong>${zeros}</strong> 个 0。${ratio}${upper}`;
+      };
+
+      select(0);
+    }
+  }
+</script>

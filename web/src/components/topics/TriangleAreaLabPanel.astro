@@ -1,0 +1,118 @@
+---
+// 组合页：三角形面积（样张）。拖动底和高；可切换「两块拼成平行四边形」。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  base?: number;
+  height?: number;
+}
+
+const { base = 8, height = 5 } = Astro.props;
+
+const stageSvg = (b: number, h: number, doubled: boolean) => {
+  const X0 = 44;
+  const Y0 = 180;
+  const BS = 18;
+  const HS = 13;
+  const ax = X0;
+  const bx = X0 + b * BS;
+  const cx = X0 + b * BS * 0.34;
+  const cy = Y0 - h * HS;
+  const dx = bx + (cx - ax);
+  const tri = `${ax},${Y0} ${bx},${Y0} ${cx},${cy}`;
+  const para = `${ax},${Y0} ${bx},${Y0} ${dx},${cy} ${cx},${cy}`;
+  const second = `${bx},${Y0} ${cx},${cy} ${dx},${cy}`;
+  const midBase = (ax + bx) / 2;
+  const parts: string[] = [];
+  if (doubled) {
+    parts.push(`<polygon points="${para}" class="mc-ta-para"></polygon>`);
+    parts.push(`<polygon points="${second}" class="mc-ta-second"></polygon>`);
+  }
+  parts.push(`<polygon points="${tri}" class="mc-ta-tri"></polygon>`);
+  parts.push(`<line x1="${cx}" y1="${cy}" x2="${cx}" y2="${Y0}" class="mc-ta-h"></line>`);
+  parts.push(`<path d="M ${cx} ${Y0 - 10} h 10 v 10" class="mc-ta-right"></path>`);
+  parts.push(`<text x="${midBase}" y="${Y0 + 22}" text-anchor="middle" class="mc-ta-label">底 b = ${b}</text>`);
+  parts.push(`<text x="${cx + 8}" y="${(cy + Y0) / 2}" class="mc-ta-label">高 h = ${h}</text>`);
+  return `<svg viewBox="0 0 380 212" role="img" aria-label="底 ${b} 高 ${h} 的三角形">${parts.join('')}</svg>`;
+};
+
+const initialSvg = stageSvg(base, height, false);
+---
+
+<div class="mc-topic-panel" data-triangle-lab data-base={base} data-height={height}>
+  <div class="mc-ta-stage" data-stage set:html={initialSvg}></div>
+  <div class="mc-panel-row">
+    <div data-key="base">
+      <SliderControl label="底 b" min={1} max={12} step={1} value={base} />
+    </div>
+    <div data-key="height">
+      <SliderControl label="高 h（垂直于底）" min={1} max={10} step={1} value={height} />
+    </div>
+  </div>
+  <div class="mc-ta-actions">
+    <button type="button" class="mc-ta-toggle" data-toggle aria-pressed="false">
+      看两块拼成平行四边形
+    </button>
+  </div>
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动滑块试试</p>
+</div>
+
+<script>
+  const stageSvg = (b: number, h: number, doubled: boolean) => {
+    const X0 = 44;
+    const Y0 = 180;
+    const BS = 18;
+    const HS = 13;
+    const ax = X0;
+    const bx = X0 + b * BS;
+    const cx = X0 + b * BS * 0.34;
+    const cy = Y0 - h * HS;
+    const dx = bx + (cx - ax);
+    const tri = `${ax},${Y0} ${bx},${Y0} ${cx},${cy}`;
+    const para = `${ax},${Y0} ${bx},${Y0} ${dx},${cy} ${cx},${cy}`;
+    const second = `${bx},${Y0} ${cx},${cy} ${dx},${cy}`;
+    const midBase = (ax + bx) / 2;
+    const parts: string[] = [];
+    if (doubled) {
+      parts.push(`<polygon points="${para}" class="mc-ta-para"></polygon>`);
+      parts.push(`<polygon points="${second}" class="mc-ta-second"></polygon>`);
+    }
+    parts.push(`<polygon points="${tri}" class="mc-ta-tri"></polygon>`);
+    parts.push(`<line x1="${cx}" y1="${cy}" x2="${cx}" y2="${Y0}" class="mc-ta-h"></line>`);
+    parts.push(`<path d="M ${cx} ${Y0 - 10} h 10 v 10" class="mc-ta-right"></path>`);
+    parts.push(`<text x="${midBase}" y="${Y0 + 22}" text-anchor="middle" class="mc-ta-label">底 b = ${b}</text>`);
+    parts.push(`<text x="${cx + 8}" y="${(cy + Y0) / 2}" class="mc-ta-label">高 h = ${h}</text>`);
+    return `<svg viewBox="0 0 380 212" role="img" aria-label="底 ${b} 高 ${h} 的三角形">${parts.join('')}</svg>`;
+  };
+
+  document.querySelectorAll<HTMLElement>('[data-triangle-lab]').forEach((panel) => {
+    const stage = panel.querySelector<HTMLElement>('[data-stage]');
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const bInput = panel.querySelector<HTMLInputElement>('[data-key="base"] input');
+    const hInput = panel.querySelector<HTMLInputElement>('[data-key="height"] input');
+    const toggle = panel.querySelector<HTMLButtonElement>('[data-toggle]');
+    if (!stage || !out || !bInput || !hInput || !toggle) return;
+
+    let doubled = false;
+
+    const render = () => {
+      const b = Number(bInput.value);
+      const h = Number(hInput.value);
+      stage.innerHTML = stageSvg(b, h, doubled);
+      const bh = b * h;
+      const half = bh / 2;
+      out.innerHTML = doubled
+        ? `两块完全一样的三角形拼成平行四边形：底 ${b} × 高 ${h} = <strong>${bh}</strong>；每个三角形是它的一半：${bh} ÷ 2 = <strong>${half}</strong> 平方单位。`
+        : `底 ${b} × 高 ${h} = ${bh}，三角形面积 = ${bh} ÷ 2 = <strong>${half}</strong> 平方单位（同底同高长方形的一半）。`;
+    };
+
+    panel.addEventListener('input', render);
+    toggle.addEventListener('click', () => {
+      doubled = !doubled;
+      toggle.setAttribute('aria-pressed', doubled ? 'true' : 'false');
+      toggle.textContent = doubled ? '只看一个三角形' : '看两块拼成平行四边形';
+      render();
+    });
+    render();
+  });
+</script>

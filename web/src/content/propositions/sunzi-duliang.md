@@ -73,5 +73,5 @@ checks:
     expect: "60000000"
 proofreader: 待定（发布前须外部审校）
 updated: "2026-10-30"
-order: 11
+order: 10
 ---

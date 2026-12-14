@@ -1,6 +1,7 @@
 ---
 id: triangle-area
 title: 三角形面积
+seo_title: "三角形面积怎么算？底乘高除以 2 图文讲解 + 在线练习"
 section: geometry
 chapter: perimeter-area
 category: 几何

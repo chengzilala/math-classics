@@ -6,7 +6,7 @@
 
 - **目标**：为「公版数学经典趣味交互站」立项，确定内容线，搭好项目骨架与工作区文件，供另开窗口继续。
 - **已做**：
-  - 完成方向可行性分析（`Idea/可行性分析_公版数学经典交互站.md`）：公版清单 / 禁碰清单 / 题材对比 / 路径对比 / 成本与用户量评估。
+  - 完成方向可行性分析（`05-点子池/可行性分析_公版数学经典交互站.md`）：公版清单 / 禁碰清单 / 题材对比 / 路径对比 / 成本与用户量评估。
   - 确认内容线：**九章算术趣味线**（盈不足、方田、粟米、勾股），几何原本作为进阶线。
   - 用 `new-project-scaffold` 建骨架：目录、6 个技能副本、`.gitignore`。
   - 改两份规则：`general_rules.md` 换项目版头部（正文与母本一致）；`project_rules.md` 完全重写（含内容版权红线）。
@@ -33,7 +33,7 @@
   - 底本必须用公有领域版本（维基文库 / 影印件）；**现代点校本、现代译本一律不能用**。
   - 白话与结论要双源核验 + 外部审校，宁可少做也不要出错。
   - 未经用户确认：不 `git commit`、不部署、不注册账户。
-  - `AI协作规划库/2-技能_Skills/` 下缺 `new-project-scaffold` 母本（只有全局 `~/.trae/skills/` 有），本次未处理。
+  - `04-资产中心/AI协作规划库/2-技能_Skills/` 下缺 `new-project-scaffold` 母本（只有全局 `~/.trae/skills/` 有），本次未处理。
 
 ## 2026-10-25 会话条目：阶段 1 开工（Astro 工程 + 盈不足单页）
 
@@ -337,7 +337,7 @@
   - 本次只换静态产物，Caddy 无需 reload。
 - **产出物（文件/链接）**：
   - 线上：<https://math.chesterlee.cn>
-  - `部署上线备案/README.md`、`README.md`、`usage/Running.md`、`plan/RPD_需求文档.md`
+  - `04-资产中心/部署上线备案/README.md`、`README.md`、`usage/Running.md`、`plan/RPD_需求文档.md`
 - **验证**：
   - 首页 HTTP 200，`data-proposition-id` 共 9 个；5 个新命题页均 200；sitemap 含 9 条命题。
   - `health.sh math.chesterlee.cn` 全绿：HTTP 200 / 备案号 ✅ / 版权 ✅ / 证书剩 89 天。
@@ -581,14 +581,14 @@
 - **已做**：
   - 按台账 §2.1 执行 `cd web && npm run build`（台账 10 条 + sympy 32 条断言通过，127 页）→ `rsync -az --delete -e "ssh -i ~/.ssh/chesterlee_web" dist/ ubuntu@43.136.92.125:/srv/chesterlee/math/`。
   - 第一次发布（13:41）为门户版；14:53 重新构建后再推一次，纳入 `equivalent-fractions`、`simplifying-fractions` 两篇主题与配套组件。
-  - 回填台账：`部署上线备案/README.md` §二 `math` 行改「门户版：10 题 + 104 个主题目录」；§六 追加两条变更日志。
+  - 回填台账：`04-资产中心/部署上线备案/README.md` §二 `math` 行改「门户版：10 题 + 104 个主题目录」；§六 追加两条变更日志。
   - 项目 `README.md` 顶部状态改为门户版（已写完 5 个）。
 - **关键结论/决定**：
   - 发布命令固定用台账 §2.1 的 rsync（`--delete` 与源保持一致），静态站无需 reload Caddy。
   - 内容有更新就重跑 build 再 sync，不做增量手传。
 - **产出物（文件/链接）**：
   - 线上：`https://math.chesterlee.cn`（`/jiuzhang/`、`/sunzi/`、`/fun/`、`/topics/`）
-  - 台账：`/Users/Admin/Knowledge/Coding/部署上线备案/README.md` §二 + §六
+  - 台账：`/Users/Admin/Knowledge/Coding/04-资产中心/部署上线备案/README.md` §二 + §六
 - **验证**：
   - 9 条关键 URL 全 200（含 `/topics/numbers/equivalent-fractions/`、`/topics/numbers/simplifying-fractions/`、`/sitemap.xml`）。
   - 线上 `/fun/` 显示「共 104 个主题 · 已写完 5 个」，首页显示「104 个主题」。
@@ -734,6 +734,149 @@
   - `topics` 的 104 个主题页一直不在 sitemap 里（既有行为），本次未动。
   - 若以后想恢复独立总览页，把 `TopicsHub` 重新包一层页面、删掉 redirects 即可，组件本身无需改。
 
+## 2026-10-30 会话条目：孙子算经线补到 5 题（卷上四题）
+
+- **目标**：按「孙子算经从头开始先做几个」的要求，从卷上开头往下补 4 个命题，并让栏目页按卷次读。
+- **已做**：
+  - 抓汉典古籍《孙子算经》卷上（9142）正文，按原文顺序取 4 段：度之所起（度量衡）、大数之法、凡算之法（算筹记数）、周三径一。
+  - 新建 4 份命题 md（`sunzi-duliang` / `sunzi-dashu` / `sunzi-chousuan` / `sunzi-zhousanjingyi`），各 3 步白话、3 题练习、共 18 条 `checks`（6+4+3+5）。
+  - 新增 4 个纯 DOM 交互：单位换算（度/量/衡）、大数十级阶梯、算筹摆数（1–9999，纵横交替）、周三径一与方五邪七的双图对比；在 `[slug].astro` 注册。
+  - `plan/版权台账.csv` 追加 4 条；`site.ts` 的 sunzi summary / intro 改成「五题」口径。
+  - 修 Astro scoped 样式对 JS 动态节点不生效的问题：`JituCage` 与三个新组件改用 `<style is:global>`。
+  - 题序改为卷次：duliang 10、dashu 11、chousuan 12、zhousanjingyi 13、jitu 14。
+- **关键结论/决定**：
+  - 卷上前段多为制度与算法条文（度量衡、大数、筹算），仍按「原文 → 白话 3 步 → 动手 → 练习 → 出处」做成知识型条目，不硬编问答；用 `checks` 把可验算的换算钉住。
+  - 汉典卷上是简体转录、卷下是繁体：照录不改字，并在 `original_note` 与台账写明待影印本二次核验。
+  - 「亩」不进长度换算器：一亩是 240 平方步，属面积，混进长度尺会算错，改为在提示里单独说明。
+  - 卷上的九九自乘、粟米互换、减分口诀留作下一批。
+- **产出物（文件/链接）**：
+  - `web/src/content/propositions/sunzi-{duliang,dashu,chousuan,zhousanjingyi}.md`
+  - `web/src/components/{DuliangConvert,DashuLadder,ChousuanRods,ZhouSanJingYi}.astro`
+  - `web/src/pages/propositions/[slug].astro`、`web/src/site.ts`、`plan/版权台账.csv`、`plan/RPD_需求文档.md`（v0.10）、`README.md`、`web/package.json`（0.16.0）
+- **验证**：
+  - `npm run build` 通过：台账 14 条、sympy 88 条断言（新增 18 条全过）、130 页（原 126）。
+  - `dist/sunzi/index.html` 卡片顺序 = duliang → dashu → chousuan → zhousanjingyi → jitu；首页题数随集合自动变成 5。
+  - 构建产物 CSS 里 `.mc-dashu__step{…}` 等动态类不再带 `data-astro-cid`。
+  - 未开浏览器目视（按「验证从简」），交互逻辑只做静态核对。
+- **待办**：
+  - 浏览器实测 4 个新交互（换页签、点阶梯、改数摆筹、拖滑块）。
+  - 卷上下一批：九九自乘与「九人分之」、粟米互换比例、减分口诀。
+  - 4 页 `proofreader` 仍为「待定」；卷上底本待影印本二次核验。
+  - 未 `git commit`、未部署。
+- **风险/注意事项**：
+  - 「周三径一」的误差按 π 真值算，页面写「约 4.5%」「约 1%」，改口径时要同步改 `checks`。
+  - 大数页面用字符串拼数字，不能退回 `Number`（10⁸⁰ 超精度）。
+
+## 2026-12-14 会话条目：全站视觉重设计（方向 B「暖纸朱陶」· v0.17.0）
+
+- **目标**：先装 `ui-design-loop` 设计语言技能，再按选定的方向 B 重做 `math-classics` 全站视觉与版式，并保持双主题。
+- **已做**：
+  - 把 `ui-design-loop` 技能装到本项目 `.trae/skills/`，回灌规划库 `_索引.md` / `_分发清单.md` / `README.md`，`tools/sync.sh` 体检通过。
+  - 新建 token 唯一真源 `web/src/styles/tokens.css`（方向 B：浅色奶油纸 `#f7f3e8` + 苔绿 `#5f7a5c`；深色炭褐黑 `#171512` + 赤陶橙 `#f0763f`；四档圆角 `--r-sm/--r/--r-lg/--r-pill`）；`global.css` 的 `--mc-*` 退为别名。
+  - `Base.astro` 加 `<head>` 内联主题脚本（`?theme=` → `localStorage('mc-design-theme')` → 系统偏好 → 浅色，防闪烁，同步 `meta theme-color`）与顶栏 `.mc-theme` 日/月按钮。
+  - 全站 CSS（`global.css` / `lab.css` / `topics.css`）与纯 DOM/SVG 组件（`JituCage` / `StageLoop` / `ZhouSanJingYi` / `DashuLadder` / `DuliangConvert` / `ChousuanRods`）颜色改 `color-mix(in srgb, var(--token) N%, transparent)`，硬角改 token 圆角；首页英雄区、栏目卡、进度胶囊按新 token 重排。
+  - JSXGraph 组件 JS 未改，用 `.mc-board svg [stroke=...]` 属性选择器把旧色值重映射到 token（含 `ShuaifenShare` 的 `#d9b25f` / `#6aa8ff` 等，均落在 `.mc-board` 内）。
+  - `DESIGN.md` 重写为 v0.2 定稿；`README.md` 补 v0.17.0 条目；`plan/RPD_需求文档.md` 升 v0.11 并把 §5 UI/UX 约定改为方向 B 口径；`usage/Running.md` 补 `?theme=` 与主题按钮说明；`web/package.json` 0.16.1 → 0.17.0。
+- **关键结论/决定**：
+  - 方向 B「暖纸朱陶」为定稿：默认浅色、可切深色；悬停只变边框底色不位移，按下缩放反馈；去渐变标题、去阴影，靠 1px 描边与底色差分层次。
+  - JSXGraph 颜色适配走 CSS 属性选择器而非改 20+ 组件 JS，改动面小且切主题即时生效。
+- **产出物（文件/链接）**：
+  - `web/src/styles/tokens.css`、`global.css`、`lab.css`、`web/src/layouts/Base.astro`、`web/src/pages/index.astro`
+  - `web/src/components/{JituCage,StageLoop,ZhouSanJingYi,DashuLadder,DuliangConvert,ChousuanRods}.astro`
+  - `DESIGN.md`、`plan/RPD_需求文档.md`（v0.11）、`README.md`、`usage/Running.md`、`web/package.json`（0.17.0）
+- **验证**：
+  - `npm run build` 通过：台账校验 + sympy 审核闸 25 个内容文件 · 100 条断言 · 130 页。
+  - 本机真实 Chrome 新窗口（不碰用户窗口）截图核对浅色/深色首页、栏目区进度、`盈不足` 命题页与 JSXGraph 画板：主图线随主题变苔绿/赤陶橙，辅助线走 `--info`，明暗两套均正常。
+- **待办**：
+  - 未 `git commit`、未部署（等用户确认）。
+  - `topics.css` 两处 6px/8px 小圆角可选手动统一。
+- **可复用素材**：
+  - 设计 token 单一真源 + 双主题「只换值不换名」：组件里所有颜色写成 `color-mix(in srgb, var(--token) N%, transparent)`，切主题零改动自动适配。
+  - 旧组件（如 JSXGraph 脚本写死颜色）不必重写 JS：用 `.mc-board svg [stroke="#旧色"] { stroke: var(--token); }` 属性选择器即可全站换色。
+
+## 2026-12-14 会话条目：改落 A + C 双风格（v0.18.0）
+
+- **目标**：用户明确否定方向 B「暖纸朱陶」，要求改用 `dev/design-variants.html` 里的 **A 墨蓝金线 + C 素笺极简** 两个风格。
+- **已做**：
+  - 重写 `web/src/styles/tokens.css`：**浅色默认 = C 素笺极简**（`#fafaf7` + 朱红 `#c8452b`，无衬线 800 标题、负字距、等宽标签、2px 圆角、卡片直角+顶边线、砖格舞台、实心反色按钮、左对齐页脚）；**深色 = A 墨蓝金线**（`#070b16` + 米金 `#d9b25f`，宋体 700 标题、正字距、4px 圆角、卡片描边+12px 金色角标、渐变顶栏、宋体大编号、居中页脚）。
+  - `index.astro` / `global.css` / `Base.astro`（theme-color 浅 `#fafaf7`、深 `#070b16`）/ `topics.css` / `lab.css` / `[line]/index.astro` / 组件把 B 期硬编码的版式、圆角、标题字距字重全部改为 token 驱动；补齐 `.mc-eyebrow::before` 的 C 前缀 `— ` 与 `.mc-modcard/.mc-card` 的 A 角标。
+  - `DESIGN.md` 重写为 v0.3（A+C 完整 token 表）；`README.md` 顶部改 v0.18.0 条目；`plan/RPD_需求文档.md` 升 v0.12 并把 §5 改为 A+C 口径；`usage/Running.md` 注明浅=C / 深=A；`web/package.json` 0.17.0 → 0.18.0。
+- **关键结论/决定**：
+  - 两套风格映射为「浅色 C / 深色 A」，共用同一批 token 名，主题脚本、`?theme=`、`localStorage`、JSXGraph 属性重映射机制原样复用；待用户确认此映射是否符合预期。
+  - 方案 B「暖纸朱陶」作废。
+- **验证**：
+  - `npm run build` 通过：台账 + sympy 审核闸 25 文件 · 100 条断言 · 130 页。
+  - 本机真实 Chrome 新窗口截图核对：`?theme=light` 首页（素笺白 + 朱红无衬线 + 砖格展台 + 黑色实心按钮）；`?theme=dark` 首页（墨蓝 + 米金宋体 + 金色按钮）与 `盈不足` 命题页（JavaScript 画板主图线金、辅助线蓝）；正常。
+- **待办**：
+  - 未 `git commit`、未部署（等用户确认）。
+- **可复用素材**：
+  - 同一套模板想承载两套差异很大的风格，就把「版式/形状/字号字距」也做成 token（`--hero-*`、`--card-*`、`--btn-solid-*`），模板结构完全不用改。
+
+## 2026-12-14 会话条目：A / C 风格做成可切换（v0.19.0）
+
+- **目标**：用户要求「做成可切换」——把 A / C 从「绑在明暗主题上」改成显式可切换的两套风格。
+- **已做**：
+  - `tokens.css`：A 段的启用选择器由 `html[data-theme="dark"]` 改为 `html[data-style="a"]`；默认 `:root` 仍是 C 素笺极简。
+  - `Base.astro`：首屏脚本改读 `?style=a|c`（兼容旧 `?theme=light|dark`）→ `localStorage('mc-design-style')` → 默认 `c`，写 `html[data-style]` 并同步 `meta theme-color`；顶栏日/月圆按钮换成 `.mc-style` 的 `C / A` 分段按钮（`aria-pressed`、点击写 localStorage）。
+  - `global.css`：替换 `.mc-theme` 样式为 `.mc-style` / `.mc-style__btn`（激活态 accent 底 + on-accent 字），同步 `prefers-reduced-motion` 选择器。
+  - 文档回灌：`DESIGN.md` v0.4、`RPD_需求文档.md` v0.13、`README.md` v0.19.0 条目、`usage/Running.md`、`web/package.json` 0.18.0 → 0.19.0。
+- **验证**：
+  - `npm run build` 通过（130 页）。
+  - 本机真实 Chrome 新窗口：默认 `data-style=c`（`--bg #fafaf7`）→ 点顶栏 `A` → `data-style=a`（`--bg #070b16`）且 `localStorage('mc-design-style')=a`；截图确认切换按钮在 A 风格下位置与配色正常；随后清掉测试用的 localStorage 并关闭测试窗口。
+- **待办**：未 `git commit`、未部署。
+- **可复用素材**：
+  - 「风格」和「明暗」是两回事：把开关做成显式的 `data-style` + `?style=`，比把它藏在 `prefers-color-scheme` 或「深色主题」语义下更符合用户心智。
+
+## 2026-12-14 会话条目：风格切换收成单图标、默认白天（v0.20.0）
+
+- **目标**：用户要求「可以默认 白天；不要写AC 一个图标就行了」。
+- **已做**：
+  - `Base.astro`：把顶栏 `C / A` 分段按钮改为单个圆形图标按钮 `.mc-style`（`data-style-toggle`，`aria-label="切换风格"`，月亮/太阳 SVG），点击在 `c ↔ a` 间切换；首屏脚本默认仍是 `c`（白天）。
+  - `global.css`：`.mc-style` 恢复 34px 圆形按钮样式；`html[data-style="a"]` 下切换显示太阳/月亮；同步 `prefers-reduced-motion` 选择器。
+  - 文档回灌：`DESIGN.md` v0.4 条目、`RPD_需求文档.md` v0.14、`README.md` v0.20.0 条目、`usage/Running.md`、`web/package.json` 0.19.0 → 0.20.0。
+- **验证**：`npm run build` 通过（130 页）；本机 Chrome 新窗口默认 `data-style=c` + 显示月亮 → 点按钮 `data-style=a` + 显示太阳、月亮隐藏；清掉测试 localStorage 并关闭测试窗口。
+- **待办**：未 `git commit`、未部署。
+- **可复用素材**：切换两套视觉风格时，按钮只放一个图标 + `title` / `aria-label` 就够，别把方案代号（A/C）直接印给用户看。
+
+## 2026-12-14 会话条目：修复风格按钮双图标、保证单图标居中（v0.20.1）
+
+- **问题**：用户反馈顶栏风格按钮没居中；排查发现 `.mc-style svg { display: block }` 的优先级（0,1,1）高于 `.mc-style__sun { display: none }`（0,1,0），C 风格下月亮和太阳两个 SVG 同时显示，34px 圆钮里挤了两个图标，看起来既不是单个也没居中。
+- **修复**：`global.css` 移除 `.mc-style svg` 的 `display: block`，让显隐规则生效；按钮本身 `inline-flex` 居中不变。
+- **验证**：构建 130 页通过；Chrome 实测 C 风格只有 1 个可见图标，按钮中心 (1311.8, 33.7) 与图标中心 (1311.8, 33.7) 完全重合；A 风格太阳显示、月亮隐藏。
+- **版本**：`web/package.json` 0.20.0 → 0.20.1。未提交、未部署。
+
+## 2026-12-14 会话条目：方向重构 v2.0 + 阶段 A 完成（v0.21.0）
+
+- **背景**：用户决定放弃「公版古算」主线，改为 1:1 还原已被市场验证的数学乐（MathsIsFun）课程体系做免费中文版；对齐体系骨架与交互形态，讲解 / 例题 / 图示 / 交互代码全部原创。站名暂定「数学乐」；旧九章 / 孙子保留路由但首页不展示；首批内容范围 = 小学核心 + 初中入门（30 篇）。
+- **文档**：
+  - `plan/RPD_需求文档.md` 重写为 v2.0（9 大类、5 段主题页、F1–F12、阶段 A–D、验收标准、§9 已确认事项），阶段 A 5 项全部勾选。
+  - `.trae/rules/project_rules.md`、`README.md`、`usage/Running.md` 同步 v2.0 口径。
+  - `plan/版权台账.csv` → `plan/内容来源与核验台账.csv`（脚本 `check-ledger.mjs` 路径与日志前缀同步，校验仍只覆盖 propositions）。
+- **阶段 A 实施**：
+  - `web/src/site.ts`：站名「数学乐」、latin `MATH FOR FUN`、新 tagline / description；`lines` 中 jiuzhang / sunzi 标 `hidden: true`；fun 改名「课程目录」。
+  - `web/src/content.config.ts`：topics 的 `section` / `category` 枚举扩到 9 大类。
+  - `web/src/data/curriculum.ts`：整文件重写为 9 大类 / 38 章 / 160 主题，每个主题带 `level` 学段；11 篇已写主题 slug 全部保留。
+  - `web/src/pages/index.astro`：改为课程入口（英雄区数据 + TopicsHub 搜索与九大类卡 + 继续学习链接 `topic-<id>` 读本机进度 + 进度条 + 一页五步 + 关于段原创声明）。
+  - `Base.astro`：导航「内容」→「课程」、页脚改 v2.0 口径；`topics/[section].astro` 与 `[slug].astro` 面包屑「趣味数学」→「课程目录」、列表 / kicker 加学段标签（`topics.css` 新增 `.mc-chapter__level`）；`[line]/index.astro` 的 next 跳过 hidden、soon 文案改指课程目录；`lab/index.astro` 页脚旧文案；`sitemap.xml.ts` 补 9 个大类页 + 11 篇已写主题、排除隐藏栏目与旧命题；`Exercises.astro` 完成提示改通用文案。
+- **验证**：`npm run check` 来源台账 14 条通过；`npm run build` 通过（186 页，台账 → sympy 审核闸 → astro build 全过）；`dist/sitemap.xml` 22 条 URL（首页 + /fun/ + 9 大类 + 11 篇已写主题）。
+- **版本**：`web/package.json` 0.20.1 → 0.21.0。未 `git commit`、未部署。
+- **可复用素材**：
+  - 版权口径可以拆成两层：「体系骨架 / 页面组织 / 交互形态」对齐成熟产品，「表达层（文字 / 图 / 代码）」全部原创——既满足 1:1 还原的诉求，又避开搬运投诉。
+  - 把旧内容「保留路由但首页不展示」只需在数据里加 `hidden: true`，首页直接不再引用 `lines`，路由生成器照旧遍历，改动面最小。
+
+## 2026-12-14 会话条目：阶段 B 完成（v0.22.0）
+
+- **模板**：`topics/[section]/[slug].astro` 用 `<section class="mc-topic__block">` 包住 Markdown 正文并加 `h2 分步讲解`，5 段标题全部显式（一句话定义 → 例子 → 自己试试看 → 分步讲解 → 做两题）；`topics.css` 补 `.mc-panel-row` 与「分步讲解」正文上边距覆盖。
+- **新组合面板**（`web/src/components/topics/`，已注册进 `panelMap`）：
+  - `PercentDiscountPanel`（`percent-discount`）：原价 + 折扣两条滑块 → 现价、省多少钱、占原价百分比。
+  - `UnitConvertPanel`（`unit-convert`）：米滑块 → 千米 / 米 / 分米 / 厘米 / 毫米。
+  - `StatsChartPanel`（`stats-chart`）：三根可调柱子 → 平均数 / 中位数 / 众数同步更新。
+  - `ProbabilityWheelPanel`（`probability-wheel`）：SVG 六等分转盘（3 红 2 黄 1 蓝），旋转动画 + 理论概率对照实测频率 + 清零。
+- **审核闸**：确认 `scripts/math_gate.py` 已同时扫描 `propositions/` 与 `topics/`（`npm run check:math`：25 个内容文件 / 100 条断言全过）。
+- **验证**：`npm run build` 通过（186 页）；版本 `0.21.0 → 0.22.0`。未提交、未部署。
+- **可复用素材**：
+  - 组合面板的写法要照着既有面板的「事件冒泡 + 面板级监听 + 读数 innerHTML」套路，新面板无需碰原语组件本身。
+  - 转盘「指针落在指定扇区」可以反推目标角度：让转盘累计旋转量对 360 取模后落在 `(360 - 扇区中心角)`，再叠加随机整圈数即可。
 
 
 
@@ -744,3 +887,61 @@
 
 
 
+
+
+
+
+
+## 2026-12-14 会话条目：阶段 C 完成（v0.23.0）
+
+- **新增内容 23 篇**（topics 共 34 篇）：数 7（自然数与计数 / 整数与数轴 / 质数与合数 / 因数与倍数 / 小数 / 小数四则 / 涨跌与折扣）、几何 6（三角形 / 四边形 / 周长 / 平行四边形面积 / 梯形面积 / 圆的面积）、代数 5（用字母表示数 / 代入求值 / 一元一次方程 / 方程应用题 / 一次函数）、测量 2（长度 / 单位换算的方法）、数据与概率 3（平均数 / 条形图 / 概率入门）；每篇 4 例 + 3 题 + 4 条 checks。
+- **新增 13 个组合面板**（`web/src/components/topics/`，注册进 `panelMap`）：CountingPanel、IntegerLinePanel、PrimePanel、FactorPanel、DecimalPanel、DecimalOpsPanel、TriangleClassifyPanel、QuadPanel、PerimeterPanel、AreaShapePanel（平行四边形 / 梯形 / 圆三配置）、AlgebraExpressionPanel（代数式 / 代入两配置）、EquationBalancePanel（方程 / 应用题两配置）、LinearFunctionPanel；面板总数 26 个组件 / 32 个 key。
+- **验证**：审核闸 48 个内容文件 · 192 条断言全过；整站构建 186 页通过；sitemap 45 条 URL；首页显示 34 篇已写完；34 篇 md 的 section / chapter 与 curriculum.ts 全部一致（脚本比对 0 处不符）；版本 0.22.0 → 0.23.0。未提交、未部署。
+- **可复用素材**：
+  - 批量写内容前先把面板建好并注册 `panelMap`（未知 interaction 会直接 throw），再按组并行让子任务写 md + 各自跑 `math_gate.py` 只验自己的文件，是最省错的规模化分工。
+  - YAML 里题目以绝对值竖线开头（如 `|-4|`）必须加引号，否则会被当块标量解析失败。
+
+## 2026-12-14 会话条目：阶段 D 上线（v0.24.0）
+
+- **部署**：阶段 C 的 34 篇内容首次上线 `https://math.chesterlee.cn`（`npm run build` → `rsync -az --delete dist/` 到 `/srv/chesterlee/math/`）；`health.sh` 全绿（200 / 备案号 / 版权·公安 / 证书剩 41 天），线上首页 34 篇已写完、sitemap 45 条；部署台账已回填（§2.2 行 + §六 操作记录）。
+- **SEO 标题**：内容模型 `topics` 新增可选 `seo_title`；主题页模板 `<title>` 优先读 `seo_title`（缺省仍用「X是什么意思？一页讲清」）；34 篇主题全部按搜索问法写好（如「分数加减法怎么算？通分、约分图文讲解 + 在线练习」），重新构建 186 页并部署。
+- **无 Cookie 统计**：给 `math.chesterlee.cn` 的 Caddy 站点块加 `log` 输出 `/var/log/caddy/math-access.log`（JSON，10MB 轮转保留 10 份；首次 reload 因 `caddy validate` 以 root 生成 0 字节日志文件导致 permission denied，删掉 root 文件后 reload 成功）；新增 `web/scripts/log-stats.mjs`（上传到 `/srv/chesterlee/math-tools/`），`sudo node` 查看每日 PV / 约 UV / 热页 Top10 / 站外来源，零前端脚本零 Cookie。
+- **版本**：`0.23.0 → 0.24.0`。未 `git commit`。
+- **可复用素材**：
+  - Caddy 加文件日志时别先以 root 跑 `caddy validate`——它会顺手建出 `root:root 600` 的空日志文件，服务以 `caddy` 用户 reload 会 permission denied；先删掉该文件再 reload。
+  - 主题页 SEO 标题用可选 frontmatter `seo_title` 覆盖、模板兜底，既有页面零改动就能逐个换成搜索问法。
+
+## 2026-12-14 会话条目：页脚样式优化
+
+- **改动**：页脚顶线改全宽、内容用 `.mc-footer__inner` 按 `--mc-wide` 居中；主区两栏（站名 + 拉丁小字｜标签语 + 原创说明 + 勘误/无广告）；法务条（版权 / ICP / 公安备案）单独加细线上分隔、链接默认 muted 悬停变强调色；站名从大号朱红改为 C 风格正文色粗体、A 风格保留居中米金宋体。新增 `--footer-main-cols` / `--footer-legal-justify` / `--footer-big-size` / `--footer-big-color` 四个 token，移除首页单独放开页脚宽度的覆盖。
+- **验证**：`astro build` 186 页通过。未提交、未部署。
+- **可复用素材**：页脚不要靠 `max-width: none` 铺满——顶线要通栏、内容要跟正文同宽，拆一层 inner 容器即可同时解决两种宽度需求。
+
+## 2026-12-14 会话条目：公开复刻声明 + 处处原文链接（v0.25.0）
+
+- **规则**：用户明确要求「不藏着掖着，首页第一栏就说清楚是数学乐 1:1 复刻站、免费；课程任何地方、任何链接都给原文链接」，已写入 `.trae/rules/project_rules.md`「内容 1:1 还原」章节。
+- **原文映射**：新建 `web/src/data/sources.ts`，登记九大类原站索引 `SECTION_SOURCE` + 主题对应页面 `TOPIC_SOURCE`（只收已核对 200 的 shuxuele.com 页面，未单列的主题回落大类索引），提供 `topicSource()` / `sectionSource()` / `hasTopicPage()`。
+- **首页 / 页脚 / 目录页**：首页最顶部新增 `.mc-replica` 声明条（1:1 复刻站 · 完全免费 + 原站链接）；首页 About、Base 页脚、`/fun/` 页首同步声明；首页读法与文案「做两题」改为「做练习」。
+- **原文链接露出**：主题页头部 + 页脚 + 本章目录每条「原文↗」；大类页头部 + 每个主题「原文↗」；目录卡片「原站栏目 ↗」；搜索结果每条带「原文↗」；footer 链接指向 shuxuele.com / mathsisfun.com。
+- **验证**：`npm run build` 通过（186 页），产物抽查首页、`/fun/`、`/topics/numbers/`、`/topics/numbers/fractions/` 均含复刻声明与对应原文链接。版本 `0.24.0 → 0.25.0`。未 `git commit`、未部署。
+- **可复用素材**：
+  - 外链集中到单一 `sources.ts` 映射表、页面只调 `topicSource()`，映射没覆盖的主题自动回落栏目索引——既保证处处有链接，又不会出现瞎猜的死链。
+  - 复刻类站点的合规姿态：首页第一屏主动声明来源 + 每页原文对照链接，比藏在页脚更有说服力。
+- **后续**：已按用户确认「上线」构建并 rsync 到 `/srv/chesterlee/math/`，线上首页已含 `mc-footer__inner`；`health.sh math.chesterlee.cn` 全绿。部署台账 §六 已回填。
+
+## 2026-12-14 会话条目：功能参考 DanKoe 站（合规声明页 + 星野 + 乐方章，v0.26.0）
+
+- **范围**：用户明确「不要参考设计语言，参考功能上的参考 → 保留 A/C 视觉只有功能上」；未动主题配色、圆角、版心与字号。
+- **合规立场**：新建 `plan/设计思想_定位与合规立场.md`（公益免费定位、与原站关系、范围表、合规动作、判断三问）；新建声明页 `/about/`（关于本站 / 创作手记，含 1:1 的 7 维度、不做清单、72 小时下架响应），并加入 sitemap；页脚补「非官方 · 非商业」+「关于本站 / 声明」入口，首页关于段补链接。
+- **首页星野**：新增 `web/src/scripts/stars.js`（功能移植自 DanKoe双语站，监听 `data-style`），首页挂 `.mc-stars` canvas；`tokens.css` 新增 `--star-rgb` / `--star-warm-rgb`（C 墨灰+朱红 / A 米白+米金）；`global.css` 加 `.mc-stars` 固定底层与 `html.mc-html--home body` 透明。
+- **品牌乐方章**：顶栏 `.mc-brand svg` 换成自绘「乐」方章（48 格、rx 10、3.2 笔画、currentColor 随主题反相）；`favicon.svg` 用同名固定色版（墨蓝底 + 米金框 + 米白字）。
+- **验证**：`npm run build` 通过（187 页，新增 `/about/`）；产物检查 `/about/` 标题与正文、首页 `mc-stars` 与内联脚本、`sitemap.xml` 含 `/about/`。版本 `0.25.0 → 0.26.0`，DESIGN.md 扩展登记 3 行、project_rules.md 补合规立场一条。未 `git commit`、未部署。
+- **可复用素材**：
+  - 用户说「参考我做的 Dan Koe 站」= 本地项目库的「功能/合规立场」而非视觉照搬；先问清「设计语言还是功能」再动全站 token。
+  - 深色星野放到浅色站里：底色必须画在 `html`、首页 `body` 设透明，`z-index:-1` 的画布才不会被 body 背景盖住；星色用 token 随主题切换。
+
+## 2026-12-14 会话条目：没写完的主题统一标「待上线」（v0.26.1）
+
+- **改动**：新增 `.mc-chapter__badge`（虚线胶囊「待上线」）；大类页每个未写主题、主题页本章目录每个未写主题、全站搜索结果的未上线主题统一加标记；目录总览加图例、各章元信息改「x/y 已上线」；大类页/`/fun/`/首页统计文案统一为「已上线 / 待上线」；未上线主题页标题与占位块改为「待上线」。
+- **验证**：`npm run build` 187 页通过；抽查大类页、未上线主题页、首页、`/fun/` 均含「待上线」标记。
+- **可复用素材**：列表里「已上线 vs 待上线」只用一种弱化的虚线胶囊标未完成项 + 一行图例，比改颜色更省事、两套主题都适用。

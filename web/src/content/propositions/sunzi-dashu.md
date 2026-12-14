@@ -65,5 +65,5 @@ checks:
     expect: "10**10"
 proofreader: 待定（发布前须外部审校）
 updated: "2026-10-30"
-order: 12
+order: 11
 ---

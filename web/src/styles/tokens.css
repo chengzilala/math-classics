@@ -1,0 +1,267 @@
+/* 设计语言 token · 唯一真源
+   规则见项目根 DESIGN.md；双主题只换值不换名。
+   A + C 双风格：浅色默认 = C 素笺极简（瑞士网格 / 朱红）
+                深色      = A 墨蓝金线（古书墨蓝 / 米金） */
+:root {
+  color-scheme: light;
+
+  /* —— 三处主变量 —— */
+  --accent: #c8452b;
+  --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --r: 2px;
+
+  /* —— 字体家族 —— */
+  --font-serif: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-label: ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
+
+  /* —— 骨架 —— */
+  --wrap: 1160px;
+  --text: 44rem;
+  --gutter: clamp(20px, 4vw, 48px);
+  --nav-h: 68px;
+  --r-sm: 2px;
+  --r-lg: 2px;
+  --r-pill: 999px;
+  --r-control: 2px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur-fast: 150ms;
+  --dur: 250ms;
+  --dur-slow: 450ms;
+  --blur: 14px;
+
+  /* —— 表面与文字（浅色默认：C 素笺极简） —— */
+  --bg: #fafaf7;
+  --bg-2: #f3f2ec;
+  --panel: #ffffff;
+  --panel-2: #f5f4ef;
+  --fg: #141414;
+  --fg-2: #3c3c3c;
+  --muted: #77756e;
+  --line: #e6e3da;
+  --line-strong: #c9c5ba;
+  --accent-2: #a93822;
+  --accent-soft: rgba(200, 69, 43, 0.08);
+  --on-accent: #ffffff;
+  --topbar-bg: rgba(250, 250, 247, 0.85);
+  --topbar-scrolled: rgba(250, 250, 247, 0.95);
+
+  /* —— 首页星野（C 浅色：墨灰星点 + 朱红流星） —— */
+  --star-rgb: 100, 98, 90;
+  --star-warm-rgb: 200, 69, 43;
+
+  /* —— 语义色（仅反馈，不做装饰） —— */
+  --info: #2f6f8f;
+  --ok: #3f7d4f;
+  --wrong: #a33a26;
+
+  /* —— 排版（C：无衬线粗标题 + 负字距 + 等宽标签） —— */
+  --head-weight: 800;
+  --head-track: -0.02em;
+  --brand-size: 18px;
+  --brand-track: 0.04em;
+  --eyebrow-weight: 500;
+  --eyebrow-track: 0.16em;
+  --eyebrow-color: var(--muted);
+  --eyebrow-dash: "— ";
+  --hero-size: clamp(46px, 5.8vw, 90px);
+  --hero-weight: 800;
+  --hero-line: 1.02;
+  --hero-track: -0.03em;
+  --hero-pad-left: 0;
+  --h2-size: clamp(26px, 3vw, 38px);
+  --sec-gap: 30px;
+  --section-pad: clamp(56px, 8vh, 96px);
+  --card-title-track: -0.01em;
+
+  /* —— 首页版式（C） —— */
+  --hero-cols: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  --hero-align: end;
+  --hero-max: 1160px;
+  --hero-pt: clamp(120px, 15vh, 164px);
+  --hero-pb: clamp(48px, 7vh, 72px);
+  --hero-gap: clamp(32px, 5vw, 64px);
+  --lead-mt: 22px;
+  --lead-size: 17px;
+  --lead-line: 1.85;
+  --stage-h: clamp(320px, 44vh, 440px);
+  --stage-pad: 16px;
+  --stage-bg-image: linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  --stage-bg-size: 28px 28px;
+  --facts-gap: 12px 28px;
+  --facts-mt: 28px;
+  --facts-size: 22px;
+  --facts-weight: 700;
+  --facts-track: -0.02em;
+  --facts-label-track: 0.06em;
+  --actions-mt: 30px;
+  --section-border-top: 1px solid var(--line);
+  --section-border-bottom: 0;
+
+  /* —— 卡片 / 控件（C：直角、顶边线、透明底） —— */
+  --card-gap: 36px;
+  --card-min-h: 220px;
+  --card-pad: 20px 0 0;
+  --card-bg: transparent;
+  --card-border: 0;
+  --card-border-top: 2px solid var(--fg);
+  --card-radius: 0;
+  --card-hover-bg: transparent;
+  --card-title-size: clamp(22px, 2vw, 26px);
+  --card-bracket-display: none;
+  --no-font: var(--font-label);
+  --no-size: 72px;
+  --no-weight: 500;
+  --no-opacity: 0.18;
+  --no-color: var(--accent);
+  --no-top: -10px;
+  --no-right: 0;
+  --progress-radius: 2px;
+  --progress-pad: 12px 14px;
+  --btn-solid-bg: var(--fg);
+  --btn-solid-color: var(--bg);
+  --btn-solid-border: var(--fg);
+  --btn-solid-hover-bg: transparent;
+  --btn-solid-hover-color: var(--fg);
+  --btn-solid-hover-border: var(--fg);
+  --step-radius: 2px;
+  --step-font: var(--font-label);
+  --step-bg: transparent;
+  --step-border: 1px solid var(--accent);
+  --footer-align: left;
+  --footer-main-cols: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  --footer-legal-justify: space-between;
+  --footer-big-size: clamp(28px, 3.2vw, 42px);
+  --footer-big-weight: 800;
+  --footer-big-track: -0.01em;
+  --footer-big-pad: 0;
+  --footer-big-color: var(--fg);
+}
+
+/* 风格 A：墨蓝金线（默认风格是 C 素笺极简），只换值不换名 */
+html[data-style="a"] {
+  color-scheme: dark;
+  --accent: #d9b25f;
+  --accent-2: #f0cd85;
+  --accent-soft: rgba(217, 178, 95, 0.16);
+  --on-accent: #08101f;
+
+  --bg: #070b16;
+  --bg-2: #0d1426;
+  --panel: rgba(255, 255, 255, 0.035);
+  --panel-2: rgba(255, 255, 255, 0.055);
+  --fg: #ece6d6;
+  --fg-2: #b9bfce;
+  --muted: #8d95a9;
+  --line: rgba(236, 230, 214, 0.1);
+  --line-strong: rgba(236, 230, 214, 0.22);
+  --topbar-bg: linear-gradient(to bottom, rgba(7, 11, 22, 0.9), rgba(7, 11, 22, 0.35));
+  --topbar-scrolled: linear-gradient(to bottom, rgba(7, 11, 22, 0.95), rgba(7, 11, 22, 0.55));
+
+  /* —— 首页星野（A 深色：米白星点 + 米金流星） —— */
+  --star-rgb: 236, 230, 214;
+  --star-warm-rgb: 217, 178, 95;
+
+  --info: #6aa8ff;
+  --ok: #82c091;
+  --wrong: #e88a72;
+
+  /* —— 字体家族（A：宋体标题 + 系统黑体标签） —— */
+  --font-serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun",
+    Georgia, "Times New Roman", serif;
+  --font-label: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", sans-serif;
+
+  /* —— 骨架 —— */
+  --wrap: 1120px;
+  --gutter: clamp(20px, 4vw, 56px);
+  --r: 4px;
+  --r-sm: 4px;
+  --r-lg: 4px;
+  --r-control: 4px;
+  --blur: 8px;
+
+  /* —— 排版（A） —— */
+  --head-weight: 700;
+  --head-track: 0.06em;
+  --brand-size: 20px;
+  --brand-track: 0.3em;
+  --eyebrow-weight: 400;
+  --eyebrow-track: 0.42em;
+  --eyebrow-color: var(--accent);
+  --eyebrow-dash: "";
+  --hero-size: clamp(54px, 7.2vw, 118px);
+  --hero-weight: 700;
+  --hero-line: 1;
+  --hero-track: 0.06em;
+  --hero-pad-left: 0.06em;
+  --h2-size: clamp(28px, 3.4vw, 42px);
+  --sec-gap: 36px;
+  --section-pad: clamp(56px, 9vh, 100px);
+  --card-title-track: 0.06em;
+
+  /* —— 首页版式（A） —— */
+  --hero-cols: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  --hero-align: center;
+  --hero-max: 1560px;
+  --hero-pt: clamp(108px, 13vh, 144px);
+  --hero-pb: clamp(44px, 7vh, 76px);
+  --hero-gap: clamp(24px, 3vw, 56px);
+  --lead-mt: clamp(18px, 3vw, 28px);
+  --lead-size: clamp(14px, 1.4vw, 16px);
+  --lead-line: 1.95;
+  --stage-h: clamp(360px, 52vh, 600px);
+  --stage-pad: 12px 14px;
+  --stage-bg-image: none;
+  --stage-bg-size: auto;
+  --facts-gap: 12px 28px;
+  --facts-mt: clamp(22px, 3vw, 32px);
+  --facts-size: 26px;
+  --facts-weight: 600;
+  --facts-track: 0;
+  --facts-label-track: 0.2em;
+  --actions-mt: clamp(24px, 3.4vw, 36px);
+  --section-border-top: 0;
+  --section-border-bottom: 1px solid var(--line);
+
+  /* —— 卡片 / 控件（A：4px 圆角、细描边、角标） —— */
+  --card-gap: 14px;
+  --card-min-h: 278px;
+  --card-pad: 26px 24px 22px;
+  --card-bg: var(--panel);
+  --card-border: 1px solid var(--line);
+  --card-border-top: 1px solid var(--line);
+  --card-radius: 4px;
+  --card-hover-bg: var(--panel-2);
+  --card-title-size: clamp(24px, 2.3vw, 30px);
+  --card-bracket-display: block;
+  --no-font: var(--font-serif);
+  --no-size: 76px;
+  --no-weight: 700;
+  --no-opacity: 0.07;
+  --no-color: var(--fg);
+  --no-top: 8px;
+  --no-right: 16px;
+  --progress-radius: 4px;
+  --progress-pad: 12px 16px;
+  --btn-solid-bg: var(--accent);
+  --btn-solid-color: var(--on-accent);
+  --btn-solid-border: var(--accent);
+  --btn-solid-hover-bg: transparent;
+  --btn-solid-hover-color: var(--accent);
+  --btn-solid-hover-border: var(--accent);
+  --step-radius: 50%;
+  --step-font: var(--font-serif);
+  --step-bg: transparent;
+  --step-border: 1px solid var(--accent);
+  --footer-align: center;
+  --footer-main-cols: minmax(0, 1fr);
+  --footer-legal-justify: center;
+  --footer-big-size: clamp(34px, 4.2vw, 54px);
+  --footer-big-weight: 700;
+  --footer-big-track: 0.3em;
+  --footer-big-pad: 0.3em;
+  --footer-big-color: var(--accent);
+}

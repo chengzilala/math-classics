@@ -1,0 +1,53 @@
+---
+// 组合页：三角形分类。给定两个角，算出第三个角，再判断是锐角、直角还是钝角三角形。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  a?: number;
+  b?: number;
+}
+
+const { a = 70, b = 50 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-triangle-classify>
+  <div class="mc-panel-row">
+    <div data-key="a">
+      <SliderControl label="角 A" min={20} max={120} step={5} value={a} unit="°" />
+    </div>
+    <div data-key="b">
+      <SliderControl label="角 B" min={20} max={120} step={5} value={b} unit="°" />
+    </div>
+  </div>
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动两个角，看看第三个角和三角形类型</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-triangle-classify]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const inputA = panel.querySelector<HTMLInputElement>('[data-key="a"] input');
+    const inputB = panel.querySelector<HTMLInputElement>('[data-key="b"] input');
+    if (!out || !inputA || !inputB) return;
+
+    const show = () => {
+      const a = Number(inputA.value);
+      const b = Number(inputB.value);
+      const c = 180 - a - b;
+
+      if (c <= 0) {
+        out.innerHTML = `${a}° + ${b}° = ${a + b}°，已经不小于 180°，拼不成三角形。`;
+        return;
+      }
+
+      const largest = Math.max(a, b, c);
+      const kind =
+        largest > 90 ? '钝角三角形' : largest === 90 ? '直角三角形' : '锐角三角形';
+      out.innerHTML =
+        `第三个角 = 180° − ${a}° − ${b}° = <strong>${c}°</strong>；` +
+        `最大的角是 ${largest}°，所以是<strong>${kind}</strong>。`;
+    };
+
+    panel.addEventListener('input', show);
+    show();
+  });
+</script>

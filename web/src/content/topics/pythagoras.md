@@ -1,6 +1,7 @@
 ---
 id: pythagoras
 title: 勾股定理
+seo_title: "勾股定理是什么？a²+b²=c² 图解与证明 + 在线练习"
 section: geometry
 chapter: triangles-advanced
 category: 几何

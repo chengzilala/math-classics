@@ -1,0 +1,184 @@
+---
+// 组合页：概率转盘。六等分转盘（3 红 2 黄 1 蓝），点按钮转一次，对照理论概率与实测频率。
+
+const sectors = [
+  { color: 'red', label: '红' },
+  { color: 'yellow', label: '黄' },
+  { color: 'red', label: '红' },
+  { color: 'blue', label: '蓝' },
+  { color: 'red', label: '红' },
+  { color: 'yellow', label: '黄' },
+];
+
+const cx = 110;
+const cy = 110;
+const r = 100;
+const rad = (deg: number) => (deg * Math.PI) / 180;
+const sectorPaths = sectors.map((sector, index) => {
+  const start = rad(index * 60 - 90);
+  const end = rad((index + 1) * 60 - 90);
+  const x1 = cx + r * Math.cos(start);
+  const y1 = cy + r * Math.sin(start);
+  const x2 = cx + r * Math.cos(end);
+  const y2 = cy + r * Math.sin(end);
+  return {
+    ...sector,
+    d: `M ${cx} ${cy} L ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 0 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z`,
+  };
+});
+---
+
+<div class="mc-topic-panel" data-probability-wheel>
+  <div class="mc-wheel">
+    <span class="mc-wheel__pointer" aria-hidden="true"></span>
+    <svg class="mc-wheel__svg" viewBox="0 0 220 220" role="img" aria-label="六等分转盘：3 红、2 黄、1 蓝">
+      <g data-wheel>
+        {
+          sectorPaths.map((sector) => (
+            <path d={sector.d} class={`mc-wheel__sector mc-wheel__sector--${sector.color}`} />
+          ))
+        }
+      </g>
+      <circle cx={cx} cy={cy} r="14" class="mc-wheel__hub" />
+    </svg>
+  </div>
+
+  <div class="mc-stepper">
+    <button type="button" class="mc-btn mc-btn--solid" data-spin>转一次</button>
+    <button type="button" class="mc-btn" data-reset>清零</button>
+  </div>
+
+  <p class="mc-lab-readout" data-out aria-live="polite">
+    理论概率：红 3/6 = 50%，黄 2/6 ≈ 33.3%，蓝 1/6 ≈ 16.7%。点「转一次」开始。
+  </p>
+</div>
+
+<script>
+  type ColorKey = 'red' | 'yellow' | 'blue';
+
+  const LABEL: Record<ColorKey, string> = { red: '红', yellow: '黄', blue: '蓝' };
+  const ORDER: ColorKey[] = ['red', 'yellow', 'blue'];
+  const COUNTS: Record<ColorKey, number> = { red: 3, yellow: 2, blue: 1 };
+  const SECTOR_COLORS: ColorKey[] = ['red', 'yellow', 'red', 'blue', 'red', 'yellow'];
+
+  document.querySelectorAll<HTMLElement>('[data-probability-wheel]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const wheel = panel.querySelector<SVGGElement>('[data-wheel]');
+    const spinBtn = panel.querySelector<HTMLButtonElement>('[data-spin]');
+    const resetBtn = panel.querySelector<HTMLButtonElement>('[data-reset]');
+    if (!out || !wheel || !spinBtn || !resetBtn) return;
+
+    let rotation = 0;
+    let spinning = false;
+    const tally: Record<ColorKey, number> = { red: 0, yellow: 0, blue: 0 };
+    let total = 0;
+
+    const theoryLine = '理论概率：红 3/6 = 50%，黄 2/6 ≈ 33.3%，蓝 1/6 ≈ 16.7%。';
+
+    const render = (last?: ColorKey) => {
+      const pct = (n: number) => (total ? `${Math.round((n / total) * 100)}%` : '—');
+      const lastText = last ? `本次转到：<strong>${LABEL[last]}</strong>。` : '';
+      const stats = total
+        ? `已转 ${total} 次：` +
+          ORDER.map((key) => `${LABEL[key]} ${tally[key]} 次（${pct(tally[key])}）`).join('、') +
+          '。'
+        : '';
+      out.innerHTML = `${theoryLine}${lastText}${stats}`;
+    };
+
+    const spin = () => {
+      if (spinning) return;
+      spinning = true;
+      spinBtn.disabled = true;
+
+      const picked = Math.floor(Math.random() * SECTOR_COLORS.length);
+      const color = SECTOR_COLORS[picked];
+      // 让指针停在选中扇区的正中：扇区 i 在转盘坐标里占 [i*60, (i+1)*60)
+      const targetAngle = picked * 60 + 30;
+      const turns = 4 + Math.floor(Math.random() * 2);
+      let next = rotation + turns * 360;
+      const mod = ((next % 360) + 360) % 360;
+      const need = (360 - targetAngle) % 360;
+      next += (((need - mod) % 360) + 360) % 360;
+
+      rotation = next;
+      wheel.style.transition = 'transform 1.6s cubic-bezier(0.16, 1, 0.3, 1)';
+      wheel.style.transform = `rotate(${rotation}deg)`;
+
+      window.setTimeout(() => {
+        tally[color] += 1;
+        total += 1;
+        render(color);
+        spinning = false;
+        spinBtn.disabled = false;
+      }, 1650);
+    };
+
+    spinBtn.addEventListener('click', spin);
+    resetBtn.addEventListener('click', () => {
+      if (spinning) return;
+      tally.red = 0;
+      tally.yellow = 0;
+      tally.blue = 0;
+      total = 0;
+      render();
+    });
+  });
+</script>
+
+<style>
+  .mc-wheel {
+    position: relative;
+    width: min(260px, 76vw);
+    margin: 4px auto 10px;
+  }
+
+  .mc-wheel__svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  [data-wheel] {
+    transform-box: fill-box;
+    transform-origin: center;
+    will-change: transform;
+  }
+
+  .mc-wheel__sector {
+    stroke: var(--mc-panel);
+    stroke-width: 2;
+    stroke-linejoin: round;
+  }
+
+  .mc-wheel__sector--red {
+    fill: var(--mc-accent);
+  }
+
+  .mc-wheel__sector--yellow {
+    fill: #e2b23c;
+  }
+
+  .mc-wheel__sector--blue {
+    fill: var(--mc-blue);
+  }
+
+  .mc-wheel__hub {
+    fill: var(--mc-panel);
+    stroke: var(--mc-line-strong);
+    stroke-width: 1.5;
+  }
+
+  .mc-wheel__pointer {
+    position: absolute;
+    top: -4px;
+    left: 50%;
+    z-index: 1;
+    width: 0;
+    height: 0;
+    transform: translateX(-50%);
+    border-left: 9px solid transparent;
+    border-right: 9px solid transparent;
+    border-top: 18px solid var(--mc-ink);
+  }
+</style>

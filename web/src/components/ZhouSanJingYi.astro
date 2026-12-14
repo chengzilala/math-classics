@@ -1,0 +1,144 @@
+---
+// 周三径一 · 方五邪七：拖一个滑块同时改「径」和「边」，对比古法口诀与真值差多少。
+// 图形用静态 SVG 画好，脚本只改属性，不重建节点。
+---
+
+<div class="mc-interactive mc-zhousan" data-mc-zhousan>
+  <svg class="mc-zhousan__fig" viewBox="0 0 340 190" role="img" aria-label="左边是圆与直径，右边是正方形与对角线">
+    <circle data-circle cx="90" cy="88" r="40" />
+    <line data-diameter x1="50" y1="88" x2="130" y2="88" />
+    <rect data-square x="210" y="48" width="80" height="80" />
+    <line data-diagonal x1="210" y1="48" x2="290" y2="128" />
+    <text data-label-circle x="90" y="184" text-anchor="middle">径 5</text>
+    <text data-label-square x="250" y="184" text-anchor="middle">边 5</text>
+  </svg>
+
+  <div class="mc-legend">
+    <span class="mc-legend__item">周三径一 · 圆周</span>
+    <span class="mc-legend__item mc-legend__item--blue">方五邪七 · 对角线</span>
+  </div>
+
+  <div class="mc-controls">
+    <label for="mc-zhousan-r">径 / 边长</label>
+    <input id="mc-zhousan-r" type="range" min="1" max="10" step="1" value="5" data-r />
+  </div>
+
+  <p class="mc-readout" data-out-circle aria-live="polite"></p>
+  <p class="mc-readout" data-out-square aria-live="polite"></p>
+</div>
+
+<style>
+  .mc-zhousan__fig {
+    display: block;
+    width: 100%;
+    max-width: 460px;
+    margin: 0 auto;
+    overflow: visible;
+  }
+
+  .mc-zhousan__fig circle {
+    fill: color-mix(in srgb, var(--accent) 8%, transparent);
+    stroke: var(--mc-accent);
+    stroke-width: 1.6;
+  }
+
+  .mc-zhousan__fig rect {
+    fill: color-mix(in srgb, var(--info) 8%, transparent);
+    stroke: var(--mc-blue);
+    stroke-width: 1.6;
+  }
+
+  .mc-zhousan__fig line {
+    stroke: var(--mc-line-strong);
+    stroke-width: 1.4;
+    stroke-dasharray: 5 4;
+  }
+
+  .mc-zhousan__fig text {
+    fill: var(--mc-muted);
+    font-family: var(--mc-serif);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+  }
+
+  .mc-zhousan .mc-readout + .mc-readout {
+    margin-top: 0.35rem;
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-mc-zhousan]');
+
+  if (root) {
+    const SCALE = 8;
+    const PI = Math.PI;
+    const SQRT2 = Math.SQRT2;
+
+    const slider = root.querySelector<HTMLInputElement>('[data-r]');
+    const circle = root.querySelector<SVGCircleElement>('[data-circle]');
+    const diameter = root.querySelector<SVGLineElement>('[data-diameter]');
+    const square = root.querySelector<SVGRectElement>('[data-square]');
+    const diagonal = root.querySelector<SVGLineElement>('[data-diagonal]');
+    const labelCircle = root.querySelector<SVGTextElement>('[data-label-circle]');
+    const labelSquare = root.querySelector<SVGTextElement>('[data-label-square]');
+    const outCircle = root.querySelector<HTMLElement>('[data-out-circle]');
+    const outSquare = root.querySelector<HTMLElement>('[data-out-square]');
+
+    if (
+      slider &&
+      circle &&
+      diameter &&
+      square &&
+      diagonal &&
+      labelCircle &&
+      labelSquare &&
+      outCircle &&
+      outSquare
+    ) {
+      const trim = (value: number) => Number(value.toFixed(3)).toString();
+
+      const render = () => {
+        const d = Number(slider.value);
+        const r = d * SCALE;
+
+        circle.setAttribute('r', String(r));
+        diameter.setAttribute('x1', String(90 - r));
+        diameter.setAttribute('x2', String(90 + r));
+
+        const side = d * SCALE;
+        const x = 250 - side / 2;
+        const y = 88 - side / 2;
+        square.setAttribute('x', String(x));
+        square.setAttribute('y', String(y));
+        square.setAttribute('width', String(side));
+        square.setAttribute('height', String(side));
+        diagonal.setAttribute('x1', String(x));
+        diagonal.setAttribute('y1', String(y));
+        diagonal.setAttribute('x2', String(x + side));
+        diagonal.setAttribute('y2', String(y + side));
+
+        labelCircle.textContent = `径 ${d}`;
+        labelSquare.textContent = `边 ${d}`;
+
+        const oldCircle = 3 * d;
+        const trueCircle = PI * d;
+        const circleError = ((trueCircle - oldCircle) / trueCircle) * 100;
+
+        const oldDiagonal = (d * 7) / 5;
+        const trueDiagonal = SQRT2 * d;
+        const squareError = ((trueDiagonal - oldDiagonal) / trueDiagonal) * 100;
+
+        outCircle.innerHTML =
+          `径 <strong>${d}</strong>：古法周长 3 × ${d} = <strong>${trim(oldCircle)}</strong>；` +
+          `真值 π × ${d} ≈ ${trim(trueCircle)}，少了 ${trim(trueCircle - oldCircle)}（约 ${circleError.toFixed(1)}%）。`;
+
+        outSquare.innerHTML =
+          `边 <strong>${d}</strong>：古法对角线 7 × ${d} ÷ 5 = <strong>${trim(oldDiagonal)}</strong>；` +
+          `真值 √2 × ${d} ≈ ${trim(trueDiagonal)}，少了 ${trim(trueDiagonal - oldDiagonal)}（约 ${squareError.toFixed(1)}%）。`;
+      };
+
+      slider.addEventListener('input', render);
+      render();
+    }
+  }
+</script>

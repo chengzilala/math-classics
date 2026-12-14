@@ -1,6 +1,8 @@
 ---
+import '../styles/tokens.css';
 import '../styles/global.css';
 import { lines, site } from '../site';
+import { ORIGIN } from '../data/sources';
 
 interface Props {
   title: string;
@@ -23,7 +25,7 @@ const isModule =
 const accountApiBase = import.meta.env.DEV ? 'http://localhost:8942' : site.account.apiBase;
 const accountLoginUrl = import.meta.env.DEV ? 'http://localhost:18830/login.html' : site.account.loginUrl;
 const accountUrl = import.meta.env.DEV ? 'http://localhost:18830/account.html' : site.account.accountUrl;
-// 账户中心按 productId 读取登记的主题配色，带上它「我的账户」才会用本站的深色金线皮肤
+// 账户中心按 productId 读取登记的主题配色，带上它「我的账户」才会用本站的皮肤
 const accountPageUrl = (() => {
   const url = new URL(accountUrl);
   url.searchParams.set('productId', site.account.productId);
@@ -33,7 +35,7 @@ const accountPageUrl = (() => {
 const navItems = [
   {
     key: 'modules',
-    label: '内容',
+    label: '课程',
     href: isHome ? '#modules' : '/#modules',
     active: isHome || isModule,
   },
@@ -62,16 +64,43 @@ const navItems = [
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#070b16" />
+    <meta name="theme-color" content="#fafaf7" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>
+      // 首屏前定风格，防闪烁：?style=a|c（兼容旧 ?theme=light|dark）→ localStorage → 默认 C
+      (function () {
+        var qs = new URLSearchParams(location.search);
+        var q = qs.get('style');
+        if (q !== 'a' && q !== 'c') {
+          var t = qs.get('theme');
+          if (t === 'dark') q = 'a';
+          else if (t === 'light') q = 'c';
+        }
+        var stored = null;
+        try {
+          stored = localStorage.getItem('mc-design-style');
+        } catch (e) {}
+        var style =
+          q === 'a' || q === 'c' ? q : stored === 'a' || stored === 'c' ? stored : 'c';
+        document.documentElement.dataset.style = style;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', style === 'a' ? '#070b16' : '#fafaf7');
+      })();
+    </script>
   </head>
   <body>
     <header class="mc-topbar" data-topbar>
       <a class="mc-brand" href="/">
-        <svg viewBox="0 0 32 32" aria-hidden="true">
-          <rect x="1" y="1" width="30" height="30" rx="4" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.2"></rect>
-          <path d="M7 21 L16 7 L25 21 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
-          <path d="M7 26 h18" fill="none" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.2"></path>
+        <!-- 品牌方章「乐」：自己画的记号，不照抄数学乐标识，避免被误认官方；currentColor 随主题反相 -->
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="3" y="3" width="42" height="42" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2"></rect>
+          <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 10 L15 16"></path>
+            <path d="M14 18 V25 H37"></path>
+            <path d="M26 25 V39 L21 37"></path>
+            <path d="M18 31 L13 38"></path>
+            <path d="M34 31 L38 37"></path>
+          </g>
         </svg>
         <span>{site.name}</span>
         <span class="mc-brand__latin">{site.latin}</span>
@@ -91,6 +120,22 @@ const navItems = [
             ))
           }
         </nav>
+        <button
+          type="button"
+          class="mc-style"
+          data-style-toggle
+          aria-label="切换风格"
+          aria-pressed="false"
+          title="切换风格"
+        >
+          <svg class="mc-style__moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"></path>
+          </svg>
+          <svg class="mc-style__sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"></path>
+          </svg>
+        </button>
         {/* 可选登录：不登录也能正常使用；账户服务不可用时这个按钮保持隐藏 */}
         <button type="button" class="mc-account" data-account hidden>登录</button>
       </div>
@@ -105,22 +150,67 @@ const navItems = [
     </main>
 
     <footer class="mc-footer">
-      <p class="mc-footer__big">{site.name}</p>
-      <p>{site.tagline}</p>
-      <p>内容只据公有领域底本整理；原文不改一字，白话与勘误持续修订。</p>
-      <p>
-        <a href={site.errataHref}>{site.errataLabel}</a> · 不登录也可使用 · 无广告
-      </p>
-      <p class="mc-footer__legal">
-        © 2026{' '}
-        <a href="https://chesterlee.cn/" target="_blank" rel="noopener">Chester</a> ·{' '}
-        <a href={site.icp.href} target="_blank" rel="noopener">{site.icp.number}</a>
-      </p>
+      <div class="mc-footer__inner">
+        <div class="mc-footer__main">
+          <div class="mc-footer__brand">
+            <p class="mc-footer__big">{site.name}</p>
+            <p class="mc-footer__latin">{site.latin}</p>
+          </div>
+          <div class="mc-footer__info">
+            <p class="mc-footer__tagline">{site.tagline}</p>
+            <p class="mc-footer__note">
+              本站是数学乐（<a href={ORIGIN.zhHome} target="_blank" rel="noopener">Shuxuele.com</a> /
+              <a href={ORIGIN.enHome} target="_blank" rel="noopener">MathsIsFun</a>）的中文 1:1 复刻站，完全免费；
+              非官方 · 非商业，讲解、例题、图示与交互代码为本站原创重写。
+            </p>
+            <p class="mc-footer__meta">
+              <a href="/about/">关于本站 / 声明</a>
+              <span class="mc-footer__sep" aria-hidden="true">·</span>
+              <a href={site.errataHref}>{site.errataLabel}</a>
+              <span class="mc-footer__sep" aria-hidden="true">·</span>不登录也可使用
+              <span class="mc-footer__sep" aria-hidden="true">·</span>无广告
+            </p>
+          </div>
+        </div>
+        <div class="mc-footer__legal">
+          <p>© 2026 <a href="https://chesterlee.cn/" target="_blank" rel="noopener">Chester</a></p>
+          <p class="mc-footer__filings">
+            <a href={site.icp.href} target="_blank" rel="noopener">{site.icp.number}</a>
+            <span class="mc-footer__sep" aria-hidden="true">·</span>
+            <a href={site.police.href} target="_blank" rel="noopener"><img
+              src="/assets/img/beian-police.png"
+              alt="公安备案"
+              width="16"
+              height="16"
+            />{site.police.number}</a>
+          </p>
+        </div>
+      </div>
     </footer>
 
     <script>
       const topbar = document.querySelector<HTMLElement>('[data-topbar]');
       const mark = document.querySelector<HTMLElement>('[data-ruler-mark]');
+      const styleBtn = document.querySelector<HTMLButtonElement>('[data-style-toggle]');
+      const themeMeta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+
+      const applyStyle = (style: 'a' | 'c') => {
+        document.documentElement.dataset.style = style;
+        if (themeMeta) themeMeta.content = style === 'a' ? '#070b16' : '#fafaf7';
+        if (styleBtn) styleBtn.setAttribute('aria-pressed', style === 'a' ? 'true' : 'false');
+      };
+
+      applyStyle(document.documentElement.dataset.style === 'a' ? 'a' : 'c');
+
+      styleBtn?.addEventListener('click', () => {
+        const next = document.documentElement.dataset.style === 'a' ? 'c' : 'a';
+        applyStyle(next);
+        try {
+          localStorage.setItem('mc-design-style', next);
+        } catch {
+          /* 隐私模式下写不了就只在本页生效 */
+        }
+      });
 
       const onScroll = () => {
         const y = window.scrollY;
@@ -215,5 +305,6 @@ const navItems = [
         });
       })();
     </script>
+    <script src="https://account.chesterlee.cn/assets/ac-stats.js" defer></script>
   </body>
 </html>

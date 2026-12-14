@@ -1,0 +1,70 @@
+---
+// 组合页：带分数。整数部分用按钮加减，分数部分复用分数条，读数在带分数与假分数之间来回换。
+import FractionBar from '../lab/FractionBar.astro';
+
+interface Props {
+  whole?: number;
+  numerator?: number;
+  denominator?: number;
+}
+
+const { whole = 2, numerator = 3, denominator = 4 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-mixed-number data-whole={whole}>
+  <div class="mc-stepper">
+    <span class="mc-stepper__label">整数部分</span>
+    <button type="button" class="mc-btn" data-whole-dec aria-label="整数少 1">−</button>
+    <span class="mc-stepper__value" data-whole-out>{whole}</span>
+    <button type="button" class="mc-btn" data-whole-inc aria-label="整数多 1">+</button>
+  </div>
+
+  <FractionBar label="分数部分" numerator={numerator} denominator={denominator} />
+
+  <p class="mc-lab-readout" data-out aria-live="polite">
+    整数与分数部分合起来，就是带分数
+  </p>
+</div>
+
+<script>
+  const gcd = (a: number, b: number): number => (b === 0 ? a : gcd(b, a % b));
+  const trim = (value: number) => String(Math.round(value * 1000) / 1000);
+
+  document.querySelectorAll<HTMLElement>('[data-mixed-number]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const wholeOut = panel.querySelector<HTMLElement>('[data-whole-out]');
+    const bar = panel.querySelector<HTMLElement>('[data-fraction-bar]');
+    if (!out || !wholeOut || !bar) return;
+
+    let whole = Math.max(0, Number(panel.dataset.whole ?? 0));
+    let numerator = Number(bar.dataset.numerator ?? 0);
+    let denominator = Number(bar.dataset.denominator ?? 1);
+
+    const render = () => {
+      wholeOut.textContent = String(whole);
+      const improper = whole * denominator + numerator;
+      const divisor = gcd(improper, denominator) || 1;
+      const simple = divisor > 1 ? ` = <strong>${improper / divisor}/${denominator / divisor}</strong>` : '';
+
+      out.innerHTML = `<strong>${whole} 又 ${numerator}/${denominator} = ${improper}/${denominator}</strong>${simple} ≈ ${trim(improper / denominator)}；反过来：${improper} ÷ ${denominator} = ${whole} 余 ${numerator}。`;
+    };
+
+    panel.querySelector('[data-whole-dec]')?.addEventListener('click', () => {
+      whole = Math.max(0, whole - 1);
+      render();
+    });
+    panel.querySelector('[data-whole-inc]')?.addEventListener('click', () => {
+      whole = Math.min(9, whole + 1);
+      render();
+    });
+
+    panel.addEventListener('mc:fraction', (event) => {
+      const detail = (event as CustomEvent<{ numerator: number; denominator: number }>).detail;
+      numerator = detail.numerator;
+      denominator = detail.denominator;
+      render();
+    });
+
+    render();
+  });
+</script>

@@ -1,6 +1,7 @@
 ---
 id: percent
 title: 百分比
+seo_title: "百分比怎么算？百分数化分数、小数图文讲解 + 在线练习"
 section: numbers
 chapter: percent
 category: 数

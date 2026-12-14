@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="zh-CN" data-variant="b" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>算经小课 · 重新设计方案（A / B / C）</title>
+<style>
+  /* ============ 公共 ============ */
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font);
+    font-size: var(--body-fs, 16px);
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    transition: background-color .35s var(--ease), color .35s var(--ease);
+  }
+  a { color: inherit; text-decoration: none; }
+  ul, ol { margin: 0; padding: 0; list-style: none; }
+  h1, h2, h3, p { margin: 0; }
+  img, svg { display: block; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  ::selection { background: var(--accent); color: var(--on-accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
+  .eyebrow {
+    margin: 0 0 14px;
+    font-size: 11px;
+    letter-spacing: var(--eyebrow-track, .42em);
+    text-transform: uppercase;
+    color: var(--accent);
+    font-family: var(--label-font, var(--font));
+    font-weight: var(--eyebrow-weight, 400);
+  }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    gap: 8px; min-height: 44px; padding: 0 22px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--btn-r, var(--r));
+    color: var(--fg);
+    font-size: 14px;
+    letter-spacing: .04em;
+    transition: background-color .2s, border-color .2s, color .2s, transform .15s;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:active { transform: scale(.97); }
+  .btn--solid {
+    background: var(--accent); border-color: var(--accent); color: var(--on-accent);
+  }
+  .btn--solid:hover { background: transparent; color: var(--accent); }
+
+  /* 顶栏 */
+  .topbar {
+    position: fixed; inset: 0 0 auto 0; z-index: 50;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px;
+    padding: 16px var(--gutter);
+    background: var(--topbar-bg);
+    -webkit-backdrop-filter: blur(var(--blur, 10px));
+    backdrop-filter: blur(var(--blur, 10px));
+    border-bottom: 1px solid var(--topbar-line, transparent);
+    transition: background-color .35s var(--ease);
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 11px;
+    font-family: var(--font-head);
+    font-size: var(--brand-fs, 20px);
+    font-weight: var(--head-weight, 700);
+    letter-spacing: var(--brand-track, .28em);
+    color: var(--fg);
+  }
+  .brand svg { width: 26px; height: 26px; color: var(--accent); flex: none; }
+  .brand__latin {
+    font-family: var(--label-font, var(--font));
+    font-size: 10px;
+    letter-spacing: .3em;
+    color: var(--muted);
+    font-weight: 400;
+    display: var(--latin-display, inline);
+  }
+  .topbar__end { display: flex; align-items: center; gap: var(--nav-gap, 28px); }
+  .nav { display: flex; gap: var(--nav-gap, 28px); font-size: 13px; letter-spacing: .18em; color: var(--muted); }
+  .nav a { padding: 6px 0; transition: color .2s; }
+  .nav a:hover, .nav a.active { color: var(--fg); }
+  .theme-btn {
+    width: 34px; height: 34px; border-radius: 999px;
+    border: 1px solid var(--line);
+    display: inline-flex; align-items: center; justify-content: center;
+    color: var(--fg-2);
+    transition: border-color .2s, color .2s, transform .15s;
+  }
+  .theme-btn:hover { border-color: var(--accent); color: var(--fg); }
+  .theme-btn:active { transform: scale(.94); }
+
+  /* 区块骨架 */
+  .section { padding: var(--section-pad, clamp(56px, 9vh, 100px)) 0; border-top: 1px solid var(--line); }
+  .sec-head { margin-bottom: var(--sec-gap, 36px); }
+  .sec-head h2 {
+    font-family: var(--font-head);
+    font-size: var(--h2-fs, clamp(28px, 3.4vw, 42px));
+    line-height: 1.22;
+    letter-spacing: var(--head-track, .02em);
+    font-weight: var(--head-weight, 700);
+  }
+  .sec-head h2 em { font-style: normal; color: var(--accent); }
+
+  /* 卡片 */
+  .mods {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--card-gap, 14px);
+  }
+  .mod {
+    position: relative;
+    display: flex; flex-direction: column;
+    min-height: var(--card-h, 270px);
+    padding: var(--card-pad, 26px 24px 22px);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--panel);
+    overflow: hidden;
+    transition: border-color .25s, background-color .25s;
+  }
+  .mod:hover { border-color: var(--accent); background: var(--panel-2); }
+  .mod__no {
+    position: absolute; right: var(--no-r, 16px); top: var(--no-t, 8px);
+    font-family: var(--no-font, var(--font-head));
+    font-size: var(--no-fs, 76px); line-height: 1;
+    color: var(--no-color, var(--fg));
+    opacity: var(--no-o, .07);
+    font-weight: var(--head-weight, 700);
+    pointer-events: none;
+  }
+  .mod__latin {
+    font-family: var(--label-font, var(--font));
+    font-size: 10px; letter-spacing: .32em; color: var(--muted);
+    text-transform: uppercase;
+  }
+  .mod h3 {
+    margin: 14px 0 0;
+    font-family: var(--font-head);
+    font-size: var(--card-title-fs, clamp(24px, 2.3vw, 30px));
+    letter-spacing: var(--head-track, .04em);
+    font-weight: var(--head-weight, 700);
+  }
+  .mod p { margin: 12px 0 26px; font-size: 13.5px; line-height: 1.85; color: var(--fg-2); }
+  .mod__foot {
+    margin-top: auto; padding-top: 14px;
+    border-top: 1px solid var(--line);
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    font-size: 11.5px; letter-spacing: .14em; color: var(--muted);
+  }
+  .mod__go { color: var(--accent); }
+
+  /* 进度条 */
+  .progress {
+    margin-top: 22px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px;
+    padding: 12px 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--panel);
+    font-size: 11.5px; letter-spacing: .14em; color: var(--muted);
+  }
+  .progress b { color: var(--fg); font-weight: 500; }
+  .progress__bar { flex: 1; min-width: 120px; height: 3px; background: var(--line); overflow: hidden; border-radius: 999px; }
+  .progress__bar i { display: block; height: 100%; width: 32%; background: var(--accent); }
+
+  /* 读法 */
+  .howsteps { display: flex; flex-wrap: wrap; gap: 18px clamp(28px, 4vw, 56px); }
+  .howsteps li { display: flex; align-items: center; gap: 12px; }
+  .howsteps__no {
+    display: grid; place-items: center; width: 30px; height: 30px;
+    border: 1px solid var(--accent); border-radius: var(--step-r, 50%);
+    font-family: var(--font-head); font-size: 12px; color: var(--accent);
+  }
+  .howsteps h3 {
+    font-family: var(--font-head); font-size: 19px; font-weight: var(--head-weight, 700);
+    letter-spacing: .08em;
+  }
+
+  /* 关于 */
+  .about { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 72px); }
+  .about h2 {
+    font-family: var(--font-head); font-size: var(--h2-fs, clamp(26px, 3vw, 38px));
+    line-height: 1.35; letter-spacing: var(--head-track, .03em); font-weight: var(--head-weight, 700);
+  }
+  .about p { margin: 0 0 14px; max-width: 44rem; font-size: 14px; line-height: 1.95; color: var(--fg-2); }
+  .about a { color: var(--accent); }
+
+  /* 页脚 */
+  footer {
+    max-width: var(--wrap); margin: 0 auto;
+    padding: 56px var(--gutter) 120px;
+    border-top: 1px solid var(--line);
+    text-align: center; color: var(--muted);
+    font-size: 12px; letter-spacing: .16em; line-height: 2;
+  }
+  footer .big {
+    font-family: var(--font-head); font-size: clamp(30px, 4.6vw, 58px);
+    letter-spacing: var(--brand-track, .28em); padding-left: var(--brand-track, .28em);
+    color: var(--accent); margin-bottom: 14px; opacity: .9;
+  }
+
+  /* 方案切换条 */
+  .switcher {
+    position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%);
+    z-index: 80;
+    display: flex; align-items: center; gap: 6px;
+    padding: 6px;
+    border-radius: 999px;
+    background: var(--switch-bg, rgba(20,20,18,.86));
+    border: 1px solid var(--switch-line, rgba(255,255,255,.14));
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    box-shadow: 0 10px 30px rgba(0,0,0,.22);
+    color: #f4f1e8;
+    font-size: 12px; letter-spacing: .04em;
+    max-width: calc(100vw - 24px);
+    overflow-x: auto;
+  }
+  .switcher button {
+    padding: 8px 14px; border-radius: 999px; white-space: nowrap;
+    color: rgba(244,241,232,.72);
+    transition: background-color .2s, color .2s;
+  }
+  .switcher button:hover { color: #fff; }
+  .switcher button[aria-pressed="true"] { background: #f4f1e8; color: #1b1916; }
+  .switcher__hint { padding: 0 8px 0 6px; color: rgba(244,241,232,.55); white-space: nowrap; }
+
+  @media (max-width: 900px) {
+    .mods { grid-template-columns: 1fr; }
+    .about { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    .brand__latin { display: none; }
+    .nav { gap: 16px; font-size: 12px; letter-spacing: .1em; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: .001ms !important; animation-duration: .001ms !important; }
+  }
+  /* ============ 方案 A · 墨蓝金线（现状精修） ============ */
+  html[data-variant="a"] {
+    --bg: #070b16; --bg-2: #0d1426; --panel: rgba(255,255,255,.035); --panel-2: rgba(255,255,255,.055);
+    --fg: #ece6d6; --fg-2: #b9bfce; --muted: #8d95a9;
+    --line: rgba(236,230,214,.1); --line-strong: rgba(236,230,214,.22);
+    --accent: #d9b25f; --accent-2: #f0cd85; --accent-soft: rgba(217,178,95,.16); --on-accent: #08101f;
+    --font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    --font-head: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", Georgia, serif;
+    --label-font: var(--font);
+    --wrap: 1120px; --gutter: clamp(20px, 4vw, 56px);
+    --r: 4px; --btn-r: 4px; --step-r: 50%;
+    --ease: cubic-bezier(.2,.7,.2,1);
+    --topbar-bg: linear-gradient(to bottom, rgba(7,11,22,.9), rgba(7,11,22,.35));
+    --blur: 8px;
+    --head-weight: 700; --head-track: .06em; --brand-track: .3em; --brand-fs: 20px;
+    --eyebrow-track: .42em;
+    --hero-fs: clamp(54px, 7.2vw, 118px); --h2-fs: clamp(28px, 3.4vw, 42px);
+    --card-h: 278px; --card-pad: 26px 24px 22px; --card-gap: 14px; --card-title-fs: clamp(24px, 2.3vw, 30px);
+    --no-fs: 76px; --no-o: .07; --no-color: var(--fg); --no-r: 16px; --no-t: 8px;
+    --section-pad: clamp(56px, 9vh, 100px); --sec-gap: 36px; --nav-gap: clamp(16px, 3vw, 36px);
+  }
+  html[data-variant="a"][data-theme="light"] {
+    --bg: #f4efe1; --bg-2: #ebe4d2; --panel: rgba(255,253,246,.62); --panel-2: rgba(255,253,246,.95);
+    --fg: #1b2233; --fg-2: #3a4357; --muted: #6f778a;
+    --line: rgba(27,34,51,.14); --line-strong: rgba(27,34,51,.32);
+    --accent: #8a6a2c; --accent-2: #6f5420; --accent-soft: rgba(138,106,44,.12); --on-accent: #fff6df;
+    --topbar-bg: linear-gradient(to bottom, rgba(244,239,225,.95), rgba(244,239,225,.55));
+  }
+  html[data-variant="a"] .hero {
+    display: grid; grid-template-columns: minmax(0,.94fr) minmax(0,1.06fr);
+    gap: clamp(24px, 3vw, 56px); align-items: center;
+    max-width: 1560px; margin-inline: auto;
+    padding: clamp(108px, 13vh, 144px) var(--gutter) clamp(44px, 7vh, 76px);
+    border-bottom: 1px solid var(--line);
+  }
+  html[data-variant="a"] .hero h1 {
+    font-family: var(--font-head); font-weight: 700;
+    font-size: var(--hero-fs); line-height: 1; letter-spacing: .06em; padding-left: .06em;
+  }
+  html[data-variant="a"] .hero h1 em { font-style: normal; color: var(--accent); }
+  html[data-variant="a"] .hero__lead {
+    max-width: 30rem; margin-top: clamp(18px, 3vw, 28px);
+    font-size: clamp(14px, 1.4vw, 16px); line-height: 1.95; color: var(--fg-2);
+  }
+  html[data-variant="a"] .facts { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: clamp(22px, 3vw, 32px); }
+  html[data-variant="a"] .facts li { display: flex; align-items: baseline; gap: 7px; }
+  html[data-variant="a"] .facts b { font-family: var(--font-head); font-size: 26px; font-weight: 600; color: var(--fg); }
+  html[data-variant="a"] .facts span { font-size: 11px; letter-spacing: .2em; color: var(--muted); }
+  html[data-variant="a"] .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: clamp(24px, 3.4vw, 36px); }
+  html[data-variant="a"] .stage {
+    height: clamp(360px, 52vh, 600px); padding: 12px 14px;
+    border: 1px solid var(--line); border-radius: 4px; background: var(--panel);
+    display: grid; place-items: center;
+  }
+  html[data-variant="a"] .section { border-top: 0; border-bottom: 1px solid var(--line); }
+  html[data-variant="a"] .section:last-of-type { border-bottom: 0; }
+  html[data-variant="a"] .mod::before, html[data-variant="a"] .mod::after {
+    content: ""; position: absolute; width: 12px; height: 12px;
+    border: 0 solid var(--accent); opacity: .6;
+  }
+  html[data-variant="a"] .mod::before { left: 6px; top: 6px; border-width: 1px 0 0 1px; }
+  html[data-variant="a"] .mod::after { right: 6px; bottom: 6px; border-width: 0 1px 1px 0; }
+  html[data-variant="a"] .mod:hover::before, html[data-variant="a"] .mod:hover::after { opacity: 1; }
+
+  /* ============ 方案 B · 暖纸朱陶（用户偏好的炭褐黑+赤陶橙 / 奶油纸+苔绿） ============ */
+  html[data-variant="b"] {
+    --bg: #171512; --bg-2: #1e1c18; --panel: #211e1a; --panel-2: #27231e;
+    --fg: #f2ede3; --fg-2: #d5cec0; --muted: #a39a8c;
+    --line: #332e27; --line-strong: #4a4339;
+    --accent: #f0763f; --accent-2: #ff9365; --accent-soft: rgba(240,118,63,.15); --on-accent: #1a0f0a;
+    --font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    --font-head: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", Georgia, serif;
+    --label-font: var(--font);
+    --wrap: 1140px; --gutter: clamp(20px, 4vw, 48px);
+    --r: 18px; --btn-r: 999px; --step-r: 50%;
+    --ease: cubic-bezier(.2,.7,.2,1);
+    --topbar-bg: rgba(23,21,18,.8); --blur: 16px; --topbar-line: rgba(242,237,227,.08);
+    --head-weight: 700; --head-track: .015em; --brand-track: .14em; --brand-fs: 19px;
+    --eyebrow-track: .28em; --eyebrow-weight: 500;
+    --hero-fs: clamp(48px, 6vw, 96px); --h2-fs: clamp(28px, 3.2vw, 40px);
+    --card-h: 250px; --card-pad: 28px 28px 24px; --card-gap: 16px; --card-title-fs: clamp(23px, 2.2vw, 28px);
+    --no-fs: 64px; --no-o: .12; --no-color: var(--accent); --no-r: 26px; --no-t: 16px;
+    --section-pad: clamp(56px, 8vh, 96px); --sec-gap: 32px; --nav-gap: 24px;
+  }
+  html[data-variant="b"][data-theme="light"] {
+    --bg: #f7f3e8; --bg-2: #f0ebdd; --panel: #fffdf8; --panel-2: #fbf8f0;
+    --fg: #1d1b16; --fg-2: #3f3b32; --muted: #6f6a5c;
+    --line: #e2dccb; --line-strong: #c9c1ad;
+    --accent: #5f7a5c; --accent-2: #4b6349; --accent-soft: rgba(95,122,92,.13); --on-accent: #fffdf8;
+    --topbar-bg: rgba(247,243,232,.82); --topbar-line: rgba(29,27,22,.08);
+  }
+  html[data-variant="b"] .hero {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(28px, 4vw, 56px); align-items: center;
+    max-width: var(--wrap); margin-inline: auto;
+    padding: clamp(112px, 14vh, 152px) var(--gutter) clamp(48px, 7vh, 72px);
+  }
+  html[data-variant="b"] .hero h1 {
+    font-family: var(--font-head); font-weight: 700;
+    font-size: var(--hero-fs); line-height: 1.08; letter-spacing: .01em;
+  }
+  html[data-variant="b"] .hero h1 em { font-style: normal; color: var(--accent); }
+  html[data-variant="b"] .hero__lead { max-width: 28rem; margin-top: 20px; font-size: 16px; line-height: 1.9; color: var(--fg-2); }
+  html[data-variant="b"] .facts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  html[data-variant="b"] .facts li {
+    display: flex; flex-direction: column; gap: 2px;
+    padding: 12px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel);
+  }
+  html[data-variant="b"] .facts b { font-family: var(--font-head); font-size: 24px; line-height: 1.1; }
+  html[data-variant="b"] .facts span { font-size: 11px; letter-spacing: .12em; color: var(--muted); }
+  html[data-variant="b"] .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  html[data-variant="b"] .stage {
+    height: clamp(320px, 44vh, 460px); padding: 20px;
+    border: 1px solid var(--line); border-radius: 22px; background: var(--panel);
+    display: grid; place-items: center;
+  }
+  html[data-variant="b"] .nav a.active { color: var(--accent); }
+  html[data-variant="b"] .mod:hover { background: var(--panel-2); }
+  html[data-variant="b"] .progress { border-radius: 999px; padding: 12px 22px; }
+  html[data-variant="b"] .howsteps__no { background: var(--accent-soft); border-color: transparent; }
+
+  /* ============ 方案 C · 素笺极简（现代编辑 / 瑞士网格） ============ */
+  html[data-variant="c"] {
+    --bg: #fafaf7; --bg-2: #f3f2ec; --panel: #ffffff; --panel-2: #f5f4ef;
+    --fg: #141414; --fg-2: #3c3c3c; --muted: #77756e;
+    --line: #e6e3da; --line-strong: #c9c5ba;
+    --accent: #c8452b; --accent-2: #a93822; --accent-soft: rgba(200,69,43,.08); --on-accent: #ffffff;
+    --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    --font-head: var(--font);
+    --label-font: ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
+    --wrap: 1160px; --gutter: clamp(20px, 4vw, 48px);
+    --r: 2px; --btn-r: 2px; --step-r: 50%;
+    --ease: cubic-bezier(.2,.7,.2,1);
+    --topbar-bg: rgba(250,250,247,.85); --blur: 14px; --topbar-line: rgba(20,20,20,.1);
+    --head-weight: 800; --head-track: -.02em; --brand-track: .04em; --brand-fs: 18px;
+    --eyebrow-track: .16em; --eyebrow-weight: 500;
+    --hero-fs: clamp(46px, 5.8vw, 90px); --h2-fs: clamp(26px, 3vw, 38px);
+    --card-h: 220px; --card-pad: 20px 0 0; --card-gap: 36px; --card-title-fs: clamp(22px, 2vw, 26px);
+    --no-fs: 72px; --no-o: .92; --no-color: var(--accent-soft); --no-r: 0; --no-t: -10px;
+    --section-pad: clamp(56px, 8vh, 96px); --sec-gap: 30px; --nav-gap: 24px;
+  }
+  html[data-variant="c"][data-theme="dark"] {
+    --bg: #101113; --bg-2: #16181b; --panel: #181a1e; --panel-2: #1d2025;
+    --fg: #efede8; --fg-2: #c9c6bf; --muted: #93918a;
+    --line: #2a2c31; --line-strong: #44474e;
+    --accent: #e0654d; --accent-2: #f07f69; --accent-soft: rgba(224,101,77,.14); --on-accent: #180b08;
+    --topbar-bg: rgba(16,17,19,.85); --topbar-line: rgba(239,237,232,.1);
+  }
+  html[data-variant="c"] .eyebrow { color: var(--muted); }
+  html[data-variant="c"] .eyebrow::before { content: "— "; color: var(--accent); }
+  html[data-variant="c"] .hero {
+    display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+    gap: clamp(32px, 5vw, 64px); align-items: end;
+    max-width: var(--wrap); margin-inline: auto;
+    padding: clamp(120px, 15vh, 164px) var(--gutter) clamp(48px, 7vh, 72px);
+  }
+  html[data-variant="c"] .hero h1 {
+    font-family: var(--font-head); font-weight: 800;
+    font-size: var(--hero-fs); line-height: 1.02; letter-spacing: -.03em;
+  }
+  html[data-variant="c"] .hero h1 em { font-style: normal; color: var(--accent); }
+  html[data-variant="c"] .hero__lead { max-width: 30rem; margin-top: 22px; font-size: 17px; line-height: 1.85; color: var(--fg-2); }
+  html[data-variant="c"] .facts { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 28px; }
+  html[data-variant="c"] .facts li { display: flex; align-items: baseline; gap: 7px; }
+  html[data-variant="c"] .facts b { font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
+  html[data-variant="c"] .facts span { font-family: var(--label-font); font-size: 11px; letter-spacing: .06em; color: var(--muted); }
+  html[data-variant="c"] .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  html[data-variant="c"] .btn--solid { background: var(--fg); border-color: var(--fg); color: var(--bg); }
+  html[data-variant="c"] .btn--solid:hover { background: transparent; color: var(--fg); border-color: var(--fg); }
+  html[data-variant="c"] .stage {
+    height: clamp(320px, 44vh, 440px); padding: 16px;
+    border: 1px solid var(--line); border-radius: 2px;
+    background-image: linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 28px 28px;
+    display: grid; place-items: center;
+  }
+  html[data-variant="c"] .section { border-top: 1px solid var(--line); }
+  html[data-variant="c"] .mod {
+    border: 0; border-top: 2px solid var(--fg); border-radius: 0;
+    background: transparent; min-height: 220px;
+  }
+  html[data-variant="c"] .mod:hover { background: transparent; border-top-color: var(--accent); }
+  html[data-variant="c"] .mod__no { font-family: var(--label-font); font-weight: 500; color: var(--accent); opacity: .18; }
+  html[data-variant="c"] .mod h3 { letter-spacing: -.01em; }
+  html[data-variant="c"] .mod__foot { border-top-color: var(--line); padding-top: 12px; }
+  html[data-variant="c"] .progress { border-radius: 2px; padding: 12px 14px; }
+  html[data-variant="c"] .howsteps__no { border-radius: 2px; font-family: var(--label-font); }
+  html[data-variant="c"] .howsteps h3 { font-family: var(--font-head); font-weight: 700; letter-spacing: -.01em; }
+  html[data-variant="c"] .about h2 { letter-spacing: -.02em; }
+  html[data-variant="c"] footer { text-align: left; }
+  html[data-variant="c"] footer .big { font-weight: 800; letter-spacing: -.01em; padding-left: 0; }
+
+  @media (max-width: 900px) {
+    html[data-variant="a"] .hero,
+    html[data-variant="b"] .hero,
+    html[data-variant="c"] .hero { grid-template-columns: 1fr; }
+    html[data-variant="a"] .stage, html[data-variant="b"] .stage, html[data-variant="c"] .stage { height: 300px; order: -1; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <rect x="1" y="1" width="30" height="30" rx="4" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="1.2"/>
+      <path d="M7 21 L16 7 L25 21 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M7 26 h18" fill="none" stroke="currentColor" stroke-opacity=".6" stroke-width="1.2"/>
+    </svg>
+    <span>算经小课</span>
+    <span class="brand__latin">SUANJING KE</span>
+  </a>
+  <div class="topbar__end">
+    <nav class="nav" aria-label="站点导航">
+      <a href="#modules" class="active">内容</a>
+      <a href="#reading">读法</a>
+      <a href="#about">关于</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="切换明暗" title="切换明暗">☾</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero__copy">
+      <p class="eyebrow">PUBLIC DOMAIN · 公版数学经典</p>
+      <h1>算经<em>小课</em></h1>
+      <p class="hero__lead">古算书原题，白话拆解，动手作图。</p>
+      <ul class="facts">
+        <li><b>14</b><span>道古题</span></li>
+        <li><b>3</b><span>条内容线</span></li>
+        <li><b>3</b><span>分钟一题</span></li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn--solid" href="#modules">选一条线开始</a>
+        <a class="btn" href="#modules">先做一题 →</a>
+      </div>
+    </div>
+    <div class="stage" aria-label="勾股弦图示意">
+      <svg viewBox="0 0 520 440" width="100%" height="100%" style="max-height:100%" role="img" aria-label="弦图：勾三股四弦五">
+        <rect x="90" y="40" width="340" height="340" fill="none" stroke="var(--line-strong)" stroke-width="1"/>
+        <polygon points="284.3,40 430,234.3 235.7,380 90,185.7" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.6"/>
+        <path d="M90 40 L284.3 40 L90 185.7 Z" fill="var(--accent)" fill-opacity=".1" stroke="var(--accent)" stroke-width="1.4"/>
+        <path d="M430 40 L430 234.3 L284.3 40 Z" fill="var(--accent)" fill-opacity=".07" stroke="var(--accent)" stroke-width="1.4"/>
+        <path d="M430 380 L235.7 380 L430 234.3 Z" fill="var(--accent)" fill-opacity=".1" stroke="var(--accent)" stroke-width="1.4"/>
+        <path d="M90 380 L90 185.7 L235.7 380 Z" fill="var(--accent)" fill-opacity=".07" stroke="var(--accent)" stroke-width="1.4"/>
+        <circle cx="284.3" cy="40" r="3" fill="var(--accent)"/>
+        <circle cx="430" cy="234.3" r="3" fill="var(--accent)"/>
+        <circle cx="235.7" cy="380" r="3" fill="var(--accent)"/>
+        <circle cx="90" cy="185.7" r="3" fill="var(--accent)"/>
+        <text x="260" y="418" text-anchor="middle" fill="var(--muted)" font-size="11" letter-spacing="2">弦图 · 勾三股四弦五</text>
+      </svg>
+    </div>
+  </section>
+
+  <section id="modules" class="section">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">THREE PATHS · 内容线</p>
+        <h2>三条线，<em>挑一条进</em></h2>
+      </header>
+      <ol class="mods">
+        <li>
+          <a class="mod" href="#">
+            <span class="mod__no" aria-hidden="true">01</span>
+            <span class="mod__latin">NINE CHAPTERS</span>
+            <h3>九章算术</h3>
+            <p>九卷各取一题，从方田量到勾股，先看古人怎么算。</p>
+            <span class="mod__foot"><span>9 题</span><span class="mod__go">进入栏目 →</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="mod" href="#">
+            <span class="mod__no" aria-hidden="true">02</span>
+            <span class="mod__latin">SUNZI SUANJING</span>
+            <h3>孙子算经</h3>
+            <p>从度量衡、算筹、周三径一讲起，再落到一道鸡兔同笼：五题看懂古人的算法底子。</p>
+            <span class="mod__foot"><span>5 题</span><span class="mod__go">进入栏目 →</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="mod" href="#">
+            <span class="mod__no" aria-hidden="true">03</span>
+            <span class="mod__latin">FUN MATH</span>
+            <h3>趣味数学</h3>
+            <p>一张图讲一个概念，再配一个能拖的小实验和三道练习。</p>
+            <span class="mod__foot"><span>104 个主题</span><span class="mod__go">进入栏目 →</span></span>
+          </a>
+        </li>
+      </ol>
+      <div class="progress">
+        <span>本机进度</span>
+        <b>5 / 14</b>
+        <span class="progress__bar" role="progressbar" aria-valuemin="0" aria-valuemax="14" aria-valuenow="5"><i></i></span>
+        <span>清空</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="reading" class="section">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">HOW TO READ · 读法</p>
+        <h2>一题四步</h2>
+      </header>
+      <ol class="howsteps">
+        <li><span class="howsteps__no">01</span><h3>原文</h3></li>
+        <li><span class="howsteps__no">02</span><h3>白话</h3></li>
+        <li><span class="howsteps__no">03</span><h3>动手</h3></li>
+        <li><span class="howsteps__no">04</span><h3>练习</h3></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap about">
+      <div>
+        <p class="eyebrow">ABOUT · 关于</p>
+        <h2>只用公有领域的古算书</h2>
+      </div>
+      <div>
+        <p>底本只用公有领域古算书（维基文库、四库影印、archive.org），原文不改，不复制、不翻译现代出版物。</p>
+        <p>不登录也能用，进度只存本机，不接广告与追踪。发现错误请走<a href="#">勘误入口</a>。</p>
+        <p><a href="#">进实验台，自己拖一拖 →</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="big">算经小课</p>
+  <p>用公版古算书，讲看得懂的数学</p>
+  <p>内容只据公有领域底本整理；原文不改一字，白话与勘误持续修订。</p>
+  <p>勘误 · 不登录也可使用 · 无广告</p>
+</footer>
+
+<div class="switcher" role="group" aria-label="设计方案切换">
+  <button type="button" data-variant-btn="a" aria-pressed="false">A 墨蓝金线</button>
+  <button type="button" data-variant-btn="b" aria-pressed="true">B 暖纸朱陶 · 推荐</button>
+  <button type="button" data-variant-btn="c" aria-pressed="false">C 素笺极简</button>
+  <span class="switcher__hint">右上角 ☾ 切明暗</span>
+</div>
+
+<script>
+  (function () {
+    var html = document.documentElement;
+    var buttons = document.querySelectorAll('[data-variant-btn]');
+    var themeBtn = document.getElementById('themeBtn');
+
+    function setVariant(v) {
+      html.dataset.variant = v;
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.variantBtn === v));
+      });
+      try { localStorage.setItem('mc-design-variant', v); } catch (e) {}
+    }
+    function setTheme(t) {
+      html.dataset.theme = t;
+      themeBtn.textContent = t === 'dark' ? '☀' : '☾';
+      try { localStorage.setItem('mc-design-theme', t); } catch (e) {}
+    }
+
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () { setVariant(b.dataset.variantBtn); });
+    });
+    themeBtn.addEventListener('click', function () {
+      setTheme(html.dataset.theme === 'dark' ? 'light' : 'dark');
+    });
+
+    try {
+      var params = new URLSearchParams(location.search);
+      var v = params.get('v') || localStorage.getItem('mc-design-variant');
+      var t = params.get('theme') || localStorage.getItem('mc-design-theme');
+      if (v && ['a', 'b', 'c'].indexOf(v) >= 0) setVariant(v);
+      if (t === 'dark' || t === 'light') setTheme(t);
+    } catch (e) {}
+    themeBtn.textContent = html.dataset.theme === 'dark' ? '☀' : '☾';
+  })();
+</script>
+</body>
+</html>

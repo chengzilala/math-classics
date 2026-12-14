@@ -1,0 +1,39 @@
+---
+// 组合页：自然数与计数。拖动数轴，看数到几、一共几个数、下一个数是谁。
+import NumberLine from '../lab/NumberLine.astro';
+
+interface Props {
+  value?: number;
+}
+
+const { value = 5 } = Astro.props;
+---
+
+<div class="mc-topic-panel" data-counting-panel data-value={value}>
+  <NumberLine label="数到几" min={0} max={20} step={1} value={value} />
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动游标，数一数</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-counting-panel]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const line = panel.querySelector<HTMLElement>('[data-number-line]');
+    if (!out || !line) return;
+
+    const show = (n: number) => {
+      const parity = n % 2 === 0 ? '偶数' : '奇数';
+      const countText = n === 0 ? '从 1 数到 0 就没有数了' : `从 1 数到 ${n}，一共 ${n} 个数`;
+      out.innerHTML =
+        `<strong>${n}</strong> 再添 1 个就是 <strong>${n + 1}</strong>；${countText}；${n} 是${parity}。`;
+    };
+
+    panel.addEventListener('mc:line', (event) => {
+      const detail = (event as CustomEvent<{ value: number }>).detail;
+      show(detail.value);
+    });
+
+    const start = () => show(Number(line.dataset.value ?? panel.dataset.value ?? 5));
+    if (document.readyState === 'complete') start();
+    else window.addEventListener('load', start, { once: true });
+  });
+</script>

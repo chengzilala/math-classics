@@ -81,9 +81,22 @@ const topics = defineCollection({
       .string()
       .regex(/^[a-z0-9-]+$/, 'id 只能用英文小写、数字和连字符'),
     title: z.string().min(1),
-    section: z.enum(['numbers', 'algebra', 'geometry', 'measurement', 'data', 'activities']),
+    // SEO 标题（按搜索问法单独写；不写则用「X是什么意思？一页讲清」兜底）
+    seo_title: z.string().min(1).optional(),
+    // 对齐数学乐 9 大类（RPD v2.0 §2）
+    section: z.enum([
+      'numbers',
+      'algebra',
+      'geometry',
+      'measurement',
+      'data',
+      'activities',
+      'calculus',
+      'money',
+      'physics',
+    ]),
     chapter: z.string().min(1, '必须写明所属章节的 slug'),
-    category: z.enum(['数', '代数', '几何', '数据']),
+    category: z.enum(['数', '代数', '几何', '测量', '数据', '活动', '微积分', '钱', '物理']),
     level: z.string().min(1, '必须写明难度（如 小学 / 初中）'),
     summary: z.string().min(1, '一句话摘要不能为空'),
     interaction: z.string().min(1),

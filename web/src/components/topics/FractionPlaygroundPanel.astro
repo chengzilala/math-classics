@@ -1,0 +1,152 @@
+---
+// 组合页：分数交互盘（样张）。分子 / 分母滑块 → 披萨 + 色条 + 小数 / 百分数 / 最简分数。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  numerator?: number;
+  denominator?: number;
+}
+
+const { numerator = 3, denominator = 8 } = Astro.props;
+
+const polar = (r: number, deg: number): [number, number] => {
+  const rad = ((deg - 90) * Math.PI) / 180;
+  return [60 + r * Math.cos(rad), 60 + r * Math.sin(rad)];
+};
+
+const pieSvg = (n: number, d: number) => {
+  const r = 46;
+  let shapes = '';
+  if (d === 1) {
+    shapes = `<circle cx="60" cy="60" r="${r}" class="mc-fp-slice ${n > 0 ? 'mc-fp-on' : 'mc-fp-off'}"></circle>`;
+  } else {
+    for (let i = 0; i < d; i++) {
+      const a0 = (360 / d) * i;
+      const a1 = (360 / d) * (i + 1);
+      const [x0, y0] = polar(r, a0);
+      const [x1, y1] = polar(r, a1);
+      const large = a1 - a0 > 180 ? 1 : 0;
+      const path = `M 60 60 L ${x0.toFixed(1)} ${y0.toFixed(1)} A ${r} ${r} 0 ${large} 1 ${x1.toFixed(1)} ${y1.toFixed(1)} Z`;
+      shapes += `<path d="${path}" class="mc-fp-slice ${i < n ? 'mc-fp-on' : 'mc-fp-off'}"></path>`;
+    }
+  }
+  return `<svg viewBox="0 0 120 120" role="img" aria-label="${n}/${d} 的披萨图">${shapes}</svg>`;
+};
+
+const barSvg = (n: number, d: number) => {
+  let rects = '';
+  const w = 280 / d;
+  for (let i = 0; i < d; i++) {
+    rects += `<rect x="${(20 + i * w).toFixed(1)}" y="10" width="${w.toFixed(1)}" height="26" class="mc-fp-slice ${i < n ? 'mc-fp-on' : 'mc-fp-off'}"></rect>`;
+  }
+  return `<svg viewBox="0 0 300 46" role="img" aria-label="${n}/${d} 的色条">${rects}</svg>`;
+};
+
+const CN = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
+const initialPie = pieSvg(numerator, denominator);
+const initialBar = barSvg(numerator, denominator);
+const initialRead = `${CN[denominator] ?? denominator}分之${CN[numerator] ?? numerator}`;
+---
+
+<div
+  class="mc-topic-panel"
+  data-fraction-playground
+  data-numerator={numerator}
+  data-denominator={denominator}
+>
+  <div class="mc-fp-stage">
+    <div class="mc-fp-pie" data-pie set:html={initialPie}></div>
+    <div class="mc-fp-side">
+      <p class="mc-fp-read" data-read aria-live="polite">
+        <strong>{numerator}/{denominator}</strong>（{initialRead}）
+      </p>
+      <div class="mc-fp-bar" data-bar set:html={initialBar}></div>
+    </div>
+  </div>
+  <div class="mc-panel-row">
+    <div data-key="n">
+      <SliderControl label="分子（取几份）" min={0} max={denominator} step={1} value={numerator} />
+    </div>
+    <div data-key="d">
+      <SliderControl label="分母（平均分成几份）" min={1} max={12} step={1} value={denominator} />
+    </div>
+  </div>
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动滑块试试</p>
+</div>
+
+<script>
+  const CN = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
+
+  const polar = (r: number, deg: number): [number, number] => {
+    const rad = ((deg - 90) * Math.PI) / 180;
+    return [60 + r * Math.cos(rad), 60 + r * Math.sin(rad)];
+  };
+
+  const pieSvg = (n: number, d: number) => {
+    const r = 46;
+    let shapes = '';
+    if (d === 1) {
+      shapes = `<circle cx="60" cy="60" r="${r}" class="mc-fp-slice ${n > 0 ? 'mc-fp-on' : 'mc-fp-off'}"></circle>`;
+    } else {
+      for (let i = 0; i < d; i++) {
+        const a0 = (360 / d) * i;
+        const a1 = (360 / d) * (i + 1);
+        const [x0, y0] = polar(r, a0);
+        const [x1, y1] = polar(r, a1);
+        const large = a1 - a0 > 180 ? 1 : 0;
+        const path = `M 60 60 L ${x0.toFixed(1)} ${y0.toFixed(1)} A ${r} ${r} 0 ${large} 1 ${x1.toFixed(1)} ${y1.toFixed(1)} Z`;
+        shapes += `<path d="${path}" class="mc-fp-slice ${i < n ? 'mc-fp-on' : 'mc-fp-off'}"></path>`;
+      }
+    }
+    return `<svg viewBox="0 0 120 120" role="img" aria-label="${n}/${d} 的披萨图">${shapes}</svg>`;
+  };
+
+  const barSvg = (n: number, d: number) => {
+    let rects = '';
+    const w = 280 / d;
+    for (let i = 0; i < d; i++) {
+      rects += `<rect x="${(20 + i * w).toFixed(1)}" y="10" width="${w.toFixed(1)}" height="26" class="mc-fp-slice ${i < n ? 'mc-fp-on' : 'mc-fp-off'}"></rect>`;
+    }
+    return `<svg viewBox="0 0 300 46" role="img" aria-label="${n}/${d} 的色条">${rects}</svg>`;
+  };
+
+  const gcd = (a: number, b: number): number => (b === 0 ? a : gcd(b, a % b));
+  const trim = (value: number) => String(Math.round(value * 1000) / 1000);
+
+  document.querySelectorAll<HTMLElement>('[data-fraction-playground]').forEach((panel) => {
+    const pie = panel.querySelector<HTMLElement>('[data-pie]');
+    const bar = panel.querySelector<HTMLElement>('[data-bar]');
+    const read = panel.querySelector<HTMLElement>('[data-read]');
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const nInput = panel.querySelector<HTMLInputElement>('[data-key="n"] input');
+    const dInput = panel.querySelector<HTMLInputElement>('[data-key="d"] input');
+    const nShown = panel.querySelector<HTMLElement>('[data-key="n"] [data-value]');
+    if (!pie || !bar || !read || !out || !nInput || !dInput) return;
+
+    const render = () => {
+      const d = Math.max(1, Number(dInput.value));
+      nInput.max = String(d);
+      if (Number(nInput.value) > d) {
+        nInput.value = String(d);
+        if (nShown) nShown.textContent = String(d);
+      }
+      const n = Math.max(0, Number(nInput.value));
+      pie.innerHTML = pieSvg(n, d);
+      bar.innerHTML = barSvg(n, d);
+      const readText = n === 0 ? '零' : `${CN[d] ?? d}分之${CN[n] ?? n}`;
+      read.innerHTML = `<strong>${n}/${d}</strong>（${readText}）`;
+
+      const g = gcd(n, d) || 1;
+      const simplest = `${n / g}/${d / g}`;
+      const decimal = n / d;
+      const kind = n === 0 ? '等于 0' : n < d ? '真分数（小于 1）' : n === d ? '等于 1' : '假分数（大于 1）';
+      out.innerHTML =
+        `<strong>${n}/${d}</strong> = ${trim(decimal)} = ${trim(decimal * 100)}%；` +
+        `最简分数 <strong>${simplest}</strong>；这是${kind}。` +
+        (n > 0 && n < d && g > 1 ? ` 分子分母还能同时除以 ${g}。` : '');
+    };
+
+    panel.addEventListener('input', render);
+    render();
+  });
+</script>

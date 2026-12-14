@@ -4,12 +4,19 @@ import Base from '../../layouts/Base.astro';
 import TopicsHub from '../../components/TopicsHub.astro';
 import { lines } from '../../site';
 import { curriculum } from '../../data/curriculum';
+import { ORIGIN } from '../../data/sources';
 
 export async function getStaticPaths() {
-  return lines.map((line, index) => ({
-    params: { line: line.slug },
-    props: { line, next: lines[(index + 1) % lines.length] },
-  }));
+  // 「下一条」只在公开栏目之间循环，跳过隐藏的旧公版古算栏目
+  const visible = lines.filter((line) => !('hidden' in line && line.hidden));
+  return lines.map((line, index) => {
+    const visibleIndex = visible.findIndex((item) => item.slug === line.slug);
+    const next = visibleIndex >= 0 ? visible[(visibleIndex + 1) % visible.length] : visible[0];
+    return {
+      params: { line: line.slug },
+      props: { line, next },
+    };
+  });
 }
 
 const { line, next } = Astro.props;
@@ -19,7 +26,7 @@ const entries = (await getCollection('propositions'))
   .filter((entry) => entry.data.line === line.name)
   .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99));
 
-// 趣味数学没有古算题，栏目按课程体系的六个大类走，正文在 /topics/ 里。
+// 课程目录栏目没有古算题，按课程体系的九大类走，正文在 /topics/ 里。
 const written = new Set((await getCollection('topics')).map((entry) => entry.data.id));
 const sections =
   line.slug === 'fun'
@@ -41,14 +48,14 @@ const isSoon = count === 0;
 const meta = isSoon
   ? `筹备中 · 首批 ${directions.length} 个方向`
   : sections.length > 0
-    ? `共 ${topicCount} 个主题 · 已写完 ${writtenCount} 个`
+    ? `共 ${topicCount} 个主题 · 已上线 ${writtenCount} 个 · 待上线 ${topicCount - writtenCount} 个`
     : `共 ${entries.length} 题 · 每题 3 分钟`;
 const pageTitle =
   sections.length > 0 ? `${line.name} · 一页讲清一个概念` : `《${line.name}》白话图解`;
 const pageDescription = isSoon
   ? `${line.intro}首批方向：${directions.join('、')}。`
   : sections.length > 0
-    ? `${line.summary}${sections.length} 个大类、${topicCount} 个主题，已写完 ${writtenCount} 个。`
+    ? `${line.summary}${sections.length} 个大类、${topicCount} 个主题，已上线 ${writtenCount} 个、待上线 ${topicCount - writtenCount} 个。`
     : `${line.summary}共 ${entries.length} 题，每题三分钟，原文对照、可拖动作图。`;
 
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -61,6 +68,15 @@ const pad = (n: number) => String(n).padStart(2, '0');
       <h1>{line.name}</h1>
       <p class="mc-lead">{line.summary}</p>
       <p class="mc-line-hero__count">{meta}</p>
+      {
+        sections.length > 0 && (
+          <p class="mc-line-hero__replica">
+            <span>1:1 复刻站</span>
+            本站是 <a href={ORIGIN.zhHome} target="_blank" rel="noopener">数学乐（Shuxuele.com）</a> /
+            <a href={ORIGIN.enHome} target="_blank" rel="noopener">MathsIsFun</a> 的中文 1:1 复刻站，完全免费；每个主题页都附对应原文链接。
+          </p>
+        )
+      }
     </header>
 
     {
@@ -102,9 +118,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
             ))}
           </ul>
           <p class="mc-line-soon-panel__note">
-            先看已上线的两条线：
-            <a href="/jiuzhang/">九章算术 →</a>
-            <a href="/sunzi/">孙子算经 →</a>
+            先看已上线的课程目录：
+            <a href="/fun/">课程目录 →</a>
           </p>
         </section>
       )
@@ -132,9 +147,9 @@ const pad = (n: number) => String(n).padStart(2, '0');
     margin: 0.7rem 0 0;
     font-family: var(--mc-serif);
     font-size: clamp(44px, 7vw, 88px);
-    line-height: 1.05;
-    letter-spacing: 0.08em;
-    padding-left: 0.08em;
+    font-weight: var(--head-weight);
+    line-height: 1.06;
+    letter-spacing: var(--head-track);
   }
 
   .mc-line-hero .mc-lead {
@@ -147,6 +162,28 @@ const pad = (n: number) => String(n).padStart(2, '0');
     font-size: 11px;
     letter-spacing: 0.24em;
     color: var(--mc-muted);
+  }
+
+  .mc-line-hero__replica {
+    margin: 18px 0 0;
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--mc-ink-soft);
+  }
+
+  .mc-line-hero__replica span {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 1px 8px;
+    border: 1px solid var(--mc-accent);
+    border-radius: 999px;
+    color: var(--mc-accent);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+  }
+
+  .mc-line-hero__replica a {
+    color: var(--mc-accent);
   }
 
   .mc-line-cards {
@@ -184,7 +221,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     margin-top: clamp(28px, 4vw, 44px);
     padding: clamp(24px, 4vw, 40px);
     border: 1px dashed var(--mc-line-strong);
-    border-radius: 4px;
+    border-radius: var(--r);
     background: var(--mc-panel);
   }
 
@@ -192,7 +229,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
     margin: 0;
     font-family: var(--mc-serif);
     font-size: clamp(24px, 3vw, 34px);
-    letter-spacing: 0.04em;
+    font-weight: var(--head-weight);
+    letter-spacing: var(--head-track);
   }
 
   .mc-line-soon-panel__lead {

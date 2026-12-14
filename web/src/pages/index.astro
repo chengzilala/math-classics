@@ -2,55 +2,56 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import StageLoop from '../components/StageLoop.astro';
-import { lines, site } from '../site';
-import { curriculum } from '../data/curriculum';
+import TopicsHub from '../components/TopicsHub.astro';
+import { site } from '../site';
+import { curriculum, allTopics } from '../data/curriculum';
+import { ORIGIN } from '../data/sources';
 
-const propositions = (await getCollection('propositions')).sort(
-  (a, b) => (a.data.order ?? 99) - (b.data.order ?? 99),
-);
+// 首页（RPD v2.0）= 课程入口：九大类目录 + 搜索 + 继续学习 + 本机进度。
+// 旧的九章 / 孙子入口不再出现在首页与导航，路由保留（/jiuzhang/、/sunzi/）。
+const written = new Set((await getCollection('topics')).map((entry) => entry.data.id));
+const writtenTopics = allTopics
+  .filter((topic) => written.has(topic.slug))
+  .map((topic) => ({ id: topic.slug, title: topic.title, href: topic.href }));
 
-const total = propositions.length;
-const first = propositions[0];
-const ids = propositions.map((entry) => entry.data.id);
-
-// 趣味数学的规模看课程体系（大类 → 章节 → 主题），不看已写好的 Markdown 数量。
-const funTopics = curriculum.reduce(
-  (sum, section) =>
-    sum + section.chapters.reduce((n, chapter) => n + chapter.topics.length, 0),
-  0,
-);
-
-// 首页只做门户：三条内容线各自成栏目，点进去再看题。
-// 九章 / 孙子按命题计数，趣味数学按课程主题计数。
-const modules = lines.map((line) => ({
-  ...line,
-  count:
-    line.slug === 'fun'
-      ? funTopics
-      : propositions.filter((entry) => entry.data.line === line.name).length,
-  unit: line.slug === 'fun' ? '个主题' : '题',
-}));
-
-const pad = (n: number) => String(n).padStart(2, '0');
+const sectionCount = curriculum.length;
+const topicCount = allTopics.length;
+const writtenCount = writtenTopics.length;
+const firstTopic = writtenTopics[0] ?? null;
+const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
 ---
 
 <Base title={site.name} full>
+  <canvas class="mc-stars" aria-hidden="true"></canvas>
   <div class="mc-home">
+    <aside class="mc-replica" aria-label="复刻站声明" data-replica-notice>
+      <p class="mc-replica__badge">1:1 复刻站 · 完全免费</p>
+      <p class="mc-replica__text">
+        {ORIGIN.statement}
+      </p>
+      <p class="mc-replica__links">
+        原文链接：
+        <a href={ORIGIN.zhHome} target="_blank" rel="noopener">{ORIGIN.zhName} ↗</a>
+        <span aria-hidden="true">·</span>
+        <a href={ORIGIN.enHome} target="_blank" rel="noopener">{ORIGIN.enName} ↗</a>
+      </p>
+    </aside>
+
     <section id="start" class="mc-hero" aria-labelledby="home-title">
       <div class="mc-hero__copy">
-        <p class="mc-eyebrow">PUBLIC DOMAIN · 公版数学经典</p>
-        <h1 id="home-title">算经<em>小课</em></h1>
+        <p class="mc-eyebrow">MATH FOR FUN · 数学乐</p>
+        <h1 id="home-title">数学<em>乐</em></h1>
         <p class="mc-hero__lead">
-          古算书原题，白话拆解，动手作图。
+          按大类、按学段，一页看懂一个数学概念：先看例子，再动手拖一拖，最后做练习。
         </p>
         <ul class="mc-hero__facts">
-          <li><b>{total}</b><span>道古题</span></li>
-          <li><b>{modules.length}</b><span>条内容线</span></li>
-          <li><b>3</b><span>分钟一题</span></li>
+          <li><b>{sectionCount}</b><span>大类</span></li>
+          <li><b>{topicCount}</b><span>个主题</span></li>
+          <li><b>{writtenCount}</b><span>篇已上线</span></li>
         </ul>
         <div class="mc-hero__actions">
-          <a class="mc-btn mc-btn--solid" href="#modules">选一条线开始</a>
-          {first && <a class="mc-btn" href={`/propositions/${first.data.id}/`}>先做一题 →</a>}
+          <a class="mc-btn mc-btn--solid" href="#modules">从课程目录开始</a>
+          {firstTopic && <a class="mc-btn" href={firstTopic.href}>先看一页 →</a>}
         </div>
       </div>
       <div class="mc-hero__stage">
@@ -60,71 +61,63 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
     <section id="modules" class="mc-home-section" aria-labelledby="modules-title">
       <header class="mc-home-head">
-        <p class="mc-eyebrow">THREE PATHS · 内容线</p>
-        <h2 id="modules-title">三条线，<em>挑一条进</em></h2>
+        <p class="mc-eyebrow">CURRICULUM · 课程目录</p>
+        <h2 id="modules-title">九大类，<em>按学段往上走</em></h2>
       </header>
 
-      <ol class="mc-modgrid">
-        {
-          modules.map((line, index) => (
-            <li>
-              <a
-                class:list={['mc-modcard', { 'is-soon': line.status === 'soon' }]}
-                href={`/${line.slug}/`}
-              >
-                <span class="mc-modcard__no" aria-hidden="true">{pad(index + 1)}</span>
-                <span class="mc-modcard__latin">{line.latin}</span>
-                <h3>{line.name}</h3>
-                <p>{line.summary}</p>
-                <span class="mc-modcard__foot">
-                  <span>{line.count > 0 ? `${line.count} ${line.unit}` : '筹备中'}</span>
-                  <span class="mc-modcard__go">进入栏目 →</span>
-                </span>
-              </a>
-            </li>
-          ))
-        }
-      </ol>
+      <TopicsHub />
 
-      <div class="mc-homeprogress" data-progress data-ids={ids.join(',')}>
+      <p class="mc-continue">
+        <span class="mc-continue__label">继续学习</span>
+        <a class="mc-continue__link" data-continue-link href={firstTopic?.href ?? '#modules'}>
+          {firstTopic ? `从这里开始：${firstTopic.title} →` : '第一篇待上线'}
+        </a>
+      </p>
+
+      <div class="mc-homeprogress" data-progress data-ids={topicIds.join(',')}>
         <span class="mc-homeprogress__label">本机进度</span>
-        <b><span data-progress-count>0</span> / {total}</b>
+        <b><span data-progress-count>0</span> / {topicCount}</b>
         <span
           class="mc-homeprogress__bar"
           role="progressbar"
-          aria-label="本机做题进度"
+          aria-label="本机学习进度"
           aria-valuemin="0"
-          aria-valuemax={total}
+          aria-valuemax={topicCount}
           data-progress-bar
         >
           <i data-progress-fill></i>
         </span>
         <button type="button" class="mc-homeprogress__clear" data-progress-clear>清空</button>
       </div>
+      <script type="application/json" id="written-topics" set:html={JSON.stringify(writtenTopics)} />
     </section>
 
     <section id="reading" class="mc-home-section" aria-labelledby="reading-title">
       <header class="mc-home-head">
-        <p class="mc-eyebrow">HOW TO READ · 读法</p>
-        <h2 id="reading-title">一题四步</h2>
+        <p class="mc-eyebrow">HOW TO LEARN · 读法</p>
+        <h2 id="reading-title">一页五步</h2>
       </header>
 
       <ol class="mc-howsteps">
         <li>
           <span class="mc-howsteps__no">01</span>
-          <h3>原文</h3>
+          <h3>定义</h3>
         </li>
         <li>
           <span class="mc-howsteps__no">02</span>
-          <h3>白话</h3>
+          <h3>例子</h3>
         </li>
         <li>
           <span class="mc-howsteps__no">03</span>
-          <h3>动手</h3>
+          <h3>自己试试看</h3>
         </li>
         <li>
           <span class="mc-howsteps__no">04</span>
-          <h3>练习</h3>
+          <h3>分步讲解</h3>
+        </li>
+        <li>
+          <span class="mc-howsteps__no">05</span>
+          <h3>做练习</h3>
         </li>
       </ol>
     </section>
@@ -132,92 +125,156 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <section id="about" class="mc-home-section mc-about" aria-labelledby="about-title">
       <div class="mc-about__head">
         <p class="mc-eyebrow">ABOUT · 关于</p>
-        <h2 id="about-title">只用公有领域的古算书</h2>
+        <h2 id="about-title">数学乐的中文 1:1 复刻站</h2>
       </div>
       <div class="mc-about__body">
         <p>
-          底本只用公有领域古算书（维基文库、四库影印、archive.org），原文不改，不复制、不翻译现代出版物。
+          不藏着掖着：本站就是数学乐（MathsIsFun 中文版 <a href={ORIGIN.zhHome} target="_blank" rel="noopener">shuxuele.com</a> / <a href={ORIGIN.enHome} target="_blank" rel="noopener">mathsisfun.com</a>）的中文 1:1 复刻站，按原站的九大类目录、主题范围、页面顺序与交互形态逐页对齐重做。
+        </p>
+        <p>
+          我们做的是免费的事：零广告、不登录也能用，进度只存本机。讲解文字、例题、图示与交互代码为本站原创重写；每个主题页都附对应原文链接，方便随时对照原站。
         </p>
         <p id="errata">
-          不登录也能用，进度只存本机，不接广告与追踪。发现错误请走<a href={site.errataHref}>勘误入口</a>。
+          发现错漏请走<a href={site.errataHref}>勘误入口</a>。
         </p>
-        <p class="mc-about__links"><a href="/lab/">进实验台，自己拖一拖 →</a></p>
+        <p class="mc-about__links">
+          <a href="/about/">完整声明与合规立场 →</a>
+          <span aria-hidden="true">　</span>
+          <a href="/lab/">进实验台，自己拖一拖 →</a>
+        </p>
       </div>
     </section>
   </div>
 </Base>
 
 <script>
+  import '../scripts/stars.js';
+</script>
+
+<script>
   import { readProgress, clearProgress } from '../scripts/progress';
 
   const panel = document.querySelector<HTMLElement>('[data-progress]');
+  const continueLink = document.querySelector<HTMLAnchorElement>('[data-continue-link]');
+  const writtenEl = document.getElementById('written-topics');
+  const writtenTopics = (() => {
+    try {
+      return JSON.parse(writtenEl?.textContent || '[]') as { id: string; title: string; href: string }[];
+    } catch {
+      return [];
+    }
+  })();
 
-  if (panel) {
-    const ids = (panel.dataset.ids ?? '').split(',').filter(Boolean);
-    const count = panel.querySelector<HTMLElement>('[data-progress-count]');
-    const fill = panel.querySelector<HTMLElement>('[data-progress-fill]');
-    const bar = panel.querySelector<HTMLElement>('[data-progress-bar]');
-    const clear = panel.querySelector<HTMLButtonElement>('[data-progress-clear]');
+  const render = () => {
+    const progress = readProgress();
 
-    const render = () => {
-      const progress = readProgress();
+    if (panel) {
+      const ids = (panel.dataset.ids ?? '').split(',').filter(Boolean);
+      const count = panel.querySelector<HTMLElement>('[data-progress-count]');
+      const fill = panel.querySelector<HTMLElement>('[data-progress-fill]');
+      const bar = panel.querySelector<HTMLElement>('[data-progress-bar]');
       const done = ids.filter((id) => progress[id]?.done).length;
       if (count) count.textContent = String(done);
       if (fill) fill.style.width = ids.length ? `${(done / ids.length) * 100}%` : '0%';
       if (bar) bar.setAttribute('aria-valuenow', String(done));
-    };
+    }
 
+    if (continueLink && writtenTopics.length) {
+      // 继续学习：取最近一次做完的主题；没有记录就从第一篇已写完的开始
+      let latest: { at: string; topic: (typeof writtenTopics)[number] } | null = null;
+      for (const topic of writtenTopics) {
+        const entry = progress[`topic-${topic.id}`];
+        if (entry?.done && (!latest || entry.at > latest.at)) latest = { at: entry.at, topic };
+      }
+      const target = latest?.topic ?? writtenTopics[0];
+      continueLink.textContent = `${latest ? '继续' : '从这里开始'}：${target.title} →`;
+      continueLink.href = target.href;
+    }
+  };
+
+  render();
+
+  panel?.querySelector<HTMLButtonElement>('[data-progress-clear]')?.addEventListener('click', () => {
+    if (!confirm('清空本机进度？只影响你自己的浏览器。')) return;
+    clearProgress();
     render();
-
-    clear?.addEventListener('click', () => {
-      if (!confirm('清空本机进度？只影响你自己的浏览器。')) return;
-      clearProgress();
-      render();
-    });
-  }
+  });
 </script>
 
 <style>
   .mc-home {
-    padding-top: clamp(92px, 10vh, 120px);
+    padding-top: 0;
   }
 
-  /* 首页铺满视口宽度，页脚也一起放开（其他页面仍按 1120px 居中） */
-  :global(.mc-html--home) :global(.mc-footer) {
-    max-width: none;
+  /* ---------- 首页第一栏：复刻站声明 ---------- */
+  .mc-replica {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+    max-width: var(--wrap);
+    margin: 18px auto 0;
+    padding: 12px 18px;
+    border: 1px solid var(--mc-accent);
+    border-radius: var(--r);
+    background: var(--mc-panel);
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .mc-replica__badge {
+    margin: 0;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--mc-accent);
+    color: var(--mc-panel);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    white-space: nowrap;
+  }
+
+  .mc-replica__text {
+    flex: 1 1 320px;
+    margin: 0;
+    color: var(--mc-ink-soft);
+  }
+
+  .mc-replica__links {
+    margin: 0;
+    font-size: 12px;
+    color: var(--mc-muted);
+    white-space: nowrap;
+  }
+
+  .mc-replica__links a {
+    color: var(--mc-accent);
+  }
+
+  .mc-replica__links span {
+    margin: 0 4px;
   }
 
   /* ---------- 英雄区 ---------- */
   .mc-hero {
     position: relative;
     display: grid;
-    grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
-    gap: clamp(24px, 3vw, 56px);
-    align-items: center;
+    grid-template-columns: var(--hero-cols);
+    gap: var(--hero-gap);
+    align-items: var(--hero-align);
     width: 100%;
-    max-width: 1560px;
+    max-width: var(--hero-max);
     margin-inline: auto;
-    min-height: 0;
-    padding-bottom: clamp(40px, 6vh, 72px);
-  }
-
-  /* 分隔线单独画，保证通栏（英雄区内容限宽 1560，线不限宽） */
-  .mc-hero::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: calc(50% - 50vw);
-    width: 100vw;
-    border-bottom: 1px solid var(--mc-line);
+    padding: var(--hero-pt) 0 var(--hero-pb);
   }
 
   .mc-hero h1 {
     margin: 0;
     font-family: var(--mc-serif);
-    font-size: clamp(58px, 8vw, 150px);
-    line-height: 1;
-    letter-spacing: 0.06em;
-    padding-left: 0.06em;
+    font-size: var(--hero-size);
+    font-weight: var(--hero-weight);
+    line-height: var(--hero-line);
+    letter-spacing: var(--hero-track);
+    padding-left: var(--hero-pad-left);
   }
 
   .mc-hero h1 em {
@@ -227,9 +284,9 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
   .mc-hero__lead {
     max-width: 30rem;
-    margin: clamp(18px, 3vw, 30px) 0 0;
-    font-size: clamp(14px, 1.4vw, 16px);
-    line-height: 1.95;
+    margin: var(--lead-mt) 0 0;
+    font-size: var(--lead-size);
+    line-height: var(--lead-line);
     color: var(--mc-ink-soft);
     text-wrap: pretty;
   }
@@ -237,8 +294,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
   .mc-hero__facts {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px 28px;
-    margin: clamp(22px, 3vw, 34px) 0 0;
+    gap: var(--facts-gap);
+    margin: var(--facts-mt) 0 0;
     padding: 0;
     list-style: none;
   }
@@ -251,14 +308,17 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
   .mc-hero__facts b {
     font-family: var(--mc-serif);
-    font-size: 26px;
-    font-weight: 600;
+    font-size: var(--facts-size);
+    font-weight: var(--facts-weight);
+    line-height: 1.1;
+    letter-spacing: var(--facts-track);
     color: var(--mc-ink);
   }
 
   .mc-hero__facts span {
+    font-family: var(--font-label);
     font-size: 11px;
-    letter-spacing: 0.2em;
+    letter-spacing: var(--facts-label-track);
     color: var(--mc-muted);
   }
 
@@ -266,51 +326,57 @@ const pad = (n: number) => String(n).padStart(2, '0');
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    margin-top: clamp(24px, 3.6vw, 38px);
-  }
-
-  .mc-hero__actions .mc-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    margin-top: var(--actions-mt);
   }
 
   .mc-btn--solid {
-    background: var(--mc-accent);
-    border-color: var(--mc-accent);
-    color: #08101f;
+    background: var(--btn-solid-bg);
+    border-color: var(--btn-solid-border);
+    color: var(--btn-solid-color);
   }
 
   .mc-btn--solid:hover {
-    background: transparent;
-    color: var(--mc-accent);
+    background: var(--btn-solid-hover-bg);
+    border-color: var(--btn-solid-hover-border);
+    color: var(--btn-solid-hover-color);
   }
 
   .mc-hero__stage {
-    height: clamp(380px, 54vh, 640px);
-    padding: 12px 14px;
+    height: var(--stage-h);
+    padding: var(--stage-pad);
     border: 1px solid var(--mc-line);
-    border-radius: 4px;
-    background: var(--mc-panel);
+    border-radius: var(--r-lg);
+    background-color: var(--mc-panel);
+    background-image: var(--stage-bg-image);
+    background-size: var(--stage-bg-size);
+    background-position: center;
   }
 
   /* ---------- 通用分段 ---------- */
   .mc-home-section {
-    padding: clamp(56px, 9vh, 110px) 0;
-    border-bottom: 1px solid var(--mc-line);
+    max-width: var(--wrap);
+    margin-inline: auto;
+    padding: var(--section-pad) 0;
+    border-top: var(--section-border-top);
+    border-bottom: var(--section-border-bottom);
+  }
+
+  .mc-home-section:last-of-type {
+    border-bottom: 0;
   }
 
   .mc-home-head {
     max-width: 46rem;
-    margin-bottom: clamp(24px, 4vw, 40px);
+    margin-bottom: var(--sec-gap);
   }
 
   .mc-home-head h2 {
     margin: 0;
     font-family: var(--mc-serif);
-    font-size: clamp(28px, 3.6vw, 44px);
-    line-height: 1.25;
-    letter-spacing: 0.03em;
+    font-size: var(--h2-size);
+    font-weight: var(--head-weight);
+    line-height: 1.22;
+    letter-spacing: var(--head-track);
   }
 
   .mc-home-head h2 em {
@@ -329,8 +395,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
   /* ---------- 三个栏目 ---------- */
   .mc-modgrid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 14px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--card-gap);
     margin: 0;
     padding: 0;
     list-style: none;
@@ -340,50 +406,84 @@ const pad = (n: number) => String(n).padStart(2, '0');
     position: relative;
     display: flex;
     flex-direction: column;
-    min-height: 278px;
-    padding: 26px 24px 22px;
-    border: 1px solid var(--mc-line);
-    border-radius: 4px;
-    background: var(--mc-panel);
+    min-height: var(--card-min-h);
+    padding: var(--card-pad);
+    border: var(--card-border);
+    border-top: var(--card-border-top);
+    border-radius: var(--card-radius);
+    background: var(--card-bg);
     color: inherit;
     overflow: hidden;
-    transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
+    transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease),
+      border-top-color var(--dur) var(--ease);
   }
 
   .mc-modcard:hover,
   .mc-modcard:focus-visible {
-    border-color: var(--mc-line-strong);
-    background: rgba(255, 255, 255, 0.055);
-    transform: translateY(-3px);
+    border-color: var(--mc-accent);
+    background: var(--card-hover-bg);
+  }
+
+  .mc-modcard::before,
+  .mc-modcard::after {
+    content: "";
+    position: absolute;
+    display: var(--card-bracket-display);
+    width: 12px;
+    height: 12px;
+    border: 0 solid var(--mc-accent);
+    opacity: 0.6;
+    pointer-events: none;
+  }
+
+  .mc-modcard::before {
+    left: 6px;
+    top: 6px;
+    border-width: 1px 0 0 1px;
+  }
+
+  .mc-modcard::after {
+    right: 6px;
+    bottom: 6px;
+    border-width: 0 1px 1px 0;
+  }
+
+  .mc-modcard:hover::before,
+  .mc-modcard:hover::after {
+    opacity: 1;
   }
 
   .mc-modcard__no {
     position: absolute;
-    top: 10px;
-    right: 16px;
-    font-family: var(--mc-serif);
-    font-size: 76px;
+    top: var(--no-top);
+    right: var(--no-right);
+    font-family: var(--no-font);
+    font-size: var(--no-size);
+    font-weight: var(--no-weight);
     line-height: 1;
-    color: var(--mc-ink);
-    opacity: 0.07;
+    color: var(--no-color);
+    opacity: var(--no-opacity);
+    pointer-events: none;
   }
 
   .mc-modcard__latin {
+    font-family: var(--font-label);
     font-size: 10px;
-    letter-spacing: 0.34em;
+    letter-spacing: 0.32em;
     color: var(--mc-muted);
   }
 
   .mc-modcard h3 {
     margin: 14px 0 0;
     font-family: var(--mc-serif);
-    font-size: clamp(26px, 2.4vw, 32px);
-    letter-spacing: 0.06em;
+    font-size: var(--card-title-size);
+    font-weight: var(--head-weight);
+    letter-spacing: var(--card-title-track);
   }
 
   .mc-modcard p {
     margin: 12px 0 26px;
-    font-size: 13px;
+    font-size: 13.5px;
     line-height: 1.85;
     color: var(--mc-ink-soft);
   }
@@ -396,8 +496,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
     margin-top: auto;
     padding-top: 14px;
     border-top: 1px solid var(--mc-line);
-    font-size: 11px;
-    letter-spacing: 0.18em;
+    font-size: 11.5px;
+    letter-spacing: 0.14em;
     color: var(--mc-muted);
   }
 
@@ -416,12 +516,12 @@ const pad = (n: number) => String(n).padStart(2, '0');
     align-items: center;
     gap: 10px 16px;
     margin-top: 22px;
-    padding: 12px 16px;
+    padding: var(--progress-pad);
     border: 1px solid var(--mc-line);
-    border-radius: 4px;
+    border-radius: var(--progress-radius);
     background: var(--mc-panel);
-    font-size: 11px;
-    letter-spacing: 0.16em;
+    font-size: 11.5px;
+    letter-spacing: 0.14em;
     color: var(--mc-muted);
   }
 
@@ -433,7 +533,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
   .mc-homeprogress__bar {
     flex: 1;
     min-width: 120px;
-    height: 4px;
+    height: 3px;
+    border-radius: var(--progress-radius);
     background: var(--mc-line);
     overflow: hidden;
   }
@@ -462,12 +563,34 @@ const pad = (n: number) => String(n).padStart(2, '0');
     color: var(--mc-accent);
   }
 
+  /* ---------- 继续学习 ---------- */
+  .mc-continue {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 10px 16px;
+    margin: 22px 0 0;
+    font-size: 13px;
+    color: var(--mc-muted);
+  }
+
+  .mc-continue__label {
+    font-family: var(--font-label);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+  }
+
+  .mc-continue__link {
+    color: var(--mc-accent);
+    font-weight: 500;
+  }
+
   /* ---------- 读法 ---------- */
   /* 独立类名：global.css 里的 .mc-steps 是命题页的两列网格，首页不能复用，否则正文被挤成竖排。 */
   .mc-howsteps {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px clamp(28px, 4vw, 56px);
+    gap: 18px clamp(28px, 4vw, 56px);
     margin: 0;
     padding: 0;
     list-style: none;
@@ -482,11 +605,12 @@ const pad = (n: number) => String(n).padStart(2, '0');
   .mc-howsteps__no {
     display: grid;
     place-items: center;
-    width: 28px;
-    height: 28px;
-    border: 1px solid var(--mc-accent);
-    border-radius: 50%;
-    font-family: var(--mc-serif);
+    width: 30px;
+    height: 30px;
+    border: var(--step-border);
+    border-radius: var(--step-radius);
+    background: var(--step-bg);
+    font-family: var(--step-font);
     font-size: 12px;
     letter-spacing: 0.04em;
     color: var(--mc-accent);
@@ -496,7 +620,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     margin: 0;
     font-family: var(--mc-serif);
     font-size: 19px;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.08em;
   }
 
   /* ---------- 关于 ---------- */
@@ -504,21 +628,21 @@ const pad = (n: number) => String(n).padStart(2, '0');
     display: grid;
     grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
     gap: clamp(28px, 5vw, 72px);
-    border-bottom: 0;
   }
 
   .mc-about h2 {
     margin: 0;
     font-family: var(--mc-serif);
-    font-size: clamp(26px, 3vw, 38px);
+    font-size: var(--h2-size);
+    font-weight: var(--head-weight);
     line-height: 1.35;
-    letter-spacing: 0.04em;
+    letter-spacing: var(--head-track);
   }
 
   .mc-about__body p {
     margin: 0 0 14px;
     max-width: 44rem;
-    font-size: 13.5px;
+    font-size: 14px;
     line-height: 1.95;
     color: var(--mc-ink-soft);
   }
@@ -535,12 +659,15 @@ const pad = (n: number) => String(n).padStart(2, '0');
   @media (max-width: 900px) {
     .mc-hero {
       grid-template-columns: minmax(0, 1fr);
-      min-height: 0;
     }
 
     .mc-hero__stage {
-      height: 340px;
+      height: 300px;
       order: -1;
+    }
+
+    .mc-modgrid {
+      grid-template-columns: minmax(0, 1fr);
     }
 
     .mc-about {
@@ -549,17 +676,13 @@ const pad = (n: number) => String(n).padStart(2, '0');
   }
 
   @media (max-width: 560px) {
-    .mc-home {
-      padding-top: 92px;
-    }
-
     .mc-hero__stage {
-      height: 300px;
-      padding: 8px 10px;
+      height: 280px;
+      padding: 12px;
     }
 
     .mc-modcard {
-      min-height: 240px;
+      min-height: 220px;
     }
   }
 </style>

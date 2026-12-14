@@ -1,0 +1,138 @@
+---
+// 组合页：统计图与统计量。三根可调柱子，读数同步给出平均数、中位数与众数。
+import SliderControl from '../lab/SliderControl.astro';
+
+interface Props {
+  a?: number;
+  b?: number;
+  c?: number;
+}
+
+const { a = 6, b = 8, c = 4 } = Astro.props;
+const names = ['第一组', '第二组', '第三组'];
+const keys = ['a', 'b', 'c'];
+const values = [a, b, c];
+---
+
+<div class="mc-topic-panel" data-stats-chart>
+  <div class="mc-chart" aria-hidden="true">
+    {
+      names.map((name, index) => (
+        <div class="mc-chart__col">
+          <div class="mc-chart__plot">
+            <span class="mc-chart__bar" data-bar={index}>
+              <em data-bar-val={index}>{values[index]}</em>
+            </span>
+          </div>
+          <span class="mc-chart__label">{name}</span>
+        </div>
+      ))
+    }
+  </div>
+  <div class="mc-panel-row">
+    {
+      names.map((name, index) => (
+        <div data-key={keys[index]}>
+          <SliderControl label={name} min={0} max={10} step={1} value={values[index]} unit=" 小时" />
+        </div>
+      ))
+    }
+  </div>
+  <p class="mc-lab-readout" data-out aria-live="polite">拖动三个滑块，看柱子和统计量一起变</p>
+</div>
+
+<script>
+  const trim = (value: number) => String(Math.round(value * 100) / 100);
+
+  document.querySelectorAll<HTMLElement>('[data-stats-chart]').forEach((panel) => {
+    const out = panel.querySelector<HTMLElement>('[data-out]');
+    const inputs = ['a', 'b', 'c'].map(
+      (key) => panel.querySelector<HTMLInputElement>(`[data-key="${key}"] input`),
+    );
+    if (!out || inputs.some((input) => !input)) return;
+
+    const bars = Array.from(panel.querySelectorAll<HTMLElement>('[data-bar]'));
+    const barVals = Array.from(panel.querySelectorAll<HTMLElement>('[data-bar-val]'));
+
+    const render = () => {
+      const nums = inputs.map((input) => Number(input!.value));
+      bars.forEach((bar, index) => {
+        bar.style.height = `${(nums[index] / 10) * 100}%`;
+      });
+      barVals.forEach((label, index) => {
+        label.textContent = String(nums[index]);
+      });
+
+      const sorted = [...nums].sort((x, y) => x - y);
+      const mean = (nums[0] + nums[1] + nums[2]) / 3;
+      const counts = new Map<number, number>();
+      nums.forEach((n) => counts.set(n, (counts.get(n) ?? 0) + 1));
+      const top = Math.max(...counts.values());
+      const modes = [...counts.entries()].filter(([, count]) => count === top).map(([n]) => n);
+      const modeText =
+        top === 1 ? '没有众数（三个数各出现一次）' : `众数 = <strong>${modes.join('、')}</strong>`;
+
+      out.innerHTML =
+        `平均数 = (${nums[0]} + ${nums[1]} + ${nums[2]}) ÷ 3 = <strong>${trim(mean)}</strong>；` +
+        `从小到大排：${sorted.join('、')}，中位数 = <strong>${sorted[1]}</strong>；${modeText}。`;
+    };
+
+    panel.addEventListener('input', render);
+    render();
+  });
+</script>
+
+<style>
+  .mc-chart {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+    padding: 16px 12px 8px;
+    border-bottom: 1px solid var(--mc-line-strong);
+  }
+
+  .mc-chart__col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .mc-chart__plot {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 100%;
+    height: 140px;
+  }
+
+  .mc-chart__bar {
+    position: relative;
+    display: block;
+    width: min(64px, 70%);
+    min-height: 2px;
+    border-radius: 6px 6px 0 0;
+    background: color-mix(in srgb, var(--accent) 55%, transparent);
+    border: 1px solid var(--mc-accent);
+    border-bottom: none;
+    transition: height 0.25s ease;
+  }
+
+  .mc-chart__bar em {
+    position: absolute;
+    top: -1.4em;
+    left: 50%;
+    transform: translateX(-50%);
+    font-style: normal;
+    font-size: 12px;
+    color: var(--mc-accent);
+  }
+
+  .mc-chart__label {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--mc-muted);
+    white-space: nowrap;
+  }
+</style>

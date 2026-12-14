@@ -34,7 +34,7 @@
   </p>
 </div>
 
-<style>
+<style is:global>
   .mc-jitu__cage {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(34px, 1fr));
@@ -47,18 +47,18 @@
     align-items: center;
     justify-content: center;
     aspect-ratio: 1;
-    border: 1px solid rgba(106, 168, 255, 0.42);
-    border-radius: 3px;
-    background: rgba(106, 168, 255, 0.1);
-    color: #9fc6ff;
+    border: 1px solid color-mix(in srgb, var(--info) 42%, transparent);
+    border-radius: var(--r-sm);
+    background: color-mix(in srgb, var(--info) 10%, transparent);
+    color: var(--info);
     font-family: var(--mc-serif);
     font-size: 14px;
     transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
   }
 
   .mc-jitu__head.is-rabbit {
-    border-color: rgba(217, 178, 95, 0.55);
-    background: rgba(217, 178, 95, 0.14);
+    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
     color: var(--mc-accent);
   }
 
@@ -81,8 +81,8 @@
     height: 18px;
     margin-top: 8px;
     border: 1px solid var(--mc-line-strong);
-    border-radius: 2px;
-    background: rgba(236, 230, 214, 0.04);
+    border-radius: var(--r-control);
+    background: color-mix(in srgb, var(--fg) 4%, transparent);
     transition: border-color 0.25s ease, box-shadow 0.25s ease;
   }
 
@@ -95,11 +95,11 @@
 
   .mc-jitu__bar--chicken {
     left: 0;
-    background: rgba(106, 168, 255, 0.55);
+    background: color-mix(in srgb, var(--info) 55%, transparent);
   }
 
   .mc-jitu__bar--rabbit {
-    background: rgba(217, 178, 95, 0.72);
+    background: color-mix(in srgb, var(--accent) 72%, transparent);
   }
 
   .mc-jitu__target {
@@ -107,7 +107,7 @@
     top: -6px;
     bottom: -6px;
     left: 67.142857%;
-    border-left: 1px dashed rgba(236, 230, 214, 0.5);
+    border-left: 1px dashed color-mix(in srgb, var(--fg) 50%, transparent);
     transition: border-color 0.25s ease;
   }
 
@@ -125,7 +125,7 @@
 
   .mc-jitu.is-solved .mc-jitu__track {
     border-color: var(--mc-accent);
-    box-shadow: 0 0 18px rgba(217, 178, 95, 0.18);
+    box-shadow: 0 0 18px color-mix(in srgb, var(--accent) 18%, transparent);
   }
 
   .mc-jitu.is-solved .mc-jitu__target {
