@@ -795,7 +795,9 @@
 .mc-fig-soft { fill: color-mix(in srgb, var(--mc-accent) 18%, transparent); }
 .mc-fig-on { fill: var(--mc-accent); }
 .mc-fig-outline { fill: none; stroke: var(--mc-line-strong); stroke-width: 1.5; }
-.mc-fig-line { stroke: var(--mc-panel); stroke-width: 1.5; }
+.mc-fig-shape { fill: color-mix(in srgb, var(--mc-accent) 18%, transparent); stroke: var(--mc-accent); stroke-width: 2; }
+.mc-fig-line { stroke: var(--mc-bg); stroke-width: 1.5; }
+.mc-fig-tick { stroke: var(--mc-line-strong); stroke-width: 1; }
 .mc-fig-dash { fill: none; stroke: var(--mc-accent); stroke-width: 1.5; stroke-dasharray: 5 4; }
 .mc-fig-label { fill: var(--mc-ink-soft); font-size: 12px; }
 .mc-fig-strong { fill: var(--mc-ink); font-size: 12px; }
