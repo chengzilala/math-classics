@@ -117,7 +117,7 @@
 
 /* ---------- 单个主题 ---------- */
 .mc-topic {
-  max-width: 72rem;
+  max-width: 46rem;
   margin: 0 auto;
   padding: clamp(96px, 12vh, 132px) 0 96px;
 }

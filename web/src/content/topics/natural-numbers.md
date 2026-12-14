@@ -1,107 +1,97 @@
 ---
 id: natural-numbers
-title: 自然数与计数
-seo_title: "自然数是什么？从 0 开始数数与顺序图文讲解 + 在线练习"
+title: 计数
+seo_title: "计数：数到 10、数到 100、数到 1,000 以上"
 section: numbers
 chapter: counting
 category: 数
 level: 小学
-summary: 自然数是数东西时用到的数：0、1、2、3……一直写下去，每个数再添 1 就得到下一个数。
+summary: 计数就是数东西：先数到 10，再数到 100，然后数到 1,000 以上。
 interaction: counting-line
-interaction_note: 拖动数轴上的游标，看这个数再添 1 是多少，以及从 1 数到它一共几个数。
+interaction_note: 拖动数轴上的游标，数一数从 1 到它一共几个数。
 examples:
-  - question: 从 1 数到 7，一共数了几个数？
-    answer: "7"
-    note: 每数一个物体就报一个数，数到 7 就是 7 个。
-  - question: 12 再添 1 是多少？
-    answer: "13"
-    note: 自然数排成一列，添 1 就往后走一个。
-  - question: 0 表示什么？
-    answer: "一个也没有"
-    note: 0 也是自然数，用来表示「没有东西可数」。
-  - question: 在 9 和 12 中间还有哪些自然数？
-    answer: "10 和 11"
-    note: 按顺序数：9、10、11、12。
+  - question: 从 1 数到 10，数字和汉字怎么对应？
+    answer: "1 一、2 二、3 三、4 四、5 五、6 六、7 七、8 八、9 九、10 十"
+    note: 每个数字对应一个汉字，顺序固定不变。
+  - question: 数到 10 以后，下一个数是几？
+    answer: "11"
+    note: 接着数 12、13……一直数到 100。
+  - question: 数到 100 以后，下一个数是几？
+    answer: "101"
+    note: 再接着数到 1,000 以上。
 exercises:
   - kind: concept
-    question: 5 后面的下一个自然数是多少？
+    question: 数到 10 时，7 对应的汉字是哪个？
     options:
-      - "4"
-      - "6"
-      - "15"
-      - "5.5"
+      - 六
+      - 七
+      - 八
+      - 九
     answer: 1
-    hint: 自然数每次添 1，就得到下一个。
-    note: 5 再添 1 是 6；4 是 5 前面的数。
-  - kind: calc
-    question: 从 1 数到 12，一共数了几个数？
+    hint: 一、二、三、四、五、六、七……
+    note: 7 的汉字是「七」。
+  - kind: concept
+    question: 「十」对应的数字是几？
     options:
+      - "9"
+      - "10"
+      - "11"
+      - "20"
+    answer: 1
+    hint: 看「数到 10」那张表。
+    note: 10 的汉字是「十」。
+  - kind: calc
+    question: 10 后面接着数，下一个数是几？
+    options:
+      - "9"
+      - "11"
+      - "12"
+      - "20"
+    answer: 1
+    hint: 10 往后再数一个。
+    note: 10 的下一个数是 11。
+  - kind: transfer
+    question: 从 1 数到 10，一共数了几个数？
+    options:
+      - "9"
       - "10"
       - "11"
       - "12"
-      - "13"
-    answer: 2
-    hint: 从 1 开始，数到几就是几个。
-    note: 1、2、3……12，每个数对应一个物体，一共 12 个。
-  - kind: transfer
-    question: 排队时，小明前面有 4 人，后面有 3 人，这一队一共有多少人？
-    options:
-      - "7 人"
-      - "8 人"
-      - "9 人"
-      - "6 人"
     answer: 1
-    hint: 别忘了把小明自己也算进去。
-    note: 前面 4 人 + 小明 1 人 + 后面 3 人 = 8 人。
+    hint: 从 1 开始，数到几就是几个。
+    note: 1、2、3、4、5、6、7、8、9、10，一共 10 个。
 checks:
-  - label: 7 再添 1
-    value: "7 + 1"
-    expect: "8"
-  - label: 1 到 7 的个数
-    value: "7 - 1 + 1"
-    expect: "7"
-  - label: 12 再添 1
-    value: "12 + 1"
-    expect: "13"
-  - label: 队伍总人数
-    value: "4 + 1 + 3"
-    expect: "8"
+  - label: 10 之后的数
+    value: "10 + 1"
+    expect: "11"
+  - label: 100 之后的数
+    value: "100 + 1"
+    expect: "101"
+  - label: 1 到 10 的个数
+    value: "10 - 1 + 1"
+    expect: "10"
 updated: "2026-12-14"
 ---
 
-## 数东西用的数
+## 数到 10
 
-桌上有几个苹果？伸出手指数一数：1、2、3、4、5。
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|
+| 一 | 二 | 三 | 四 | 五 | 六 | 七 | 八 | 九 | 十 |
 
-用来数东西的 0、1、2、3、4……一直写下去，叫做**自然数**。
+## 数到 100
 
-- 数物体时，最后一个报出的数，就是物体的总数；
-- 一个也没有的时候，用 **0** 表示，0 也是自然数。
+接着学：[数的名称（100以内）](https://www.shuxuele.com/numbers/counting-names-100.html)。
 
-## 一个接一个，没有尽头
+## 数到 1,000 以上
 
-自然数是有顺序的：每个数再添 1，就是下一个数。
+接着学：[数到 1,000 以上](https://www.shuxuele.com/numbers/counting-names-1000.html)。
 
-| 这个数 | 添 1 之后 | 减 1 之后 |
-|---|---|---|
-| 4 | 5 | 3 |
-| 9 | 10 | 8 |
-| 0 | 1 | 没有更小的自然数了 |
+## 学习计数很好玩！
 
-一直添 1 可以无限写下去，所以**没有最大的自然数**；0 是最小的自然数。
-
-## 数数怎样不重不漏
-
-1. 用手指或笔尖，一个一个指着物体；
-2. 嘴里按顺序报数：1、2、3、4……
-3. 最后一个物体报出的数，就是总数。
-
-数到几，就是几个。不能跳着数，也不能同一个物体数两次。
-
-## 比一比谁大
-
-在数轴上，越靠右的数越大。
-
-- 添 1 变大，减 1 变小；
-- 比如 7 添 1 是 8，所以 8 比 7 大；
-- 数数时先数到的数小，后数到的数大。
+- 刚开始学：试试[数昆虫](https://www.shuxuele.com/games/counting-bugs.html)、[寻找昆虫](https://www.shuxuele.com/games/finding-bugs.html)和[幼儿园练习题](https://www.shuxuele.com/worksheets/kindergarten.php)
+- 熟悉 1–100：玩[数到 100 游戏](https://www.shuxuele.com/numbers/counting-table.html)
+- 涂色练习：[数字图表](https://www.shuxuele.com/numbers/number-chart.php)
+- 自己出图：[自己创造数字图表](https://www.shuxuele.com/activity/number-chart.html)
+- 进阶：[跳过计数](https://www.shuxuele.com/numbers/skip-counting.html)
+- 全部：[数索引](https://www.shuxuele.com/numbers/index.html)

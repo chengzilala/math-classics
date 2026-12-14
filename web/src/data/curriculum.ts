@@ -37,7 +37,7 @@ export const curriculum: Section[] = [
         slug: 'counting',
         title: '数的认识',
         topics: [
-          { slug: 'natural-numbers', title: '自然数与计数', level: '小学' },
+          { slug: 'natural-numbers', title: '计数', level: '小学' },
           { slug: 'integers', title: '整数与数轴', level: '小学' },
           { slug: 'rational-numbers', title: '有理数', level: '初中' },
           { slug: 'prime-composite', title: '质数与合数', level: '小学' },
