@@ -35,7 +35,7 @@ const ORIGIN_BASE = 'https://www.shuxuele.com/';
 export const TOPIC_SOURCE: Record<string, string> = {
   // 数
   'natural-numbers': `${ORIGIN_BASE}numbers/counting.html`,
-  'integers': `${ORIGIN_BASE}positive-negative-integers.html`,
+  'integers': `${ORIGIN_BASE}whole-numbers.html`,
   'fractions': `${ORIGIN_BASE}fractions.html`,
   'equivalent-fractions': `${ORIGIN_BASE}equivalent_fractions.html`,
   'simplifying-fractions': `${ORIGIN_BASE}simplifying-fractions.html`,
