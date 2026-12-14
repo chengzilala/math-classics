@@ -952,3 +952,9 @@
 - **问题**：首页第一栏 `.mc-replica` 紧贴文档顶部，被 `position: fixed` 的 `.mc-topbar` 盖住一行（用户截图反馈）。
 - **修复**：`.mc-home` 加 `padding-top: 68px`（≤640px 60px）给顶栏让位；`.mc-replica + .mc-hero` 的 `padding-top` 收成 `clamp(64px, 9vh, 96px)`，避免声明后出现过大空档。
 - **验证**：`npm run build` 187 页通过，线上已更新；版本 `0.26.1 → 0.26.2`，已提交双推并 rsync 到 `/srv/chesterlee/math/`。
+
+## 2026-12-14 会话条目：去掉首页背景流星（v0.26.3）
+
+- **要求**：用户明确「这是数学网站，背景流星没必要；后续要设计数学元素融进内容里」。
+- **改动**：删除 `web/src/scripts/stars.js`，移除首页 `.mc-stars` canvas 与脚本引用；撤掉 `tokens.css` 的 `--star-rgb` / `--star-warm-rgb`、`global.css` 的 `.mc-stars` 与 `html.mc-html--home body` 透明规则、`Base.astro` 的 `mc-html--home` class；`DESIGN.md` 扩展登记补撤销行。
+- **验证**：`npm run build` 通过，线上首页不再含 `mc-stars`；版本 `0.26.2 → 0.26.3`，已提交双推并 rsync。

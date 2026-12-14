@@ -22,7 +22,6 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
 ---
 
 <Base title={site.name} full>
-  <canvas class="mc-stars" aria-hidden="true"></canvas>
   <div class="mc-home">
     <aside class="mc-replica" aria-label="复刻站声明" data-replica-notice>
       <p class="mc-replica__badge">1:1 复刻站 · 完全免费</p>
@@ -146,10 +145,6 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
     </section>
   </div>
 </Base>
-
-<script>
-  import '../scripts/stars.js';
-</script>
 
 <script>
   import { readProgress, clearProgress } from '../scripts/progress';
