@@ -946,3 +946,9 @@
 - **验证**：`npm run build` 187 页通过；抽查大类页、未上线主题页、首页、`/fun/` 均含「待上线」标记。
 - **可复用素材**：列表里「已上线 vs 待上线」只用一种弱化的虚线胶囊标未完成项 + 一行图例，比改颜色更省事、两套主题都适用。
 - **提交部署**：2026-12-14 按用户确认提交 `20bd430` 并双推 GitHub + Gitee；`npm run build` 187 页后 rsync `dist/` 到 `/srv/chesterlee/math/`；线上抽查 `/`、`/about/`、`/topics/numbers/`、`/topics/numbers/fractions/` 均 200 且含新内容。
+
+## 2026-12-14 会话条目：修首页首栏声明被固定顶栏遮住（v0.26.2）
+
+- **问题**：首页第一栏 `.mc-replica` 紧贴文档顶部，被 `position: fixed` 的 `.mc-topbar` 盖住一行（用户截图反馈）。
+- **修复**：`.mc-home` 加 `padding-top: 68px`（≤640px 60px）给顶栏让位；`.mc-replica + .mc-hero` 的 `padding-top` 收成 `clamp(64px, 9vh, 96px)`，避免声明后出现过大空档。
+- **验证**：`npm run build` 187 页通过，线上已更新；版本 `0.26.1 → 0.26.2`，已提交双推并 rsync 到 `/srv/chesterlee/math/`。

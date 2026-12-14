@@ -203,7 +203,8 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
 
 <style>
   .mc-home {
-    padding-top: 0;
+    /* 给固定顶栏让位，首栏复刻声明不被遮住 */
+    padding-top: 68px;
   }
 
   /* ---------- 首页第一栏：复刻站声明 ---------- */
@@ -252,6 +253,11 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
 
   .mc-replica__links span {
     margin: 0 4px;
+  }
+
+  /* 声明之后英雄区顶部留白收一档（原来那档是替顶栏让位的） */
+  .mc-replica + .mc-hero {
+    padding-top: clamp(64px, 9vh, 96px);
   }
 
   /* ---------- 英雄区 ---------- */
@@ -672,6 +678,12 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
 
     .mc-about {
       grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .mc-home {
+      padding-top: 60px;
     }
   }
 
