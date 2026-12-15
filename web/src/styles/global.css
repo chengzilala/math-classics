@@ -194,8 +194,9 @@ h3 {
   overflow: visible;
 }
 
-/* ---------- 风格切换（单图标按钮） ---------- */
-.mc-style {
+/* ---------- 风格切换（单图标按钮） / 简繁切换（文字按钮） ---------- */
+.mc-style,
+.mc-script {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -212,15 +213,29 @@ h3 {
     transform var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease);
 }
 
-.mc-style:hover {
+.mc-script {
+  font-family: var(--font-label);
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.mc-style:hover,
+.mc-script:hover {
   color: var(--accent);
   transform: translate(-1px, -1px);
   box-shadow: 3px 3px 0 var(--outline);
 }
 
-.mc-style:active {
+.mc-style:active,
+.mc-script:active {
   transform: translate(1px, 1px);
   box-shadow: 1px 1px 0 var(--outline);
+}
+
+/* 繁体模式：转繁完成前先藏住正文，避免闪现简体 */
+html.mc-hant-loading body {
+  visibility: hidden;
 }
 
 .mc-style svg {
@@ -1272,6 +1287,14 @@ html[data-style="a"] .mc-style__moon {
     padding: 8px var(--mc-gutter);
   }
 
+  .mc-topbar__end {
+    gap: 10px;
+  }
+
+  .mc-nav {
+    gap: 14px;
+  }
+
   /* 触屏：顶栏与页脚链接都撑到 44px 可点高度 */
   .mc-brand,
   .mc-nav a,
@@ -1344,13 +1367,15 @@ html[data-style="a"] .mc-style__moon {
   .mc-btn,
   .mc-choice,
   .mc-style,
+  .mc-script,
   .mc-topbar {
     transition: none;
   }
 
   .mc-btn:active,
   .mc-choice:active,
-  .mc-style:active {
+  .mc-style:active,
+  .mc-script:active {
     transform: none;
   }
 }

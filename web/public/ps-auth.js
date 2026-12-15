@@ -13,6 +13,8 @@
  * 跨域登录：账户中心跳回本页时带 ?ps_ticket=...，SDK 自动换 Token 并立刻从地址栏抹掉。
  * 静默登录：本域没 Token 时，12 小时内自动去账户中心要一次票据（用户无感），
  *           已登录就直接变成已登录态；没有账户则回跳 ?ps_sso=none，不再重试。
+ * 掉线自愈：本域 Token 已被服务端作废（UNAUTHORIZED）时，自动再静默登录一次，
+ *           10 分钟内最多一次，避免跳转循环。
  * 只认 uid；不读、不传任何第三方 Key、业务数据。
  */
 (function (global) {
@@ -23,7 +25,9 @@
   var SSO_PARAM = 'ps_sso';
   var SSO_AT_KEY = 'ps_sso_at';
   var SSO_OFF_KEY = 'ps_sso_off';
+  var SSO_RETRY_KEY = 'ps_sso_retry_at';
   var SSO_TTL = 12 * 60 * 60 * 1000;
+  var SSO_RETRY_GAP = 10 * 60 * 1000;
 
   var config = {
     apiBase: '',
@@ -87,6 +91,12 @@
 
   function isLoggedOut(err) {
     return Boolean(err) && (err.code === 'UNAUTHORIZED' || err.code === 'ACCOUNT_DELETED');
+  }
+
+  function ssoUrl() {
+    return apiBase() + '/sso.html'
+      + '?productId=' + encodeURIComponent(config.productId)
+      + '&returnUrl=' + encodeURIComponent(location.href);
   }
 
   /** 统一请求：成功回 data，失败抛出带 code 的 Error */
@@ -183,9 +193,27 @@
     if (last && Date.now() - last < SSO_TTL) return;
 
     try { localStorage.setItem(SSO_AT_KEY, String(Date.now())); } catch (err) {}
-    location.replace(apiBase() + '/sso.html'
-      + '?productId=' + encodeURIComponent(config.productId)
-      + '&returnUrl=' + encodeURIComponent(location.href));
+    location.replace(ssoUrl());
+  }
+
+  /**
+   * 掉线自愈：服务端已作废本域 Token 时，自动走一次静默登录。
+   * 手动退出过、正在换票、10 分钟内已试过，都不再跳，避免循环。
+   */
+  function retrySilentLogin() {
+    if (redeeming || !config.apiBase || !config.productId) return;
+
+    var off = false;
+    var last = 0;
+    try {
+      off = localStorage.getItem(SSO_OFF_KEY) === '1';
+      last = Number(sessionStorage.getItem(SSO_RETRY_KEY)) || 0;
+    } catch (err) {}
+    if (off) return;
+    if (last && Date.now() - last < SSO_RETRY_GAP) return;
+
+    try { sessionStorage.setItem(SSO_RETRY_KEY, String(Date.now())); } catch (err) {}
+    location.replace(ssoUrl());
   }
 
   /** 未登录返回 null；已登录返回 { uid, nickname, avatar, emailMasked } */
@@ -202,6 +230,7 @@
       }).catch(function (err) {
         if (isLoggedOut(err)) {
           clearToken();
+          retrySilentLogin();
           return null;
         }
         throw err;

@@ -84,6 +84,24 @@ const navItems = [
         document.documentElement.dataset.style = style;
         var meta = document.querySelector('meta[name="theme-color"]');
         if (meta) meta.setAttribute('content', style === 'a' ? '#1e2430' : '#fffdf5');
+
+        // 首屏前定简繁：?script=t|s → localStorage → 默认简体
+        var sq = qs.get('script');
+        var storedScript = null;
+        try {
+          storedScript = localStorage.getItem('mc-script');
+        } catch (e) {}
+        var script =
+          sq === 't' ? 'hant' : sq === 's' ? 'hans' : storedScript === 'hant' ? 'hant' : 'hans';
+        document.documentElement.dataset.script = script;
+        if (script === 'hant') {
+          document.documentElement.lang = 'zh-Hant';
+          // 转繁完成前先藏住正文，避免闪现简体；3 秒兜底防脚本异常卡住
+          document.documentElement.classList.add('mc-hant-loading');
+          setTimeout(function () {
+            document.documentElement.classList.remove('mc-hant-loading');
+          }, 3000);
+        }
       })();
     </script>
   </head>
@@ -119,6 +137,15 @@ const navItems = [
             ))
           }
         </nav>
+        <button
+          type="button"
+          class="mc-script"
+          data-hant-toggle
+          data-no-convert
+          aria-label="切换为繁体字"
+          aria-pressed="false"
+          title="切换为繁体字"
+        >繁</button>
         <button
           type="button"
           class="mc-style"
@@ -191,6 +218,7 @@ const navItems = [
       const topbar = document.querySelector<HTMLElement>('[data-topbar]');
       const mark = document.querySelector<HTMLElement>('[data-ruler-mark]');
       const styleBtn = document.querySelector<HTMLButtonElement>('[data-style-toggle]');
+      const hantBtn = document.querySelector<HTMLButtonElement>('[data-hant-toggle]');
       const themeMeta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
 
       const applyStyle = (style: 'a' | 'c') => {
@@ -210,6 +238,38 @@ const navItems = [
           /* 隐私模式下写不了就只在本页生效 */
         }
       });
+
+      // 简繁切换：按钮显示「要切到的模式」，切换后刷新页面让整页按新文字重渲染
+      const isHant = document.documentElement.dataset.script === 'hant';
+      const applyScriptButton = () => {
+        if (!hantBtn) return;
+        const hant = document.documentElement.dataset.script === 'hant';
+        hantBtn.textContent = hant ? '简' : '繁';
+        hantBtn.title = hant ? '切回简体字' : '切换为繁体字';
+        hantBtn.setAttribute('aria-label', hant ? '切回简体字' : '切换为繁体字');
+        hantBtn.setAttribute('aria-pressed', hant ? 'true' : 'false');
+      };
+      applyScriptButton();
+
+      hantBtn?.addEventListener('click', () => {
+        const next = document.documentElement.dataset.script === 'hant' ? 'hans' : 'hant';
+        try {
+          localStorage.setItem('mc-script', next);
+        } catch {
+          /* 写不了存储时仍靠地址参数生效 */
+        }
+        const url = new URL(location.href);
+        if (url.searchParams.has('script')) {
+          url.searchParams.set('script', next === 'hant' ? 't' : 's');
+          location.href = url.toString();
+        } else {
+          location.reload();
+        }
+      });
+
+      if (isHant) {
+        import('../scripts/hant').then(({ initHant }) => initHant());
+      }
 
       const onScroll = () => {
         const y = window.scrollY;
@@ -250,15 +310,19 @@ const navItems = [
     </script>
 
     <script is:inline src="/ps-auth.js"></script>
-    <script is:inline define:vars={{ accountApiBase, accountLoginUrl, accountPageUrl, accountProductId: site.account.productId }}>
+    <script is:inline define:vars={{ accountProd, accountLocal, accountProductId: site.account.productId }}>
       (function () {
         var btn = document.querySelector('[data-account]');
         if (!btn || !window.PSAuth) return;
 
+        var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+        var cfg = local ? accountLocal : accountProd;
+        var accountPageUrl = cfg.accountUrl + '?productId=' + encodeURIComponent(accountProductId);
+
         var user = null;
         PSAuth.init({
-          apiBase: accountApiBase,
-          loginUrl: accountLoginUrl,
+          apiBase: cfg.apiBase,
+          loginUrl: cfg.loginUrl,
           productId: accountProductId
         });
 
@@ -286,12 +350,28 @@ const navItems = [
           }
         }
 
-        PSAuth.getUser().then(function (current) {
-          user = current;
-          render();
-        }).catch(function () {
-          // 账户服务不可用时不显示入口，做题不受影响
-          btn.hidden = true;
+        function sync() {
+          return PSAuth.getUser().then(function (current) {
+            user = current;
+            render();
+          }).catch(function () {
+            // 账户服务不可用时不显示入口，做题不受影响
+            btn.hidden = true;
+          });
+        }
+
+        sync();
+
+        // 登录态可能在本页之外变化：从账户中心返回（bfcache）、切回标签页、别的标签页写入/清除 Token
+        window.addEventListener('pageshow', function (event) {
+          if (event.persisted) sync();
+        });
+        document.addEventListener('visibilitychange', function () {
+          if (document.visibilityState === 'visible') sync();
+        });
+        window.addEventListener('focus', sync);
+        window.addEventListener('storage', function (event) {
+          if (event.key === 'ps_token') sync();
         });
 
         btn.addEventListener('click', function () {

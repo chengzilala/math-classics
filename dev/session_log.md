@@ -1056,3 +1056,18 @@
 - **用户要求**：按建议来，看效果。
 - **改动**：`topics.css` 上述三处 `max-width` 64rem → 52rem；`project_rules.md` 版心定稿同步为 52rem。
 - **验证**：`npm run build` 通过；版本 `0.29.4 → 0.29.5`。
+
+## 2026-12-15 会话条目：修登录后首页不显示登录状态（v0.29.6）
+
+- **用户反馈**：登录系统还没有完全对，用户登录之后首页没有显示登录状态。
+- **排查**：真实 Chrome 现场看到线上页「已登录但顶栏仍是登录按钮」；① 本地 `astro preview` 跑生产构建，`import.meta.env.DEV=false` 导致账户地址指向线上，而线上登记的 `math-classics` 回跳域名是 `https://math.chesterlee.cn`，`http://127.0.0.1:4321` 被 `isSameSiteOrigin` 拒签，登录后落到账户页回不来；② 顶栏按钮只在加载时 `getUser()` 一次，bfcache 返回 / 切标签页 / 其他标签页写 Token 都不刷新；③ `web/public/ps-auth.js` 仍是 11-04 旧版，缺 11-29 新版的掉线自愈。
+- **改动**：`Base.astro` 改为运行时按 `location.hostname` 选 `accountProd` / `accountLocal` 并拼账户页地址；内联脚本新增 `sync()` 绑定 `pageshow(persisted)` / `visibilitychange` / `focus` / `storage(ps_token)`；`ps-auth.js` 整文件同步账户中心最新版；`web/package.json` 升 `0.29.6`。
+- **验证**：`npm run build` 通过（187 页）；Chrome CDP 新上下文实测：预置 token 加载首页 → 按钮 `state=in`、圆形头像；未登录加载后写入 `ps_token` 并触发 focus → 按钮自动变为已登录头像；本地 `http://localhost:4321` 点登录跳 `http://localhost:18830/login.html?...`（本地账户中心）。
+- **可复用素材**：`astro preview` 跑的是生产构建，`import.meta.env.DEV` 为 false——本机联调地址别靠 DEV 判断，要按浏览器 `location.hostname` 在运行时选；登录态入口只在首屏渲染一次就会败给 bfcache / 多标签页，补 `pageshow` / `visibilitychange` / `focus` / `storage` 重拉即可。
+
+## 2026-12-15 会话条目：新增繁体字模式（v0.30.0）
+
+- **用户要求**：加入繁体字模式。
+- **改动**：装 `opencc-js`；新增 `web/src/scripts/hant.ts`（动态引入，只在繁体模式下加载 1.1MB 转换块）——`cn→tw` 转换正文文字节点与 `title/placeholder/aria-label/alt`，`MutationObserver` 跟随交互面板 / JSXGraph 动态文字，`document.title` 与 description 单独转；`Base.astro` 顶栏风格按钮旁加「繁/简」圆形按钮（`data-hant-toggle` + `data-no-convert`），`<head>` 内联脚本首屏前读 `?script=t|s` → `localStorage('mc-script')` → 默认简体，繁体时设 `lang="zh-Hant"` 并先加 `mc-hant-loading` 隐藏正文防闪现；`global.css` 增按钮样式（与风格按钮同款）与 `.mc-hant-loading` 隐藏规则、移动端顶栏间距收紧；切回简体走切换后刷新页面（不做反向转换，避免多音字歧义）。
+- **验证**：`npm run build` 187 页通过；真实 Chrome CDP 新标签实测 `/topics/numbers/integers/?script=t` → `lang=zh-Hant`、标题「整數 · 數學樂」、正文与按钮均转繁；点按钮 → 回到 `?script=s`、`lang=zh-CN`、标题「整数 · 数学乐」、`localStorage('mc-script')=hans`。
+- **可复用素材**：给静态站加简繁切换别维护两份数据——`opencc-js` 动态 import 只在繁体模式加载，正文一次遍历 + MutationObserver 兜住动态文字，首屏前用 `visibility: hidden` + 3 秒兜底避免闪简体，切回简体直接刷新重渲染最稳。
