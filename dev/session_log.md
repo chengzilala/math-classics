@@ -1071,3 +1071,9 @@
 - **改动**：装 `opencc-js`；新增 `web/src/scripts/hant.ts`（动态引入，只在繁体模式下加载 1.1MB 转换块）——`cn→tw` 转换正文文字节点与 `title/placeholder/aria-label/alt`，`MutationObserver` 跟随交互面板 / JSXGraph 动态文字，`document.title` 与 description 单独转；`Base.astro` 顶栏风格按钮旁加「繁/简」圆形按钮（`data-hant-toggle` + `data-no-convert`），`<head>` 内联脚本首屏前读 `?script=t|s` → `localStorage('mc-script')` → 默认简体，繁体时设 `lang="zh-Hant"` 并先加 `mc-hant-loading` 隐藏正文防闪现；`global.css` 增按钮样式（与风格按钮同款）与 `.mc-hant-loading` 隐藏规则、移动端顶栏间距收紧；切回简体走切换后刷新页面（不做反向转换，避免多音字歧义）。
 - **验证**：`npm run build` 187 页通过；真实 Chrome CDP 新标签实测 `/topics/numbers/integers/?script=t` → `lang=zh-Hant`、标题「整數 · 數學樂」、正文与按钮均转繁；点按钮 → 回到 `?script=s`、`lang=zh-CN`、标题「整数 · 数学乐」、`localStorage('mc-script')=hans`。
 - **可复用素材**：给静态站加简繁切换别维护两份数据——`opencc-js` 动态 import 只在繁体模式加载，正文一次遍历 + MutationObserver 兜住动态文字，首屏前用 `visibility: hidden` + 3 秒兜底避免闪简体，切回简体直接刷新重渲染最稳。
+
+## 2026-12-15 会话条目：内容页暂定规则写入规则文件
+
+- **用户确认**：「内容页暂定这个规则」。
+- **改动**：`.trae/rules/project_rules.md` 将「内容页版式定稿」扩写为「内容页版式暂定规则」：52rem 版心、faithful 只渲染标题 + 原文对照 + 原页正文、`.mc-orig-*` 组件清单、自绘 SVG/canvas、外壳保留本站样式、后续按新要求迭代。
+- **验证**：纯规则文档，无代码变更。
