@@ -1093,7 +1093,7 @@
 
 /* 原页蓝色圆角示例框：淡黄标题条 + 底部蓝色硬阴影 */
 .mc-orig-example {
-  margin: 20px 0 30px;
+  margin: 20px 0 30px 45px;
   padding: 5px 10px 8px;
   border-radius: 10px;
   background-color: hsl(214, 100%, 95%);
@@ -1154,6 +1154,108 @@
 
 .mc-orig-list li i {
   color: inherit;
+}
+
+/* 原页「到你了（英语）」10 题练习框：淡黄底 + 左侧黄色标题块 */
+.mc-orig-questions {
+  position: relative;
+  min-height: 50px;
+  margin: 35px 35px 30px;
+  padding: 10px 4px 11px 118px;
+  border: 1px solid hsl(45, 100%, 77%);
+  border-radius: 10px;
+  background: hsl(50, 100%, 96%);
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.mc-orig-questions__badge {
+  position: absolute;
+  left: -1px;
+  top: -1px;
+  bottom: -1px;
+  width: 118px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px 0 0 10px;
+  background: linear-gradient(180deg, #f4d63e, #e5c214);
+  color: #b3261e;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.mc-orig-questions__badge small {
+  font-size: 14px;
+  font-weight: 400;
+  color: #fbf2bf;
+}
+
+.mc-topic__prose--faithful .mc-orig-questions a,
+.mc-topic__prose--faithful .mc-orig-related a {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #0000cc;
+  font-weight: 400;
+  text-decoration: underline;
+}
+
+.mc-orig-questions a {
+  font-size: 17px;
+}
+
+/* 原页「这里是更多：」相关链接框：上下淡蓝粗线 + 左侧黄色大字 + 圆圈列表 */
+.mc-orig-related {
+  position: relative;
+  min-height: 50px;
+  margin-top: 10px;
+  margin-bottom: 1px;
+  padding: 12px 0 9px 180px;
+  border-top: 4px solid hsl(214, 100%, 95%);
+  border-bottom: 4px solid hsl(214, 100%, 95%);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.mc-orig-related__badge {
+  position: absolute;
+  left: 0;
+  top: 14px;
+  color: #f3df3f;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.mc-orig-related a {
+  display: list-item;
+  margin-top: 2px;
+  font-size: 15px;
+  list-style-type: circle;
+}
+
+@media (max-width: 640px) {
+  .mc-orig-questions {
+    margin: 28px 0 24px;
+    padding-left: 104px;
+  }
+
+  .mc-orig-questions__badge {
+    width: 104px;
+    font-size: 18px;
+  }
+
+  .mc-orig-related {
+    padding-left: 132px;
+  }
+
+  .mc-orig-related__badge {
+    font-size: 21px;
+  }
 }
 
 /* 原页「可以单击留下标记」数轴 */

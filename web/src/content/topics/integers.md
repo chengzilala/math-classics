@@ -209,7 +209,24 @@ updated: "2026-12-15"
 
 去 [数的进化](https://www.shuxuele.com/numbers/evolution-of-numbers.html) 了解关于其他类型数的有趣描述
 
-<p><a href="https://www.shuxuele.com/number-line.html">实数直线</a></p>
-<p><a href="https://www.shuxuele.com/positive-negative-integers.html">正数和负数的加法和减法</a></p>
-<p><a href="https://www.shuxuele.com/numbers/index.html">数索引</a></p>
-<p><a href="https://www.shuxuele.com/algebra/index.html">代数索引</a></p>
+<div class="mc-orig-questions">
+<span class="mc-orig-questions__badge">到你了：<small>（英语）</small></span>
+<a href="https://www.mathopolis.com/questions/q.php?id=422&amp;site=1&amp;qs=422_423_1058_1059_2988_2989_3980_3981_3982_5346" target="_blank" rel="noopener">问题1&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=423&amp;site=1&amp;qs=422_423_1058_1059_2988_2989_3980_3981_3982_5346" target="_blank" rel="noopener">问题2&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1058&amp;site=1&amp;qs=422_423_1058_1059_2988_2989_3980_3981_3982_5346" target="_blank" rel="noopener">问题3&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1059&amp;site=1&amp;qs=422_423_1058_1059_2988_2989_3980_3981_3982_5346" target="_blank" rel="noopener">问题4&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2988&amp;site=1&amp;qs=422_423_1058_1059_2988_2989_3980_3981_3982_5346" target="_blank" rel="noopener">问题5&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2989&amp;site=1&amp;qs=422_423_1058_1059_2988_2989_3980_3981_3982_5346" target="_blank" rel="noopener">问题6&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3980&amp;site=1&amp;qs=422_423_1058_1059_2988_2989_3980_3981_3982_5346" target="_blank" rel="noopener">问题7&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3981&amp;site=1&amp;qs=422_423_1058_1059_2988_2989_3980_3981_3982_5346" target="_blank" rel="noopener">问题8&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3982&amp;site=1&amp;qs=422_423_1058_1059_2988_2989_3980_3981_3982_5346" target="_blank" rel="noopener">问题9&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=5346&amp;site=1&amp;qs=422_423_1058_1059_2988_2989_3980_3981_3982_5346" target="_blank" rel="noopener">问题10&nbsp;</a>
+</div>
+
+<div class="mc-orig-related">
+<span class="mc-orig-related__badge">这里是更多：</span>
+<a href="https://www.shuxuele.com/number-line.html">实数直线</a>
+<a href="https://www.shuxuele.com/positive-negative-integers.html">正数和负数的加法和减法</a>
+<a href="https://www.shuxuele.com/numbers/index.html">数索引</a>
+<a href="https://www.shuxuele.com/algebra/index.html">代数索引</a>
+</div>
