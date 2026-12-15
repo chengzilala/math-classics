@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import SectionArt from '../../components/SectionArt.astro';
 import '../../styles/topics.css';
 import { curriculum } from '../../data/curriculum';
 import { topicSource, sectionSource } from '../../data/sources';
@@ -34,19 +35,24 @@ const next = index < curriculum.length - 1 ? curriculum[index + 1] : null;
       <span>{section.title}</span>
     </nav>
 
-    <header class="mc-topic__head">
-      <p class="mc-kicker">
-        {section.chapters.length} 章 · {topicCount} 个主题 · 已上线 {doneCount} · 待上线 {topicCount - doneCount}
-      </p>
-      <h1>{section.title}</h1>
-      <p class="mc-lead">{section.tagline}</p>
-      <p class="mc-topic__source">
-        <span class="mc-topic__source-tag">1:1 复刻 · 原文对照</span>
-        本大类对应数学乐原站栏目：
-        <a href={sectionSource(section.slug)} target="_blank" rel="noopener">
-          数学乐原文 · {section.title} ↗
-        </a>
-      </p>
+    <header class="mc-topic__head mc-section-page__head">
+      <div class="mc-section-page__headtext">
+        <p class="mc-kicker">
+          {section.chapters.length} 章 · {topicCount} 个主题 · 已上线 {doneCount} · 待上线 {topicCount - doneCount}
+        </p>
+        <h1>{section.title}</h1>
+        <p class="mc-lead">{section.tagline}</p>
+        <p class="mc-topic__source">
+          <span class="mc-topic__source-tag">1:1 复刻 · 原文对照</span>
+          本大类对应数学乐原站栏目：
+          <a href={sectionSource(section.slug)} target="_blank" rel="noopener">
+            数学乐原文 · {section.title} ↗
+          </a>
+        </p>
+      </div>
+      <div class="mc-section-page__art" aria-hidden="true">
+        <SectionArt slug={section.slug} />
+      </div>
     </header>
 
     <div class="mc-section-page__body">

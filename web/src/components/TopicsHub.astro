@@ -4,6 +4,7 @@
 import { getCollection } from 'astro:content';
 import { curriculum } from '../data/curriculum';
 import { sectionSource, topicSource } from '../data/sources';
+import SectionArt from './SectionArt.astro';
 import '../styles/topics.css';
 
 const written = new Set((await getCollection('topics')).map((entry) => entry.data.id));
@@ -53,7 +54,10 @@ const searchIndex = curriculum.flatMap((section) =>
       sections.map((section) => (
         <section class="mc-section-card" aria-labelledby={`sec-${section.slug}`}>
           <header class="mc-section-card__head">
-            <div>
+            <span class="mc-section-card__art" aria-hidden="true">
+              <SectionArt slug={section.slug} />
+            </span>
+            <div class="mc-section-card__title">
               <h2 id={`sec-${section.slug}`}>
                 <a href={`/topics/${section.slug}/`}>{section.title}</a>
               </h2>

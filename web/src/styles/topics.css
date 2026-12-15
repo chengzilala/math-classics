@@ -532,10 +532,21 @@
 }
 
 .mc-section-card__head {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr) 76px;
+  gap: 14px;
+  align-items: start;
+}
+
+.mc-section-card__art {
+  display: block;
+  width: 60px;
+  height: 60px;
+  color: var(--mc-ink);
+}
+
+.mc-section-card__title {
+  min-width: 0;
 }
 
 .mc-section-card__head h2 {
@@ -563,7 +574,6 @@
 }
 
 .mc-section-card__progress {
-  flex: 0 0 76px;
   text-align: right;
   font-size: 11px;
   letter-spacing: 0.1em;
@@ -635,6 +645,25 @@
   max-width: 72rem;
   margin: 0 auto;
   padding: clamp(96px, 12vh, 132px) 0 96px;
+}
+
+/* 分类页头部：右侧放该大类的简笔画封面（与首页卡片图标同一张 SVG） */
+.mc-section-page__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: center;
+  max-width: none;
+}
+
+.mc-section-page__headtext {
+  max-width: 46rem;
+}
+
+.mc-section-page__art {
+  width: 132px;
+  height: 132px;
+  color: var(--mc-ink);
 }
 
 .mc-section-page__body {
@@ -1143,4 +1172,25 @@
 
 .mc-orig-line.has-marks .mc-orig-line__clear {
   display: inline-block;
+}
+
+@media (max-width: 560px) {
+  .mc-section-card__head {
+    grid-template-columns: 48px minmax(0, 1fr) 68px;
+    gap: 10px;
+  }
+
+  .mc-section-card__art {
+    width: 48px;
+    height: 48px;
+  }
+
+  .mc-section-page__head {
+    gap: 14px;
+  }
+
+  .mc-section-page__art {
+    width: 84px;
+    height: 84px;
+  }
 }
