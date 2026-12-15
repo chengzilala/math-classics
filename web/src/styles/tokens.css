@@ -1,163 +1,182 @@
 /* 设计语言 token · 唯一真源
    规则见项目根 DESIGN.md；双主题只换值不换名。
-   A + C 双风格：浅色默认 = C 素笺极简（瑞士网格 / 朱红）
-                深色      = A 墨蓝金线（古书墨蓝 / 米金） */
+   默认（浅色）= 数学乐式「简笔风趣卡通风」：奶油纸底 + 圆润粗体 + 大圆角粗描边 + 错位硬阴影
+   深色（data-style="a"）= 同一套卡通骨架的「黑板夜灯」配色，只换颜色值。 */
 :root {
   color-scheme: light;
 
   /* —— 三处主变量 —— */
-  --accent: #c8452b;
-  --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC",
-    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  --r: 2px;
+  --accent: #2f7ad6;
+  --font: ui-rounded, "Hiragino Maru Gothic ProN", "Chalkboard SE", "Comic Sans MS",
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --r: 16px;
 
-  /* —— 字体家族 —— */
-  --font-serif: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC",
+  /* —— 字体家族（标题用圆体/手写感，读起来不严肃） —— */
+  --font-serif: "Yuanti SC", "HanziPen SC", "Hannotate SC", ui-rounded,
+    "Hiragino Maru Gothic ProN", "Chalkboard SE", "Comic Sans MS", "PingFang SC",
     "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  --font-label: ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
+  --font-label: ui-rounded, "Chalkboard SE", "Comic Sans MS", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
 
   /* —— 骨架 —— */
   --wrap: 1160px;
   --text: 44rem;
   --gutter: clamp(20px, 4vw, 48px);
   --nav-h: 68px;
-  --r-sm: 2px;
-  --r-lg: 2px;
+  --r-sm: 10px;
+  --r-lg: 22px;
   --r-pill: 999px;
-  --r-control: 2px;
+  --r-control: 12px;
   --ease: cubic-bezier(.2, .7, .2, 1);
   --dur-fast: 150ms;
   --dur: 250ms;
   --dur-slow: 450ms;
   --blur: 14px;
 
-  /* —— 表面与文字（浅色默认：C 素笺极简） —— */
-  --bg: #fafaf7;
-  --bg-2: #f3f2ec;
+  /* —— 表面与文字（浅色默认：奶油纸 + 墨棕字） —— */
+  --bg: #fffdf5;
+  --bg-2: #fff4d9;
   --panel: #ffffff;
-  --panel-2: #f5f4ef;
-  --fg: #141414;
-  --fg-2: #3c3c3c;
-  --muted: #77756e;
-  --line: #e6e3da;
-  --line-strong: #c9c5ba;
-  --accent-2: #a93822;
-  --accent-soft: rgba(200, 69, 43, 0.08);
+  --panel-2: #fffbe9;
+  --fg: #2a241c;
+  --fg-2: #51483c;
+  --muted: #8a7d68;
+  --line: #efe2c6;
+  --line-strong: #b9a98a;
+  --outline: #332e26;
+  --shadow-pop: 4px 4px 0 rgba(51, 46, 38, 0.16);
+  --shadow-pop-strong: 6px 7px 0 rgba(51, 46, 38, 0.22);
+  --accent-2: #1d5ea8;
+  --accent-soft: #e7f1ff;
   --on-accent: #ffffff;
-  --topbar-bg: rgba(250, 250, 247, 0.85);
-  --topbar-scrolled: rgba(250, 250, 247, 0.95);
+  --topbar-bg: rgba(255, 253, 245, 0.9);
+  --topbar-scrolled: rgba(255, 253, 245, 0.98);
 
-  /* —— 语义色（仅反馈，不做装饰） —— */
-  --info: #2f6f8f;
-  --ok: #3f7d4f;
-  --wrong: #a33a26;
+  /* —— 卡通点缀色（只做小面积提亮：徽章 / 高亮 / 标签） —— */
+  --sun: #ffc531;
+  --coral: #ff7a59;
+  --leaf: #3cb371;
+  --grape: #8b6fe8;
+  --sky: #7cc4ff;
 
-  /* —— 排版（C：无衬线粗标题 + 负字距 + 等宽标签） —— */
+  /* —— 语义色（仅反馈） —— */
+  --info: #2f7ad6;
+  --ok: #2f9e5b;
+  --wrong: #d9483b;
+
+  /* —— 排版（圆润粗标题 + 轻松字距） —— */
   --head-weight: 800;
-  --head-track: -0.02em;
-  --brand-size: 18px;
-  --brand-track: 0.04em;
-  --eyebrow-weight: 500;
-  --eyebrow-track: 0.16em;
-  --eyebrow-color: var(--muted);
-  --eyebrow-dash: "— ";
-  --hero-size: clamp(46px, 5.8vw, 90px);
+  --head-track: 0.01em;
+  --brand-size: 20px;
+  --brand-track: 0.02em;
+  --eyebrow-weight: 700;
+  --eyebrow-track: 0.06em;
+  --eyebrow-color: var(--accent);
+  --eyebrow-dash: "";
+  --hero-size: clamp(50px, 7vw, 104px);
   --hero-weight: 800;
-  --hero-line: 1.02;
-  --hero-track: -0.03em;
+  --hero-line: 1.05;
+  --hero-track: -0.01em;
   --hero-pad-left: 0;
-  --h2-size: clamp(26px, 3vw, 38px);
-  --sec-gap: 30px;
+  --h2-size: clamp(28px, 3.2vw, 42px);
+  --sec-gap: 32px;
   --section-pad: clamp(56px, 8vh, 96px);
-  --card-title-track: -0.01em;
+  --card-title-track: 0.01em;
 
-  /* —— 首页版式（C） —— */
+  /* —— 首页版式 —— */
   --hero-cols: minmax(0, 1.08fr) minmax(0, 0.92fr);
   --hero-align: end;
   --hero-max: 1160px;
-  --hero-pt: clamp(120px, 15vh, 164px);
+  --hero-pt: clamp(64px, 9vh, 96px);
   --hero-pb: clamp(48px, 7vh, 72px);
   --hero-gap: clamp(32px, 5vw, 64px);
-  --lead-mt: 22px;
-  --lead-size: 17px;
-  --lead-line: 1.85;
+  --lead-mt: 20px;
+  --lead-size: 18px;
+  --lead-line: 1.9;
   --stage-h: clamp(320px, 44vh, 440px);
-  --stage-pad: 16px;
-  --stage-bg-image: linear-gradient(var(--line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--line) 1px, transparent 1px);
-  --stage-bg-size: 28px 28px;
-  --facts-gap: 12px 28px;
-  --facts-mt: 28px;
-  --facts-size: 22px;
-  --facts-weight: 700;
-  --facts-track: -0.02em;
-  --facts-label-track: 0.06em;
+  --stage-pad: 12px;
+  --stage-bg-image: radial-gradient(var(--line) 1.6px, transparent 1.6px);
+  --stage-bg-size: 20px 20px;
+  --facts-gap: 12px 26px;
+  --facts-mt: 26px;
+  --facts-size: 26px;
+  --facts-weight: 800;
+  --facts-track: 0;
+  --facts-label-track: 0.04em;
   --actions-mt: 30px;
-  --section-border-top: 1px solid var(--line);
+  --section-border-top: 2px dashed var(--line);
   --section-border-bottom: 0;
 
-  /* —— 卡片 / 控件（C：直角、顶边线、透明底） —— */
-  --card-gap: 36px;
+  /* —— 卡片 / 控件（白底 + 粗描边 + 大圆角 + 硬阴影） —— */
+  --card-gap: 26px;
   --card-min-h: 220px;
-  --card-pad: 20px 0 0;
-  --card-bg: transparent;
-  --card-border: 0;
-  --card-border-top: 2px solid var(--fg);
-  --card-radius: 0;
-  --card-hover-bg: transparent;
-  --card-title-size: clamp(22px, 2vw, 26px);
+  --card-pad: 26px 22px 20px;
+  --card-bg: var(--panel);
+  --card-border: 2px solid var(--outline);
+  --card-border-top: 2px solid var(--outline);
+  --card-radius: 18px;
+  --card-hover-bg: var(--panel);
+  --card-title-size: clamp(22px, 2vw, 28px);
   --card-bracket-display: none;
-  --no-font: var(--font-label);
-  --no-size: 72px;
-  --no-weight: 500;
-  --no-opacity: 0.18;
-  --no-color: var(--accent);
-  --no-top: -10px;
-  --no-right: 0;
-  --progress-radius: 2px;
-  --progress-pad: 12px 14px;
-  --btn-solid-bg: var(--fg);
-  --btn-solid-color: var(--bg);
-  --btn-solid-border: var(--fg);
-  --btn-solid-hover-bg: transparent;
-  --btn-solid-hover-color: var(--fg);
-  --btn-solid-hover-border: var(--fg);
-  --step-radius: 2px;
-  --step-font: var(--font-label);
-  --step-bg: transparent;
-  --step-border: 1px solid var(--accent);
+  --no-font: var(--font);
+  --no-size: 13px;
+  --no-weight: 800;
+  --no-opacity: 1;
+  --no-color: var(--fg);
+  --no-top: 16px;
+  --no-right: 16px;
+  --progress-radius: 999px;
+  --progress-pad: 12px 16px;
+  --btn-solid-bg: var(--accent);
+  --btn-solid-color: var(--on-accent);
+  --btn-solid-border: var(--outline);
+  --btn-solid-hover-bg: var(--panel);
+  --btn-solid-hover-color: var(--accent);
+  --btn-solid-hover-border: var(--outline);
+  --step-radius: 999px;
+  --step-font: var(--font);
+  --step-bg: var(--sun);
+  --step-border: 2px solid var(--outline);
   --footer-align: left;
   --footer-main-cols: minmax(0, 0.8fr) minmax(0, 1.2fr);
   --footer-legal-justify: space-between;
-  --footer-big-size: clamp(28px, 3.2vw, 42px);
+  --footer-big-size: clamp(30px, 3.4vw, 44px);
   --footer-big-weight: 800;
-  --footer-big-track: -0.01em;
+  --footer-big-track: 0.01em;
   --footer-big-pad: 0;
   --footer-big-color: var(--fg);
 }
 
-/* 风格 A：深色（墨蓝金线）—— 只换颜色值；
-   布局 / 字体 / 字号 / 圆角 / 间距一律沿用 :root（与浅色完全一致，2026-12-14 用户要求） */
+/* 深色（黑板夜灯）：同一套卡通骨架，只换颜色值 */
 html[data-style="a"] {
   color-scheme: dark;
-  --accent: #d9b25f;
-  --accent-2: #f0cd85;
-  --accent-soft: rgba(217, 178, 95, 0.16);
-  --on-accent: #08101f;
+  --accent: #ffd166;
+  --accent-2: #ffe39b;
+  --accent-soft: #3a3524;
+  --on-accent: #23201b;
 
-  --bg: #070b16;
-  --bg-2: #0d1426;
-  --panel: rgba(255, 255, 255, 0.035);
-  --panel-2: rgba(255, 255, 255, 0.055);
-  --fg: #ece6d6;
-  --fg-2: #b9bfce;
-  --muted: #8d95a9;
-  --line: rgba(236, 230, 214, 0.1);
-  --line-strong: rgba(236, 230, 214, 0.22);
-  --topbar-bg: linear-gradient(to bottom, rgba(7, 11, 22, 0.9), rgba(7, 11, 22, 0.35));
-  --topbar-scrolled: linear-gradient(to bottom, rgba(7, 11, 22, 0.95), rgba(7, 11, 22, 0.55));
+  --bg: #1e2430;
+  --bg-2: #262d3c;
+  --panel: #2b3343;
+  --panel-2: #333c4f;
+  --fg: #f6f1e4;
+  --fg-2: #d3d9e6;
+  --muted: #9aa5ba;
+  --line: #3a4356;
+  --line-strong: #66738c;
+  --outline: #0d111a;
+  --shadow-pop: 4px 4px 0 rgba(0, 0, 0, 0.35);
+  --shadow-pop-strong: 6px 7px 0 rgba(0, 0, 0, 0.45);
+  --topbar-bg: rgba(30, 36, 48, 0.9);
+  --topbar-scrolled: rgba(30, 36, 48, 0.97);
 
-  --info: #6aa8ff;
-  --ok: #82c091;
-  --wrong: #e88a72;
+  --sun: #ffd166;
+  --coral: #ff8a6b;
+  --leaf: #6fd08c;
+  --grape: #b39cff;
+  --sky: #7cc4ff;
+
+  --info: #7cc4ff;
+  --ok: #6fd08c;
+  --wrong: #ff8a6b;
 }

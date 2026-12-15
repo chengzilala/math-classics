@@ -174,12 +174,14 @@ const pad = (n: number) => String(n).padStart(2, '0');
   .mc-line-hero__replica span {
     display: inline-block;
     margin-right: 8px;
-    padding: 1px 8px;
-    border: 1px solid var(--mc-accent);
+    padding: 1px 9px;
+    border: 2px solid var(--outline);
     border-radius: 999px;
-    color: var(--mc-accent);
+    background: var(--sun);
+    color: var(--fg);
     font-size: 11px;
-    letter-spacing: 0.08em;
+    font-weight: 700;
+    letter-spacing: 0.04em;
   }
 
   .mc-line-hero__replica a {
@@ -220,9 +222,10 @@ const pad = (n: number) => String(n).padStart(2, '0');
     max-width: 52rem;
     margin-top: clamp(28px, 4vw, 44px);
     padding: clamp(24px, 4vw, 40px);
-    border: 1px dashed var(--mc-line-strong);
+    border: 2px dashed var(--outline);
     border-radius: var(--r);
     background: var(--mc-panel);
+    box-shadow: var(--mc-shadow-pop);
   }
 
   .mc-line-soon-panel h2 {

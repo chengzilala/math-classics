@@ -151,37 +151,49 @@
   .mc-loop__cap {
     display: flex;
     align-items: center;
-    gap: 10px;
-    font-size: 10px;
-    letter-spacing: 0.28em;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
     color: var(--mc-muted);
   }
 
   .mc-loop__step {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border: 2px solid var(--outline);
+    border-radius: 50%;
+    background: var(--sun);
     font-family: var(--mc-serif);
-    font-size: 13px;
-    letter-spacing: 0.1em;
-    color: var(--mc-accent);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0;
+    color: var(--fg);
   }
 
   .mc-loop__of {
     margin-left: -4px;
     font-size: 10px;
-    opacity: 0.6;
+    opacity: 0.7;
   }
 
   .mc-loop__bar {
     position: relative;
     flex: 0 0 56px;
-    height: 1px;
-    background: var(--mc-line-strong);
+    height: 8px;
+    border: 1.5px solid var(--outline);
+    border-radius: 999px;
+    background: var(--bg-2);
+    overflow: hidden;
   }
 
   .mc-loop__bar b {
     position: absolute;
     inset: 0 auto 0 0;
     width: 0;
-    background: linear-gradient(90deg, var(--mc-accent), color-mix(in srgb, var(--accent) 20%, transparent));
+    background: var(--mc-accent);
   }
 
   .mc-loop__title {
@@ -192,8 +204,8 @@
   .mc-loop__hint {
     margin-left: auto;
     font-size: 10px;
-    letter-spacing: 0.18em;
-    color: color-mix(in srgb, var(--fg) 34%, transparent);
+    letter-spacing: 0.04em;
+    color: color-mix(in srgb, var(--fg) 40%, transparent);
     white-space: nowrap;
   }
 
@@ -204,14 +216,16 @@
 
   .mc-loop__beats span {
     width: 18px;
-    height: 2px;
-    background: color-mix(in srgb, var(--fg) 14%, transparent);
+    height: 6px;
+    border: 1.5px solid var(--outline);
+    border-radius: 999px;
+    background: var(--bg-2);
     transition: background 0.3s ease, box-shadow 0.3s ease;
   }
 
   .mc-loop__beats span.is-on {
-    background: var(--mc-accent);
-    box-shadow: 0 0 8px color-mix(in srgb, var(--accent) 55%, transparent);
+    background: var(--sun);
+    box-shadow: 0 0 0 1px var(--sun);
   }
 </style>
 

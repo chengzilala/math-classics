@@ -60,19 +60,24 @@
   flex-direction: column;
   gap: 8px;
   padding: 22px 22px 20px;
-  border: 1px solid var(--mc-line);
-  border-radius: var(--r);
+  border: 2px solid var(--outline);
+  border-radius: var(--card-radius);
   background: var(--mc-panel);
+  box-shadow: var(--mc-shadow-pop);
   text-decoration: none;
   transition:
     border-color var(--dur) var(--ease),
-    background-color var(--dur) var(--ease);
+    background-color var(--dur) var(--ease),
+    transform var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
 }
 
 .mc-topic-card:hover,
 .mc-topic-card:focus-visible {
   border-color: var(--mc-accent);
   background: var(--panel-2);
+  transform: translate(-2px, -3px);
+  box-shadow: var(--mc-shadow-pop-strong);
 }
 
 .mc-topic-card__meta {
@@ -177,9 +182,10 @@
 
 .mc-topic-panel {
   padding: clamp(16px, 3vw, 24px);
-  border: 1px solid var(--mc-line);
+  border: 2px solid var(--outline);
   border-radius: var(--r);
   background: var(--mc-panel);
+  box-shadow: var(--mc-shadow-pop);
 }
 
 /* 主题页组合面板里的多列滑块 */
@@ -194,7 +200,9 @@
   display: grid;
   grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
   width: min(260px, 100%);
-  border: 1px solid var(--mc-line-strong);
+  border: 2px solid var(--outline);
+  border-radius: var(--r-sm);
+  overflow: hidden;
 }
 
 .mc-mulgrid__cell {
@@ -311,12 +319,12 @@
 
 .mc-topic__prose th {
   color: var(--mc-accent);
-  font-weight: 500;
-  letter-spacing: 0.06em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
 }
 
 .mc-topic__prose code {
-  padding: 1px 5px;
+  padding: 1px 6px;
   border-radius: 6px;
   background: var(--bg-2);
   font-size: 0.92em;
@@ -331,9 +339,10 @@
 }
 
 .mc-topic__example {
-  border: 1px solid var(--mc-line);
+  border: 2px solid var(--outline);
   border-radius: var(--r-sm);
   background: var(--mc-panel);
+  box-shadow: 3px 3px 0 var(--outline);
   padding: 14px 18px;
 }
 
@@ -349,12 +358,14 @@
 
 .mc-topic__tag {
   flex: 0 0 auto;
-  padding: 1px 8px;
-  border: 1px solid var(--mc-accent);
-  border-radius: var(--r-control);
+  padding: 1px 9px;
+  border: 2px solid var(--outline);
+  border-radius: 999px;
+  background: var(--sun);
   font-size: 11px;
-  letter-spacing: 0.1em;
-  color: var(--mc-accent);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--fg);
 }
 
 .mc-topic__answer {
@@ -428,18 +439,20 @@
 .mc-topics__search label {
   display: block;
   margin-bottom: 8px;
-  font-size: 12px;
-  letter-spacing: 0.16em;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
   color: var(--mc-accent);
 }
 
 .mc-topics__search input {
   width: 100%;
-  min-height: 44px;
+  min-height: 46px;
   padding: 10px 16px;
-  border: 1px solid var(--mc-line-strong);
-  border-radius: var(--r-sm);
+  border: 2px solid var(--outline);
+  border-radius: var(--r-control);
   background: var(--mc-panel);
+  box-shadow: 3px 3px 0 var(--outline);
   color: var(--mc-ink);
   font-size: 15px;
 }
@@ -454,12 +467,13 @@
   z-index: 20;
   left: 0;
   right: 0;
-  margin: 6px 0 0;
+  margin: 8px 0 0;
   padding: 6px;
   list-style: none;
-  border: 1px solid var(--mc-line-strong);
-  border-radius: var(--r-sm);
+  border: 2px solid var(--outline);
+  border-radius: var(--r-control);
   background: var(--mc-panel);
+  box-shadow: var(--mc-shadow-pop);
 }
 
 .mc-topics__results a {
@@ -505,9 +519,16 @@
   display: flex;
   flex-direction: column;
   padding: 24px;
-  border: 1px solid var(--mc-line);
-  border-radius: var(--r);
+  border: 2px solid var(--outline);
+  border-radius: var(--card-radius);
   background: var(--mc-panel);
+  box-shadow: var(--mc-shadow-pop);
+  transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+
+.mc-section-card:hover {
+  transform: translate(-2px, -3px);
+  box-shadow: var(--mc-shadow-pop-strong);
 }
 
 .mc-section-card__head {
@@ -521,7 +542,8 @@
   margin: 0 0 8px;
   font-family: var(--mc-serif);
   font-size: 22px;
-  letter-spacing: 0.04em;
+  font-weight: var(--head-weight);
+  letter-spacing: var(--head-track);
 }
 
 .mc-section-card__head h2 a {
@@ -551,8 +573,9 @@
 .mc-section-card__bar {
   display: block;
   margin-top: 6px;
-  height: 3px;
-  background: var(--mc-line);
+  height: 7px;
+  border: 1.5px solid var(--outline);
+  background: var(--bg-2);
   border-radius: var(--progress-radius);
   overflow: hidden;
 }
@@ -623,9 +646,10 @@
 
 .mc-chapter {
   padding: 20px 22px;
-  border: 1px solid var(--mc-line);
+  border: 2px solid var(--outline);
   border-radius: var(--r);
   background: var(--mc-panel);
+  box-shadow: var(--mc-shadow-pop);
 }
 
 .mc-chapter__head {
@@ -640,7 +664,8 @@
   margin: 0;
   font-family: var(--mc-serif);
   font-size: 19px;
-  letter-spacing: 0.04em;
+  font-weight: var(--head-weight);
+  letter-spacing: var(--head-track);
 }
 
 .mc-chapter__count {
@@ -704,11 +729,11 @@
 /* 还没写完的主题：统一打「待上线」标记 */
 .mc-chapter__badge {
   flex: none;
-  padding: 1px 7px;
-  border: 1px dashed var(--mc-line-strong);
+  padding: 1px 8px;
+  border: 1.5px dashed var(--outline);
   border-radius: 999px;
   font-size: 10px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.04em;
   line-height: 1.6;
   color: var(--mc-muted);
   white-space: nowrap;
@@ -728,9 +753,10 @@
 .mc-topic__stub {
   max-width: 46rem;
   padding: 22px 24px;
-  border: 1px dashed var(--mc-line-strong);
+  border: 2px dashed var(--outline);
   border-radius: var(--r);
   background: var(--mc-panel);
+  box-shadow: var(--mc-shadow-pop);
 }
 
 .mc-topic__stub-title {
@@ -914,17 +940,19 @@
 
 .mc-ta-toggle {
   padding: 6px 14px;
-  border: 1px solid var(--mc-accent);
+  border: 2px solid var(--outline);
   border-radius: var(--r-control);
-  background: transparent;
+  background: var(--mc-panel);
+  box-shadow: 2px 2px 0 var(--outline);
   color: var(--mc-accent);
   font-size: 13px;
+  font-weight: 700;
   cursor: pointer;
 }
 
 .mc-ta-toggle[aria-pressed="true"] {
   background: var(--mc-accent);
-  color: var(--mc-panel);
+  color: var(--on-accent);
 }
 
 /* ---------- 1:1 复刻：原文对照链接 ---------- */
@@ -942,12 +970,14 @@
 .mc-topic__source-tag {
   display: inline-block;
   margin-right: 8px;
-  padding: 1px 8px;
-  border: 1px solid var(--mc-accent);
+  padding: 1px 9px;
+  border: 2px solid var(--outline);
   border-radius: 999px;
+  background: var(--panel-2);
   color: var(--mc-accent);
   font-size: 11px;
-  letter-spacing: 0.08em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
   white-space: nowrap;
 }
 
@@ -975,4 +1005,142 @@
 .mc-chapter__source:focus-visible {
   color: var(--mc-accent);
   text-decoration: underline;
+}
+
+/* ---------- 复刻页（faithful）：照数学乐原页的版式元素 ---------- */
+.mc-topic__prose--faithful {
+  max-width: 46rem;
+  padding: clamp(14px, 3vw, 28px) clamp(16px, 3vw, 34px) 30px;
+  border: 1px solid var(--mc-line);
+  border-radius: var(--r);
+  background: #fff;
+  color: #333;
+  line-height: 1.65;
+}
+
+.mc-topic__prose--faithful h2 {
+  margin: 40px 0 12px;
+  font-family: inherit;
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 700;
+  letter-spacing: 0;
+  color: #ff3333;
+}
+
+.mc-topic__prose--faithful h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.mc-topic__prose--faithful p {
+  margin: 10px 0;
+}
+
+.mc-topic__prose--faithful a {
+  color: #0055aa;
+}
+
+.mc-topic__prose--faithful p a {
+  padding: 3px;
+  border: 2px solid hsl(214, 100%, 84%);
+  border-radius: 10px;
+  background-color: hsl(214, 100%, 95%);
+}
+
+.mc-topic__prose--faithful b,
+.mc-topic__prose--faithful strong {
+  font-weight: 700;
+}
+
+.mc-orig-center {
+  text-align: center;
+}
+
+.mc-orig-larger {
+  font-size: 17px;
+  color: hsl(214, 65%, 46%);
+}
+
+/* 原页蓝色圆角示例框：淡黄标题条 + 底部蓝色硬阴影 */
+.mc-orig-example {
+  margin: 20px 0 30px;
+  padding: 5px 10px 8px;
+  border-radius: 10px;
+  background-color: hsl(214, 100%, 95%);
+  box-shadow: 4px 4px 3px hsl(214, 100%, 25%);
+  overflow: hidden;
+}
+
+.mc-orig-example h3 {
+  margin: 2px -2px 12px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: hsl(50, 100%, 96%);
+  color: #333;
+}
+
+.mc-orig-example p {
+  margin: 8px 0 4px;
+}
+
+/* 原页「我的标准」粉紫表格 */
+.mc-orig-table {
+  margin: 14px auto 22px;
+  border: 0;
+  border-collapse: separate;
+  border-spacing: 2px;
+  background: transparent;
+  font-size: 16px;
+}
+
+.mc-orig-table tr:first-child td {
+  background: #ff99ff;
+  font-weight: 700;
+}
+
+.mc-orig-table td {
+  padding: 6px 10px;
+  border: 0;
+  background: #ffccff;
+  color: #333;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* 原页「可以单击留下标记」数轴 */
+.mc-orig-line {
+  position: relative;
+  width: 600px;
+  max-width: 100%;
+  min-height: 150px;
+  margin: 16px auto;
+  border-radius: 20px;
+  background: #def;
+}
+
+.mc-orig-line canvas {
+  display: block;
+  width: 100%;
+  height: 150px;
+  border-radius: 20px;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.mc-orig-line__clear {
+  position: absolute;
+  left: 5px;
+  bottom: 5px;
+  display: none;
+  padding: 2px 10px;
+  border: 1px solid #888;
+  border-radius: 3px;
+  background: #f0f0f0;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.mc-orig-line.has-marks .mc-orig-line__clear {
+  display: inline-block;
 }

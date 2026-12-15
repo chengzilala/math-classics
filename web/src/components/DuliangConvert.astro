@@ -39,9 +39,9 @@
   .mc-duliang__tab {
     min-height: 40px;
     padding: 0 0.9rem;
-    border: 1px solid var(--mc-line-strong);
+    border: 2px solid var(--outline);
     border-radius: var(--r-control);
-    background: transparent;
+    background: var(--mc-panel);
     color: var(--mc-muted);
     font: inherit;
     font-size: 13px;
@@ -60,9 +60,9 @@
   .mc-duliang select {
     min-height: 44px;
     padding: 0 0.6rem;
-    border: 1px solid var(--mc-line-strong);
+    border: 2px solid var(--outline);
     border-radius: var(--r-sm);
-    background: transparent;
+    background: var(--mc-panel);
     color: var(--mc-ink);
     font: inherit;
     font-size: 14px;
@@ -79,8 +79,10 @@
     margin: 16px 0 0;
     padding: 0;
     list-style: none;
-    border: 1px solid var(--mc-line);
-    background: var(--mc-line);
+    border: 2px solid var(--outline);
+    border-radius: var(--r-sm);
+    background: var(--line);
+    overflow: hidden;
   }
 
   .mc-duliang__list li {

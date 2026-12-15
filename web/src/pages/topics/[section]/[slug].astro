@@ -97,6 +97,7 @@ const panelProps = panel?.props ?? {};
 if (t && !panel) {
   throw new Error(`未知的主题交互：${t.interaction}`);
 }
+const faithful = t?.faithful === true;
 
 const flatIndex = allTopics.findIndex((item) => item.slug === topic.slug);
 const prev = flatIndex > 0 ? allTopics[flatIndex - 1] : null;
@@ -123,13 +124,18 @@ const sourceLabel = hasTopicPage(topic.slug)
     </nav>
 
     <header class="mc-topic__head">
-      <p class="mc-kicker">
-        {section.title} · {chapter.title} · {topic.level}
-      </p>
-      <h1>{t?.title ?? topic.title}</h1>
-      <p class="mc-lead">
-        {t?.summary ?? `这一页属于「${chapter.title}」，是整套体系里的一站。`}
-      </p>
+      {!faithful && (
+        <>
+          <p class="mc-kicker">
+            {section.title} · {chapter.title} · {topic.level}
+          </p>
+          <h1>{t?.title ?? topic.title}</h1>
+          <p class="mc-lead">
+            {t?.summary ?? `这一页属于「${chapter.title}」，是整套体系里的一站。`}
+          </p>
+        </>
+      )}
+      {faithful && <h1 class="mc-orig-center">{t?.title ?? topic.title}</h1>}
       <p class="mc-topic__source">
         <span class="mc-topic__source-tag">1:1 复刻 · 原文对照</span>
         本站内容是数学乐（Shuxuele.com / MathsIsFun）的中文复刻：
@@ -138,7 +144,7 @@ const sourceLabel = hasTopicPage(topic.slug)
     </header>
 
     {
-      t && (
+      t && !faithful && (
         <section class="mc-topic__block" aria-labelledby="examples">
           <h2 id="examples">例子</h2>
           <div class="mc-topic__examples">
@@ -158,7 +164,7 @@ const sourceLabel = hasTopicPage(topic.slug)
     }
 
     {
-      t && Panel && (
+      t && !faithful && Panel && (
         <section class="mc-topic__block" aria-labelledby="demo">
           <h2 id="demo">自己试试看</h2>
           <p class="mc-topic__note">
@@ -172,8 +178,8 @@ const sourceLabel = hasTopicPage(topic.slug)
     {
       Body && (
         <section class="mc-topic__block" aria-labelledby="explain">
-          <h2 id="explain">分步讲解</h2>
-          <div class="mc-topic__prose">
+          {!faithful && <h2 id="explain">分步讲解</h2>}
+          <div class:list={['mc-topic__prose', { 'mc-topic__prose--faithful': faithful }]}>
             <Body />
           </div>
         </section>
@@ -181,7 +187,7 @@ const sourceLabel = hasTopicPage(topic.slug)
     }
 
     {
-      t && (
+      t && !faithful && (
         <section class="mc-topic__block" aria-labelledby="practice">
           <h2 id="practice">做练习（共 {t.exercises.length} 题）</h2>
           <Exercises exercises={t.exercises} propositionId={`topic-${t.id}`} />
@@ -268,7 +274,7 @@ const sourceLabel = hasTopicPage(topic.slug)
       <p>
         本站是 <a href={ORIGIN.zhHome} target="_blank" rel="noopener">数学乐（Shuxuele.com）</a> /
         <a href={ORIGIN.enHome} target="_blank" rel="noopener">MathsIsFun</a> 的中文 1:1 复刻站，完全免费；
-        本页按原站页面组织与交互形态对齐，讲解文字、例题、图示与交互代码为本站原创重写。
+        本页按原站页面 1:1 复刻。
         对应原文：<a href={sourceHref} target="_blank" rel="noopener">{sourceLabel} ↗</a>
       </p>
       <p>
@@ -277,4 +283,138 @@ const sourceLabel = hasTopicPage(topic.slug)
       <p class="mc-topic__updated">{t ? `最后更新：${t.updated}` : '状态：待上线'}</p>
     </footer>
   </article>
+  <script>
+    // 数学乐原页「整数」的可点击数轴：点击 / 触摸在整数处留下标记，clear 清空。
+    document.querySelectorAll<HTMLElement>('[data-intline]').forEach((box) => {
+      const canvas = box.querySelector<HTMLCanvasElement>('canvas');
+      const clearBtn = box.querySelector<HTMLButtonElement>('[data-clear]');
+      if (!canvas || !clearBtn) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      const ratio = 2;
+      const W = 600;
+      const H = 150;
+      canvas.width = W * ratio;
+      canvas.height = H * ratio;
+      ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+
+      const midX = 300;
+      const midY = 70;
+      const lineW = 550;
+      const scale = 0.044;
+      const unitX = lineW * scale;
+      const marks: number[] = [];
+      let hover: number | null = null;
+
+      const arrow = (x: number, y: number, angle: number) => {
+        const head = 16;
+        const half = 7;
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.lineTo(x - head * Math.cos(angle) + half * Math.sin(angle), y - head * Math.sin(angle) - half * Math.cos(angle));
+        ctx.lineTo(x - head * Math.cos(angle) - half * Math.sin(angle), y - head * Math.sin(angle) + half * Math.cos(angle));
+        ctx.closePath();
+        ctx.fill();
+      };
+
+      const pin = (value: number, color: string) => {
+        const x = midX + value * unitX;
+        ctx.fillStyle = color;
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 2;
+        ctx.font = 'bold 17px Arial';
+        ctx.textAlign = 'center';
+        ctx.fillText(String(value), x, midY - 40);
+        ctx.beginPath();
+        ctx.moveTo(x, midY);
+        ctx.lineTo(x, midY - 35);
+        ctx.stroke();
+        arrow(x, midY - 35, -Math.PI / 2);
+      };
+
+      const draw = () => {
+        ctx.clearRect(0, 0, W, H);
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = 'blue';
+        ctx.beginPath();
+        ctx.moveTo(midX, midY);
+        ctx.lineTo(midX + lineW / 2, midY);
+        ctx.stroke();
+        ctx.fillStyle = 'blue';
+        arrow(midX + lineW / 2 + 20, midY, 0);
+
+        ctx.strokeStyle = 'red';
+        ctx.beginPath();
+        ctx.moveTo(midX, midY);
+        ctx.lineTo(midX - lineW / 2, midY);
+        ctx.stroke();
+        ctx.fillStyle = 'red';
+        arrow(midX - lineW / 2 - 20, midY, Math.PI);
+
+        ctx.textAlign = 'center';
+        ctx.lineWidth = 1;
+        ctx.fillStyle = 'black';
+        ctx.font = '22px Arial';
+        ctx.fillText('0', midX, midY + 35);
+
+        ctx.beginPath();
+        ctx.moveTo(midX, midY - 10);
+        ctx.lineTo(midX, midY + 15);
+        ctx.stroke();
+
+        ctx.font = '17px Arial';
+        for (let i = 1; i <= 10; i++) {
+          const xp = midX + i * unitX;
+          ctx.fillStyle = 'blue';
+          ctx.fillText(String(i), xp, midY + 35);
+          ctx.beginPath();
+          ctx.moveTo(xp, midY - 10);
+          ctx.lineTo(xp, midY + 15);
+          ctx.stroke();
+        }
+        for (let i = 1; i <= 10; i++) {
+          const xp = midX - i * unitX;
+          ctx.fillStyle = 'red';
+          ctx.fillText('-' + i, xp - 2, midY + 35);
+          ctx.beginPath();
+          ctx.moveTo(xp, midY - 10);
+          ctx.lineTo(xp, midY + 15);
+          ctx.stroke();
+        }
+
+        marks.forEach((m) => pin(m, 'gold'));
+        if (hover !== null && !marks.includes(hover)) pin(hover, 'orange');
+
+        box.classList.toggle('has-marks', marks.length > 0);
+      };
+
+      const valueAt = (clientX: number) => {
+        const rect = canvas.getBoundingClientRect();
+        const x = ((clientX - rect.left) / rect.width) * W;
+        return Math.max(-10, Math.min(10, Math.round((x - midX) / unitX)));
+      };
+
+      canvas.addEventListener('pointermove', (evt) => {
+        hover = valueAt(evt.clientX);
+        draw();
+      });
+      canvas.addEventListener('pointerleave', () => {
+        hover = null;
+        draw();
+      });
+      canvas.addEventListener('pointerdown', (evt) => {
+        const v = valueAt(evt.clientX);
+        if (!marks.includes(v)) marks.push(v);
+        hover = v;
+        draw();
+      });
+      clearBtn.addEventListener('click', () => {
+        marks.length = 0;
+        hover = null;
+        draw();
+      });
+      draw();
+    });
+  </script>
 </Base>

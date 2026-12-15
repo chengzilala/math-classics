@@ -995,3 +995,12 @@
 - **用户要求**：按照官方原网站复刻，先做一篇。
 - **改动**：`integers.md` 重写——标题「整数」（`curriculum.ts` 由「整数与数轴」改回「整数」）；`sources.ts` 原文映射由 `positive-negative-integers.html` 改为 `whole-numbers.html`；正文按原页七段（英语 “Whole Numbers” / 数数（用来数的数）/ 自然数 / 整数 / 有些人有不同的定义！/ 我的标准表 / 其他类型的数 + 原页链接）；例子 4 条、练习 4 题、checks 3 条；`IntegerLinePanel.astro` 交互读数改为按原页分类（正整数 / 负整数 / 非负整数 / 数数 / 0 既非正也非负）。
 - **验证**：`npm run build` 187 页通过；产物整数页七段标题齐全、原文链接为 `whole-numbers.html`；版本 `0.27.2 → 0.27.3`。
+
+## 2026-12-15 会话条目：「1:1 = 完全一样」写死进规则 + integers 逐句复刻（v0.27.4）
+
+- **用户要求**：一比一就是完全一样，写死到规则中；现在全删除，按照这个一比一来。
+- **规则**：`.trae/rules/project_rules.md` 五处改写——顶部新增「1:1 = 完全一样（最高优先级）」：原页有的一个字不少、原页没有的一句不加；必须一致 = 标题 / 小节与顺序 / 正文逐句 / 例子原话 / 表格数值 / 图示 / 交互 / 链接；原页排版元素（彩色例子框、表格配色、数轴图与交互）照原页还原；不再要求「原创重写/不搬运」，站点外壳保留。「内容版权口径」「必须完全一致的维度」「不可做」「红线」同步改定；新增内容页版式定稿（复刻页 `faithful: true` 不套模板自创块）。
+- **代码**：`content.config.ts` 增 `faithful: boolean` 可选；`pages/topics/[section]/[slug].astro` 增 faithful 模式（隐藏 kicker / 例子 / 自己试试看 / 分步讲解标题 / 做练习；h1 居中；原文对照行保留；页脚改「本页按原站页面 1:1 复刻。」；`</article>` 后追加脚本实现原页数轴：悬停橙色读数、点击留金色标记、clear 清空）；`topics.css` 新增 `.mc-topic__prose--faithful`、`.mc-orig-center`、`.mc-orig-larger`、`.mc-orig-example`（淡蓝圆角框 + 蓝色硬阴影 + 淡黄 h3 条）、`.mc-orig-table`（#FF99FF / #FFCCFF + 前两列 `.larger`）、`.mc-orig-line`（#def 圆角 canvas + clear 按钮）。
+- **内容**：`integers.md` 整体重写为 `faithful: true`，七段逐句照录数学乐 `whole-numbers.html`：英语 “Whole Numbers”（自绘 SVG 0–10 数轴 + 例子框）、数数、自然数、整数（自绘 SVG −10..10 数轴 + 中心集合行 + 例子框 + 可点击数轴）、有些人有不同的定义！、我的标准（粉紫表格 + 四行集合）、其他类型的数（原页链接）；原页链接全部指向 `https://www.shuxuele.com/...`。
+- **验证**：`npm run build` 187 页通过；版本 `0.27.3 → 0.27.4`。
+- **可复用素材**：对标「参照站」做内容复刻，先把标准写成可逐项勾选的「完全一致维度」（标题 / 正文 / 例子 / 表格 / 图示 / 交互 / 链接），再开 `faithful` 通道关掉自家模板，最后按维度逐项核对——比「结构对齐 + 自己重写」少走很多返工。

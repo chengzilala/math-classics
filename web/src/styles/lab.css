@@ -28,9 +28,9 @@
 .mc-lab-banner {
   margin: 0 0 clamp(28px, 4vh, 44px);
   padding: 14px 18px;
-  border-left: 3px solid var(--mc-accent);
-  border-radius: 0 var(--r-sm) var(--r-sm) 0;
-  background: color-mix(in srgb, var(--accent) 6%, transparent);
+  border: 2px solid var(--outline);
+  border-radius: var(--r-sm);
+  background: var(--panel-2);
   color: var(--mc-ink-soft);
   font-size: 14px;
   line-height: 1.7;
@@ -99,9 +99,10 @@
   flex-direction: column;
   gap: 14px;
   padding: 22px 24px;
-  border: 1px solid var(--mc-line);
+  border: 2px solid var(--outline);
   border-radius: var(--r);
   background: var(--mc-panel);
+  box-shadow: var(--mc-shadow-pop);
 }
 
 .mc-lab-card__head {

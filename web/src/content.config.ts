@@ -72,8 +72,8 @@ const propositions = defineCollection({
   }),
 });
 
-// 主题页模型：数学乐式的「概念 + 可交互演示 + 例子 + 练习」。
-// 内容为本站自编，不翻译、不搬运他人站点。
+// 主题页模型：数学乐式主题页。
+// faithful: true = 按数学乐原页「完全一样」复刻（只渲染正文，不套模板自创块）。
 const topics = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/topics' }),
   schema: z.object({
@@ -99,6 +99,7 @@ const topics = defineCollection({
     category: z.enum(['数', '代数', '几何', '测量', '数据', '活动', '微积分', '钱', '物理']),
     level: z.string().min(1, '必须写明难度（如 小学 / 初中）'),
     summary: z.string().min(1, '一句话摘要不能为空'),
+    faithful: z.boolean().optional(),
     interaction: z.string().min(1),
     interaction_note: z.string().optional(),
     examples: z

@@ -1,7 +1,10 @@
-/* 算经 · A + C 双风格
-   浅色默认 = C 素笺极简 / 深色 = A 墨蓝金线。
+/* 算经 · 简笔风趣卡通风（浅色） / 黑板夜灯（深色）
    值统一声明在 tokens.css；这里的 --mc-* 只是旧类名的别名，不要再写字面值。 */
 :root {
+  --mc-outline: var(--outline);
+  --mc-shadow-pop: var(--shadow-pop);
+  --mc-shadow-pop-strong: var(--shadow-pop-strong);
+  --mc-sun: var(--sun);
   --mc-bg: var(--bg);
   --mc-bg-2: var(--bg-2);
   --mc-panel: var(--panel);
@@ -78,17 +81,17 @@ h3 {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 16px var(--mc-gutter);
+  padding: 12px var(--mc-gutter);
   background: var(--topbar-bg);
   -webkit-backdrop-filter: blur(var(--blur));
   backdrop-filter: blur(var(--blur));
   transition: background-color var(--dur) var(--ease), border-color var(--dur) var(--ease);
-  border-bottom: 1px solid transparent;
+  border-bottom: 2px solid transparent;
 }
 
 .mc-topbar.is-scrolled {
   background: var(--topbar-scrolled);
-  border-bottom-color: var(--mc-line);
+  border-bottom-color: var(--line);
 }
 
 .mc-brand {
@@ -107,39 +110,44 @@ h3 {
 }
 
 .mc-brand svg {
-  width: 26px;
-  height: 26px;
+  width: 30px;
+  height: 30px;
   color: var(--mc-accent);
   flex: none;
+  transform: rotate(-4deg);
 }
 
 .mc-brand__latin {
   font-family: var(--font-label);
   font-size: 10px;
-  letter-spacing: 0.35em;
+  letter-spacing: 0.22em;
   color: var(--mc-muted);
 }
 
 .mc-nav {
   display: flex;
-  gap: 24px;
-  font-size: 13px;
-  letter-spacing: 0.18em;
-  color: var(--mc-muted);
+  gap: 22px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--mc-ink-soft);
 }
 
 .mc-nav a {
-  padding: 6px 0;
+  padding: 6px 2px;
   color: inherit;
   transition: color var(--dur-fast) var(--ease);
 }
 
 .mc-nav a:hover {
-  color: var(--mc-ink);
+  color: var(--mc-accent);
 }
 
 .mc-nav a.active {
   color: var(--mc-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 7px;
 }
 
 /* ---------- 可选登录入口 ---------- */
@@ -155,8 +163,9 @@ h3 {
   border: 0;
   background: none;
   font: inherit;
-  font-size: 13px;
-  letter-spacing: 0.18em;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
   color: var(--mc-muted);
   cursor: pointer;
   transition: color var(--dur-fast) var(--ease);
@@ -169,7 +178,7 @@ h3 {
 
 .mc-account:hover,
 .mc-account[data-state="in"] {
-  color: var(--mc-ink);
+  color: var(--mc-accent);
 }
 
 .mc-account[hidden] {
@@ -190,30 +199,33 @@ h3 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   padding: 0;
-  border: 1px solid var(--line);
+  border: 2px solid var(--outline);
   border-radius: var(--r-pill);
-  background: none;
-  color: var(--fg-2);
+  background: var(--panel);
+  box-shadow: 2px 2px 0 var(--outline);
+  color: var(--fg);
   cursor: pointer;
   transition: border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease),
-    transform var(--dur-fast) var(--ease);
+    transform var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease);
 }
 
 .mc-style:hover {
-  border-color: var(--accent);
-  color: var(--fg);
+  color: var(--accent);
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--outline);
 }
 
 .mc-style:active {
-  transform: scale(0.94);
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--outline);
 }
 
 .mc-style svg {
-  width: 15px;
-  height: 15px;
+  width: 16px;
+  height: 16px;
 }
 
 .mc-style__sun {
@@ -232,7 +244,7 @@ html[data-style="a"] .mc-style__moon {
   display: block;
   width: 30px;
   height: 30px;
-  border: 1px solid var(--mc-line-strong);
+  border: 2px solid var(--outline);
   border-radius: 50%;
   object-fit: cover;
 }
@@ -288,18 +300,31 @@ html[data-style="a"] .mc-style__moon {
    这里只保留全站共用的排版与卡片规则。 */
 
 .mc-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   margin: 0 0 14px;
+  padding: 4px 12px;
+  border: 2px solid var(--outline);
+  border-radius: 999px;
+  background: var(--panel);
+  box-shadow: 2px 2px 0 var(--outline);
   font-family: var(--font-label);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: var(--eyebrow-weight);
   letter-spacing: var(--eyebrow-track);
   color: var(--eyebrow-color);
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .mc-eyebrow::before {
-  content: var(--eyebrow-dash);
-  color: var(--accent);
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid var(--outline);
+  border-radius: 50%;
+  background: var(--sun);
 }
 
 .mc-display {
@@ -329,9 +354,10 @@ html[data-style="a"] .mc-style__moon {
   margin-top: 2.4rem;
   max-width: 780px;
   padding: var(--progress-pad);
-  border: 1px solid var(--mc-line);
+  border: 2px solid var(--outline);
   border-radius: var(--progress-radius);
   background: var(--mc-panel);
+  box-shadow: var(--mc-shadow-pop);
 }
 
 .mc-progress__head {
@@ -352,9 +378,10 @@ html[data-style="a"] .mc-style__moon {
 
 .mc-progress__bar {
   margin-top: 12px;
-  height: 3px;
+  height: 8px;
+  border: 1.5px solid var(--outline);
   border-radius: var(--progress-radius);
-  background: var(--mc-line);
+  background: var(--bg-2);
   overflow: hidden;
 }
 
@@ -396,14 +423,18 @@ html[data-style="a"] .mc-style__moon {
   border-radius: var(--card-radius);
   color: inherit;
   overflow: hidden;
+  box-shadow: var(--mc-shadow-pop);
   transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease),
-    border-top-color var(--dur) var(--ease);
+    border-top-color var(--dur) var(--ease), transform var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
 }
 
 .mc-card:hover,
 .mc-card:focus-visible {
   border-color: var(--mc-accent);
   background: var(--card-hover-bg);
+  transform: translate(-2px, -3px);
+  box-shadow: var(--mc-shadow-pop-strong);
 }
 
 .mc-card::before,
@@ -439,10 +470,14 @@ html[data-style="a"] .mc-style__moon {
   position: absolute;
   right: var(--no-right);
   top: var(--no-top);
+  padding: 1px 9px;
+  border: 2px solid var(--outline);
+  border-radius: 999px;
+  background: var(--sun);
   font-family: var(--no-font);
   font-size: var(--no-size);
   font-weight: var(--no-weight);
-  line-height: 1;
+  line-height: 1.5;
   color: var(--no-color);
   opacity: var(--no-opacity);
   pointer-events: none;
@@ -464,12 +499,14 @@ html[data-style="a"] .mc-style__moon {
 .mc-card__done {
   display: inline-flex;
   align-items: center;
-  padding: 1px 8px;
-  border: 1px solid var(--mc-accent);
-  border-radius: 99px;
+  padding: 1px 9px;
+  border: 2px solid var(--outline);
+  border-radius: 999px;
+  background: var(--sun);
   font-size: 10px;
-  letter-spacing: 0.12em;
-  color: var(--mc-accent);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--fg);
   white-space: nowrap;
 }
 
@@ -577,8 +614,9 @@ html[data-style="a"] .mc-style__moon {
   line-height: 2.1;
   white-space: pre-wrap;
   background: var(--mc-panel);
-  border: 1px solid var(--mc-line);
+  border: 2px solid var(--outline);
   border-radius: var(--r);
+  box-shadow: var(--mc-shadow-pop);
   color: var(--mc-ink);
 }
 
@@ -633,9 +671,10 @@ html[data-style="a"] .mc-style__moon {
 .mc-interactive {
   margin-top: 1.2rem;
   padding: 20px;
-  border: 1px solid var(--mc-line);
+  border: 2px solid var(--outline);
   border-radius: var(--r);
   background: var(--mc-panel);
+  box-shadow: var(--mc-shadow-pop);
 }
 
 /* JSXGraph 会把容器宽高写成行内像素值，这里用 !important 让它始终跟随布局 */
@@ -700,28 +739,34 @@ html[data-style="a"] .mc-style__moon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
+  min-height: 46px;
   min-width: 44px;
   padding: 0 22px;
-  border: 1px solid var(--mc-line-strong);
+  border: 2px solid var(--outline);
   border-radius: var(--r-control);
-  background: transparent;
+  background: var(--mc-panel);
+  box-shadow: 3px 3px 0 var(--outline);
   color: var(--mc-ink);
   font: inherit;
-  font-size: 14px;
-  letter-spacing: 0.04em;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
   cursor: pointer;
   transition: border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease),
-    background-color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
+    background-color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease),
+    box-shadow var(--dur-fast) var(--ease);
 }
 
 .mc-btn:hover {
-  border-color: var(--mc-accent);
+  border-color: var(--outline);
   color: var(--mc-accent);
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--outline);
 }
 
 .mc-btn:active {
-  transform: scale(0.97);
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--outline);
 }
 
 .mc-readout {
@@ -747,9 +792,10 @@ html[data-style="a"] .mc-style__moon {
 
 .mc-exercise {
   padding: 22px 24px;
-  border: 1px solid var(--mc-line);
+  border: 2px solid var(--outline);
   border-radius: var(--r);
   background: var(--mc-panel);
+  box-shadow: var(--mc-shadow-pop);
 }
 
 .mc-exercise__q {
@@ -761,11 +807,13 @@ html[data-style="a"] .mc-style__moon {
   display: inline-block;
   margin-right: 0.6rem;
   padding: 1px 9px;
-  border: 1px solid var(--mc-accent);
-  border-radius: 99px;
-  color: var(--mc-accent);
+  border: 2px solid var(--outline);
+  border-radius: 999px;
+  background: var(--sun);
+  color: var(--fg);
   font-size: 11px;
-  letter-spacing: 0.08em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
   vertical-align: 2px;
 }
 
@@ -783,7 +831,7 @@ html[data-style="a"] .mc-style__moon {
   min-height: 44px;
   padding: 0.5rem 1rem;
   text-align: left;
-  border: 1px solid var(--mc-line);
+  border: 2px solid var(--outline);
   border-radius: var(--r-sm);
   background: var(--mc-panel);
   color: var(--mc-ink);
@@ -791,11 +839,13 @@ html[data-style="a"] .mc-style__moon {
   font-size: 14px;
   cursor: pointer;
   transition: border-color var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease),
-    transform var(--dur-fast) var(--ease);
+    transform var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease);
 }
 
 .mc-choice:hover {
   border-color: var(--mc-accent);
+  box-shadow: 2px 2px 0 var(--outline);
+  transform: translate(-1px, -1px);
 }
 
 .mc-choice:active {
@@ -998,7 +1048,7 @@ html[data-style="a"] .mc-style__moon {
 /* ---------- 页脚 ---------- */
 /* 顶线全宽，内容按 --mc-wide 居中，与顶部各分区对齐 */
 .mc-footer {
-  border-top: 1px solid var(--mc-line);
+  border-top: 2px dashed var(--line);
   text-align: var(--footer-align);
   color: var(--mc-muted);
   font-size: 12px;

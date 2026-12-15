@@ -64,7 +64,7 @@ const navItems = [
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#fafaf7" />
+    <meta name="theme-color" content="#fffdf5" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script is:inline>
       // 首屏前定风格，防闪烁：?style=a|c（兼容旧 ?theme=light|dark）→ localStorage → 默认 C
@@ -84,7 +84,7 @@ const navItems = [
           q === 'a' || q === 'c' ? q : stored === 'a' || stored === 'c' ? stored : 'c';
         document.documentElement.dataset.style = style;
         var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.setAttribute('content', style === 'a' ? '#070b16' : '#fafaf7');
+        if (meta) meta.setAttribute('content', style === 'a' ? '#1e2430' : '#fffdf5');
       })();
     </script>
   </head>
@@ -196,7 +196,7 @@ const navItems = [
 
       const applyStyle = (style: 'a' | 'c') => {
         document.documentElement.dataset.style = style;
-        if (themeMeta) themeMeta.content = style === 'a' ? '#070b16' : '#fafaf7';
+        if (themeMeta) themeMeta.content = style === 'a' ? '#1e2430' : '#fffdf5';
         if (styleBtn) styleBtn.setAttribute('aria-pressed', style === 'a' ? 'true' : 'false');
       };
 
