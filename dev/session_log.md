@@ -1050,3 +1050,9 @@
 - **用户要求**：宽度比例增加。
 - **改动**：`topics.css` `.mc-topic` / `.mc-topic__head` / `.mc-topic__prose--faithful` 的 `max-width` 由 `46rem` 增到 `64rem`；`project_rules.md` 版心定稿同步改为 64rem。
 - **验证**：`npm run build` 通过；版本 `0.29.3 → 0.29.4`。
+
+## 2026-12-15 会话条目：主题页版心定稿 52rem（v0.29.5）
+
+- **用户要求**：按建议来，看效果。
+- **改动**：`topics.css` 上述三处 `max-width` 64rem → 52rem；`project_rules.md` 版心定稿同步为 52rem。
+- **验证**：`npm run build` 通过；版本 `0.29.4 → 0.29.5`。

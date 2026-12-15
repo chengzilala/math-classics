@@ -122,7 +122,7 @@
 
 /* ---------- 单个主题 ---------- */
 .mc-topic {
-  max-width: 64rem;
+  max-width: 52rem;
   margin: 0 auto;
   padding: clamp(96px, 12vh, 132px) 0 96px;
 }
@@ -142,7 +142,7 @@
 }
 
 .mc-topic__head {
-  max-width: 64rem;
+  max-width: 52rem;
 }
 
 .mc-topic__head h1 {
@@ -1038,7 +1038,7 @@
 
 /* ---------- 复刻页（faithful）：照数学乐原页的版式元素 ---------- */
 .mc-topic__prose--faithful {
-  max-width: 64rem;
+  max-width: 52rem;
   padding: clamp(14px, 3vw, 28px) clamp(16px, 3vw, 34px) 30px;
   border: 1px solid var(--mc-line);
   border-radius: var(--r);

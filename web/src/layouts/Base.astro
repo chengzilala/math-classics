@@ -21,16 +21,15 @@ const isModule =
   path.startsWith('/topics') ||
   lines.some((line) => path === `/${line.slug}/`);
 
-// 账户中心：本机开发时接口在 8942、页面在 18830；线上两者同域
-const accountApiBase = import.meta.env.DEV ? 'http://localhost:8942' : site.account.apiBase;
-const accountLoginUrl = import.meta.env.DEV ? 'http://localhost:18830/login.html' : site.account.loginUrl;
-const accountUrl = import.meta.env.DEV ? 'http://localhost:18830/account.html' : site.account.accountUrl;
-// 账户中心按 productId 读取登记的主题配色，带上它「我的账户」才会用本站的皮肤
-const accountPageUrl = (() => {
-  const url = new URL(accountUrl);
-  url.searchParams.set('productId', site.account.productId);
-  return url.href;
-})();
+// 账户中心：本机联调接口在 8942、页面在 18830；线上两者同域。
+// 按浏览器 hostname 在运行时判断：astro preview 跑的是生产产物（DEV=false），
+// 若仍指向线上账户中心，本机回跳域名不在线上登记白名单里，登录后回不到本站。
+const accountProd = site.account;
+const accountLocal = {
+  apiBase: 'http://localhost:8942',
+  loginUrl: 'http://localhost:18830/login.html',
+  accountUrl: 'http://localhost:18830/account.html',
+};
 
 const navItems = [
   {
