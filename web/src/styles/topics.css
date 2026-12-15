@@ -1238,6 +1238,26 @@
   list-style-type: circle;
 }
 
+.mc-orig-related a.mc-orig-related__src {
+  display: inline;
+  margin: 0 0 0 6px;
+  font-size: 12px;
+  font-weight: 400;
+  list-style: none;
+  white-space: nowrap;
+}
+
+.mc-orig-related__note {
+  margin: 10px 0 2px;
+  padding: 8px 10px;
+  border-left: 3px solid hsl(45, 100%, 77%);
+  background: hsl(50, 100%, 96%);
+  color: #555;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
 @media (max-width: 640px) {
   .mc-orig-questions {
     margin: 28px 0 24px;
