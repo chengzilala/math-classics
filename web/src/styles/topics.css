@@ -1137,6 +1137,25 @@
   vertical-align: middle;
 }
 
+/* 原页四行集合列表（蓝色大字 + 圆点序号） */
+.mc-orig-list {
+  margin: 14px 0 22px;
+  padding-left: 38px;
+  list-style: disc;
+}
+
+.mc-orig-list li {
+  margin: 6px 0;
+  padding-left: 2px;
+  font-size: 17px;
+  line-height: 1.5;
+  color: hsl(214, 65%, 46%);
+}
+
+.mc-orig-list li i {
+  color: inherit;
+}
+
 /* 原页「可以单击留下标记」数轴 */
 .mc-orig-line {
   position: relative;
