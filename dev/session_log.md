@@ -1004,3 +1004,18 @@
 - **内容**：`integers.md` 整体重写为 `faithful: true`，七段逐句照录数学乐 `whole-numbers.html`：英语 “Whole Numbers”（自绘 SVG 0–10 数轴 + 例子框）、数数、自然数、整数（自绘 SVG −10..10 数轴 + 中心集合行 + 例子框 + 可点击数轴）、有些人有不同的定义！、我的标准（粉紫表格 + 四行集合）、其他类型的数（原页链接）；原页链接全部指向 `https://www.shuxuele.com/...`。
 - **验证**：`npm run build` 187 页通过；版本 `0.27.3 → 0.27.4`。
 - **可复用素材**：对标「参照站」做内容复刻，先把标准写成可逐项勾选的「完全一致维度」（标题 / 正文 / 例子 / 表格 / 图示 / 交互 / 链接），再开 `faithful` 通道关掉自家模板，最后按维度逐项核对——比「结构对齐 + 自己重写」少走很多返工。
+
+## 2026-12-15 会话条目：全站改为数学乐式「简笔风趣卡通风」（v0.28.0）
+
+- **用户要求**：现有风格虽然在文案上很大上，但数学显得太严肃，没有乐趣和风趣；改成简笔画风格、带风趣的卡通风，不要完全卡通，参考数学乐官网气质融合简笔画 + 轻动漫卡通，重新调整样式。
+- **Token 重写**：`tokens.css` 默认浅色改为奶油纸 `#fffdf5` + 圆润字体栈 + 大圆角（`--r 16px / --r-lg 22px / --r-control 12px`）+ 粗描边 `--outline #332e26` + 错位硬阴影 `--shadow-pop(4px 4px 0)` / `--shadow-pop-strong(6px 7px 0)` + 卡通点缀色（`--sun/--coral/--leaf/--grape/--sky`）；深色 `data-style="a"` 改为同骨架「黑板夜灯」（`#1e2430` 底 + `#ffd166` 粉笔黄主色）。
+- **全站样式**：`global.css` 顶栏/品牌（方章 rotate(-4deg)）/导航/风格按钮（36px 圆按钮 + 2px 粗边 + 硬阴影）/药丸眉标/进度条/卡片（黄底药丸编号 + hover 上浮）/按钮/原文/画板/练习/选项/页脚统一粗边硬阴影；`index.astro` 导语改轻松玩法语气 + 荧光笔高亮标题 + 三色统计数字；`topics.css`、`lab.css`、`about.astro`、`[line]/index.astro`、`DuliangConvert / ChousuanRods / DashuLadder / JituCage / LinearFunctionPanel / StatsChartPanel`、`StageLoop.astro` 徽章与胶囊、`Base.astro` theme-color 同步。
+- **文档/版本**：`DESIGN.md` 升至 v0.6（新卡通规则）；README 顶部新增 v0.28.0；`usage/Running.md` 风格说明；`plan/RPD_需求文档.md` 视觉气质；`web/package.json` `0.27.4 → 0.28.0`。
+- **验证**：`npm run build` 187 页通过；本机真实 Chrome 新窗口（CDP 截图）核对首页浅色、首页深色 `?style=a`、主题页 `fractions` 观感正常。
+- **可复用素材**：改设计风格先只改「token 唯一真源」（颜色/圆角/描边/阴影/字体），再批量把组件里的 1px 细边换成 `2px solid var(--outline)` + 硬阴影——一次改 token 就能让全站换气质，不必逐页重写；卡通感的关键是「粗描边 + 错位硬阴影 + 黄底粗边药丸徽章 + hover 微上浮」，而不是把颜色调艳。
+
+## 2026-12-15 会话条目：整数页第二张数轴配色修正（v0.28.1）
+
+- **用户反馈**：这里的坐标轴颜色没复刻到。
+- **修复**：`integers.md` 的 −10..10 数轴 SVG 由单色紫改为原图配色——负半轴红 `#e62525`、正半轴蓝 `#2a3cff`，左刻度淡红 `#ff9c9c`、右刻度淡蓝 `#9db8ff`，两端箭头黑、0 刻度黑，数字负数红 / 正数蓝 / 0 黑色加粗。
+- **验证**：`npm run build` 通过；版本 `0.28.0 → 0.28.1`。

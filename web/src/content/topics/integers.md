@@ -89,53 +89,56 @@ updated: "2026-12-15"
 英语 Integers （整数） 就是 Whole Numbers （非负整数） **加上 负整数** ...... 但仍然没有分数！
 
 <figure class="mc-orig-center">
-<svg viewBox="0 0 591 56" width="591" height="56" role="img" aria-label="负 10 到 10 的整数数轴" style="max-width:100%;height:auto">
-<line x1="14" y1="28" x2="577" y2="28" stroke="#7b2cbf" stroke-width="2" />
-<g stroke="#7b2cbf" stroke-width="1.5">
-<line x1="35" y1="28" x2="35" y2="36" />
-<line x1="61" y1="28" x2="61" y2="36" />
-<line x1="87" y1="28" x2="87" y2="36" />
-<line x1="113" y1="28" x2="113" y2="36" />
-<line x1="139" y1="28" x2="139" y2="36" />
-<line x1="165" y1="28" x2="165" y2="36" />
-<line x1="191" y1="28" x2="191" y2="36" />
-<line x1="217" y1="28" x2="217" y2="36" />
-<line x1="243" y1="28" x2="243" y2="36" />
-<line x1="269" y1="28" x2="269" y2="36" />
-<line x1="295" y1="28" x2="295" y2="36" />
-<line x1="321" y1="28" x2="321" y2="36" />
-<line x1="347" y1="28" x2="347" y2="36" />
-<line x1="373" y1="28" x2="373" y2="36" />
-<line x1="399" y1="28" x2="399" y2="36" />
-<line x1="425" y1="28" x2="425" y2="36" />
-<line x1="451" y1="28" x2="451" y2="36" />
-<line x1="477" y1="28" x2="477" y2="36" />
-<line x1="503" y1="28" x2="503" y2="36" />
-<line x1="529" y1="28" x2="529" y2="36" />
-<line x1="555" y1="28" x2="555" y2="36" />
+<svg viewBox="0 0 591 60" width="591" height="60" role="img" aria-label="负 10 到 10 的整数数轴" style="max-width:100%;height:auto">
+<polygon points="2,26 24,17 20,26 24,35" fill="#000" />
+<polygon points="589,26 567,17 571,26 567,35" fill="#000" />
+<line x1="22" y1="26" x2="295" y2="26" stroke="#e62525" stroke-width="2.5" />
+<line x1="295" y1="26" x2="569" y2="26" stroke="#2a3cff" stroke-width="2.5" />
+<g stroke-width="1.5">
+<line x1="35" y1="14" x2="35" y2="34" stroke="#ff9c9c" />
+<line x1="61" y1="14" x2="61" y2="34" stroke="#ff9c9c" />
+<line x1="87" y1="14" x2="87" y2="34" stroke="#ff9c9c" />
+<line x1="113" y1="14" x2="113" y2="34" stroke="#ff9c9c" />
+<line x1="139" y1="14" x2="139" y2="34" stroke="#ff9c9c" />
+<line x1="165" y1="14" x2="165" y2="34" stroke="#ff9c9c" />
+<line x1="191" y1="14" x2="191" y2="34" stroke="#ff9c9c" />
+<line x1="217" y1="14" x2="217" y2="34" stroke="#ff9c9c" />
+<line x1="243" y1="14" x2="243" y2="34" stroke="#ff9c9c" />
+<line x1="269" y1="14" x2="269" y2="34" stroke="#ff9c9c" />
+<line x1="321" y1="14" x2="321" y2="34" stroke="#9db8ff" />
+<line x1="347" y1="14" x2="347" y2="34" stroke="#9db8ff" />
+<line x1="373" y1="14" x2="373" y2="34" stroke="#9db8ff" />
+<line x1="399" y1="14" x2="399" y2="34" stroke="#9db8ff" />
+<line x1="425" y1="14" x2="425" y2="34" stroke="#9db8ff" />
+<line x1="451" y1="14" x2="451" y2="34" stroke="#9db8ff" />
+<line x1="477" y1="14" x2="477" y2="34" stroke="#9db8ff" />
+<line x1="503" y1="14" x2="503" y2="34" stroke="#9db8ff" />
+<line x1="529" y1="14" x2="529" y2="34" stroke="#9db8ff" />
+<line x1="555" y1="14" x2="555" y2="34" stroke="#9db8ff" />
 </g>
-<g font-size="11" fill="#7b2cbf" text-anchor="middle">
-<text x="35" y="49">-10</text>
-<text x="61" y="49">-9</text>
-<text x="87" y="49">-8</text>
-<text x="113" y="49">-7</text>
-<text x="139" y="49">-6</text>
-<text x="165" y="49">-5</text>
-<text x="191" y="49">-4</text>
-<text x="217" y="49">-3</text>
-<text x="243" y="49">-2</text>
-<text x="269" y="49">-1</text>
-<text x="295" y="49">0</text>
-<text x="321" y="49">1</text>
-<text x="347" y="49">2</text>
-<text x="373" y="49">3</text>
-<text x="399" y="49">4</text>
-<text x="425" y="49">5</text>
-<text x="451" y="49">6</text>
-<text x="477" y="49">7</text>
-<text x="503" y="49">8</text>
-<text x="529" y="49">9</text>
-<text x="555" y="49">10</text>
+<line x1="295" y1="8" x2="295" y2="38" stroke="#333" stroke-width="2.5" />
+<g font-size="12" text-anchor="middle">
+<text x="35" y="54" fill="#e62525">-10</text>
+<text x="61" y="54" fill="#e62525">-9</text>
+<text x="87" y="54" fill="#e62525">-8</text>
+<text x="113" y="54" fill="#e62525">-7</text>
+<text x="139" y="54" fill="#e62525">-6</text>
+<text x="165" y="54" fill="#e62525">-5</text>
+<text x="191" y="54" fill="#e62525">-4</text>
+<text x="217" y="54" fill="#e62525">-3</text>
+<text x="243" y="54" fill="#e62525">-2</text>
+<text x="269" y="54" fill="#e62525">-1</text>
+<text x="295" y="55" fill="#000" font-size="15" font-weight="700">0</text>
+<text x="321" y="54" fill="#2a3cff">1</text>
+<text x="347" y="54" fill="#2a3cff">2</text>
+<text x="373" y="54" fill="#2a3cff">3</text>
+<text x="399" y="54" fill="#2a3cff">4</text>
+<text x="425" y="54" fill="#2a3cff">5</text>
+<text x="451" y="54" fill="#2a3cff">6</text>
+<text x="477" y="54" fill="#2a3cff">7</text>
+<text x="503" y="54" fill="#2a3cff">8</text>
+<text x="529" y="54" fill="#2a3cff">9</text>
+<text x="555" y="54" fill="#2a3cff">10</text>
 </g>
 </svg>
 </figure>

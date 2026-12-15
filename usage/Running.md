@@ -52,7 +52,7 @@ npm run preview    # 起一个本地静态服务预览产物
 
 交互原语实验台：开发模式看 <http://localhost:4321/lab/>，构建产物是 `dist/lab/index.html`。
 
-> 看两套风格：任意页面加 `?style=c` 或 `?style=a` 可直接指定（如 <http://localhost:4321/?style=a>，旧 `?theme=light|dark` 仍兼容）——**C =「素笺极简」（`#fafaf7` + 朱红，默认白天）**，**A =「墨蓝金线」（`#070b16` + 米金）**；平时点顶栏右上角的圆形图标按钮（月亮/太阳）切换，选择存在 `localStorage('mc-design-style')`，默认 C。设计规则见项目根 `DESIGN.md`，颜色真源是 `web/src/styles/tokens.css`。
+> 看两套风格：任意页面加 `?style=c` 或 `?style=a` 可直接指定（如 <http://localhost:4321/?style=a>，旧 `?theme=light|dark` 仍兼容）——**C =「简笔风趣卡通」（奶油纸 `#fffdf5` + 粗描边硬阴影，默认白天）**，**A =「黑板夜灯」（`#1e2430` + 粉笔黄 `#ffd166`）**；两套同一卡通骨架只换颜色。平时点顶栏右上角的圆形图标按钮（月亮/太阳）切换，选择存在 `localStorage('mc-design-style')`，默认 C。设计规则见项目根 `DESIGN.md`，颜色真源是 `web/src/styles/tokens.css`。
 
 ---
 
