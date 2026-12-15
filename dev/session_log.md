@@ -1044,3 +1044,9 @@
 - **用户要求**：「这里是更多」也要加上，我们有，但是要特别说明。
 - **改动**：`integers.md` 中「数索引」「代数索引」改连本站 `/topics/numbers/`、`/topics/algebra/` 并旁附 `原文↗`；「实数直线」「正数和负数的加法和减法」本站未收录，保留链数学乐原文；框内加 `.mc-orig-related__note` 特别说明条（本站按数学乐目录逐步补全，未收录先看原文）；`topics.css` 增 `.mc-orig-related__src` 与 `.mc-orig-related__note` 样式。
 - **验证**：`npm run build` 通过；版本 `0.29.2 → 0.29.3`。
+
+## 2026-12-15 会话条目：主题页版心加宽（v0.29.4）
+
+- **用户要求**：宽度比例增加。
+- **改动**：`topics.css` `.mc-topic` / `.mc-topic__head` / `.mc-topic__prose--faithful` 的 `max-width` 由 `46rem` 增到 `64rem`；`project_rules.md` 版心定稿同步改为 64rem。
+- **验证**：`npm run build` 通过；版本 `0.29.3 → 0.29.4`。
