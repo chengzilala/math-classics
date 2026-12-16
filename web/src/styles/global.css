@@ -537,7 +537,7 @@ html[data-style="a"] .mc-style__moon {
 .mc-progress__bar {
   margin-top: 12px;
   height: 8px;
-  border: 1.5px solid var(--outline);
+  border: 1px solid var(--line);
   border-radius: var(--progress-radius);
   background: var(--bg-2);
   overflow: hidden;
@@ -687,26 +687,30 @@ html[data-style="a"] .mc-style__moon {
 
 /* ---------- 命题页 ---------- */
 .mc-article {
-  padding-top: clamp(112px, 16vh, 160px);
+  max-width: 1040px;
+  margin-inline: auto;
+  padding-top: 96px;
 }
 
 .mc-proposition__head {
   max-width: 52rem;
-  padding-top: clamp(72px, 8vh, 104px);
+  margin-inline: auto;
   padding-bottom: clamp(28px, 5vw, 48px);
   border-bottom: 1px solid var(--mc-line);
+  text-align: center;
 }
 
 .mc-kicker {
   margin: 0;
-  font-size: 11px;
-  letter-spacing: 0.32em;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   color: var(--mc-accent);
 }
 
 .mc-proposition__head h1 {
   margin: 0.7rem 0 0;
-  font-family: var(--mc-serif);
+  font-family: var(--font);
   font-size: clamp(32px, 3.4vw, 46px);
   font-weight: var(--head-weight);
   line-height: 1.2;
@@ -715,11 +719,11 @@ html[data-style="a"] .mc-style__moon {
 }
 
 .mc-lead {
-  margin: 1.2rem 0 0;
+  margin: 12px auto 0;
   max-width: 44rem;
   color: var(--mc-ink-soft);
-  font-size: 15px;
-  line-height: 1.95;
+  font-size: 18px;
+  line-height: 1.65;
 }
 
 .mc-layout {
@@ -1364,35 +1368,14 @@ html[data-style="a"] .mc-footer {
     grid-template-columns: minmax(0, 1fr) 10rem;
   }
 
-  /* 全宽命题页：标题与摘要都靠左，摘要接在标题下方，行宽控制在可读范围 */
-  .mc-article--full .mc-proposition__head {
-    max-width: none;
-  }
-
-  .mc-article--full .mc-proposition__head h1 {
-    font-size: clamp(32px, 3.4vw, 46px);
-  }
-
-  .mc-article--full .mc-lead {
-    max-width: 34rem;
-    margin-top: clamp(18px, 2.2vw, 30px);
-    font-size: 16px;
-    line-height: 1.9;
-    text-wrap: pretty;
-  }
-
+  /* 命题页：1040 版心内两列（正文 + 右侧本页目录），摘要居中接在标题下方 */
   .mc-article--full .mc-layout {
-    grid-template-columns: minmax(0, 1fr) clamp(10rem, 12vw, 16rem);
-    gap: clamp(32px, 3.5vw, 64px);
+    grid-template-columns: minmax(0, 1fr) clamp(9rem, 10vw, 13rem);
+    gap: clamp(32px, 3.5vw, 56px);
   }
 
   .mc-article--full .mc-sections {
     max-width: none;
-  }
-
-  /* 正文块保持可读行长，分区标题与分隔线仍横跨整屏 */
-  .mc-article--full .mc-section > :not(.mc-section__head) {
-    max-width: 70rem;
   }
 
   .mc-toc {

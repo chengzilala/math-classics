@@ -52,7 +52,7 @@
 - 字体栈：`"Avenir Next", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif`（标题 / 正文 / 标签同一套）。**不引外部字体与 CDN**。 `[事实]`
 - 字重与字距 token：`--head-weight: 500`、`--head-track: 0`、`--eyebrow-weight: 700`、`--eyebrow-track: .12em`。 `[事实]`
 - 字号阶梯（实测）：
-  - 首页英雄标题 `--hero-size: clamp(36px, 3.6vw, 46px)`，首屏实际用 `clamp(38px, 3.8vw, 48px)` / 字重 500 / 行高 1.16 / 左对齐；`i` 句点用主蓝色 `[事实]`
+  - 首页英雄标题 `--hero-size: clamp(36px, 3.6vw, 46px)`，首屏实际用 `clamp(38px, 3.8vw, 48px)` / 字重 500 / 行高 1.16 / 居中；`i` 句点用主蓝色 `[事实]`
   - 首屏导语 `--lead-size: 20px` / 行高 1.55；声明 `22px` / 500 / 1.5；补充说明 `18px` / 1.7 / muted `[事实]`
   - 区块标题 h2 `--h2-size: clamp(26px, 2.4vw, 34px)` / 500；`em` 用 `--mark` 下划荧光笔底 `[事实]`
   - 首页栏目卡标题 `--card-title-size: clamp(19px, 1.7vw, 22px)`；卡片说明 `16px` / 1.65 `[事实]`
@@ -61,13 +61,15 @@
   - 品牌标识：`BrandLogo.astro` 三种变体——顶栏横版（∞ SVG + 真实文字站名，字号 20px / 字重 700，≤640px 17px）、页脚竖版、首页符号（44px 蓝底圆角 10px，符号反白 26px）；独立 logo 静态 SVG 在 `web/public/assets/logo/`（思源黑体转曲，母版 `dev/logo/`）`[事实]`
   - 眉题 `.mc-eyebrow` 为纯文字蓝（14px / 700 / 字距 .12em，无边框无底色） `[事实]`
   - 正文 `18px`（手机 `17px`）/ 行高 1.65 `[事实]`
-- 阅读栏宽 `--text: 44rem`（≈704px）；主题页容器 980px。 `[事实]`
+- 阅读栏宽 `--text: 44rem`（≈704px）；主题页容器 1040px。 `[事实]`
 
 ## 4. Spacing & Layout（间距与布局）
 
-- 外框：`--wrap: 1160px`；左右留白 `--gutter: clamp(20px, 4vw, 48px)`。 `[事实]`
+- 外框：全站统一版心 **`1040px` 居中**（`margin-inline: auto`）；左右留白 `--gutter: clamp(20px, 4vw, 48px)`；`--wrap: 1160px` 仅作 token 保留。 `[事实]`
 - 区块上下留白 `--section-pad: 50px`；区块之间 `1px solid var(--line)` 细线。 `[事实]`
-- 首页首屏：左对齐、限宽 `1040px`（`.mc-hero__inner`），`padding: 46px var(--mc-gutter) 0`；品牌行 → 眉题 → 标题 → 声明 → 补充说明 → 胶囊主按钮 + ghost 次按钮 + 分享行 → 继续阅读卡片（560px）→ 四格统计数字（通栏左对齐，`≤560px` 改两列）。 `[事实]`
+- 首页首屏：**居中单栏**、限宽 `1040px`（`.mc-hero__inner`，`text-align: center`）；品牌行 → 眉题 → 标题 → 声明 → 补充说明 → 胶囊主按钮 + ghost 次按钮 + 分享行 → 继续阅读卡片（560px 居中）→ 四格统计数字（1040 内四格居中，`≤560px` 改两列）；各区块头 `.mc-home-head` 居中。 `[事实]`
+- 各页页头统一居中（`.mc-topic__head` / `.mc-section-page__head` / `.mc-proposition__head` / `.mc-lab__head` / `.mc-line-hero` / 关于头区）：封面图置顶 → 眉题 → h1 → 说明 → 原文链接；命题页在 1040 版心内两列（正文 + 右侧目录）。 `[事实]`
+- 铁律：改版后旧卡通风残留（`2px` 描边、hover 位移、硬阴影、`--mc-serif` 标题、`--sun` 黄底）一律清掉，只保留 1px 细边 + 蓝软阴影 + 系统黑体。 `[事实]`
 - 卡片：`--card-gap: 18px`、`--card-pad: 22px 22px 20px`、白底 + 1px 细边 + 圆角 10px + 无阴影；hover 上浮 2px + 蓝色软阴影 `0 6px 18px rgba(15,130,242,.1)`。 `[事实]`
 - 本机进度条：1px 细边、10px 圆角、无阴影。 `[事实]`
 - 断点主档：`1100 / 1024 / 900 / 640`；另有组件局部 `960 / 760 / 560`。 `[事实]`
@@ -104,6 +106,7 @@
 - 2026-12-16：**品牌标识全面接入**——C 无穷丝带 ∞ + 霞鹜文楷 Bold 标准字（母版 `dev/logo/`）取代旧「乐」方章：顶栏横版 / 页脚竖版 / 首页符号徽章，简繁两套字形 + 深色反白；favicon 全套 + `site.webmanifest`（`theme_color #1F4E86`）+ `og.png` 1200×630 重做。
 - 2026-12-16：**logo 标准字改用思源黑体 Noto Sans SC Bold**（用户认为首页黑体更合适）——替换霞鹜文楷，`dev/logo/fonts/noto-sans-sc-700{,-hant}.json` 转曲，重跑 `build_kit.py` 更新母版、站点 SVG 与 `og.png`。
 - 2026-12-17：**全站视觉改为 Polypad 风格并上线（v0.53.0）**——以 `polypad.amplify.com/cn/` 为准：纯白底、墨色 `#3a3645`、主蓝 `#0f82f2`、1px 细边无硬阴影、10px 圆角、系统黑体、大留白、首屏左对齐；深色模式改深靛底 `#171b26`；真源落回 `tokens.css` / `global.css` / `topics.css` / `index.astro` / `[line]/index.astro`；`dev/polypad-site-demo/polypad-override.css` 留作取值蓝本。
+- 2026-12-17：**全站居中与布局统一（v0.54.0）**——修上一版「首页首屏左对齐、多页排版错乱」：全站统一 1040px 版心居中；首页首屏 / 按钮 / 继续阅读 / 统计 / 区块头居中；分类页封面图置顶全居中；主题页 1040；命题页 1040 两列；关于 / 实验台 / 进度页居中；清掉 `lab.css` / `progress.astro` / `about.astro` / 6 个交互组件残留的 2px 描边、位移 hover、硬阴影、`--mc-serif` 标题与 `--sun` 黄底；继续阅读进度条底色改 `var(--mc-line)` 适配深色。
 
 ## 内容页版式（2026-12-15 暂定）
 
@@ -118,6 +121,7 @@
   - `.mc-orig-related`：「这里是更多：」— 站内优先 + 原文↗ + 特别说明条
   - `.mc-orig-defpage__*`：原页词典定义页版式（`definitions/scale-drawing.html`）——`__top`（沙色圆角头：「……的定义」小字 + 大词 + 「更多……」右浮）、`__mid`（右浮图 + 定义正文）、`__bot`（居中交互）、`__see`（「另见：」胶囊链），≤690px 去掉 `__mid` 内边距
   - 4 个新交互（`mif-widgets.ts`，照原页脚本移植）：`exponent-calc` 乘方计算器（底数与指数两个输入，实时算 aⁿ，含负指数 / 0 指数）、`sqrt-slider` 平方与平方根双滑块、`sci-notation` 数字→科学记数法、`sci-notation-num` 科学记数法→数字
+  - 代数章交互（专属模块，`initMifWidgets()` 末尾按 kind 分发）：`mif-widgets-equations.ts`（`balance-scale` 天平与等式、`equation-graph` 方程组图解）、`mif-widgets-functions.ts`（`line-grapher` 一次函数画图、`line-slope` 斜率）、`mif-widgets-inequalities.ts`（`ineq-ratio-line` 不等式数轴）、`mif-widgets-polynomials.ts`（`expand-abc` / `expand-3x6` / `expand-3am5` / `expand-2x-xa` / `expand-a-2bc` 逐步展开动画、`binom-prod-a/b/c` 乘法公式动画，支持上一步 / 下一步 / 重来）、`mif-widgets-exponents-roots.ts`（`exponent-graph` 分数指数滑块画 y=x^(m/n)）、`mif-widgets-advanced-algebra.ts`（`vector-widget` 拖动向量看分量与模、`vector-xy` 分量着色箭头）
 - 图示一律自绘 SVG / canvas（不热链原站图片），颜色、刻度、字号照原页还原；页面外壳（顶栏、面包屑、页脚）保留本站样式。
 - 一级列表页复刻（2026-12-16，`/topics/numbers/` = 数学乐 `numbers/index.html`）：`NumbersIndex.astro` 照原页排 21 个小节；`.mc-mif-index` 内用 `.mc-mif__list`（蓝色胶囊条目）、`.mc-mif__box-row`（顶部三个目录框）、`.mc-mif__float-rt` / `__float-lt`（浮动配图与 1010 / F87A / 132 / XVI / ≈ 大字）、`.mc-mif__related`（底部署名框）；原页 14 张图片存 `web/public/images/`（按 `numbers/` `style/` `fractions/` `geometry/` `algebra/` 分目录，不热链）。页面保留面包屑、居中标题、原文链接、页脚「本页图示来自数学乐原页」与「本站课程导航」（旧 7 章入口不丢）。
 - 状态：暂定，后续按用户新要求迭代。

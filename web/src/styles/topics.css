@@ -77,8 +77,8 @@
 .mc-topic-card:focus-visible {
   border-color: var(--mc-accent);
   background: var(--panel-2);
-  transform: translate(-2px, -3px);
-  box-shadow: var(--mc-shadow-pop-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(15, 130, 242, 0.1);
 }
 
 .mc-topic-card__meta {
@@ -115,6 +115,7 @@
   margin: clamp(32px, 5vh, 48px) 0 0;
   color: var(--mc-ink-soft);
   font-size: 14px;
+  text-align: center;
 }
 
 .mc-topics__foot a {
@@ -123,7 +124,7 @@
 
 /* ---------- 单个主题 ---------- */
 .mc-topic {
-  max-width: 980px;
+  max-width: 1040px;
   margin: 0 auto;
   padding: 96px var(--mc-gutter) 60px;
 }
@@ -378,7 +379,7 @@
   padding: 1px 9px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: var(--sun);
+  background: var(--panel-2);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -556,8 +557,9 @@
 }
 
 .mc-section-card:hover {
-  transform: translate(-1px, -2px);
-  box-shadow: var(--mc-shadow-pop-strong);
+  border-color: var(--mc-accent);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(15, 130, 242, 0.1);
 }
 
 .mc-section-card__head {
@@ -614,7 +616,7 @@
   display: block;
   margin-top: 5px;
   height: 5px;
-  border: 1.5px solid var(--outline);
+  border: 0;
   background: var(--bg-2);
   border-radius: var(--progress-radius);
   overflow: hidden;
@@ -647,7 +649,7 @@
   align-items: center;
   gap: 5px;
   padding: 2px 9px;
-  border: 1.5px solid var(--mc-line-strong);
+  border: 1px solid var(--mc-line-strong);
   border-radius: var(--r-pill);
   background: var(--bg-2);
   color: var(--mc-ink-soft);
@@ -681,18 +683,20 @@
 
 /* ---------- 分类页 ---------- */
 .mc-section-page {
-  max-width: 72rem;
+  max-width: 1040px;
   margin: 0 auto;
-  padding: clamp(96px, 12vh, 132px) 0 96px;
+  padding: 96px 0;
 }
 
-/* 分类页头部：右侧放该大类的简笔画封面（与首页卡片图标同一张 SVG） */
+/* 分类页头部：与主题页同一套居中排版，简笔画封面居中置顶 */
 .mc-section-page__head {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 24px;
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  max-width: none;
+  gap: 18px;
+  max-width: 52rem;
+  margin: 0 auto 22px;
+  text-align: center;
 }
 
 .mc-section-page__headtext {
@@ -700,8 +704,9 @@
 }
 
 .mc-section-page__art {
-  width: 132px;
-  height: 132px;
+  order: -1;
+  width: 96px;
+  height: 96px;
   color: var(--mc-ink);
 }
 
@@ -798,7 +803,7 @@
 .mc-chapter__badge {
   flex: none;
   padding: 1px 8px;
-  border: 1.5px dashed var(--outline);
+  border: 1px dashed var(--line-strong);
   border-radius: 999px;
   font-size: 10px;
   letter-spacing: 0.04em;
@@ -1560,8 +1565,8 @@
   }
 
   .mc-section-page__art {
-    width: 84px;
-    height: 84px;
+    width: 72px;
+    height: 72px;
   }
 }
 
@@ -2396,7 +2401,7 @@
 .mc-mine__bar {
   height: 8px;
   margin-top: 10px;
-  border: 1.5px solid var(--outline);
+  border: 0;
   border-radius: var(--progress-radius, 999px);
   background: var(--bg-2);
   overflow: hidden;

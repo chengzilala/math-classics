@@ -233,10 +233,21 @@ const searchIndex = curriculum.flatMap((section) =>
 
   .mc-topics__legend {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
+    justify-content: center;
     gap: 8px;
     margin: 14px 0 0;
     font-size: 12px;
     color: var(--mc-muted);
+    text-align: center;
+  }
+
+  .mc-topics__search {
+    margin-inline: auto;
+  }
+
+  .mc-topics__search label {
+    text-align: center;
   }
 </style>

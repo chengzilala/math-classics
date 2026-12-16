@@ -1,35 +1,40 @@
 /* 实验台 / lab 组件库样式：只用主题变量，不引入外部依赖 */
 
 .mc-lab {
-  padding: clamp(96px, 12vh, 140px) 0 96px;
+  max-width: 1040px;
+  margin-inline: auto;
+  padding: 96px 0;
 }
 
 .mc-lab__head {
   max-width: 46rem;
-  margin-bottom: clamp(36px, 6vh, 64px);
+  margin: 0 auto clamp(36px, 6vh, 64px);
+  text-align: center;
 }
 
 .mc-lab__head h1 {
   margin: 0 0 16px;
-  font-family: var(--mc-serif);
-  font-size: clamp(32px, 4.4vw, 56px);
+  font-family: var(--font);
+  font-size: clamp(32px, 3.4vw, 46px);
   font-weight: var(--head-weight);
   line-height: 1.2;
   letter-spacing: var(--head-track);
 }
 
 .mc-lab__head p {
-  margin: 0;
+  margin: 10px auto 0;
   color: var(--mc-ink-soft);
   max-width: 40rem;
+  font-size: 18px;
+  line-height: 1.65;
 }
 
 /* 样张页顶部提示条 */
 .mc-lab-banner {
   margin: 0 0 clamp(28px, 4vh, 44px);
   padding: 14px 18px;
-  border: 2px solid var(--outline);
-  border-radius: var(--r-sm);
+  border: 1px solid var(--line);
+  border-radius: 10px;
   background: var(--panel-2);
   color: var(--mc-ink-soft);
   font-size: 14px;
@@ -64,10 +69,11 @@
 .mc-lab__section-title {
   display: flex;
   align-items: baseline;
+  justify-content: center;
   gap: 14px;
   margin: 0 0 8px;
-  font-family: var(--mc-serif);
-  font-size: clamp(20px, 2.4vw, 27px);
+  font-family: var(--font);
+  font-size: 26px;
   font-weight: var(--head-weight);
   letter-spacing: var(--head-track);
 }
@@ -84,13 +90,14 @@
   margin: 0 0 24px;
   color: var(--mc-muted);
   font-size: 14px;
+  text-align: center;
 }
 
 /* ---------- 卡片 ---------- */
 
 .mc-lab-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
   gap: 18px;
 }
 
@@ -99,8 +106,8 @@
   flex-direction: column;
   gap: 14px;
   padding: 22px 24px;
-  border: 2px solid var(--outline);
-  border-radius: var(--r);
+  border: 1px solid var(--line);
+  border-radius: 10px;
   background: var(--mc-panel);
   box-shadow: var(--mc-shadow-pop);
 }
@@ -114,7 +121,7 @@
 
 .mc-lab-card__head h3 {
   margin: 0;
-  font-family: var(--mc-serif);
+  font-family: var(--font);
   font-size: 19px;
   font-weight: var(--head-weight);
   letter-spacing: var(--head-track);
@@ -140,7 +147,7 @@
 .mc-lab-readout {
   margin: 10px 0 0;
   padding: 8px 12px;
-  border-left: 2px solid var(--mc-line-strong);
+  border-left: 2px solid var(--line-strong);
   border-radius: 0 var(--r-sm) var(--r-sm) 0;
   background: color-mix(in srgb, var(--fg) 3%, transparent);
   color: var(--mc-ink-soft);
@@ -405,7 +412,7 @@
 
 .mc-lab-demo {
   padding: 22px 24px;
-  border: 2px solid var(--outline);
+  border: 1px solid var(--line);
   border-radius: var(--card-radius);
   background: var(--mc-panel);
   box-shadow: var(--mc-shadow-pop);
@@ -413,7 +420,7 @@
 
 .mc-lab-demo h3 {
   margin: 0 0 6px;
-  font-family: var(--mc-serif);
+  font-family: var(--font);
   font-size: 19px;
   letter-spacing: 0.05em;
 }

@@ -94,7 +94,7 @@ const dimensions = [
 <style>
   .mc-about-page__body {
     max-width: 46rem;
-    margin-top: clamp(30px, 5vh, 46px);
+    margin: clamp(30px, 5vh, 46px) auto 0;
   }
 
   .mc-about-page__block {
@@ -107,8 +107,8 @@ const dimensions = [
 
   .mc-about-page__block h2 {
     margin: 0 0 12px;
-    font-family: var(--mc-serif);
-    font-size: clamp(20px, 2.2vw, 25px);
+    font-family: var(--font);
+    font-size: 26px;
     font-weight: var(--head-weight);
     letter-spacing: var(--head-track);
   }
@@ -116,8 +116,8 @@ const dimensions = [
   .mc-about-page__block p {
     margin: 0 0 12px;
     color: var(--mc-ink-soft);
-    font-size: 15px;
-    line-height: 1.95;
+    font-size: 18px;
+    line-height: 1.65;
   }
 
   .mc-about-page__list {
@@ -133,12 +133,12 @@ const dimensions = [
     flex-wrap: wrap;
     gap: 4px 12px;
     padding: 10px 14px;
-    border: 2px solid var(--outline);
-    border-radius: var(--r-sm);
+    border: 1px solid var(--line);
+    border-radius: 10px;
     background: var(--mc-panel);
-    box-shadow: 2px 2px 0 var(--outline);
-    font-size: 14px;
-    line-height: 1.8;
+    box-shadow: none;
+    font-size: 15px;
+    line-height: 1.7;
     color: var(--mc-ink-soft);
   }
 

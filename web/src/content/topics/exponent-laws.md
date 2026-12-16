@@ -232,4 +232,255 @@ updated: "2026-12-16"
 • 对于 <b>x<sup>m</sup> / x<sup>n</sup></b>，需要 <b>x ≠ 0</b>，因为不能除以零。<br>
 • 对于 <b>x<sup>m/n</sup></b>，如果 <b>n</b> 是偶数，那么要 <b>x ≥ 0</b>，以免出现<a href="https://www.mathsisfun.com/numbers/complex-numbers.html" target="_blank" rel="noopener">复数根</a>。 </div>
 
-<!-- LAWS_PART_2 -->
+<h2>定律解释</h2>
+
+<p>上面最前面的三条定律（<span class="mc-orig-large">x<sup>1</sup> = x</span>、<span class="mc-orig-large">x<sup>0</sup> = 1</span> 和 <span class="mc-orig-large">x<sup>-1</sup> = 1/x</span>）只是指数自然序列的一部分。看看这个：</p>
+<div class="mc-orig-simple-table">
+
+<table class="mc-orig-center" style="border-collapse: separate; border-spacing: 5px;">
+<tr style="text-align:center;">
+<th scope="col" colspan="4">例子：5 的幂</th>
+</tr>
+<tr>
+<td style="text-align:center;">&nbsp;</td>
+<td style="text-align:center;">……依此类推……</td>
+<td style="text-align:center;">&nbsp;</td>
+<td rowspan="7"><img src="/images/algebra/larger-smaller-5.svg" alt="5 的幂向上每层大 5 倍、向下每层小 5 倍的示意图" height="199" width="69"></td>
+</tr>
+<tr>
+<td><b>5<sup>2</sup></b></td>
+<td><b>1 × 5 × 5</b></td>
+<td>25</td>
+</tr>
+<tr>
+<td><b>5<sup>1</sup></b></td>
+<td><b>1 × 5</b></td>
+<td>5</td>
+</tr>
+<tr>
+<td><b>5<sup>0</sup></b></td>
+<td><b>1</b></td>
+<td>1</td>
+</tr>
+<tr>
+<td><b>5<sup>-1</sup></b></td>
+<td><b>1 ÷ 5</b></td>
+<td>0.2</td>
+</tr>
+<tr>
+<td><b>5<sup>-2</sup></b></td>
+<td><b>1 ÷ 5 ÷ 5</b></td>
+<td>0.04</td>
+</tr>
+<tr>
+<td style="text-align:center;">&nbsp;</td>
+<td style="text-align:center;">……依此类推……</td>
+<td style="text-align:center;">&nbsp;</td>
+</tr>
+</table>
+</div>
+
+<p>盯着那张表看一会儿……注意正指数、零指数和负指数其实是同一个模式的一部分，也就是指数变大（或变小）时，结果就变成 5 倍大（或 5 倍小）。</p>
+
+<h2>定律 x<sup>m</sup>x<sup>n</sup> = x<sup>m+n</sup></h2>
+
+<p class="mc-orig-indent50px">对于 x<sup>m</sup>x<sup>n</sup>，我们最后把「x」乘了多少次？<i>答案：</i>先乘「m」次，<b>再</b>乘「n」次，一共「m+n」次。</p>
+
+<div class="mc-orig-example">
+<h3>例子：x<sup>2</sup>x<sup>3</sup> = (xx)(xxx) = xxxxx = x<sup>5</sup></h3>
+
+<p class="mc-orig-indent50px">所以，x<sup>2</sup>x<sup>3</sup> = x<sup>(2+3)</sup> = x<sup>5</sup></p>
+</div>
+
+<h2>定律 x<sup>m</sup>/x<sup>n</sup> = x<sup>m-n</sup></h2>
+
+<p class="mc-orig-indent50px">和上一个例子一样，我们最后把「x」乘了多少次？答案：先乘 <b>m</b> 次，然后<b>约掉</b>其中 <b>n</b> 次乘法（因为我们在除），剩下 <b>m−n</b> 次。</p>
+
+<div class="mc-orig-example">
+<h3>例子：2<sup>4</sup>/2<sup>2</sup> = (2×2×2×2) / (2×2) = 2×2 = 4</h3>
+
+</div>
+
+<div class="mc-orig-example">
+<h3>例子：x<sup>4</sup>/x<sup>2</sup> = (xxxx) / (xx) = xx = x<sup>2</sup></h3>
+
+<p class="mc-orig-indent50px">所以，x<sup>4</sup>/x<sup>2</sup> = x<sup>(4-2)</sup> = x<sup>2</sup></p>
+</div>
+
+<p class="mc-orig-indent50px">（记住 <b>x</b>/<b>x</b> = 1，所以每当你看到「线上」有一个 <b>x</b>、「线下」也有一个 <b>x</b>，就可以把它们约掉。）</p>
+<p>这条定律也能告诉你为什么 <b>x<sup>0</sup>=1</b>：</p>
+
+<div class="mc-orig-example">
+<h3>例子：x<sup>2</sup>/x<sup>2</sup> = <b><b>x<sup>2-2</sup></b> = <b>x<sup>0</sup></b> =1</b></h3>
+
+</div>
+
+<h2>定律 (x<sup>m</sup>)<sup>n</sup> = x<sup>mn</sup></h2>
+
+<p class="mc-orig-indent50px">先乘「m」次。然后<b>要把这件事做「n」次</b>，一共 m×n 次。</p>
+
+<div class="mc-orig-example">
+<h3>例子：(x<sup>3</sup>)<sup>4</sup> = (xxx)<sup>4</sup> = (xxx)(xxx)(xxx)(xxx) = xxxxxxxxxxxx = x<sup>12</sup></h3>
+
+<p class="mc-orig-indent50px">所以 (x<sup>3</sup>)<sup>4</sup> = x<sup>3×4</sup> = x<sup>12</sup></p>
+</div>
+
+<h2>定律 (xy)<sup>n</sup> = x<sup>n</sup>y<sup>n</sup></h2>
+
+<p class="mc-orig-indent50px">要说明这一条怎么成立，只要想着像这个例子里那样，把所有「x」和「y」重新排列：</p>
+
+<div class="mc-orig-example">
+<h3>例子：(xy)<sup>3</sup> = (xy)(xy)(xy) = xyxyxy = xxxyyy = (xxx)(yyy) = x<sup>3</sup>y<sup>3</sup></h3>
+
+</div>
+
+<h2>定律 (x/y)<sup>n</sup> = x<sup>n</sup>/y<sup>n</sup></h2>
+
+<p class="mc-orig-indent50px">和上一个例子类似，只要把「x」和「y」重新排列</p>
+
+<div class="mc-orig-example">
+<h3>例子：(x/y)<sup>3</sup> = (x/y)(x/y)(x/y) = (xxx)/(yyy) = x<sup>3</sup>/y<sup>3</sup></h3>
+
+</div>
+
+<h2>定律 &nbsp; x<sup>m/n</sup> &nbsp;= <span class="mc-orig-nthroot" style="font-size:75%;display:inline-block;margin-left:-0.5em;transform:translateX(0.8em) translateY(-1em);">n</span><span style="font-size:110%;">√</span><span class="mc-orig-overline">x<sup>m</sup></span> &nbsp;= (<span class="mc-orig-nthroot" style="font-size:75%;display:inline-block;margin-left:-0.5em;transform:translateX(0.8em) translateY(-1em);">n</span><span style="font-size:110%;">√</span><span class="mc-orig-overline">x</span> )<sup>m</sup></h2>
+
+<p class="mc-orig-indent50px">好，这一条稍微复杂一点！</p>
+<p class="mc-orig-indent50px">我建议你先读<a href="https://www.mathsisfun.com/algebra/exponent-fractional.html" target="_blank" rel="noopener">分数指数</a>，这样会更好理解。</p>
+<p class="mc-orig-indent50px">总之，重要的想法是：</p>
+<p class="mc-orig-indent50px mc-orig-center"><span class="mc-orig-larger">x<sup>1/<b>n</b></sup> = x 的 <b>n</b> 次方根</span></p>
+<p class="mc-orig-indent50px">所以像 <span class="mc-orig-large">4<sup>3/2</sup></span> 这样的分数指数，其实是说做一次<b>立方</b>（3）和一次<b>平方根</b>（1/2），顺序随意，像这样：</p>
+
+<div class="mc-orig-example">
+<h3>例子：4<sup>3/2</sup></h3>
+
+<div class="mc-orig-two">
+<div class="mc-orig-lt">4<sup>3/2</sup></div>
+<div class="mc-orig-rt"> = ( <span class="mc-orig-nthroot" style="font-size:75%;display:inline-block;margin-left:-0.5em;transform:translateX(0.8em) translateY(-1em);">2</span><span style="font-size:120%;">√</span><span class="mc-orig-overline">4</span> )<sup>3</sup> = 2<sup>3</sup> = 8</div>
+<div class="mc-orig-lt"><i>或者</i></div>
+<div class="mc-orig-rt"> = <span class="mc-orig-nthroot" style="font-size:75%;display:inline-block;margin-left:-0.5em;transform:translateX(0.8em) translateY(-1em);">2</span><span style="font-size:120%;">√</span><span class="mc-orig-overline">4<sup>3</sup></span> = <span class="mc-orig-nthroot" style="font-size:75%;display:inline-block;margin-left:-0.5em;transform:translateX(0.8em) translateY(-1em);">2</span><span style="font-size:120%;">√</span><span class="mc-orig-overline">64</span> = 8</div>
+</div>
+
+</div>
+
+<p class="mc-orig-indent50px">只要记得分数里 <b>m/n = m × (1/n)</b>：</p>
+
+<div class="mc-orig-example">
+<h3>例子：x<sup>(<span class="mc-orig-f"><u>m</u><em>n</em></span>)</sup> &nbsp;=&nbsp; x<sup>(m × <span class="mc-orig-f"><u>1</u><em>n</em></span>)</sup> &nbsp;=&nbsp; (x<sup>m</sup>)<sup>1/n</sup> &nbsp;=&nbsp; <span class="mc-orig-nthroot" style="font-size:75%;display:inline-block;margin-left:-0.5em;transform:translateX(0.8em) translateY(-1em);">n</span><span style="font-size:120%;">√</span><span class="mc-orig-overline">x<sup>m</sup></span></h3>
+
+</div>
+
+<p class="mc-orig-indent50px">顺序无关紧要，所以 <b>m/n = (1/n) × m</b> 也同样成立：</p>
+
+<div class="mc-orig-example">
+<h3>例子：x<sup>(<span class="mc-orig-f"><u>m</u><em>n</em></span>)</sup> &nbsp;=&nbsp; x<sup>(<span class="mc-orig-f"><u>1</u><em>n</em></span> × m)</sup> &nbsp;=&nbsp; (x<sup>1/n</sup>)<sup>m</sup> &nbsp;=&nbsp; (<span class="mc-orig-nthroot" style="font-size:75%;display:inline-block;margin-left:-0.5em;transform:translateX(0.8em) translateY(-1em);">n</span><span style="font-size:120%;">√</span><span class="mc-orig-overline">x</span> )<sup>m</sup></h3>
+
+</div>
+
+<h2>指数的指数……</h2>
+
+<p>这个例子呢？</p>
+<p class="mc-orig-largest mc-orig-center">4<sup>3<sup>2</sup></sup></p>
+<p>我们先算<b>最上面</b>的指数，所以这样计算：</p>
+
+<table style="border: 0; margin:auto;">
+<tr>
+<td style="text-align:right;">从……开始：</td>
+<td>&nbsp;</td>
+<td style="text-align:center;"><span class="mc-orig-large">4<sup>3<sup>2</sup></sup></span></td>
+</tr>
+<tr>
+<td style="text-align:right;">3<sup>2</sup> = 3×3：</td>
+<td>&nbsp;</td>
+<td style="text-align:center;"><span class="mc-orig-large">4<sup>9</sup></span></td>
+</tr>
+<tr>
+<td style="text-align:right;">4<sup>9</sup> = 4×4×4×4×4×4×4×4×4：</td>
+<td>&nbsp;</td>
+<td class="mc-orig-large mc-orig-center">262144</td>
+</tr>
+</table>
+<div class="mc-orig-gap"></div>
+
+<h2>就这样！</h2>
+
+<p><i>如果你觉得这些规则很难记住，那就记住这个：</i></p>
+<p class="mc-orig-center mc-orig-larger">只要你理解了页面开头的<br>
+<a href="#ideas">三个想法</a>，你就能自己把它们推出来：</p>
+<ul>
+<li>指数说在<b>乘法</b>里要<b>用这个数几次</b></li>
+<li><b>负指数</b>表示<b>除法</b></li>
+<li>像 <b>1/n</b> 这样的分数指数表示<b>开 n 次方根</b>： &nbsp; x<sup>(<span class="mc-orig-f"><u>1</u><em>n</em></span>)</sup> = <span class="mc-orig-nthroot" style="font-size:75%;display:inline-block;margin-left:-0.5em;transform:translateX(0.8em) translateY(-1em);">n</span><span style="font-size:120%;">√</span><span class="mc-orig-overline">x</span>&nbsp;</li>
+</ul>
+<div class="mc-orig-gap"></div>
+
+<h3>哦，还有一件事……如果 x = 0 呢？</h3>
+
+<table style="border: 0; margin:auto;">
+<tr>
+<td>正指数（n&gt;0）</td>
+<td style="width:20px;">&nbsp;</td>
+<td>0<sup>n</sup> = 0</td>
+</tr>
+<tr>
+<td>负指数（n&lt;0）</td>
+<td>&nbsp;</td>
+<td>0<sup>-n</sup> 是<b>没有定义的</b>（因为<a href="https://www.mathsisfun.com/numbers/dividing-by-zero.html" target="_blank" rel="noopener">除以 0</a> 没有定义）</td>
+</tr>
+<tr>
+<td>指数 = 0</td>
+<td>&nbsp;</td>
+<td>0<sup>0</sup> ……<i>嗯</i>……看下面！</td>
+</tr>
+</table>
+
+<div class="mc-orig-gap"></div>
+<div class="mc-orig-fun">
+
+<h3>0<sup>0</sup> 的怪事</h3>
+
+<p>对于 0<sup>0</sup> 的正确值，有不同的说法</p>
+<p>0<sup>0</sup> 可以是 1，也可能是 0，所以有人说它其实是「不确定的」：</p>
+
+<table class="mc-orig-center">
+<tr>
+<td rowspan="3"><img src="/images/style/question.gif" alt="问号图标" height="47" width="26"></td>
+<td>x<sup>0</sup> = 1，所以……</td>
+<td> 0<sup>0</sup> = 1</td>
+</tr>
+<tr>
+<td>0<sup>n</sup> = 0，所以……</td>
+<td> 0<sup>0</sup> = 0</td>
+</tr>
+<tr>
+<td>拿不准的时候……</td>
+<td>0<sup>0</sup> = <i>「不确定的」</i></td>
+</tr>
+</table>
+</div>
+
+<div class="mc-orig-gap"></div>
+<div class="mc-orig-questions">
+<span class="mc-orig-questions__badge">到你了：<small>（英语）</small></span>
+<a href="https://www.mathopolis.com/questions/q.php?id=323&amp;site=1&amp;qs=323_2215_2306_324_2216_2307_371_2217_2308_2309" target="_blank" rel="noopener">问题1&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2215&amp;site=1&amp;qs=323_2215_2306_324_2216_2307_371_2217_2308_2309" target="_blank" rel="noopener">问题2&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2306&amp;site=1&amp;qs=323_2215_2306_324_2216_2307_371_2217_2308_2309" target="_blank" rel="noopener">问题3&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=324&amp;site=1&amp;qs=323_2215_2306_324_2216_2307_371_2217_2308_2309" target="_blank" rel="noopener">问题4&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2216&amp;site=1&amp;qs=323_2215_2306_324_2216_2307_371_2217_2308_2309" target="_blank" rel="noopener">问题5&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2307&amp;site=1&amp;qs=323_2215_2306_324_2216_2307_371_2217_2308_2309" target="_blank" rel="noopener">问题6&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=371&amp;site=1&amp;qs=323_2215_2306_324_2216_2307_371_2217_2308_2309" target="_blank" rel="noopener">问题7&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2217&amp;site=1&amp;qs=323_2215_2306_324_2216_2307_371_2217_2308_2309" target="_blank" rel="noopener">问题8&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2308&amp;site=1&amp;qs=323_2215_2306_324_2216_2307_371_2217_2308_2309" target="_blank" rel="noopener">问题9&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2309&amp;site=1&amp;qs=323_2215_2306_324_2216_2307_371_2217_2308_2309" target="_blank" rel="noopener">问题10&nbsp;</a>
+</div>
+
+<div class="mc-orig-related">
+<span class="mc-orig-related__badge">这里是更多：</span>
+<ul class="mc-orig-related__list">
+<li><a href="https://www.mathsisfun.com/exponent.html" target="_blank" rel="noopener">指数</a></li>
+<li><a href="https://www.mathsisfun.com/algebra/exponent-fractional.html" target="_blank" rel="noopener">分数指数</a></li>
+<li><a href="https://www.mathsisfun.com/index-notation-powers.html" target="_blank" rel="noopener">10 的幂</a></li>
+<li><a href="https://www.mathsisfun.com/algebra/index.html" target="_blank" rel="noopener">代数菜单</a></li>
+</ul>
+<p class="mc-orig-related__note">特别说明：本站按数学乐目录逐步补全。以上 4 项先打开数学乐原文。</p>
+</div>

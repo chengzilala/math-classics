@@ -486,14 +486,14 @@ for (const topic of allTopics) {
 <!-- 全局样式：列表卡片由脚本动态创建，必须不带 Astro 作用域属性才能命中 -->
 <style is:global>
   .mc-topic.mc-progress-page {
-    max-width: 60rem;
+    max-width: 1040px;
   }
 
   .mc-progress-account {
-    margin: 14px 0 0;
+    margin: 14px auto 0;
     padding: 12px 16px;
-    border: 2px dashed var(--line-strong);
-    border-radius: var(--r-sm);
+    border: 1px solid var(--line);
+    border-radius: 10px;
     color: var(--mc-ink-soft);
     font-size: 13px;
     line-height: 1.7;
@@ -522,22 +522,20 @@ for (const topic of allTopics) {
 
   .mc-sync-btn {
     padding: 5px 14px;
-    border: 2px solid var(--outline);
+    border: 0;
     border-radius: var(--r-pill);
     background: var(--mc-accent);
     color: var(--on-accent);
     font: inherit;
     font-size: 13px;
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.5;
     cursor: pointer;
-    transition: background-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease),
-      transform var(--dur-fast) var(--ease);
+    transition: background-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
   }
 
   .mc-sync-btn:hover {
-    transform: translate(-1px, -2px);
-    box-shadow: 2px 3px 0 var(--outline);
+    background: var(--accent-2);
   }
 
   .mc-sync-toggle {
@@ -570,14 +568,14 @@ for (const topic of allTopics) {
     flex-direction: column;
     gap: 4px;
     padding: 18px 20px 16px;
-    border: 2px solid var(--outline);
+    border: 1px solid var(--line);
     border-radius: var(--card-radius);
     background: var(--mc-panel);
     box-shadow: var(--mc-shadow-pop);
   }
 
   .mc-pstat b {
-    font-family: var(--mc-serif);
+    font-family: var(--font);
     font-size: clamp(22px, 2.6vw, 30px);
     font-weight: var(--head-weight);
     line-height: 1.25;
@@ -608,7 +606,7 @@ for (const topic of allTopics) {
   .mc-pfilters button,
   .mc-paction {
     padding: 6px 14px;
-    border: 2px solid var(--outline);
+    border: 1px solid var(--line);
     border-radius: var(--r-pill);
     background: var(--mc-panel);
     color: var(--mc-ink-soft);
@@ -618,7 +616,7 @@ for (const topic of allTopics) {
     line-height: 1.5;
     cursor: pointer;
     transition: background-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease),
-      transform var(--dur-fast) var(--ease);
+      border-color var(--dur-fast) var(--ease);
   }
 
   .mc-pfilters button span {
@@ -639,15 +637,15 @@ for (const topic of allTopics) {
 
   .mc-pfilters button:hover,
   .mc-paction:hover {
-    transform: translate(-1px, -2px);
-    box-shadow: 2px 3px 0 var(--outline);
+    border-color: var(--mc-accent);
+    color: var(--mc-accent);
   }
 
   .mc-progress-empty {
     margin: 22px 0 0;
     padding: 20px;
-    border: 2px dashed var(--line-strong);
-    border-radius: var(--r);
+    border: 1px dashed var(--line-strong);
+    border-radius: 10px;
     color: var(--mc-ink-soft);
     font-size: 14px;
     text-align: center;
@@ -667,7 +665,7 @@ for (const topic of allTopics) {
 
   .mc-pcard {
     padding: 18px 20px;
-    border: 2px solid var(--outline);
+    border: 1px solid var(--line);
     border-radius: var(--card-radius);
     background: var(--mc-panel);
     box-shadow: var(--mc-shadow-pop);
@@ -684,7 +682,7 @@ for (const topic of allTopics) {
 
   .mc-pcard__tag {
     padding: 1px 9px;
-    border: 2px solid var(--outline);
+    border: 0;
     border-radius: var(--r-pill);
     background: var(--mc-accent-soft);
     color: var(--mc-accent);
@@ -694,7 +692,7 @@ for (const topic of allTopics) {
 
   .mc-pcard__badge {
     padding: 1px 9px;
-    border: 2px solid var(--outline);
+    border: 0;
     border-radius: var(--r-pill);
     background: var(--mc-panel-2);
     color: var(--mc-blue);
@@ -721,7 +719,7 @@ for (const topic of allTopics) {
     flex-wrap: wrap;
     align-items: baseline;
     gap: 4px 10px;
-    font-family: var(--mc-serif);
+    font-family: var(--font);
     font-size: clamp(19px, 2.2vw, 23px);
     font-weight: var(--head-weight);
     letter-spacing: var(--head-track);
@@ -741,9 +739,9 @@ for (const topic of allTopics) {
   }
 
   .mc-pcard__bar {
-    height: 10px;
+    height: 6px;
     margin-top: 12px;
-    border: 2px solid var(--outline);
+    border: 0;
     border-radius: var(--r-pill);
     background: var(--mc-bg-2);
     overflow: hidden;
@@ -802,14 +800,14 @@ for (const topic of allTopics) {
   .mc-pdanger {
     margin-top: clamp(36px, 6vh, 56px);
     padding: 18px 20px;
-    border: 2px solid var(--mc-wrong);
+    border: 1px solid var(--mc-wrong);
     border-radius: var(--card-radius);
     background: var(--mc-panel);
   }
 
   .mc-pdanger h2 {
     margin: 0 0 6px;
-    font-family: var(--mc-serif);
+    font-family: var(--font);
     font-size: 18px;
     color: var(--mc-wrong);
   }
@@ -823,7 +821,7 @@ for (const topic of allTopics) {
 
   .mc-pdanger__btn {
     padding: 7px 16px;
-    border: 2px solid var(--mc-wrong);
+    border: 1px solid var(--mc-wrong);
     border-radius: var(--r-pill);
     background: var(--mc-panel);
     color: var(--mc-wrong);
@@ -842,7 +840,7 @@ for (const topic of allTopics) {
   .mc-pdialog {
     max-width: min(24rem, calc(100vw - 32px));
     padding: 22px 24px 18px;
-    border: 2px solid var(--outline);
+    border: 1px solid var(--line);
     border-radius: var(--card-radius);
     background: var(--mc-panel);
     color: var(--mc-ink);
@@ -855,7 +853,7 @@ for (const topic of allTopics) {
 
   .mc-pdialog h2 {
     margin: 0 0 8px;
-    font-family: var(--mc-serif);
+    font-family: var(--font);
     font-size: 20px;
   }
 
@@ -874,7 +872,7 @@ for (const topic of allTopics) {
 
   .mc-pdialog__actions button {
     padding: 6px 14px;
-    border: 2px solid var(--outline);
+    border: 1px solid var(--line);
     border-radius: var(--r-pill);
     font: inherit;
     font-size: 13px;

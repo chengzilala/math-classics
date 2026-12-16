@@ -133,13 +133,17 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
 <style>
   .mc-line-page {
+    max-width: 1040px;
+    margin-inline: auto;
     padding: 104px 0 64px;
   }
 
   .mc-line-hero {
     max-width: 52rem;
+    margin-inline: auto;
     padding-bottom: 24px;
     border-bottom: 1px solid var(--mc-line);
+    text-align: center;
   }
 
   .mc-line-hero h1 {
@@ -152,7 +156,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
   }
 
   .mc-line-hero .mc-lead {
-    margin-top: 12px;
+    margin: 12px auto 0;
     max-width: 39rem;
     font-size: 18px;
     line-height: 1.65;

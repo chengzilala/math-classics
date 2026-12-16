@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="zh-CN" data-variant="e">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mathigon 风格背景 · 方案对比 Demo</title>
+<style>
+  :root {
+    --accent: #0f82f2;
+    --accent-2: #0a6fdc;
+    --fg: #3a3645;
+    --muted: #77738a;
+    --line: #e6e4ec;
+    --bg: #ffffff;
+    --bg-2: #f7f7f8;
+    --font: "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+    --bar-h: 58px;
+    --ease: cubic-bezier(.2, .7, .2, 1);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font);
+    font-size: 18px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  ul, ol { margin: 0; padding: 0; list-style: none; }
+  h1, h2, h3, p { margin: 0; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  .wrap { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); }
+
+  /* ============ Demo 控制条 ============ */
+  .demo-bar {
+    position: sticky; top: 0; z-index: 100;
+    height: var(--bar-h);
+    display: flex; align-items: center; gap: 14px;
+    padding: 0 18px;
+    background: #14161f;
+    color: #fff;
+    overflow-x: auto;
+    white-space: nowrap;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+  }
+  .demo-bar__title { font-size: 13px; font-weight: 700; letter-spacing: .04em; color: #b9c0d6; flex: none; }
+  .demo-tabs { display: flex; gap: 8px; }
+  .demo-tab {
+    flex: none;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    color: #c9d0e6;
+    border: 1px solid rgba(255,255,255,.22);
+    transition: background-color .2s, color .2s, border-color .2s;
+  }
+  .demo-tab:hover { border-color: rgba(255,255,255,.5); color: #fff; }
+  .demo-tab[aria-pressed="true"] { background: #0f82f2; border-color: #0f82f2; color: #fff; }
+  .demo-bar__note { font-size: 12px; color: #8f97b3; margin-left: auto; padding-right: 6px; }
+
+  /* ============ 站点顶栏（模拟） ============ */
+  .site-top {
+    position: sticky; top: var(--bar-h); z-index: 50;
+    height: 64px;
+    display: flex; align-items: center;
+    background: var(--top-bg, #fff);
+    color: var(--top-fg, var(--fg));
+    border-bottom: 1px solid var(--top-line, var(--line));
+    transition: background-color .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease);
+  }
+  .site-top__in { display: flex; align-items: center; gap: 22px; width: 100%; }
+  .site-brand { display: inline-flex; align-items: center; gap: 9px; font-size: 19px; font-weight: 700; letter-spacing: .01em; }
+  .site-brand i {
+    display: inline-grid; place-items: center;
+    width: 30px; height: 30px; border-radius: 8px;
+    background: var(--accent); color: #fff; font-style: normal; font-size: 18px; font-weight: 700;
+  }
+  .site-nav { display: flex; gap: 20px; font-size: 14.5px; color: var(--top-muted, var(--muted)); }
+  .site-nav a:hover { color: var(--accent); }
+  .site-top__right { margin-left: auto; display: flex; align-items: center; gap: 12px; font-size: 13.5px; color: var(--top-muted, var(--muted)); }
+  .site-top__btn {
+    border: 1px solid var(--top-line, var(--line));
+    border-radius: 8px; padding: 6px 12px;
+  }
+
+  /* ============ 首屏（hero） ============ */
+  .hero { position: relative; overflow: hidden; background: #fff; }
+  .hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .hero__bg--canvas { display: block; }
+  .hero__bg--doodle { display: none; }
+  .hero__bg--mesh { display: none; }
+  .hero__bg--data { display: none; }
+  .hero__scrim { position: absolute; inset: 0; pointer-events: none; display: none; }
+  .hero__inner { position: relative; z-index: 2; padding: 46px 0 0; max-width: 1040px; }
+  .hero__brand { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px; font-weight: 700; }
+  .hero__logo {
+    display: inline-grid; place-items: center;
+    width: 42px; height: 42px; border-radius: 10px;
+    background: var(--accent); color: #fff; font-size: 24px; font-weight: 700; line-height: 1;
+  }
+  .hero__name { font-size: 20px; }
+  .hero__lang { font-size: 12px; font-weight: 500; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); }
+  .hero__kicker { font-size: 14px; font-weight: 700; letter-spacing: .12em; color: var(--accent); margin-bottom: 18px; }
+  .hero__title { font-size: clamp(38px, 3.8vw, 48px); font-weight: 500; line-height: 1.16; letter-spacing: -.01em; color: var(--hero-fg, var(--fg)); }
+  .hero__title span { display: block; }
+  .hero__title i { color: var(--accent); font-style: normal; }
+  .hero__statement { margin-top: 26px; font-size: 22px; font-weight: 500; line-height: 1.5; color: var(--hero-fg, var(--fg)); }
+  .hero__statement a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .hero__lead { margin-top: 12px; font-size: 18px; line-height: 1.7; color: var(--hero-muted, var(--muted)); }
+  .hero__actions { margin-top: 26px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 44px; padding: 0 24px;
+    border-radius: 999px; font-size: 16px; font-weight: 500;
+    transition: background-color .2s, border-color .2s, color .2s;
+  }
+  .btn--solid { background: var(--accent); color: #fff; }
+  .btn--solid:hover { background: var(--accent-2); }
+  .btn--ghost { border: 1px solid var(--hero-btn-line, var(--line)); color: var(--hero-fg, var(--fg)); }
+  .btn--ghost:hover { border-color: var(--accent); color: var(--accent); }
+  .share { display: inline-flex; align-items: center; gap: 6px; margin-left: 14px; }
+  .share span {
+    display: inline-grid; place-items: center;
+    width: 30px; height: 30px; border-radius: 50%;
+    border: 1px solid var(--hero-btn-line, var(--line));
+    font-size: 11.5px; color: var(--hero-muted, var(--muted));
+  }
+  .continue {
+    margin-top: 30px; max-width: 560px;
+    padding: 14px 18px; border-radius: 10px;
+    background: var(--hero-card-bg, #fff);
+    border: 1px solid var(--hero-btn-line, var(--line));
+  }
+  .continue__row { display: flex; align-items: baseline; gap: 10px; justify-content: space-between; }
+  .continue__label { font-size: 12.5px; font-weight: 700; letter-spacing: .08em; color: var(--accent); }
+  .continue__title { font-size: 17px; font-weight: 600; flex: 1; color: var(--hero-fg, var(--fg)); }
+  .continue__pct { font-size: 13px; color: var(--hero-muted, var(--muted)); }
+  .continue__bar { display: block; height: 4px; border-radius: 2px; background: var(--hero-bar-bg, rgba(58,54,69,.12)); margin-top: 10px; overflow: hidden; }
+  .continue__bar i { display: block; width: 32%; height: 100%; background: var(--accent); border-radius: 2px; }
+
+  .stats {
+    position: relative; z-index: 2;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    margin-top: 40px;
+    border-top: 1px solid var(--hero-btn-line, var(--line));
+  }
+  .stats li { padding: 18px 0 34px; }
+  .stats b { display: block; font-size: 30px; font-weight: 500; line-height: 1.2; color: var(--hero-fg, var(--fg)); }
+  .stats span { font-size: 13px; color: var(--hero-muted, var(--muted)); letter-spacing: .04em; }
+
+  /* ============ 方案 A：Mathigon 式 · 深色分形首屏 ============ */
+  html[data-variant="a"] { --top-bg: #12162a; --top-fg: #fff; --top-muted: #aeb6d4; --top-line: rgba(255,255,255,.12); }
+  html[data-variant="a"] .hero {
+    --hero-fg: #fff;
+    --hero-muted: #c4cbe4;
+    --hero-btn-line: rgba(255,255,255,.28);
+    --hero-card-bg: rgba(18,22,42,.62);
+    --hero-bar-bg: rgba(255,255,255,.18);
+    --accent-soft: rgba(15,130,242,.22);
+    background: #0c0f1f;
+  }
+  html[data-variant="a"] .hero__bg--canvas { display: block; }
+  html[data-variant="a"] .hero__scrim {
+    display: block;
+    background:
+      linear-gradient(90deg, rgba(8,10,22,.82) 0%, rgba(8,10,22,.58) 46%, rgba(8,10,22,.22) 100%),
+      radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(6,8,18,.55) 100%);
+  }
+
+  /* ============ 方案 B：明亮多彩 · 几何拼贴（浅色站适配） ============ */
+  html[data-variant="b"] .hero { background: #fbfcff; }
+  html[data-variant="b"] .hero__bg--doodle { display: block; }
+  html[data-variant="b"] .hero__scrim {
+    display: block;
+    background: linear-gradient(90deg, rgba(251,252,255,.95) 0%, rgba(251,252,255,.84) 38%, rgba(251,252,255,.24) 100%);
+  }
+
+  /* ============ 方案 C：克制版 · 彩色晕染 + 细点阵 ============ */
+  html[data-variant="c"] .hero__bg--mesh {
+    display: block;
+    background:
+      radial-gradient(900px 420px at 12% 4%, rgba(15,130,242,.17), transparent 62%),
+      radial-gradient(760px 400px at 88% 0%, rgba(122,90,248,.15), transparent 62%),
+      radial-gradient(720px 380px at 82% 96%, rgba(253,140,0,.14), transparent 60%),
+      radial-gradient(640px 340px at 22% 100%, rgba(34,171,36,.1), transparent 60%),
+      #fff;
+  }
+  html[data-variant="c"] .hero__bg--mesh::after {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(58,54,69,.16) 1.1px, transparent 1.2px);
+    background-size: 26px 26px;
+    -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.75), transparent 78%);
+    mask-image: linear-gradient(180deg, rgba(0,0,0,.75), transparent 78%);
+  }
+
+  /* ============ 方案 D：当前版（纯白无背景，基准） ============ */
+  html[data-variant="d"] .hero { background: #fff; }
+
+  /* ============ 方案 E：结合版（C 晕染打底 + B 几何符号 + 数据图元素，最终建议） ============ */
+  html[data-variant="e"] .hero { background: #fff; }
+  html[data-variant="e"] .hero__bg--mesh {
+    display: block;
+    background:
+      radial-gradient(1000px 460px at 10% 0%, rgba(15,130,242,.2), transparent 62%),
+      radial-gradient(820px 420px at 88% 0%, rgba(122,90,248,.18), transparent 62%),
+      radial-gradient(780px 400px at 84% 92%, rgba(253,140,0,.16), transparent 60%),
+      radial-gradient(680px 360px at 20% 100%, rgba(34,171,36,.12), transparent 60%),
+      #fff;
+  }
+  html[data-variant="e"] .hero__bg--doodle { display: block; opacity: .78; }
+  html[data-variant="e"] .hero__bg--data { display: block; opacity: .96; }
+  html[data-variant="e"] .hero__scrim {
+    display: block;
+    background:
+      linear-gradient(180deg, rgba(255,255,255,0) 70%, #fff 100%),
+      linear-gradient(90deg, rgba(255,255,255,.96) 0%, rgba(255,255,255,.87) 40%, rgba(255,255,255,.2) 100%);
+  }
+
+  /* 方案说明条 */
+  .variant-note {
+    border-top: 1px solid var(--line);
+    background: var(--bg-2);
+    padding: 14px 0;
+    font-size: 14px; color: var(--muted);
+  }
+  .variant-note b { color: var(--fg); font-weight: 600; }
+
+  /* ============ 下一屏（说明：背景止于首屏） ============ */
+  .below { padding: 56px 0 64px; }
+  .below__eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .12em; color: var(--accent); margin-bottom: 10px; }
+  .below__h2 { font-size: clamp(24px, 2.2vw, 30px); font-weight: 500; margin-bottom: 8px; }
+  .below__p { color: var(--muted); font-size: 16px; margin-bottom: 22px; }
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .card {
+    background: #fff; border: 1px solid var(--line); border-radius: 10px;
+    padding: 20px; display: flex; flex-direction: column; gap: 8px;
+    transition: transform .2s var(--ease), box-shadow .2s var(--ease);
+  }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(15,130,242,.1); }
+  .card__dot { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 16px; }
+  .card strong { font-size: 17px; font-weight: 600; }
+  .card span { font-size: 13.5px; color: var(--muted); }
+
+  /* 内容页预览（保持纯白阅读） */
+  .reading {
+    margin-top: 46px; border-top: 1px solid var(--line); padding-top: 42px;
+  }
+  .reading__page { max-width: 52rem; margin: 0 auto; }
+  .reading__crumbs { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+  .reading__page h1 { font-size: clamp(30px, 3vw, 40px); font-weight: 500; line-height: 1.2; text-align: center; margin-bottom: 8px; }
+  .reading__src { text-align: center; font-size: 13px; color: var(--muted); margin-bottom: 28px; }
+  .reading__page p { line-height: 1.78; margin-bottom: 14px; }
+  .reading__example {
+    background: hsl(214, 100%, 95%);
+    border-radius: 8px;
+    padding: 16px 20px;
+    box-shadow: 0 2px 0 hsl(214, 100%, 78%);
+    margin: 18px 0 18px 45px;
+  }
+  .reading__example h3 {
+    display: inline-block; margin: 0 0 8px; padding: 2px 10px;
+    background: #fdf7c8; border-radius: 4px; font-size: 16px; font-weight: 700;
+  }
+  .reading__table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  .reading__table th { background: #ff99ff; padding: 8px 12px; border: 1px solid #c26ac2; }
+  .reading__table td { background: #ffccff; padding: 8px 12px; border: 1px solid #c26ac2; }
+
+  /* 底部结论条 */
+  .footer-note { background: var(--bg-2); border-top: 1px solid var(--line); padding: 26px 0; font-size: 14px; color: var(--muted); }
+  .footer-note b { color: var(--fg); }
+
+  @media (max-width: 900px) {
+    .cards { grid-template-columns: repeat(2, 1fr); }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .site-nav { display: none; }
+    .share { display: none; }
+  }
+  @media (max-width: 560px) {
+    .cards { grid-template-columns: 1fr; }
+    .reading__example { margin-left: 0; }
+    .demo-bar__note { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Demo 控制条 -->
+<div class="demo-bar">
+  <span class="demo-bar__title">Mathigon 风格背景 · 方案</span>
+  <div class="demo-tabs" role="group" aria-label="切换背景方案">
+    <button class="demo-tab" data-set="e" aria-pressed="true">E · 结合版（推荐）</button>
+    <button class="demo-tab" data-set="a" aria-pressed="false">A · 深色分形首屏</button>
+    <button class="demo-tab" data-set="b" aria-pressed="false">B · 明亮几何拼贴</button>
+    <button class="demo-tab" data-set="c" aria-pressed="false">C · 克制彩色晕染</button>
+    <button class="demo-tab" data-set="d" aria-pressed="false">D · 当前（纯白基准）</button>
+  </div>
+  <span class="demo-bar__note">背景只铺首屏，下面课程目录与内容页保持纯白阅读</span>
+</div>
+
+<!-- 模拟站点顶栏 -->
+<header class="site-top">
+  <div class="wrap site-top__in">
+    <a class="site-brand" href="#start"><i>∞</i>数学乐</a>
+    <nav class="site-nav" aria-label="站点导航">
+      <a href="#start">首页</a>
+      <a href="#modules">代数</a>
+      <a href="#modules">数据</a>
+      <a href="#modules">几何</a>
+      <a href="#modules">物理</a>
+      <a href="#modules">字典</a>
+      <a href="#modules">游戏</a>
+      <a href="#modules">谜题</a>
+      <a href="#modules">课程</a>
+      <a href="#modules">关于</a>
+    </nav>
+    <div class="site-top__right">
+      <span>繁 / 简</span>
+      <span class="site-top__btn">登录</span>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section id="start" class="hero">
+  <canvas id="fx-fractal" class="hero__bg hero__bg--canvas" aria-hidden="true"></canvas>
+  <div class="hero__bg hero__bg--mesh" aria-hidden="true"></div>
+
+  <svg class="hero__bg hero__bg--doodle" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1.6" fill="#3a3645" opacity=".16"/>
+      </pattern>
+    </defs>
+    <rect width="1600" height="760" fill="url(#dots)"/>
+    <!-- 大色块 -->
+    <circle cx="1350" cy="150" r="230" fill="#0f82f2" opacity=".22"/>
+    <circle cx="1120" cy="560" r="170" fill="#fd8c00" opacity=".27"/>
+    <circle cx="1480" cy="600" r="130" fill="#22ab24" opacity=".22"/>
+    <circle cx="960" cy="120" r="100" fill="#7a5af8" opacity=".22"/>
+    <circle cx="830" cy="620" r="90" fill="#cd0e66" opacity=".18"/>
+    <!-- 七巧板式几何块 -->
+    <rect x="1180" y="250" width="110" height="110" rx="12" fill="#0f82f2" opacity=".78" transform="rotate(14 1235 305)"/>
+    <rect x="1330" y="380" width="84" height="84" rx="10" fill="#fd8c00" opacity=".84" transform="rotate(-18 1372 422)"/>
+    <polygon points="1030,330 1110,410 950,410" fill="#22ab24" opacity=".7"/>
+    <polygon points="1420,500 1520,530 1450,620" fill="#7a5af8" opacity=".64"/>
+    <circle cx="1210" cy="560" r="52" fill="#cd0e66" opacity=".45"/>
+    <circle cx="1210" cy="560" r="26" fill="#fbfcff" opacity=".9"/>
+    <rect x="880" y="250" width="70" height="70" rx="8" fill="#cd0e66" opacity=".4" transform="rotate(28 915 285)"/>
+    <!-- 数学符号 -->
+    <text x="1460" y="180" font-family="Georgia, serif" font-size="96" fill="#0f82f2" opacity=".42">π</text>
+    <text x="1010" y="640" font-family="Georgia, serif" font-size="84" fill="#fd8c00" opacity=".5">÷</text>
+    <text x="760" y="160" font-family="Georgia, serif" font-size="86" fill="#7a5af8" opacity=".38">∞</text>
+    <text x="1300" y="690" font-family="Georgia, serif" font-size="78" fill="#22ab24" opacity=".45">√</text>
+    <text x="1100" y="120" font-family="Georgia, serif" font-size="70" fill="#cd0e66" opacity=".35">×</text>
+    <text x="700" y="520" font-family="Georgia, serif" font-size="72" fill="#0f82f2" opacity=".3">%</text>
+    <!-- 线条与圆环 -->
+    <circle cx="980" cy="430" r="64" fill="none" stroke="#0f82f2" stroke-width="6" opacity=".45"/>
+    <circle cx="1550" cy="300" r="44" fill="none" stroke="#fd8c00" stroke-width="6" opacity=".55"/>
+    <path d="M720 300 L860 260 L920 350 L790 400 Z" fill="none" stroke="#7a5af8" stroke-width="5" opacity=".4"/>
+    <path d="M1180 650 C 1260 600, 1360 690, 1470 640" fill="none" stroke="#0f82f2" stroke-width="5" opacity=".35" stroke-dasharray="10 12"/>
+  </svg>
+
+  <!-- 方案 E 的数据元素：小柱状图 / 折线图 / 圆环图 / 散点 / 数轴（纯装饰） -->
+  <svg class="hero__bg hero__bg--data" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <!-- 柱状图卡片 -->
+    <g transform="translate(1310 300)">
+      <rect width="210" height="132" rx="14" fill="#fff" stroke="#e6e4ec" stroke-width="2" opacity=".92"/>
+      <line x1="22" y1="104" x2="188" y2="104" stroke="#c9c6d4" stroke-width="2"/>
+      <rect x="28" y="66" width="22" height="38" rx="4" fill="#0f82f2" opacity=".8"/>
+      <rect x="60" y="44" width="22" height="60" rx="4" fill="#fd8c00" opacity=".85"/>
+      <rect x="92" y="56" width="22" height="48" rx="4" fill="#22ab24" opacity=".8"/>
+      <rect x="124" y="28" width="22" height="76" rx="4" fill="#7a5af8" opacity=".8"/>
+      <rect x="156" y="50" width="22" height="54" rx="4" fill="#cd0e66" opacity=".7"/>
+    </g>
+    <!-- 折线图卡片 -->
+    <g transform="translate(1010 400)">
+      <rect width="190" height="120" rx="14" fill="#fff" stroke="#e6e4ec" stroke-width="2" opacity=".9"/>
+      <polyline points="22,88 56,64 86,74 118,40 150,52 172,28" fill="none" stroke="#0f82f2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+      <circle cx="56" cy="64" r="5" fill="#fd8c00"/>
+      <circle cx="118" cy="40" r="5" fill="#cd0e66"/>
+      <circle cx="172" cy="28" r="5" fill="#22ab24"/>
+    </g>
+    <!-- 圆环图 -->
+    <g transform="translate(1176 128)">
+      <circle r="54" fill="#fff" stroke="#e6e4ec" stroke-width="2" opacity=".9"/>
+      <circle r="34" fill="none" stroke="#0f82f2" stroke-width="14" opacity=".78" stroke-dasharray="128 214" transform="rotate(-90)"/>
+      <circle r="34" fill="none" stroke="#fd8c00" stroke-width="14" opacity=".85" stroke-dasharray="60 214" stroke-dashoffset="-128" transform="rotate(-90)"/>
+      <circle r="34" fill="none" stroke="#22ab24" stroke-width="14" opacity=".8" stroke-dasharray="26 214" stroke-dashoffset="-188" transform="rotate(-90)"/>
+    </g>
+    <!-- 散点 -->
+    <g opacity=".72">
+      <circle cx="1436" cy="486" r="6" fill="#7a5af8"/>
+      <circle cx="1470" cy="456" r="5" fill="#0f82f2"/>
+      <circle cx="1502" cy="470" r="7" fill="#fd8c00"/>
+      <circle cx="1536" cy="440" r="5" fill="#22ab24"/>
+      <circle cx="1556" cy="474" r="6" fill="#cd0e66"/>
+      <circle cx="1452" cy="520" r="4" fill="#0f82f2"/>
+      <circle cx="1510" cy="516" r="5" fill="#7a5af8"/>
+    </g>
+    <!-- 数轴 -->
+    <g transform="translate(1250 660)" opacity=".8">
+      <line x1="0" y1="0" x2="270" y2="0" stroke="#3a3645" stroke-width="2.5" opacity=".55"/>
+      <g stroke="#3a3645" stroke-width="2.5" opacity=".5">
+        <line x1="30" y1="-6" x2="30" y2="6"/><line x1="90" y1="-6" x2="90" y2="6"/>
+        <line x1="150" y1="-6" x2="150" y2="6"/><line x1="210" y1="-6" x2="210" y2="6"/>
+      </g>
+      <circle cx="90" cy="0" r="6" fill="#0f82f2"/>
+      <circle cx="210" cy="0" r="6" fill="#cd0e66"/>
+    </g>
+  </svg>
+
+  <div class="hero__scrim" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <div class="hero__inner">
+      <p class="hero__brand">
+        <span class="hero__logo">∞</span>
+        <span class="hero__name">数学乐</span>
+        <span class="hero__lang">中文</span>
+      </p>
+      <p class="hero__kicker">非官方 · 中文数学学习档案</p>
+      <h1 class="hero__title">
+        <span>数学乐<i>。</i></span>
+        <span>中文版<i>。</i></span>
+        <span>完全免费<i>。</i></span>
+      </h1>
+      <p class="hero__statement">本站是数学乐（<a href="#start">MathsIsFun</a>）的中文学习站，完全免费。</p>
+      <p class="hero__lead">
+        课程目录与原站一一对应，内容逐步补全。<br />
+        零广告、不登录也能用，进度默认存本机，登录后可跨设备同步。
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="#modules">从第一篇开始</a>
+        <a class="btn btn--ghost" href="#modules">按课程目录读</a>
+        <span class="share" aria-hidden="true"><span>f</span><span>X</span><span>WA</span><span>@</span></span>
+      </div>
+      <div class="continue">
+        <div class="continue__row">
+          <span class="continue__label">继续阅读</span>
+          <span class="continue__title">计数</span>
+          <span class="continue__pct">已读 32%</span>
+        </div>
+        <span class="continue__bar" aria-hidden="true"><i></i></span>
+      </div>
+    </div>
+
+    <ul class="stats" aria-label="站点规模">
+      <li><b>9</b><span>大类</span></li>
+      <li><b>38</b><span>章</span></li>
+      <li><b>157</b><span>主题</span></li>
+      <li><b>34</b><span>篇已上线</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 当前方案说明 -->
+<div class="variant-note">
+  <div class="wrap" id="variant-note"></div>
+</div>
+
+<!-- 下一屏：课程目录（示意背景止于首屏） -->
+<section id="modules" class="below">
+  <div class="wrap">
+    <p class="below__eyebrow">CURRICULUM · 课程目录</p>
+    <h2 class="below__h2">九大类，像爬楼梯一样往上走</h2>
+    <p class="below__p">从这里开始回到纯白底 + 1px 细边卡片，和现在线上一致——背景只在首屏做气氛，不进入阅读区。</p>
+    <div class="cards">
+      <a class="card" href="#modules"><span class="card__dot" style="background:#0f82f2">数</span><strong>数</strong><span>计数 · 位值 · 分数 · 百分比 · 小数</span></a>
+      <a class="card" href="#modules"><span class="card__dot" style="background:#fd8c00">代</span><strong>代数</strong><span>代数式 · 方程 · 函数 · 不等式</span></a>
+      <a class="card" href="#modules"><span class="card__dot" style="background:#22ab24">几</span><strong>几何</strong><span>三角形 · 四边形 · 圆 · 坐标</span></a>
+      <a class="card" href="#modules"><span class="card__dot" style="background:#7a5af8">据</span><strong>数据与概率</strong><span>统计图表 · 平均数 · 概率</span></a>
+    </div>
+
+    <div class="reading">
+      <div class="reading__page">
+        <p class="reading__crumbs">首页 / 数 / 分数</p>
+        <h1>分数</h1>
+        <p class="reading__src">数学乐原文 · 分数 ↗</p>
+        <p>一个整体被分成几份，取其中的一份或几份，就叫作一个分数。下面这个披萨被切成了 4 块，拿走 1 块就是 1/4。</p>
+        <div class="reading__example">
+          <h3>例子：把一块蛋糕平均分给 4 个人</h3>
+          <p>每个人分到这块蛋糕的 1/4。如果把 2 块放在一起，就是 2/4，也就是一半。</p>
+        </div>
+        <p>分子表示取了几份，分母表示一共分成了几份。读分数的时候先读分母，再读分子。</p>
+        <table class="reading__table">
+          <thead><tr><th>分数</th><th>读法</th><th>含义</th></tr></thead>
+          <tbody>
+            <tr><td>1/2</td><td>二分之一</td><td>平均分成 2 份，取 1 份</td></tr>
+            <tr><td>3/4</td><td>四分之三</td><td>平均分成 4 份，取 3 份</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="footer-note">
+  <div class="wrap">
+    <b>为什么只放在首屏：</b>本站 90% 的页面是「1:1 复刻数学乐」的阅读页与交互题，正文 18px、单栏 52rem，需要干净的底；把 Mathigon 那种强背景铺满全站会和复刻样式打架，也影响长时阅读。首屏当「门面」、正文保持纯白，是两边都能要的做法。
+  </div>
+</div>
+
+<script>
+(function () {
+  // ---- 方案切换 ----
+  var NOTES = {
+    a: '<b>A · Mathigon 式深色分形首屏</b>：和 Mathigon 最像，冲击力最强、最适合「数学游乐场」的第一印象；但需要首屏整体转深色（白字 + 深色顶栏），和下面纯白内容区切换明显，深色模式 / 低端手机需降级。',
+    b: '<b>B · 明亮几何拼贴</b>：沿用本站浅色体系，把 π、÷、∞、七巧板色块放在首屏右侧当气氛，左侧压白保证可读；色彩鲜明但不改变整站配色，和 Polypad 风冲突最小。',
+    c: '<b>C · 克制彩色晕染 + 细点阵</b>：蓝 / 紫 / 橙 / 绿四团柔和晕染 + 顶部细点阵，最轻、加载零成本；有色彩但不抢标题，适合想要「一点颜色」又不想变深色首屏的情况。',
+    d: '<b>D · 当前线上版（纯白基准）</b>：没有任何背景，用来和上面三个方案直接对比。',
+    e: '<b>E · 结合版（最终建议）</b>：C 的柔彩晕染打底 + B 的几何符号与七巧板色块 + 数据元素（柱状图 / 折线图 / 圆环图 / 散点 / 数轴），全部压成浅色放在右侧，左侧文字区保持干净，底部淡出到纯白接课程目录；既有 Mathigon 的热闹，又不动整站 Polypad 白底阅读风格。'
+  };
+  var noteEl = document.getElementById('variant-note');
+  var tabs = document.querySelectorAll('.demo-tab');
+  function apply(v) {
+    document.documentElement.setAttribute('data-variant', v);
+    tabs.forEach(function (t) { t.setAttribute('aria-pressed', t.getAttribute('data-set') === v ? 'true' : 'false'); });
+    if (noteEl) noteEl.innerHTML = NOTES[v] || '';
+    if (v === 'a' && !fractalDone) drawFractal();
+  }
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () { apply(t.getAttribute('data-set')); });
+  });
+
+  // ---- 方案 A：Julia 集分形（一次性绘制，低分辨率放大，手机上也就几十毫秒） ----
+  var fractalDone = false;
+  function drawFractal() {
+    fractalDone = true;
+    var canvas = document.getElementById('fx-fractal');
+    if (!canvas) return;
+    var W = 720, H = 405;
+    canvas.width = W; canvas.height = H;
+    var ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    var img = ctx.createImageData(W, H);
+    var data = img.data;
+    var cx = -0.8, cy = 0.156;
+    var scale = 3.1 / W;
+    var MAX = 72;
+    // 色带：深酒红 → 暗红 → 橙红 → 金 → 亮金 → 浅蓝（分形边界发金丝）
+    var stops = [
+      [0.00, 22, 3, 12],
+      [0.30, 74, 10, 22],
+      [0.50, 160, 38, 26],
+      [0.66, 236, 120, 26],
+      [0.80, 255, 208, 106],
+      [0.90, 126, 186, 255],
+      [1.00, 226, 242, 255]
+    ];
+    function palette(t) {
+      for (var i = 1; i < stops.length; i++) {
+        if (t <= stops[i][0]) {
+          var a = stops[i - 1], b = stops[i];
+          var k = (t - a[0]) / (b[0] - a[0]);
+          return [
+            a[1] + (b[1] - a[1]) * k,
+            a[2] + (b[2] - a[2]) * k,
+            a[3] + (b[3] - a[3]) * k
+          ];
+        }
+      }
+      return [226, 242, 255];
+    }
+    var p = 0;
+    for (var y = 0; y < H; y++) {
+      var zy0 = (y - H / 2) * scale;
+      for (var x = 0; x < W; x++) {
+        var zx = (x - W / 2) * scale, zy = zy0;
+        var zx2 = zx * zx, zy2 = zy * zy;
+        var i = 0;
+        while (zx2 + zy2 <= 4 && i < MAX) {
+          zy = 2 * zx * zy + cy;
+          zx = zx2 - zy2 + cx;
+          zx2 = zx * zx; zy2 = zy * zy;
+          i++;
+        }
+        var r, g, b;
+        if (i >= MAX) {
+          // 集合内部：深蓝黑，带一点点紫
+          r = 10; g = 14; b = 38;
+        } else {
+          var nu = i + 1 - Math.log(Math.log(zx2 + zy2) / 2) / Math.LN2;
+          if (!isFinite(nu) || nu < 0) nu = i;
+          var t = Math.min(1, Math.max(0, nu / MAX));
+          t = Math.pow(t, 0.62);
+          var c = palette(t);
+          r = c[0]; g = c[1]; b = c[2];
+        }
+        data[p++] = r; data[p++] = g; data[p++] = b; data[p++] = 255;
+      }
+    }
+    ctx.putImageData(img, 0, 0);
+  }
+
+  // 初始方案：?v=b / c / d 可直链指定方案
+  var initial = new URLSearchParams(location.search).get('v');
+  if (!NOTES[initial]) initial = 'e';
+  apply(initial);
+  // 首帧之后再算分形，避免阻塞首屏文字
+  if ('requestIdleCallback' in window) {
+    requestIdleCallback(function () { if (!fractalDone) drawFractal(); }, { timeout: 400 });
+  } else {
+    setTimeout(function () { if (!fractalDone) drawFractal(); }, 60);
+  }
+})();
+</script>
+</body>
+</html>
+
