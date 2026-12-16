@@ -1381,3 +1381,9 @@
 - **改动**：代数 26 篇全部 `faithful: true`（本批 20 篇 + v0.52.0 已上线 6 篇）——代数入门 4（`algebraic-expressions` / `substitution` / `like-terms` / `order-of-operations`）、方程 5（`balance-equations` / `linear-equations` / `equation-word-problems` / `systems-of-equations` / `quadratic-equations`）、不等式 2（`inequalities` / `inequality-systems`）、整式与因式分解 4（`expanding` 8 个逐步展开动画 / `special-products` `binom-prod-a/b/c` / `factoring` / `polynomials`）、指数与根式 4（`exponent-laws` 复用 `exponent-calc` / `negative-exponents` / `fractional-exponents` 用 `exponent-graph` / `radicals`）、进阶代数 3（`logarithms` / `sequences-series` / `vectors` 用 `vector-widget` + `vector-xy`）；专属交互模块 `mif-widgets-polynomials.ts`、`mif-widgets-exponents-roots.ts`、`mif-widgets-advanced-algebra.ts` 等接入 `initMifWidgets()` 末尾分发；未改 `topics.css`。
 - **验证**：`node scripts/check-ledger.mjs` 14 条通过；`node scripts/run-math-gate.mjs` 86 个内容文件 · 525 条断言全部通过；`rm -rf dist && npm run build` 188 页通过；26 篇产物全在 `dist/topics/algebra/*`，`data-mif-widget` 挂载核对：balance-equations `balance-scale`、systems-of-equations `equation-graph`、linear-functions `line-grapher`、slope `line-slope`、expanding 5 个 expand-*、special-products 3 个 binom-prod-*、exponent-laws `exponent-calc`、fractional-exponents `exponent-graph`、vectors `vector-widget`/`vector-xy`；158 个图片引用 0 缺失；版本 `0.54.0 → 0.55.0`；rsync 部署上线后 26 页线上 200，health 全绿。
 - **可复用素材**：① 并行 / 中断的会话留下的半成品页，先统一跑一遍「faithful/section/chapter/图片存在性/交互挂载」四联脚本自检，再整章一次性构建上线，能发现「文件在但没写完 / 图片缺」的漏网页；② `dist/` 残留旧 `.prerender` 会导致 `Cannot find module ... server_xxx.mjs`，构建前一律 `rm -rf dist`。
+
+## 2026-12-17 上线记录：v0.54.0 + v0.55.0 提交并部署
+
+- 提交 `e8a87d1`（35 个文件：布局居中 v0.54.0、代数整章 26 篇 v0.55.0、文档与 demo 归档；`.tmp-batch/` 未入库）。
+- 构建 188 页通过；首次 rsync 因并行会话重建 `dist/` 中途删目录报 `open (2)`，重试成功。
+- 线上验证：`/` 200（居中首屏 + 72 篇已上线）、`/topics/algebra/vectors/` 200、`/topics/algebra/polynomials/` 200、`/progress/` 200、`/api/health` 200；真 Chrome 截线上首页确认居中与新版背景装饰正常。
