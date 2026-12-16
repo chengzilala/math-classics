@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="无穷丝带 v2">
+  <title>Concept C v2 — 无穷 · 交叠丝带</title>
+  <g fill="none" stroke="#000" stroke-width="21" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 左环（从交叉点绕回交叉点） -->
+    <path d="M 126 122 C 110 90 76 70 50 84 C 20 100 20 158 50 173 C 80 188 112 160 126 128" />
+    <!-- 右环 -->
+    <path d="M 130 134 C 144 168 176 186 204 170 C 232 154 231 98 202 83 C 172 68 142 96 130 124" />
+  </g>
+</svg>

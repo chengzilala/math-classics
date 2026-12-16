@@ -56,7 +56,7 @@
   - 首页英雄标题 `--hero-size: clamp(50px, 7vw, 104px)` / 字重 800 / 行高 1.05 `[事实]`
   - 区块标题 h2 `--h2-size: clamp(28px, 3.2vw, 42px)`；`em` 用荧光笔黄底高亮（`linear-gradient` 下半段 `--sun`） `[事实]`
   - 首页栏目卡标题 `--card-title-size: clamp(22px, 2vw, 28px)` `[事实]`
-  - 品牌字 `--brand-size: 20px` / `--brand-track: .02em`；品牌方章微倾 `rotate(-4deg)` `[事实]`
+  - 品牌标识：`BrandLogo.astro` 三种变体——顶栏横版（`horizontal`，高 34px / ≤640px 28px）、页脚竖版（`stacked`，高 `clamp(84px, 9vw, 108px)` / ≤640px 84px）、首页符号（`symbol`，30px 黄底徽章）；静态 SVG 在 `web/public/assets/logo/`（`symbol.svg`、`horizontal|stacked-{hans,hant}.svg`），简繁按 `html[data-script]` 切换、深色 `html[data-style="a"]` 用 `filter: brightness(0) invert(1)` 反白；品牌字标准字为霞鹜文楷 Bold（已转曲，母版见 `dev/logo/`）`[事实]`
   - 眉题 `.mc-eyebrow` 为药丸徽章（2px 粗边、圆角 999px、2px 硬阴影、前置黄点） `[事实]`
   - 正文 `16px`（手机 `15px`）/ 行高 1.8 `[事实]`
 - 阅读栏宽 `--text: 44rem`（≈704px）。 `[事实]`
@@ -98,6 +98,8 @@
 - 2026-12-15：**九大类各配一张简笔画封面图标**（参考 Dan Koe 站极简线条：略歪手绘细线 + 实心圆点）：统一由 `SectionArt.astro` 按大类 slug 输出 SVG，颜色只走 `--mc-ink / --mc-accent / --mc-sun / --mc-accent-soft`；首页·课程目录卡片头部左侧 60px（窄屏 48px），分类页头部右侧 132px（窄屏 84px）。
 - 2026-12-15：**改版大于等于原页**（用户新增硬性规则）→ 改版任何页面前先列原页 + 本站旧版模块清单，原模块一个不能少（可换样式、可扩展），不允许减少或隐藏；先补齐首页，再按顺序逐页处理。
 - 2026-12-15：**首页模块完整清单**（首屏大字 + 复刻声明 + 继续阅读 + 全部进度 + 四格统计 + 原站 14 个分类入口 + 2026 数字等式 + 访客留言轮播 + 九大类课程目录 + 一页五步 + `StageLoop` 作图 + 原站六个小栏目 + 关于）。
+- 2026-12-16：按用户要求删除首页 `#number-fun` 整节（2026 四个等式 + 访客留言轮播），14 个分类入口之后直接进课程目录。
+- 2026-12-16：**品牌标识全面接入**——C 无穷丝带 ∞ + 霞鹜文楷 Bold 标准字（母版 `dev/logo/`）取代旧「乐」方章：顶栏横版 / 页脚竖版 / 首页符号徽章，简繁两套字形 + 深色反白；favicon 全套 + `site.webmanifest`（`theme_color #1F4E86`）+ `og.png` 1200×630 重做。
 
 ## 内容页版式（2026-12-15 暂定）
 

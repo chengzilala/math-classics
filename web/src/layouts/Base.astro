@@ -3,6 +3,7 @@ import '../styles/tokens.css';
 import '../styles/global.css';
 import { lines, site } from '../site';
 import { ORIGIN } from '../data/sources';
+import BrandLogo from '../components/BrandLogo.astro';
 
 interface Props {
   title: string;
@@ -107,7 +108,12 @@ const navItems: NavItem[] = [
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#fffdf5" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <script is:inline>
       // 首屏前定风格，防闪烁：?style=a|c（兼容旧 ?theme=light|dark）→ localStorage → 默认 C
       (function () {
@@ -151,18 +157,8 @@ const navItems: NavItem[] = [
   <body>
     <header class="mc-topbar" data-topbar>
       <a class="mc-brand" href="/">
-        <!-- 品牌方章「乐」：自己画的记号，不照抄数学乐标识，避免被误认官方；currentColor 随主题反相 -->
-        <svg viewBox="0 0 48 48" aria-hidden="true">
-          <rect x="3" y="3" width="42" height="42" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2"></rect>
-          <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M23 10 L15 16"></path>
-            <path d="M14 18 V25 H37"></path>
-            <path d="M26 25 V39 L21 37"></path>
-            <path d="M18 31 L13 38"></path>
-            <path d="M34 31 L38 37"></path>
-          </g>
-        </svg>
-        <span>{site.name}</span>
+        <!-- 品牌标识：无穷丝带 ∞ + 霞鹜文楷标准字（母版见 dev/logo/） -->
+        <BrandLogo variant="horizontal" class="mc-brand__logo" />
         <span class="mc-brand__latin">{site.latin}</span>
       </a>
       <div class="mc-topbar__end">
@@ -250,7 +246,7 @@ const navItems: NavItem[] = [
       <div class="mc-footer__inner">
         <div class="mc-footer__main">
           <div class="mc-footer__brand">
-            <p class="mc-footer__big">{site.name}</p>
+            <BrandLogo variant="stacked" class="mc-footer__logo" />
             <p class="mc-footer__latin">{site.latin}</p>
           </div>
           <div class="mc-footer__info">

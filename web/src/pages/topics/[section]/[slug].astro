@@ -414,6 +414,11 @@ const sourceLabel = hasTopicPage(topic.slug)
     });
   </script>
   <script>
+    // 计数系列复刻页的 4 个原站交互（数字表涂色 / 按 2 数赛跑 / 拖弹珠 / 数字积木）
+    import { initMifWidgets } from '../../../scripts/mif-widgets';
+    initMifWidgets();
+  </script>
+  <script>
     // 本机阅读进度：按滚动位置记下这篇读到百分之几，首页「继续阅读」读它。
     import { recordReading } from '../../../scripts/progress';
 

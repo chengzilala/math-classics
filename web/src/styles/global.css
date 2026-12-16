@@ -109,12 +109,31 @@ h3 {
   color: var(--mc-ink);
 }
 
-.mc-brand svg {
-  width: 30px;
-  height: 30px;
-  color: var(--mc-accent);
+/* 品牌标识（无穷丝带 ∞ + 霞鹜文楷标准字）：简/繁各一份字形，按 html[data-script] 切换 */
+.mc-logo {
+  display: inline-flex;
+  align-items: center;
   flex: none;
-  transform: rotate(-4deg);
+}
+
+.mc-logo .mc-logo__img {
+  display: none;
+  height: 100%;
+  width: auto;
+}
+
+html:not([data-script="hant"]) .mc-logo .mc-logo__img--s,
+html[data-script="hant"] .mc-logo .mc-logo__img--t {
+  display: block;
+}
+
+/* 深色主题（a）下标识反白 */
+html[data-style="a"] .mc-logo .mc-logo__img {
+  filter: brightness(0) invert(1);
+}
+
+.mc-brand__logo {
+  height: 34px;
 }
 
 .mc-brand__latin {
@@ -122,6 +141,7 @@ h3 {
   font-size: 10px;
   letter-spacing: 0.22em;
   color: var(--mc-muted);
+  white-space: nowrap;
 }
 
 .mc-nav {
@@ -1138,15 +1158,9 @@ html[data-style="a"] .mc-style__moon {
   padding-bottom: clamp(32px, 5vh, 48px);
 }
 
-.mc-footer__big {
-  margin: 0;
-  font-family: var(--mc-serif);
-  font-size: var(--footer-big-size);
-  font-weight: var(--footer-big-weight);
-  letter-spacing: var(--footer-big-track);
-  padding-left: var(--footer-big-pad);
-  line-height: 1.1;
-  color: var(--footer-big-color);
+.mc-footer__logo {
+  height: clamp(84px, 9vw, 108px);
+  margin-left: var(--footer-big-pad);
 }
 
 .mc-footer__latin {
@@ -1398,8 +1412,15 @@ html[data-style="a"] .mc-style__moon {
   }
 
   .mc-brand {
-    font-size: 17px;
-    letter-spacing: 0.22em;
+    gap: 8px;
+  }
+
+  .mc-brand__logo {
+    height: 28px;
+  }
+
+  .mc-footer__logo {
+    height: 84px;
   }
 
   .mc-nav {

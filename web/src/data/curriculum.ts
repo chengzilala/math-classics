@@ -38,6 +38,12 @@ export const curriculum: Section[] = [
         title: '数的认识',
         topics: [
           { slug: 'natural-numbers', title: '计数', level: '小学' },
+          { slug: 'number-chart', title: '可涂色的数字表', level: '小学' },
+          { slug: 'skip-counting', title: '跳过计数', level: '小学' },
+          { slug: 'number-block-freeplay', title: '数字积木自由玩', level: '小学' },
+          { slug: 'place-value', title: '位值', level: '小学' },
+          { slug: 'numbers-numerals-digits', title: '数、数字和数码', level: '小学' },
+          { slug: 'numbers-compose-decompose', title: '数的组成', level: '小学' },
           { slug: 'integers', title: '整数', level: '小学' },
           { slug: 'rational-numbers', title: '有理数', level: '初中' },
           { slug: 'prime-composite', title: '质数与合数', level: '小学' },
@@ -63,7 +69,6 @@ export const curriculum: Section[] = [
         title: '小数',
         topics: [
           { slug: 'decimals', title: '小数入门', level: '小学' },
-          { slug: 'decimal-operations', title: '小数的四则运算', level: '小学' },
           { slug: 'rounding', title: '四舍五入与有效数字', level: '小学' },
           { slug: 'repeating-decimals', title: '循环小数', level: '初中' },
         ],
@@ -74,7 +79,6 @@ export const curriculum: Section[] = [
         topics: [
           { slug: 'percent', title: '百分比', level: '小学' },
           { slug: 'percent-change', title: '涨跌与折扣', level: '小学高年级' },
-          { slug: 'percent-problems', title: '百分比应用题', level: '小学高年级' },
         ],
       },
       {
@@ -146,7 +150,6 @@ export const curriculum: Section[] = [
           { slug: 'linear-functions', title: '一次函数', level: '初中' },
           { slug: 'slope', title: '斜率', level: '初中' },
           { slug: 'quadratic-functions', title: '二次函数', level: '初中' },
-          { slug: 'inverse-proportion', title: '反比例函数', level: '初中' },
         ],
       },
       {
@@ -235,7 +238,6 @@ export const curriculum: Section[] = [
           { slug: 'triangle-area', title: '三角形面积', level: '小学' },
           { slug: 'parallelogram-area', title: '平行四边形面积', level: '小学' },
           { slug: 'trapezoid-area', title: '梯形面积', level: '小学' },
-          { slug: 'circle-circumference', title: '圆的周长', level: '小学' },
           { slug: 'circle-area', title: '圆的面积', level: '小学' },
           { slug: 'composite-area', title: '组合图形面积', level: '小学' },
         ],
@@ -258,7 +260,6 @@ export const curriculum: Section[] = [
         title: '坐标与变换',
         topics: [
           { slug: 'coordinate-plane', title: '平面直角坐标系', level: '初中' },
-          { slug: 'quadrants', title: '象限', level: '初中' },
           { slug: 'distance-formula', title: '两点间的距离', level: '初中' },
           { slug: 'midpoint', title: '中点坐标', level: '初中' },
           { slug: 'translation', title: '平移', level: '初中' },
@@ -273,7 +274,6 @@ export const curriculum: Section[] = [
         topics: [
           { slug: 'circle-theorems', title: '圆定理', level: '高中' },
           { slug: 'arc-sector', title: '弧与扇形', level: '初中' },
-          { slug: 'inscribed-angle', title: '圆周角', level: '高中' },
         ],
       },
       {

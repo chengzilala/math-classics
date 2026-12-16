@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="圆规笑弧 v2">
+  <title>Concept B v2 — 圆规笑弧</title>
+  <g fill="none" stroke="#000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 两条规腿（尖端略收，超出弧线） -->
+    <path d="M 128 58 L 78 204" />
+    <path d="M 128 58 L 178 204" />
+    <!-- 规腿画的弧：超出两腿一点，像正在画圆 -->
+    <path d="M 48 178 A 132 132 0 0 0 208 178" />
+  </g>
+  <!-- 规顶轴钮 -->
+  <circle cx="128" cy="52" r="15" fill="#000" />
+  <circle cx="128" cy="52" r="5" fill="#fff" />
+</svg>

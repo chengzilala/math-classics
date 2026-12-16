@@ -4,13 +4,14 @@ import Base from '../layouts/Base.astro';
 import TopicsHub from '../components/TopicsHub.astro';
 import StageLoop from '../components/StageLoop.astro';
 import SectionArt from '../components/SectionArt.astro';
+import BrandLogo from '../components/BrandLogo.astro';
 import { site } from '../site';
 import { curriculum, allTopics } from '../data/curriculum';
 import { ORIGIN } from '../data/sources';
-import { VISITOR_QUOTES } from '../data/visitor-quotes';
 
 // 首页（RPD v2.0）= 大字首屏（复刻声明 + 继续阅读 + 统计数字）+ 课程目录入口
-// + 原站首页的全部模块（14 个分类入口 / 2026 数字趣事 / 访客留言 / 教师页等小栏目）。
+// + 原站首页的主要模块（14 个分类入口 / 教师页等小栏目）。
+// 2026 数字趣事 + 访客留言按用户 2026-12-16 要求去掉。
 // 规则「改版大于等于原页」：原站首页与本站旧版有的模块一个都不能少。
 // 旧的九章 / 孙子入口不再出现在首页与导航，路由保留（/jiuzhang/、/sunzi/）。
 const written = new Set((await getCollection('topics')).map((entry) => entry.data.id));
@@ -117,15 +118,7 @@ const siteExtras = [
       <div class="mc-hero__inner">
         <p class="mc-hero__brand" aria-hidden="true">
           <span class="mc-hero__logo">
-            <svg viewBox="0 0 48 48">
-              <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M23 10 L15 16"></path>
-                <path d="M14 18 V25 H37"></path>
-                <path d="M26 25 V39 L21 37"></path>
-                <path d="M18 31 L13 38"></path>
-                <path d="M34 31 L38 37"></path>
-              </g>
-            </svg>
+            <BrandLogo variant="symbol" />
           </span>
           <span class="mc-hero__name">{site.name}</span>
           <span class="mc-hero__lang">中文</span>
@@ -296,29 +289,6 @@ const siteExtras = [
           ))
         }
       </ul>
-    </section>
-
-    <!-- 原站首页模块：2026 数字趣事 + 访客留言 -->
-    <section id="number-fun" class="mc-home-section" aria-labelledby="fun-title">
-      <header class="mc-home-head">
-        <p class="mc-eyebrow">NUMBERS · 数字趣事</p>
-        <h2 id="fun-title">2026 的 <em>四个等式</em></h2>
-      </header>
-
-      <div class="mc-facts">
-        <p>2 × 1013 = <b>2026</b></p>
-        <p>2 个平方之和：1<sup>2</sup> + 45<sup>2</sup> = <b>2026</b></p>
-        <p>3 个平方之和：15<sup>2</sup> + 24<sup>2</sup> + 35<sup>2</sup> = <b>2026</b></p>
-        <p>4 个平方之和：1<sup>2</sup> + 5<sup>2</sup> + 20<sup>2</sup> + 40<sup>2</sup> = <b>2026</b></p>
-      </div>
-
-      <div class="mc-visitors">
-        <h3>访客留言</h3>
-        <blockquote class="mc-visitors__quote" data-visitor-quote>
-          “{VISITOR_QUOTES[0]}”
-        </blockquote>
-        <script type="application/json" id="visitor-quotes" set:html={JSON.stringify(VISITOR_QUOTES)} />
-      </div>
     </section>
 
     <section id="modules" class="mc-home-section" aria-labelledby="modules-title">
@@ -573,23 +543,6 @@ const siteExtras = [
     if (document.visibilityState === 'visible') render();
   });
 
-  // 原站首页「访客留言」轮播：每 8 秒换一条
-  const quoteEl = document.querySelector<HTMLElement>('[data-visitor-quote]');
-  const quotesRaw = document.getElementById('visitor-quotes');
-  if (quoteEl && quotesRaw) {
-    let quotes: string[] = [];
-    try {
-      quotes = JSON.parse(quotesRaw.textContent || '[]') as string[];
-    } catch {}
-    if (quotes.length > 1) {
-      let qi = 0;
-      window.setInterval(() => {
-        qi = (qi + 1) % quotes.length;
-        quoteEl.textContent = `“${quotes[qi]}”`;
-      }, 8000);
-    }
-  }
-
   // 顶栏搜索框（在原站首页头部的位置）：把关键词交给课程目录的搜索框，滚过去并直接出结果
   const homeSearch = document.querySelector<HTMLFormElement>('[data-home-search]');
   const homeSearchInput = document.querySelector<HTMLInputElement>('[data-home-search-input]');
@@ -689,7 +642,7 @@ const siteExtras = [
     transform: rotate(-3deg);
   }
 
-  .mc-hero__logo svg {
+  .mc-hero__logo :global(.mc-logo-symbol) {
     width: 30px;
     height: 30px;
   }
@@ -1345,64 +1298,6 @@ const siteExtras = [
     font-weight: 700;
     letter-spacing: 0.1em;
     color: var(--mc-muted);
-  }
-
-  /* ---------- 原站首页：2026 数字趣事 + 访客留言 ---------- */
-  .mc-facts {
-    max-width: 40rem;
-    margin: 0 auto;
-    padding: clamp(18px, 3vh, 28px) 20px;
-    border: 2px solid var(--outline);
-    border-radius: var(--r-lg);
-    background: var(--mc-panel);
-    box-shadow: var(--mc-shadow-pop);
-    text-align: center;
-    font-size: clamp(16px, 2vw, 20px);
-    font-weight: 700;
-    line-height: 2.1;
-  }
-
-  .mc-facts p {
-    margin: 0;
-  }
-
-  .mc-facts b {
-    color: var(--mc-accent);
-    font-weight: 800;
-  }
-
-  .mc-facts sup {
-    font-size: 0.65em;
-  }
-
-  .mc-visitors {
-    max-width: 40rem;
-    margin: 26px auto 0;
-    text-align: center;
-  }
-
-  .mc-visitors h3 {
-    margin: 0;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 0.16em;
-    color: var(--mc-muted);
-  }
-
-  .mc-visitors__quote {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 92px;
-    margin: 10px 0 0;
-    padding: 16px 22px;
-    border: 2px dashed var(--line-strong);
-    border-radius: var(--r-lg);
-    background: var(--bg-2);
-    font-size: 14px;
-    font-style: italic;
-    line-height: 1.9;
-    color: var(--mc-ink-soft);
   }
 
   /* ---------- 原站首页：底部六个小栏目 ---------- */

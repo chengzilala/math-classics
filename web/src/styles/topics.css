@@ -509,17 +509,17 @@
   color: var(--mc-ink-soft);
 }
 
-/* ---------- 分类卡片 ---------- */
+/* ---------- 分类卡片（紧凑目录：章节做成小标签，九大类一屏内扫完） ---------- */
 .mc-topics__sections {
   display: grid;
-  gap: 16px;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
 }
 
 .mc-section-card {
   display: flex;
   flex-direction: column;
-  padding: 24px;
+  padding: 16px 16px 12px;
   border: 2px solid var(--outline);
   border-radius: var(--card-radius);
   background: var(--mc-panel);
@@ -528,21 +528,21 @@
 }
 
 .mc-section-card:hover {
-  transform: translate(-2px, -3px);
+  transform: translate(-1px, -2px);
   box-shadow: var(--mc-shadow-pop-strong);
 }
 
 .mc-section-card__head {
   display: grid;
-  grid-template-columns: 60px minmax(0, 1fr) 76px;
-  gap: 14px;
+  grid-template-columns: 44px minmax(0, 1fr) 64px;
+  gap: 10px;
   align-items: start;
 }
 
 .mc-section-card__art {
   display: block;
-  width: 60px;
-  height: 60px;
+  width: 44px;
+  height: 44px;
   color: var(--mc-ink);
 }
 
@@ -551,11 +551,12 @@
 }
 
 .mc-section-card__head h2 {
-  margin: 0 0 8px;
+  margin: 0 0 4px;
   font-family: var(--mc-serif);
-  font-size: 22px;
+  font-size: 18px;
   font-weight: var(--head-weight);
   letter-spacing: var(--head-track);
+  line-height: 1.3;
 }
 
 .mc-section-card__head h2 a {
@@ -569,22 +570,22 @@
 
 .mc-section-card__head p {
   margin: 0;
-  font-size: 13px;
-  line-height: 1.8;
+  font-size: 12px;
+  line-height: 1.65;
   color: var(--mc-ink-soft);
 }
 
 .mc-section-card__progress {
   text-align: right;
   font-size: 11px;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   color: var(--mc-accent);
 }
 
 .mc-section-card__bar {
   display: block;
-  margin-top: 6px;
-  height: 7px;
+  margin-top: 5px;
+  height: 5px;
   border: 1.5px solid var(--outline);
   background: var(--bg-2);
   border-radius: var(--progress-radius);
@@ -598,45 +599,54 @@
 }
 
 .mc-section-card__chapters {
-  margin: 16px 0 0;
-  padding: 14px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+  padding: 10px 0 0;
   list-style: none;
   border-top: 1px solid var(--mc-line);
 }
 
 .mc-section-card__chapters li {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 5px 0;
-  font-size: 13px;
-  color: var(--mc-ink-soft);
+  display: block;
+  padding: 0;
+  font-size: 12px;
 }
 
 .mc-section-card__chapter {
-  display: flex;
-  flex: 1;
-  justify-content: space-between;
-  gap: 12px;
-  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border: 1.5px solid var(--mc-line-strong);
+  border-radius: var(--r-pill);
+  background: var(--bg-2);
+  color: var(--mc-ink-soft);
+  font-size: 12px;
+  line-height: 1.7;
   text-decoration: none;
-  transition: color var(--dur-fast) var(--ease);
+  transition: color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease),
+    background-color var(--dur-fast) var(--ease);
 }
 
 .mc-section-card__chapter:hover,
 .mc-section-card__chapter:focus-visible {
+  border-color: var(--mc-accent);
+  background: var(--mc-panel);
   color: var(--mc-accent);
 }
 
 .mc-section-card__meta {
-  font-size: 11px;
-  letter-spacing: 0.08em;
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
   color: var(--mc-muted);
 }
 
 .mc-section-card__more {
-  margin-top: 14px;
-  font-size: 13px;
+  margin-top: 0;
+  font-size: 12.5px;
+  font-weight: 700;
   color: var(--mc-blue);
   text-decoration: none;
 }
@@ -1194,15 +1204,15 @@
   font-size: 17px;
 }
 
-/* 原页「这里是更多：」相关链接框：上下淡蓝粗线 + 左侧黄色大字 + 圆圈列表 */
+/* 原页「这里是更多：」相关链接框：浅蓝渐变底 + 上下蓝线 + 左侧淡蓝大字 + 圆圈列表（照 style4.css .related） */
 .mc-orig-related {
   position: relative;
   min-height: 50px;
-  margin-top: 10px;
-  margin-bottom: 1px;
-  padding: 12px 0 9px 180px;
-  border-top: 4px solid hsl(214, 100%, 95%);
-  border-bottom: 4px solid hsl(214, 100%, 95%);
+  margin: 10px 0;
+  padding: 12px 16px 9px 0;
+  border-top: 3px solid hsl(214, 100%, 84%);
+  border-bottom: 3px solid hsl(214, 100%, 84%);
+  background: linear-gradient(120deg, hsl(213, 100%, 96%) 0%, hsl(214, 100%, 93%) 100%);
   font-size: 17px;
   font-weight: 700;
 }
@@ -1210,32 +1220,44 @@
 .mc-orig-related__badge {
   position: absolute;
   left: 0;
-  top: 14px;
-  color: #f3df3f;
-  font-size: 27px;
-  font-weight: 800;
+  top: 15px;
+  color: #19aeff;
+  opacity: 0.45;
+  font-size: 26px;
+  font-weight: 700;
   line-height: 1.1;
   white-space: nowrap;
 }
 
-.mc-orig-related a {
+.mc-topic__prose .mc-orig-related__list {
+  margin: 0 0 0 176px;
+  padding: 0;
+  color: inherit;
+  line-height: 1.5;
+  list-style: none;
+}
+
+.mc-topic__prose .mc-orig-related__list li {
   display: list-item;
-  margin-top: 2px;
-  font-size: 15px;
+  margin: 3px 0 0;
+  padding: 0;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
   list-style-type: circle;
+  list-style-position: outside;
 }
 
 .mc-orig-related a.mc-orig-related__src {
-  display: inline;
-  margin: 0 0 0 6px;
+  margin-left: 6px;
   font-size: 12px;
   font-weight: 400;
-  list-style: none;
   white-space: nowrap;
+  opacity: 0.75;
 }
 
 .mc-orig-related__note {
-  margin: 10px 0 2px;
+  margin: 10px 0 2px 176px;
   padding: 8px 10px;
   border-left: 3px solid hsl(45, 100%, 77%);
   background: hsl(50, 100%, 96%);
@@ -1256,12 +1278,16 @@
     font-size: 18px;
   }
 
-  .mc-orig-related {
-    padding-left: 132px;
+  .mc-topic__prose .mc-orig-related__list {
+    margin-left: 120px;
   }
 
   .mc-orig-related__badge {
-    font-size: 21px;
+    font-size: 19px;
+  }
+
+  .mc-orig-related__note {
+    margin-left: 120px;
   }
 }
 
@@ -1383,6 +1409,20 @@
   vertical-align: middle;
 }
 
+/* 计数页「数到 10」十个数字小盒（照原页 box-row large） */
+.mc-mif__num-box {
+  min-width: 60px;
+  padding: 0.3rem;
+  border: 1px solid #b9d4f0;
+  border-radius: 0.3rem;
+  background-color: #e1effb;
+  color: #2f78d8;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  text-align: center;
+  box-sizing: border-box;
+}
+
 .mc-mif__float-rt {
   float: right;
   padding: 0 0 10px 10px;
@@ -1458,13 +1498,13 @@
 
 @media (max-width: 560px) {
   .mc-section-card__head {
-    grid-template-columns: 48px minmax(0, 1fr) 68px;
+    grid-template-columns: 40px minmax(0, 1fr) 60px;
     gap: 10px;
   }
 
   .mc-section-card__art {
-    width: 48px;
-    height: 48px;
+    width: 40px;
+    height: 40px;
   }
 
   .mc-section-page__head {
@@ -1474,5 +1514,420 @@
   .mc-section-page__art {
     width: 84px;
     height: 84px;
+  }
+}
+
+/* ---------- 复刻页（计数系列）：原页其余版式元素 ---------- */
+.mc-orig-largest {
+  font-size: 32px;
+  line-height: 1.35;
+}
+
+.mc-orig-huge {
+  font-size: 30px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* 原页 floatLt / floatRt 图片浮动 */
+.mc-orig-float-rt {
+  float: right;
+  padding: 0 0 10px 10px;
+  text-align: center;
+}
+
+.mc-orig-float-lt {
+  float: left;
+  padding: 0 20px 10px 0;
+  text-align: center;
+}
+
+.mc-orig-float-rt img,
+.mc-orig-float-lt img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 原页黄色提醒框（headsup） */
+.mc-orig-headsup {
+  margin: 20px 0 26px;
+  padding: 10px 16px 12px;
+  border: 1px solid hsl(45, 100%, 70%);
+  border-radius: 10px;
+  background: hsl(50, 100%, 90%);
+}
+
+.mc-orig-headsup h3 {
+  margin: 4px 0 8px;
+}
+
+.mc-orig-headsup .mc-orig-example {
+  margin: 14px 0 10px 30px;
+  background: hsl(50, 100%, 96%);
+}
+
+/* 原页顶部视频（YouTube 嵌入） */
+.mc-orig-video {
+  position: relative;
+  max-width: 560px;
+  margin: 0 auto 18px;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+}
+
+.mc-orig-video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* 视频下方的哔哩哔哩备用观看链接 */
+.mc-orig-video-alt {
+  max-width: 560px;
+  margin: -8px auto 22px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--mc-ink-soft);
+}
+
+.mc-orig-video-alt a {
+  color: var(--mc-accent);
+}
+
+/* 原页「数的组成」大盒子行 */
+.mc-orig-box-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 16px 0 24px;
+}
+
+.mc-orig-box {
+  min-width: 78px;
+  padding: 8px 12px;
+  border: 1px solid #b9d4f0;
+  border-radius: 0.3rem;
+  background-color: #e1effb;
+  color: #2f78d8;
+  line-height: 1.3;
+  text-align: center;
+}
+
+/* 原页无边框版式表（位值等） */
+.mc-orig-table-plain {
+  margin: 14px auto 20px;
+  border: 0;
+  border-collapse: separate;
+  border-spacing: 4px;
+  background: transparent;
+}
+
+.mc-orig-table-plain td {
+  padding: 4px 8px;
+  border: 0;
+  background: transparent;
+  color: #333;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.mc-orig-table-plain tr.bga1 td {
+  background: #d9f2f7;
+}
+
+.mc-orig-table-plain .mc-orig-ballcell {
+  line-height: 0;
+}
+
+.mc-orig-table-plain .mc-orig-ballcell img {
+  margin: 0 0.5px;
+  vertical-align: top;
+}
+
+/* 原页定义框（style4.css .def）：淡黄渐变圆角框 */
+.mc-orig-def {
+  margin: 20px 24px 26px 0;
+  padding: 5px 15px;
+  border: 2px solid #fff;
+  border-radius: 24px;
+  background: linear-gradient(160deg, hsl(60, 100%, 97%) 0%, hsl(50, 100%, 95%) 100%);
+  box-shadow: 0 0 14px hsl(50, 100%, 85%);
+}
+
+.mc-orig-def p {
+  margin: 8px 0;
+}
+
+/* 原页 .box 无底色小方块（图片 + 说明） */
+.mc-orig-box-plain {
+  display: inline-block;
+  vertical-align: top;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.mc-orig-box-plain + .mc-orig-box-plain {
+  margin-left: 15px;
+}
+
+/* 原页活动框（style4.css .activity）：蓝边 + 内发光 + 左侧图标 */
+.mc-orig-activity {
+  position: relative;
+  margin: 30px 0;
+  padding: 12px 32px 12px 150px;
+  min-height: 75px;
+  border: 1px solid hsl(214, 65%, 50%);
+  border-radius: 24px;
+  background-color: hsl(60, 100%, 97%);
+  box-shadow:
+    0 0 25px 5px hsl(50, 100%, 85%),
+    inset 0 0 40px hsl(50, 100%, 85%);
+}
+
+.mc-orig-activity::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 135px;
+  height: 75px;
+  background: url(/images/style/activity-div.svg) no-repeat center / contain;
+}
+
+.mc-orig-activity p {
+  margin: 14px 0;
+}
+
+/* 原页趣味框（style4.css .fun）：大圆角 + 柔和投影 */
+.mc-orig-fun {
+  margin: 40px 24px 32px 0;
+  padding: 4px 21px 6px 22px;
+  border: 2px solid #fff;
+  border-radius: 48px;
+  background: linear-gradient(170deg, #fff 0%, #fff 50%, hsl(60, 100%, 97%) 100%);
+  box-shadow:
+    16px 16px 16px -16px hsl(214, 65%, 50%),
+    16px -16px 16px -16px hsl(50, 100%, 85%),
+    -16px 16px 16px -16px hsl(50, 100%, 85%),
+    -16px -16px 16px -16px hsl(50, 100%, 85%),
+    6px 0 16px hsl(50, 100%, 85%),
+    -6px 0 16px hsl(214, 65%, 50%);
+  overflow: hidden;
+}
+
+/* 原页「words」词源框（style4.css .words）：淡蓝框 + 左侧图标 */
+.mc-orig-words {
+  position: relative;
+  margin: 20px 24px 26px 0;
+  padding: 6px 12px 6px 78px;
+  min-height: 34px;
+  border: 2px solid hsl(214, 100%, 84%);
+  border-radius: 24px;
+  background-color: hsl(214, 100%, 93%);
+}
+
+.mc-orig-words::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -2px;
+  width: 80px;
+  height: 60px;
+  background: url(/images/style/word.svg) no-repeat center / contain;
+}
+
+.mc-orig-words p {
+  margin: 8px 0;
+}
+
+/* 原页高亮（style4.css .hilite） */
+.mc-orig-hilite {
+  padding: 0 5px;
+  background-color: hsl(50, 100%, 85%);
+}
+
+/* 原页 .simple 表格：白底蓝边单元格 */
+.mc-orig-simple-table {
+  margin: 14px auto 20px;
+  border-collapse: collapse;
+  background-color: hsl(214, 100%, 93%);
+}
+
+.mc-orig-simple-table td {
+  padding: 4px 11px;
+  border: 2px solid hsl(214, 100%, 84%);
+  background-color: #fff;
+  color: #333;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.mc-orig-simple-table td.mc-orig-simple-table__head {
+  background-color: hsl(214, 100%, 93%);
+  font-weight: 700;
+}
+
+.mc-orig-bigul {
+  font-size: 17px;
+}
+
+.mc-orig-simple-table th {
+  padding: 4px 11px;
+  border: 2px solid hsl(214, 100%, 84%);
+  background-color: hsl(214, 100%, 93%);
+  color: #333;
+  font-weight: 700;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* 原页提示框（style4.css .tip）：点线边 + 灯泡图标 */
+.mc-orig-tip {
+  position: relative;
+  margin: 2rem 0.6rem;
+  padding: 0 2rem;
+  border: 2px dotted hsl(45, 100%, 77%);
+  border-radius: 1.5rem;
+  background-color: hsl(60, 100%, 97%);
+}
+
+.mc-orig-tip::before {
+  content: "";
+  float: left;
+  width: 65px;
+  height: 65px;
+  margin-top: -20px;
+  margin-left: -30px;
+  background: url(/images/style/lightbulb.svg) no-repeat center / contain;
+}
+
+.mc-orig-tip > h3 {
+  margin-top: 15px;
+}
+
+/* 原页高亮框（style4.css .glow）：淡蓝渐变 + 蓝色光晕 */
+.mc-orig-glow {
+  margin: 2rem 0;
+  padding: 0.5rem 1.5rem;
+  border: 1px solid hsl(214, 100%, 25%);
+  border-radius: 1.5rem;
+  background: linear-gradient(175deg, hsl(213, 100%, 96%), hsl(214, 100%, 93%));
+  box-shadow:
+    0 0 12px 2px hsl(214, 100%, 93%),
+    0 0 14px 6px rgba(0, 120, 255, 0.25);
+}
+
+.mc-orig-glow p {
+  margin: 0.5rem 0 0.3rem;
+}
+
+/* 原页竖排分数（style4.css .f） */
+.mc-orig-f {
+  display: inline-table;
+  margin: 0 0.1rem;
+  border-collapse: collapse;
+  text-align: center;
+  text-indent: 0;
+  vertical-align: 40%;
+}
+
+.mc-orig-f u,
+.mc-orig-f em {
+  display: table-row;
+  text-align: center;
+}
+
+.mc-orig-f u {
+  border-bottom: 0.1em solid currentColor;
+  font-size: 90%;
+  line-height: 140%;
+  text-decoration: none;
+}
+
+.mc-orig-f em {
+  font-size: 90%;
+  font-style: normal;
+  line-height: 140%;
+}
+
+.mc-orig-f em::before,
+.mc-orig-f em::after {
+  content: "\2005";
+}
+
+/* 原页 π 符号字体（style4.css .times） */
+.mc-orig-times {
+  font: bold 135% "Times New Roman", serif;
+}
+
+/* 原页奇偶配色（style4.css .orange / .blue） */
+.mc-orig-orange {
+  color: hsl(30, 100%, 40%);
+}
+
+.mc-orig-blue {
+  color: hsl(214, 65%, 50%);
+}
+
+/* 原页交互小部件容器（由 mif-widgets.ts 填充） */
+.mc-mif-widget {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 12px auto;
+  font: 15px/1.4 Arial, "Microsoft YaHei", sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.mc-mif-widget button {
+  padding: 2px 8px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  background: #eee;
+  color: #222;
+  font: inherit;
+  cursor: pointer;
+}
+
+.mc-mif-widget button:hover {
+  background: #ddd;
+}
+
+.mc-mif-widget button.is-on {
+  border-color: #2f78d8;
+  background: #cfe4fb;
+  font-weight: 700;
+}
+
+.mc-mif-widget canvas {
+  display: block;
+  max-width: 100%;
+  border-radius: 10px;
+  touch-action: none;
+}
+
+.mc-mif-widget .mc-widget-copy {
+  margin-top: 4px;
+  color: #555;
+  font-size: 10px;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .mc-orig-float-rt,
+  .mc-orig-float-lt {
+    float: none;
+    display: block;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .mc-orig-example {
+    margin-left: 0;
   }
 }

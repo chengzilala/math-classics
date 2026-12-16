@@ -1137,3 +1137,74 @@
 - **改动**：`SectionArt.astro` 新增 `index` / `puzzles` / `games` / `dictionary` / `worksheets` 5 个 SVG 图标（其余 9 个大类复用已有图标）；`index.astro` 的 `homeTiles` 去掉 gif 字段改 `art`，模板换成 `<SectionArt>`；删除 `web/public/images/home/icon-*.gif` 13 张；`.mc-tiles` 最小列宽 150px → 190px 修文字溢出；`README.md` 回写；版本 `0.35.0 → 0.36.0`。
 - **验证**：`npm run build` 187 页通过；首页 `mc-tile__icon` 14 处、`images/home` 引用 0；`shuxuele` 全站残留 0。
 - **可复用素材**：图标风格统一从「复用已有组件 + 只补缺口」入手，比 14 个全部重画更省且天然一致；网格里图标+中英文混排时给列宽留足（≥190px），否则文字会从卡片里溢出来。
+
+## 2026-12-16 会话条目：「计数」系列复刻第 1 篇（v0.37.0）
+
+- **用户要求**：确认按推荐从「数」大类的「计数」系列 7 页开始复刻；先做第一篇验收「完全一样」，再按同一标准做完这一系列。
+- **改动**：抓取数学乐 `numbers/counting.html` 与 2 张图（`web/public/images/numbers/sage-poles.svg`、`apple3.svg`）；`web/src/content/topics/natural-numbers.md` 设 `faithful: true`，正文照原页重写（数到 10 十个数字盒 / 数到 100 / 数到 1,000 及以上 / 怎样数数 3 步 / 数苹果例子框 / 学数数很好玩 5 句 / 底部跳过计数·数索引相关框），链接全部指向原站；`topics.css` 加 `.mc-mif__num-box` 样式；README / 版本 `0.35.0 → 0.37.0`（避开同会话 v0.36.0 首页图标）。
+- **验证**：`npm run build` 通过（187 页）；脚本比对：h1/h2/h3 逐项对应（计数 / 数到 10 / 数到 100 / 数到 1,000 及以上 / 怎样数数 / 例子：数苹果 / 学数数很好玩！），旧模板块（分步讲解 / 做练习 / 自己试试看）已消失，2 张图片落盘存在，无未渲染 Markdown。
+- **可复用素材**：faithful 页的 frontmatter 仍必须填 `interaction / examples / exercises / checks`（Astro schema 强制），照抄旧值即可，正文才是被解析渲染的部分；原页 `box-row large` 用一组小盒来教「数字 ↔ 汉字」，是这类低龄页的视觉核心。
+
+## 2026-12-16 会话条目：去掉「本站课程导航」（v0.37.1）
+
+- **用户要求**：`/topics/numbers/` 上的「本站课程导航」没必要，去掉。
+- **改动**：`web/src/pages/topics/[section].astro` 删除 faithful 分支下的本站课程导航块（7 章卡片），`NumbersIndex.astro` 注释同步；版本 `0.37.0 → 0.37.1`。
+- **验证**：`npm run build` 187 页通过；`dist/topics/numbers/index.html` 中「本站课程导航」出现 0 次；已 rsync 上线，线上页面确认 0 次、正文与「数的世界」标题仍在。
+
+## 2026-12-16 会话条目：首页删掉 2026 四个等式 + 访客留言（v0.37.2）
+
+- **用户要求**：截图指向首页「2026 的四个等式 / 访客留言」整块 →「这里没啥意义，直接去掉吧」。
+- **改动**：`index.astro` 删除 `#number-fun` 整节、访客留言轮播脚本、`.mc-facts*` / `.mc-visitors*` 样式与 `VISITOR_QUOTES` 引用；删除 `web/src/data/visitor-quotes.ts`；首页 14 个分类入口后直接是课程目录。
+- **验证**：`npm run build` 187 页通过；线上首页 `number-fun` / `mc-facts` / `mc-visitors` / `访客留言` / `四个等式` 计数均 0，`id="modules"` 仍在。
+- **可复用素材**：原站模块不必全搬——「大于等于原页」是默认底线，用户明示不要的块要连同样式、脚本、数据文件一起清干净。
+
+## 2026-12-16 会话条目：课程目录九大类卡片压缩为紧凑目录（v0.37.3）
+
+- **用户要求**：首页课程目录的卡片「板块占有的面积极大，但内容不多，非常非常割裂」，要求重新考虑更好的方式。
+- **改动**：`TopicsHub.astro` 章节行改成小标签（`章节名 4/6`，`title` 提示「已上线 4/6」），图例补数字含义；`topics.css` 卡片 padding 24→16px、封面 60→44px、标题 22→18px、进度条 7→5px、网格最小列宽 26→24rem（宽屏 3 列）、悬停位移减小；`mc-section-card__links` 贴底 `margin-top:auto`。
+- **验证**：`npm run build` 187 页通过；线上首页章节标签 47 处、图例更新、`health.sh` 全绿。
+- **可复用素材**：卡片显得「大而空」时，不是缩小卡片就行——把内容换形态（纵向列表 → 横向小标签）让信息密度匹配容器面积；密度上来了，滑两屏的目录变一屏。
+
+## 2026-12-16 会话条目：「计数」系列余下 6 篇复刻（v0.38.0）
+
+- **用户要求**：「继续 下面 6 篇」——按第 1 篇「计数」的 1:1 标准，把计数系列剩下的 6 篇做完。
+- **改动**：`curriculum.ts`（numbers → counting）登记 6 个主题；`sources.ts` 补 6 条原文映射；新增 6 篇 `faithful: true` 正文（`number-chart` / `skip-counting` / `number-block-freeplay` / `place-value` / `numbers-numerals-digits` / `numbers-compose-decompose`），逐句照原页：视频、例子框、表格、图片（已取回 `marbles/marble0..7.gif`、`ball*.svg`、`place-value-*.svg`、`skip*.gif`、`arrow-number.avif`、`numeral-digit.svg`、`number-systems.svg`、`digit-numeral-number.svg`）、到你了题目链接、相关框；新增 `web/src/scripts/mif-widgets.ts` 复刻 4 个原站交互（数字表涂色、按 2 数赛跑、拖弹珠、数字积木，Pointer Events 支持鼠标 + 触屏），`[slug].astro` 挂载；`topics.css` 加 headsup / 大盒子 / 无边框位值表 / 视频 / 交互容器样式；版本 `0.37.3 → 0.38.0`。
+- **验证**：`npm run build` 193 页通过（+6）；6 个页面 HTML 均生成，`data-mif-widget` 占位符与打包后的 `mif-widgets` 脚本均在产物中。
+- **可复用素材**：原站交互脚本（`number-clr.js` / `skip-count*.js` / `number-blocks.js`）不用整段搬运，读清「控件 + 默认值 + 一步行为」后用几十行原生 JS 重写即可；faithful 页里的交互用 `<div data-mif-widget="…">` 占位 + 统一脚本挂载，不破坏「正文照原页」的结构。
+
+## 2026-12-16 会话条目：全面复刻计划（163 主题从 0 到 1）
+
+- **用户要求**：基础设计保持原样，开始做复刻，先列一份全面复刻计划（阶段复刻 → 课程从零到一的完全复刻）。
+- **产出**：新增 `plan/复刻总计划.md`——按 `curriculum.ts` 9 大类 / 38 章 / 163 主题统计基线（已完成 8 篇、旧模板待返工 32 篇、空白 123 篇、缺原文映射 44 篇、7 组一原页多主题），拆成阶段 0 准备 + 阶段 1~5（数 32 / 代数 27 / 几何 43 / 测量+数据 25 / 活动+微积分+钱+物理 28），固定 7 步作业流程与逐篇验收闸，3 项待用户确认。
+- **验证**：脚本统计 9/38/163、md 40（faithful 8 + 旧模板 32）、已登记映射 119 篇（110 个唯一原页、7 组重复）、缺映射 44 篇。
+- **可复用素材**：做全站复刻计划先跑一遍「目录 ↔ 已写 md ↔ 原文映射」三张表对账，缺口（返工 / 新建 / 缺源）会自己浮出来，比按印象排期靠谱。
+
+## 2026-12-16 会话条目：Logo 套件（C 无穷丝带 ∞）v1.0
+
+- **用户要求**：从 3 个概念里选定 C「无穷丝带」，要全套（配色、横向/竖向组合、小尺寸版、favicon/app icon、展示板、使用规范）。
+- **产出**：`dev/logo/build_kit.py`（几何生成 + 标准字转曲）；`dev/logo/kit/` 全套——`svg/` 5 个母版（symbol / symbol-small / wordmark / horizontal / stacked，描边已用 shapely 扩成填充轮廓，主色书卷蓝 `#1F4E86`）；`variants/{symbol,horizontal,stacked}/` 黑/白/单色/方图 + PNG；`web-icons/`（favicon.ico、16/32/48、apple-touch-icon、icon-192/512、maskable、webmanifest、head-snippet）；`presentation.html` + `slides/` 5 页；`guidelines.md` 使用规范。
+- **字体迭代（同日）**：用户反馈标准字「数学乐」字体风格不好 → 拉 13 种中文字体（系统 + Google Fonts 子集）做同版式对比 `dev/logo/font-candidates.png`，选定 **霞鹜文楷 Bold（LXGW WenKai TC Bold 700，OFL 1.1）**；新增 `dev/logo/fonts/lxgw-wenkai-700.json`（三字字形数据，项目内脱离本机字体），`build_kit.py` 改读 JSON 后整套母版 / 变体 / 展示板全部重出。
+- **验证**：svg_audit 符号 99/100、小尺寸 99/100；霞鹜文楷后标准字 75/100、横/竖版 74/100（`complex` / `near-miss-angle` / `tiny-detail` 为楷体书法字形固有，属预期）；渲染 PNG 逐张看过（丝带镂空、标准字比例、app icon、favicon 48px、展示板 5 页）。
+- **可复用素材**：描边矢量要交付印刷级成品时，用 shapely 的 `LineString.buffer()` 把中心线扩成带孔的填充轮廓最省事；CJK 标准字想脱离本机字体，用 Google Fonts css2 子集接口 `family=<Family>:wght@700&text=数学乐` 下几 KB 的 TTF，再用 fontTools 把三个 glyph 的 `d/advance/bbox` 存成项目内 JSON 即可（`SVGPathPen` 输出会省略数字分隔符，解析要按 token 读完整数字并展开隐式重复坐标）。
+
+## 2026-12-16 会话条目：复刻总计划阶段 0 + 阶段 1 样张「质数与合数」（v0.39.0）
+
+- **用户要求**：确认「按推荐开始」——先做完现有 157 主题、一原页只做一篇、旧模板 32 篇逐章改 faithful。
+- **阶段 0**：`sources.ts` 补 41 条原文映射（缺映射 44 → 3 条原站无独立页：`surface-area` / `geoboard` / `area-under-curve`）；合并 6 个重复主题并删 md，`astro.config.mjs` 加旧地址 redirects；课程目录 163 → 157 主题（9 大类 / 38 章）；新增 `plan/复刻检查表模板.md`，`plan/复刻总计划.md` 数字同步；构建 193 → 187 页。
+- **阶段 1 样张**：`prime-composite.md` 重写为 `faithful: true` 按 `prime-composite-number.html` 逐句复刻（质数列表、视频 + 哔哩哔哩备用、4 个定义框、6 个例子框、1~14 因数表、活动框、趣味框、词源框、到你了 10 题、这里是更多 7 条）；`topics.css` 新增 `.mc-orig-def / mc-orig-box-plain / mc-orig-activity / mc-orig-fun / mc-orig-words / mc-orig-hilite / mc-orig-simple-table / mc-orig-bigul`；下载 10 张原页素材到 `web/public/images/numbers|style/`。
+- **验证**：`npm run build` 187 页通过；产物图片引用全部本地存在（缺失 0）；版本 `0.38.2 → 0.39.0`；已 rsync 上线，`health.sh` 全绿。
+- **可复用素材**：原站元素做 1:1 复刻前，先把 `style4.css` 里对应类（`.def` / `.activity` / `.fun` / `.words` / `.hilite` / `.simple`）抄成 `.mc-orig-*` 一次备齐，后面每篇写 HTML 直接用类名即可，不用反复调样式。
+
+## 2026-12-16 会话条目：品牌标识全站接入（v0.40.0）
+
+- **用户要求**：「目前的就可以，全面接入到站点」——确认霞鹜文楷版 logo 定稿，把 ∞ 无穷丝带 +「数学乐」标准字整套品牌标识接进站点。
+- **改动**：新增 `web/src/components/BrandLogo.astro`（`horizontal` 顶栏 / `stacked` 页脚 / `symbol` 首页徽章，简繁各一张 `<img>` 按 `html[data-script]` 切换，带 width/height 防抖动）；`Base.astro` 顶栏旧「乐」方章 + 文字、页脚旧大字换成新标识，`<head>` 加 icon link + manifest + theme-color；`global.css` 加 `.mc-logo*` 系列（深色 `html[data-style="a"]` 用 `filter: brightness(0) invert(1)` 反白）、`.mc-brand__logo` 34px / 窄屏 28px、`.mc-footer__logo` `clamp(84px,9vw,108px)` / 窄屏 84px、`.mc-brand__latin` 不再折行；`index.astro` 首屏徽章改 `BrandLogo variant="symbol"`（`30px`，用 `:global` 命中子组件）；`public/` 接入 `assets/logo/{symbol,horizontal-hans,horizontal-hant,stacked-hans,stacked-hant}.svg` 与 web-icons 全套（favicon.ico/svg/16/32/48、apple-touch-icon、icon-192/512、maskable-512），新建 `site.webmanifest`；`og.png` 重做为新品牌 1200×630；`dev/logo/build_kit.py` 增繁体标准字（新增 `fonts/lxgw-wenkai-700-hant.json`）并直接输出站点静态 SVG；版本 `0.39.0 → 0.40.0`，README / DESIGN 同步。
+- **验证**：`npm run build` 187 页通过；本机 Chrome（CDP）截图核对：首页浅色 / 深色 `?style=a`（反白正常）/ 繁体 `?script=t`（「數學樂」）/ 手机 390×720（28px、页脚 84px）/ 命题页页脚竖版，均正常；og.png 重截确认。
+- **可复用素材**：站点有 OpenCC 简繁切换时，转曲的图片标识不会被转换——同字体再拉一份繁体子集（Google Fonts `text=數學樂`）生成第二张 SVG，用 CSS 按 `html[data-script]` 切换最省事；Astro scoped 样式给子组件（`.astro` 里的 img）写样式要用 `:global(...)`。
+
+## 2026-12-16 会话条目：「数的认识」章余下 3 篇按原页 1:1 复刻（v0.41.0）
+
+- **用户要求**：样张「质数与合数」验收「通过」后，按 `plan/复刻总计划.md` 批次规则继续做「数的认识」余下 3 篇（奇数与偶数、因数与倍数、有理数）。
+- **改动**：新建 `odd-even.md`（`numbers/even-odd.html`：配对、偶数、奇数、零是偶数吗提示框、加减表与乘法表橙蓝着色、奇+奇=偶图、奇趣事实、到你了 11 题 + 数轴/数索引相关框）；`factors-multiples.md` 从旧五段模板重写为 faithful（`numbers/factors-multiples.html`：因数和倍数两列表、6/12/3/5 例子框、π 例子、有多少？、这里是更多 4 条）；新建 `rational-numbers.md`（`rational-numbers.html`：定义 + 1.5=3/2 例子框、自造有理数滑块、7 行示例表、√2 与 π、小数发光框、正式定义 + p/q 展示 + 为什么 q 不能为零、6 行 p/q 表、使用有理数、有趣的事实、到你了 10 题、这里是更多 3 条）；`mif-widgets.ts` 新增 `rational-slider`（照 `rational.js` 行为：两个 −40..40 滑块、初始 1/3、`fmt` 取 14 位有效数字去尾零、超 10 位截末加 `...`、分母 0 显示 `not rational!`）；`topics.css` 补 `.mc-orig-simple-table th / mc-orig-tip / mc-orig-glow / mc-orig-f / mc-orig-times / mc-orig-orange / mc-orig-blue`；取回 9 张原页图 + `style/lightbulb.svg`。
+- **验证**：`npm run build` 187 页通过；产物图片引用 8 / 9 / 8 处全部本地存在（缺失 0）；`rational-slider` 字符串在构建 JS 包与页面中可见；版本 `0.40.0 → 0.41.0`；已 rsync 上线，`health.sh` 全绿。
+- **可复用素材**：原站 `.script` 类交互是把脚本路径塞进 div 再 `docInsert` 注入，复刻时直接读原 `.js` 抓「默认值 + 格式化算法」改写成本站 `data-mif-widget` 小部件最快；原站样式分支（如 `.tip / .glow / .f`）一次抄成 `.mc-orig-*` 后，逐页照原 HTML 结构翻标签即可。

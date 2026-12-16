@@ -46,7 +46,7 @@ const searchIndex = curriculum.flatMap((section) =>
 
   <p class="mc-topics__legend">
     <span class="mc-chapter__badge">待上线</span>
-    还没写完的主题，点开是占位页；没标的是已上线。
+    还没写完的主题，点开是占位页；没标的是已上线。章节标签后的数字是「已上线 / 总数」。
   </p>
 
   <div class="mc-topics__sections">
@@ -72,7 +72,7 @@ const searchIndex = curriculum.flatMap((section) =>
               </span>
             </div>
           </header>
-          <ul class="mc-section-card__chapters">
+          <ul class="mc-section-card__chapters" aria-label={`${section.title}的章节`}>
             {section.chapters.map((chapter) => {
               const chapterDone = chapter.topics.filter((topic) => written.has(topic.slug)).length;
               return (
@@ -80,10 +80,14 @@ const searchIndex = curriculum.flatMap((section) =>
                   <a
                     class="mc-section-card__chapter"
                     href={`/topics/${section.slug}/#ch-${chapter.slug}`}
+                    title={`已上线 ${chapterDone}/${chapter.topics.length}`}
                   >
                     <span>{chapter.title}</span>
-                    <span class="mc-section-card__meta">
-                      {chapterDone}/{chapter.topics.length} 已上线
+                    <span
+                      class="mc-section-card__meta"
+                      aria-label={`已上线 ${chapterDone}/${chapter.topics.length}`}
+                    >
+                      {chapterDone}/{chapter.topics.length}
                     </span>
                   </a>
                 </li>
@@ -179,6 +183,8 @@ const searchIndex = curriculum.flatMap((section) =>
     align-items: baseline;
     justify-content: space-between;
     gap: 8px 14px;
+    margin-top: auto;
+    padding-top: 10px;
   }
 
   .mc-section-card__src,

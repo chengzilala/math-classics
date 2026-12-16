@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="圆规笑弧">
+  <title>Concept B — 圆规笑弧</title>
+  <g fill="none" stroke="#000" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 两条规腿 -->
+    <path d="M 128 66 L 60 188" />
+    <path d="M 128 66 L 196 188" />
+    <!-- 画出的笑弧（以规顶为圆心） -->
+    <path d="M 60 188 A 135.4 135.4 0 0 0 196 188" />
+  </g>
+  <circle cx="128" cy="60" r="18" fill="#000" />
+</svg>

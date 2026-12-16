@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="318.6"
+   height="111.8"
+   version="1.1"
+   style="font-size:22.9px; stroke-width:0.41px;"
+   id="svg76"
+   sodipodi:docname="even-odd.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview78"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.9758317"
+     inkscape:cx="127.54123"
+     inkscape:cy="7.3386816"
+     inkscape:window-width="1422"
+     inkscape:window-height="719"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg76" />
+  <defs
+     id="defs8">
+    <marker
+       id="aa2"
+       orient="auto">
+      <path
+         transform="matrix(0.8,0,0,0.8,10,0)"
+         style="fill:#ff0000;stroke:#ff0000;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path2" />
+    </marker>
+    <marker
+       id="aa1"
+       orient="auto">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="fill:#0000ff;stroke:#0000ff;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path5" />
+    </marker>
+  </defs>
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#ff0000"
+     d="m 53.171222,-0.038 v 30"
+     id="path10" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#005c94;stroke-width:1.23"
+     d="m 83.983444,-0.038 v 30"
+     id="path12" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#0000ff"
+     d="m 115.61567,-0.038 v 30"
+     id="path14" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#0000ff"
+     d="m 146.83789,-0.038 v 30"
+     id="path16" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#0000ff"
+     d="m 178.06011,-0.038 v 30"
+     id="path18" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#0000ff"
+     d="m 209.28233,-0.038 v 30"
+     id="path20" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#0000ff"
+     d="m 240.50456,-0.038 v 30"
+     id="path22" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#0000ff"
+     d="m 271.72678,-0.038 v 30"
+     id="path24" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#0000ff"
+     d="m 302.949,-0.038 v 30"
+     id="path26" />
+  <text
+     x="77.035126"
+     y="56.26199"
+     style="color:#000000;font-size:28.6px;font-family:Arial;fill:#005c94"
+     id="text28">0</text>
+  <text
+     x="115.0818"
+     y="54.561977"
+     style="color:#000000;font-size:19.7px;font-family:Arial;fill:#0000ff"
+     id="text30">1</text>
+  <text
+     x="143.35255"
+     y="54.561977"
+     style="color:#000000;font-size:19.7px;font-family:Arial;fill:#0000ff"
+     id="text32">2</text>
+  <text
+     x="174.05695"
+     y="54.462002"
+     style="color:#000000;font-size:19.7px;font-family:Arial;fill:#0000ff"
+     id="text34">3</text>
+  <text
+     x="204.96333"
+     y="54.561977"
+     style="color:#000000;font-size:19.7px;font-family:Arial;fill:#0000ff"
+     id="text36">4</text>
+  <text
+     x="235.6485"
+     y="54.362026"
+     style="color:#000000;font-size:19.7px;font-family:Arial;fill:#0000ff"
+     id="text38">5</text>
+  <text
+     x="266.61261"
+     y="54.462002"
+     style="color:#000000;font-size:19.7px;font-family:Arial;fill:#0000ff"
+     id="text40">6</text>
+  <text
+     x="297.45166"
+     y="54.462002"
+     style="color:#000000;font-size:19.7px;font-family:Arial;fill:#0000ff"
+     id="text42">7</text>
+  <text
+     x="44.824192"
+     y="54.561977"
+     style="color:#000000;font-size:19.7px;font-family:Arial;fill:#ff0000"
+     id="text44">-1</text>
+  <text
+     x="11.397584"
+     y="54.561977"
+     style="color:#000000;font-size:19.7px;font-family:Arial;fill:#ff0000"
+     id="text46">-2</text>
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#ff0000"
+     d="m 21.949,-0.038 v 30"
+     id="path48" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#0000ff;stroke-width:1.56;marker-end:url(#aa1)"
+     d="m 83.449,16.862 h 232.2"
+     id="path50" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#ff0000;stroke-width:1.56;marker-start:url(#aa2)"
+     d="m 3.049,16.862 h 81.1"
+     id="path52" />
+  <text
+     x="-101.03751"
+     y="311.27933"
+     transform="rotate(-90)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#89a02c"
+     id="text54">odd</text>
+  <text
+     x="-110.73753"
+     y="279.79681"
+     transform="rotate(-90)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000080"
+     id="text56">even</text>
+  <text
+     x="-101.03751"
+     y="248.31432"
+     transform="rotate(-90)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#89a02c"
+     id="text58">odd</text>
+  <text
+     x="-110.73753"
+     y="216.8318"
+     transform="rotate(-90)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000080"
+     id="text60">even</text>
+  <text
+     x="-101.03751"
+     y="185.3493"
+     transform="rotate(-90)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#89a02c"
+     id="text62">odd</text>
+  <text
+     x="-110.73753"
+     y="153.86679"
+     transform="rotate(-90)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000080"
+     id="text64">even</text>
+  <text
+     x="-101.03751"
+     y="122.38428"
+     transform="rotate(-90)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#89a02c"
+     id="text66">odd</text>
+  <text
+     x="-110.73753"
+     y="90.901779"
+     transform="rotate(-90)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000080"
+     id="text68">even</text>
+  <text
+     x="-101.03751"
+     y="59.419273"
+     transform="rotate(-90)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#89a02c"
+     id="text70">odd</text>
+  <text
+     x="-110.73753"
+     y="27.936768"
+     transform="rotate(-90)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000080"
+     id="text72">even</text>
+</svg>

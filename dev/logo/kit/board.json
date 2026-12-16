@@ -1,0 +1,42 @@
+{
+  "brand": "数学乐",
+  "tagline": "MathsIsFun 中文学习站",
+  "brief": "面向中文读者的免费数学学习站：把「数学乐（MathsIsFun）」的课程做成能长时间静心阅读的中文页面。要的不是幼稚的卡通，而是像旧数学课本一样耐看、有书卷气，又带着数学本身的巧妙与乐趣。",
+  "adjectives": ["书卷气", "耐看", "安静", "巧妙", "亲和"],
+  "criteria": "成功标准：16 px 仍能认出 ∞；单色可用；和宋体标准字放在一起像一本书的名字。",
+  "industry": "education",
+  "mockups": ["website", "favicon-tab", "app-icon", "social", "badge", "business-card"],
+  "nav": ["课程目录", "分数", "几何", "关于"],
+  "brand_color": "#1F4E86",
+  "designer": "math-classics · logo-design",
+  "greyscale": false,
+  "final": true,
+  "deck_title": "数学乐 — 最终标识",
+  "concepts": [
+    {
+      "name": "无穷丝带 ∞",
+      "symbol": "svg/symbol.svg",
+      "lockup": "svg/horizontal.svg",
+      "stacked": "svg/stacked.svg",
+      "avatar": "variants/symbol/symbol-square.svg",
+      "symbol_on_tile": "variants/symbol/symbol-white.svg",
+      "stacked_on_tile": "variants/stacked/stacked-white.svg",
+      "lockup_on_tile": "variants/horizontal/horizontal-white.svg",
+      "symbol_on_dark": "variants/symbol/symbol-white.svg",
+      "stacked_on_dark": "variants/stacked/stacked-white.svg",
+      "lockup_on_dark": "variants/horizontal/horizontal-white.svg",
+      "idea": "一个无穷符号 ∞，也是一条顺滑的丝带：数学的 ∞，也是乐趣的 ∞。",
+      "rationale": [
+        "一笔画成的闭合曲线，微倾 7°，像手写，不像印刷图标。",
+        "描边已扩成填充轮廓：屏幕、印刷、刺绣都不挑工艺。",
+        "小尺寸版加粗摆正，16 px 仍认得出两个环。",
+        "配宋体粗标准字，和站内「书卷式阅读」的气质一致。"
+      ]
+    }
+  ],
+  "recommendation": "C 无穷丝带：一个符号同时说出「数学」与「乐趣」，还能延伸成暗纹、图标与加载动画。",
+  "next_steps": [
+    "把标识接入站点顶栏、页脚与 favicon",
+    "按《使用规范》的留白与最小尺寸上线"
+  ]
+}

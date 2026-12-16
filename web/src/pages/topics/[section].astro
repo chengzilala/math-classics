@@ -63,53 +63,6 @@ const faithfulDescription = '数字技能非常宝贵。计数。可涂色的数
           </div>
         </section>
 
-        <section class="mc-topic__block" aria-labelledby="local-nav">
-          <h2 id="local-nav">本站课程导航</h2>
-          <p class="mc-topic__note">
-            {section.chapters.length} 章 · {topicCount} 个主题 · 已上线 {doneCount} · 待上线 {topicCount - doneCount}
-          </p>
-          <div class="mc-section-page__body">
-            {section.chapters.map((chapter) => {
-              const chapterDone = chapter.topics.filter((topic) => written.has(topic.slug)).length;
-              return (
-                <section class="mc-chapter" aria-labelledby={`ch-${chapter.slug}`}>
-                  <header class="mc-chapter__head">
-                    <h2 id={`ch-${chapter.slug}`}>{chapter.title}</h2>
-                    <span class="mc-chapter__count">
-                      {chapterDone}/{chapter.topics.length}
-                    </span>
-                  </header>
-                  <ul class="mc-chapter__list">
-                    {chapter.topics.map((topic) => (
-                      <li class="mc-chapter__item">
-                        <a
-                          href={`/topics/${section.slug}/${topic.slug}/`}
-                          class:list={['mc-chapter__link', { 'is-done': written.has(topic.slug) }]}
-                        >
-                          <span class="mc-chapter__dot" aria-hidden="true" />
-                          {topic.title}
-                          {!written.has(topic.slug) && <span class="mc-chapter__badge">待上线</span>}
-                          <span class="mc-chapter__level">{topic.level}</span>
-                        </a>
-                        <a
-                          class="mc-chapter__source"
-                          href={topicSource(topic.slug, section.slug)}
-                          target="_blank"
-                          rel="noopener"
-                          aria-label={`${topic.title} 的数学乐原文`}
-                          title={`数学乐原文：${topic.title}`}
-                        >
-                          原文↗
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-              );
-            })}
-          </div>
-        </section>
-
         <nav class="mc-topic__pager" aria-label="分类导航">
           {prev ? <a href={`/topics/${prev.slug}/`}>← {prev.title}</a> : <span />}
           {next ? <a href={`/topics/${next.slug}/`}>{next.title} →</a> : <span />}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="圆规笑弧 v4">
+  <title>Concept B v4 — 圆规笑弧</title>
+  <g transform="translate(128 132) scale(1.06) translate(-128 -128)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 顶部提钮 -->
+    <path d="M 128 38 L 128 50" stroke-width="8" />
+    <!-- 两条规腿 -->
+    <path d="M 128 80 L 72 196" stroke-width="10" />
+    <path d="M 128 80 L 184 196" stroke-width="10" />
+    <!-- 画出的笑弧：超出规脚，像正在画圆 -->
+    <path d="M 38 175 A 143.4 143.4 0 0 0 218 175" stroke-width="12" />
+    <!-- 规顶轴环 -->
+    <circle cx="128" cy="64" r="12" stroke-width="9" />
+  </g>
+  <!-- 提钮 -->
+  <circle transform="translate(128 132) scale(1.06) translate(-128 -128)" cx="128" cy="32" r="8" fill="#000" />
+</svg>

@@ -1,0 +1,54 @@
+---
+// 品牌标识：数学乐 ∞ 无穷丝带（母版与导出见 dev/logo/，静态文件在 public/assets/logo/）
+// 简/繁各一份字形，按 html[data-script] 切换；深色主题由 CSS filter 反白。
+interface Props {
+  variant?: 'horizontal' | 'stacked' | 'symbol';
+  class?: string;
+}
+
+const { variant = 'horizontal', class: className = '' } = Astro.props;
+
+// 与 build_kit.py 生成的 viewBox 对应，用于给 img 明确宽高（避免加载时抖动）
+const dims = {
+  horizontal: {
+    hans: { w: 734, h: 238 },
+    hant: { w: 743, h: 238 },
+  },
+  stacked: {
+    hans: { w: 328, h: 336 },
+    hant: { w: 328, h: 336 },
+  },
+};
+---
+
+{
+  variant === 'symbol' ? (
+    <img
+      class:list={['mc-logo-symbol', className]}
+      src="/assets/logo/symbol.svg"
+      alt=""
+      width="256"
+      height="256"
+      decoding="async"
+    />
+  ) : (
+    <span class:list={['mc-logo', `mc-logo--${variant}`, className]} role="img" aria-label="数学乐">
+      <img
+        class="mc-logo__img mc-logo__img--s"
+        src={`/assets/logo/${variant}-hans.svg`}
+        alt=""
+        width={dims[variant].hans.w}
+        height={dims[variant].hans.h}
+        decoding="async"
+      />
+      <img
+        class="mc-logo__img mc-logo__img--t"
+        src={`/assets/logo/${variant}-hant.svg`}
+        alt=""
+        width={dims[variant].hant.w}
+        height={dims[variant].hant.h}
+        decoding="async"
+      />
+    </span>
+  )
+}

@@ -1,24 +1,18 @@
 ---
 id: natural-numbers
 title: 计数
-seo_title: "计数：数到 10、数到 100、数到 1,000 以上"
+faithful: true
+seo_title: "计数"
 section: numbers
 chapter: counting
 category: 数
 level: 小学
-summary: 计数就是数东西：先数到 10，再数到 100，然后数到 1,000 以上。
+summary: 要知道有多少，我们就数一数！这里教你怎样数。
 interaction: counting-line
-interaction_note: 拖动数轴上的游标，数一数从 1 到它一共几个数。
 examples:
-  - question: 从 1 数到 10，数字和汉字怎么对应？
-    answer: "1 一、2 二、3 三、4 四、5 五、6 六、7 七、8 八、9 九、10 十"
-    note: 每个数字对应一个汉字，顺序固定不变。
-  - question: 数到 10 以后，下一个数是几？
-    answer: "11"
-    note: 接着数 12、13……一直数到 100。
-  - question: 数到 100 以后，下一个数是几？
-    answer: "101"
-    note: 再接着数到 1,000 以上。
+  - question: 例子：数苹果
+    answer: “一…… 二…… 三！”
+    note: 因为最后说出的数是三，所以知道这一堆里一共有 3 个苹果。
 exercises:
   - kind: concept
     question: 数到 10 时，7 对应的汉字是哪个？
@@ -70,28 +64,67 @@ checks:
   - label: 1 到 10 的个数
     value: "10 - 1 + 1"
     expect: "10"
-updated: "2026-12-14"
+updated: "2026-12-16"
 ---
 
 ## 数到 10
 
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|
-| 一 | 二 | 三 | 四 | 五 | 六 | 七 | 八 | 九 | 十 |
+<div class="mc-mif__box-row">
+<div class="mc-mif__num-box"><b>1</b><br />一</div>
+<div class="mc-mif__num-box"><b>2</b><br />二</div>
+<div class="mc-mif__num-box"><b>3</b><br />三</div>
+<div class="mc-mif__num-box"><b>4</b><br />四</div>
+<div class="mc-mif__num-box"><b>5</b><br />五</div>
+<div class="mc-mif__num-box"><b>6</b><br />六</div>
+<div class="mc-mif__num-box"><b>7</b><br />七</div>
+<div class="mc-mif__num-box"><b>8</b><br />八</div>
+<div class="mc-mif__num-box"><b>9</b><br />九</div>
+<div class="mc-mif__num-box"><b>10</b><br />十</div>
+</div>
 
 ## 数到 100
 
-接着学：[数的名称（100以内）](https://www.mathsisfun.com/numbers/counting-names-100.html)。
+看 [100 以内的数名表](https://www.mathsisfun.com/numbers/counting-names-100.html)
 
-## 数到 1,000 以上
+<div class="mc-mif__float-rt"><img src="/images/numbers/sage-poles.svg" alt="一只小狗在竖立的一排杆子间穿行。" width="290" height="219" /></div>
 
-接着学：[数到 1,000 以上](https://www.mathsisfun.com/numbers/counting-names-1000.html)。
+## 数到 1,000 及以上
 
-## 学习计数很好玩！
+看 [数到 1,000 及以上](https://www.mathsisfun.com/numbers/counting-names-1000.html)
 
-- 刚开始学：试试[数昆虫](https://www.mathsisfun.com/games/counting-bugs.html)、[寻找昆虫](https://www.mathsisfun.com/games/finding-bugs.html)和[幼儿园练习题](https://www.mathsisfun.com/worksheets/kindergarten.php)
-- 熟悉 1–100：玩[数到 100 游戏](https://www.mathsisfun.com/numbers/counting-table.html)
-- 涂色练习：[数字图表](https://www.mathsisfun.com/numbers/number-chart.php)
-- 自己出图：[自己创造数字图表](https://www.mathsisfun.com/activity/number-chart.html)
-- 进阶：[跳过计数](https://www.mathsisfun.com/numbers/skip-counting.html)
-- 全部：[数索引](https://www.mathsisfun.com/numbers/index.html)
+## 怎样数数
+
+要知道**有多少**，我们就数一数！做法是这样的：
+
+- 一次只**指着**一样东西
+- 按顺序说出数字：“一、二、三……”
+- 我们**最后说出的数**，就是这些东西的总数
+
+<div class="mc-orig-example">
+<div class="mc-mif__float-rt"><img src="/images/numbers/apple3.svg" alt="三个红苹果" width="234" height="160" /></div>
+<h3>例子：数苹果</h3>
+<p>我们一边说数字，一边指着三个苹果：</p>
+<p>“一…… 二…… <b>三！</b>”</p>
+<p>因为最后说出的数是三，所以知道这一堆里一共有 <b>3 个苹果</b>。</p>
+</div>
+
+## 学数数很好玩！
+
+初学者可以试试 [数虫子](https://www.mathsisfun.com/games/counting-bugs.html)、[找虫子](https://www.mathsisfun.com/games/finding-bugs.html) 和 [幼儿园练习纸](https://www.mathsisfun.com/worksheets/kindergarten.html)
+
+想熟练掌握数到 100，试试 [数到 100 游戏](https://www.mathsisfun.com/numbers/counting-table.html)
+
+在[数字表](https://www.mathsisfun.com/numbers/number-chart.html)里给图案涂色
+
+做一张[你自己的数字表](https://www.mathsisfun.com/activity/number-chart.html)
+
+然后就可以试着成为[跳过计数](https://www.mathsisfun.com/numbers/skip-counting.html)的高手
+
+<div class="mc-orig-related">
+<span class="mc-orig-related__badge">这里是更多：</span>
+<ul class="mc-orig-related__list">
+<li><a href="https://www.mathsisfun.com/numbers/skip-counting.html" target="_blank" rel="noopener">跳过计数</a></li>
+<li><a href="/topics/numbers/">数索引</a><a class="mc-orig-related__src" href="https://www.mathsisfun.com/numbers/index.html" target="_blank" rel="noopener">原文↗</a></li>
+</ul>
+<p class="mc-orig-related__note">特别说明：本站按数学乐目录逐步补全。「跳过计数」本站尚未收录，先打开数学乐原文；「数索引」进本站对应课程目录（旁附原文链接）。</p>
+</div>

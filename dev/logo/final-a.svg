@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="乐字标 v3">
+  <title>Concept A v3 — 乐字标</title>
+  <g transform="translate(128 128) scale(1.18) translate(-128 -128)" fill="none" stroke="#000" stroke-width="23" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 顶部撇 -->
+    <path d="M 174 40 L 110 57.2" />
+    <!-- 竖折 -->
+    <path d="M 88 78 L 88 100 Q 88 118 106 118 L 196 118" />
+    <!-- 竖钩 -->
+    <path d="M 130 118 L 130 166 Q 130 188 114 189" />
+    <!-- 左下撇 -->
+    <path d="M 84 196 L 62 208.7" />
+    <!-- 右下点 -->
+    <path d="M 172 196 L 192 210" />
+  </g>
+</svg>

@@ -225,9 +225,11 @@ updated: "2026-12-15"
 
 <div class="mc-orig-related">
 <span class="mc-orig-related__badge">这里是更多：</span>
-<a href="https://www.mathsisfun.com/number-line.html" target="_blank" rel="noopener">实数直线</a>
-<a href="https://www.mathsisfun.com/positive-negative-integers.html" target="_blank" rel="noopener">正数和负数的加法和减法</a>
-<a href="/topics/numbers/">数索引</a><a class="mc-orig-related__src" href="https://www.mathsisfun.com/numbers/index.html" target="_blank" rel="noopener">原文↗</a>
-<a href="/topics/algebra/">代数索引</a><a class="mc-orig-related__src" href="https://www.mathsisfun.com/algebra/index.html" target="_blank" rel="noopener">原文↗</a>
+<ul class="mc-orig-related__list">
+<li><a href="https://www.mathsisfun.com/number-line.html" target="_blank" rel="noopener">实数直线</a></li>
+<li><a href="https://www.mathsisfun.com/positive-negative-integers.html" target="_blank" rel="noopener">正数和负数的加法和减法</a></li>
+<li><a href="/topics/numbers/">数索引</a><a class="mc-orig-related__src" href="https://www.mathsisfun.com/numbers/index.html" target="_blank" rel="noopener">原文↗</a></li>
+<li><a href="/topics/algebra/">代数索引</a><a class="mc-orig-related__src" href="https://www.mathsisfun.com/algebra/index.html" target="_blank" rel="noopener">原文↗</a></li>
+</ul>
 <p class="mc-orig-related__note">特别说明：本站按数学乐目录逐步补全。「实数直线」「正数和负数的加法和减法」本站尚未收录，先打开数学乐原文；「数索引」「代数索引」进本站对应课程目录（旁附原文链接）。</p>
 </div>
