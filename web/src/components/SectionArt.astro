@@ -95,6 +95,55 @@ const { slug, class: className } = Astro.props;
       <circle class="a" cx="65" cy="58" r="11" />
     </g>
   )}
+
+  {slug === 'index' && (
+    <g>
+      <circle class="a" cx="25" cy="30" r="6" />
+      <path class="lt" d="M40 30 L82 30" />
+      <circle class="l" cx="25" cy="50" r="4" />
+      <path class="lt" d="M40 50 L72 50" />
+      <circle class="l" cx="25" cy="70" r="4" />
+      <path class="lt" d="M40 70 L78 70" />
+    </g>
+  )}
+
+  {slug === 'puzzles' && (
+    <g>
+      <path class="l" d="M31 33 C 31 16 65 15 67 34 C 69 47 52 48 52 61" />
+      <circle class="a" cx="52" cy="76" r="6" />
+      <circle class="s" cx="77" cy="69" r="6" />
+    </g>
+  )}
+
+  {slug === 'games' && (
+    <g transform="rotate(-10 48 48)">
+      <rect class="l" x="18" y="18" width="60" height="60" rx="12" />
+      <circle class="dot" cx="34" cy="34" r="3.2" />
+      <circle class="a" cx="48" cy="48" r="7" />
+      <circle class="dot" cx="62" cy="62" r="3.2" />
+      <circle class="s" cx="62" cy="34" r="4.5" />
+      <circle class="dot" cx="34" cy="62" r="3.2" />
+    </g>
+  )}
+
+  {slug === 'dictionary' && (
+    <g>
+      <path class="l" d="M12 28 Q30 20 48 28 Q66 20 84 28 L84 72 Q66 64 48 72 Q30 64 12 72 Z" />
+      <path class="lt" d="M48 28 L48 72" />
+      <path class="lt" d="M22 38 Q33 34 41 38 M22 48 Q33 44 41 48 M55 38 Q64 34 74 38 M55 48 Q64 44 74 48" />
+      <circle class="a" cx="76" cy="18" r="8" />
+    </g>
+  )}
+
+  {slug === 'worksheets' && (
+    <g>
+      <path class="l" d="M22 12 L60 12 L74 26 L74 82 L22 82 Z" />
+      <path class="lt" d="M60 12 L60 26 L74 26" />
+      <path class="lt" d="M32 42 L62 42 M32 54 L62 54 M32 66 L48 66" />
+      <circle class="a" cx="72" cy="70" r="9" />
+      <path class="lcheck" d="M67 70 L71 74 L78 66" />
+    </g>
+  )}
 </svg>
 
 <style>
@@ -143,5 +192,13 @@ const { slug, class: className } = Astro.props;
 
   .mc-sart .dot {
     fill: var(--mc-ink);
+  }
+
+  .mc-sart .lcheck {
+    fill: none;
+    stroke: var(--mc-ink);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
 </style>

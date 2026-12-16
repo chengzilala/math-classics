@@ -150,6 +150,59 @@ h3 {
   text-underline-offset: 7px;
 }
 
+/* ---------- 首页顶栏搜索框（原站首页把搜索放在头部） ---------- */
+.mc-topbar-search {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 4px 3px 10px;
+  border: 2px solid var(--outline);
+  border-radius: var(--r-pill);
+  background: var(--mc-panel);
+  box-shadow: 2px 2px 0 var(--outline);
+}
+
+.mc-topbar-search__icon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  color: var(--mc-muted);
+}
+
+.mc-topbar-search input {
+  width: clamp(96px, 11vw, 168px);
+  min-width: 0;
+  padding: 2px 0;
+  border: 0;
+  background: none;
+  color: var(--mc-ink);
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.mc-topbar-search input::placeholder {
+  color: var(--mc-muted);
+}
+
+.mc-topbar-search__btn {
+  flex: none;
+  padding: 4px 11px;
+  border: 2px solid var(--outline);
+  border-radius: var(--r-pill);
+  background: var(--mc-accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.mc-topbar-search__btn:hover {
+  filter: brightness(0.96);
+}
+
 /* ---------- 可选登录入口 ---------- */
 .mc-topbar__end {
   display: flex;
@@ -1272,8 +1325,38 @@ html[data-style="a"] .mc-style__moon {
   }
 }
 
+@media (max-width: 1100px) {
+  .mc-nav {
+    gap: 12px;
+    font-size: 13px;
+  }
+
+  /* 顶栏放不下时收起搜索框；课程目录里仍有搜索框可用 */
+  .mc-topbar-search {
+    display: none;
+  }
+}
+
 @media (max-width: 760px) {
   .mc-brand__latin {
+    display: none;
+  }
+
+  /* 首页顶栏栏目变多：窄屏时让导航横向滚动，不挤掉品牌与按钮 */
+  .mc-topbar__end {
+    flex: 1;
+    justify-content: flex-end;
+    min-width: 0;
+  }
+
+  .mc-nav {
+    min-width: 0;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+
+  .mc-nav::-webkit-scrollbar {
     display: none;
   }
 }

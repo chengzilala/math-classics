@@ -31,12 +31,55 @@ const accountLocal = {
   accountUrl: 'http://localhost:18830/account.html',
 };
 
-const navItems = [
+type NavItem = {
+  key: string;
+  label: string;
+  href: string;
+  active: boolean;
+  external?: boolean;
+};
+
+// 原站首页快捷导航（Home / Algebra / Data / Geometry / Physics / Dictionary / Games / Puzzles）：
+// 只在首页并入顶栏「栏目」里，不在页面正文另起一行。
+const homeSubjectItems: NavItem[] = isHome
+  ? [
+      { key: 'home', label: '首页', href: '#start', active: true },
+      { key: 'algebra', label: '代数', href: '/topics/algebra/', active: false },
+      { key: 'data', label: '数据', href: '/topics/data/', active: false },
+      { key: 'geometry', label: '几何', href: '/topics/geometry/', active: false },
+      { key: 'physics', label: '物理', href: '/topics/physics/', active: false },
+      {
+        key: 'dictionary',
+        label: '字典',
+        href: `${ORIGIN.enHome}definitions/index.html`,
+        active: false,
+        external: true,
+      },
+      {
+        key: 'games',
+        label: '游戏',
+        href: `${ORIGIN.enHome}games/index.html`,
+        active: false,
+        external: true,
+      },
+      {
+        key: 'puzzles',
+        label: '谜题',
+        href: `${ORIGIN.enHome}puzzles/index.html`,
+        active: false,
+        external: true,
+      },
+    ]
+  : [];
+
+const navItems: NavItem[] = [
+  ...homeSubjectItems,
   {
     key: 'modules',
     label: '课程',
     href: isHome ? '#modules' : '/#modules',
-    active: isHome || isModule,
+    // 首页已有「首页」高亮，不再让「课程」同时高亮
+    active: isModule,
   },
   {
     key: 'reading',
@@ -131,12 +174,40 @@ const navItems = [
                 data-nav={item.key}
                 class:list={[{ active: item.active }]}
                 aria-current={item.active ? 'page' : undefined}
+                {...('external' in item && item.external
+                  ? { target: '_blank', rel: 'noopener' }
+                  : {})}
               >
                 {item.label}
               </a>
             ))
           }
         </nav>
+        {
+          isHome && (
+            <form class="mc-topbar-search" data-home-search role="search">
+              <svg class="mc-topbar-search__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4" />
+                <path
+                  d="M16.5 16.5 L21 21"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <input
+                type="search"
+                name="q"
+                placeholder="搜索主题…"
+                aria-label="搜索课程主题"
+                autocomplete="off"
+                data-home-search-input
+              />
+              <button type="submit" class="mc-topbar-search__btn">搜索</button>
+            </form>
+          )
+        }
         <button
           type="button"
           class="mc-script"
@@ -185,9 +256,8 @@ const navItems = [
           <div class="mc-footer__info">
             <p class="mc-footer__tagline">{site.tagline}</p>
             <p class="mc-footer__note">
-              本站是数学乐（<a href={ORIGIN.zhHome} target="_blank" rel="noopener">Shuxuele.com</a> /
-              <a href={ORIGIN.enHome} target="_blank" rel="noopener">MathsIsFun</a>）的中文 1:1 复刻站，完全免费；
-              非官方 · 非商业，讲解、例题、图示与交互代码为本站原创重写。
+              本站是非官方、非商业的中文数学学习站，完全免费。
+              数学乐原站：<a href={ORIGIN.enHome} target="_blank" rel="noopener">MathsIsFun</a>
             </p>
             <p class="mc-footer__meta">
               <a href="/about/">关于本站 / 声明</a>

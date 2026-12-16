@@ -1082,3 +1082,58 @@
 
 - **用户疑问**：写项目规则会不会太重了。
 - **改动**：`project_rules.md` 只留一行摘要（52rem + faithful 只渲染标题/原文对照/原页正文）；`.mc-orig-*` 组件与样式细节搬到 `DESIGN.md` 新增「内容页版式（2026-12-15 暂定）」小节。
+
+## 2026-12-15 会话条目：首页大字模式首屏 + 继续阅读 + 统计数字（v0.31.0）
+
+- **用户要求**：首页用大字模式，一眼说明网站是数学乐的中文复刻站；加入继续阅读与统计数字，刚进入第一眼简单、直接、一目了然。
+- **改动**：`index.astro` 首屏重做为单栏居中大字（品牌行「乐」方章 + 站名 + 中文 → 小字定性 → 三行大字「数学乐。/ 中文复刻。/ 完全免费。」→ 复刻声明 + 补充 → 胶囊 CTA「从第一篇开始」「按课程目录读」+ 原站链接 → 继续阅读卡片（标题 + 已读% + 底部进度条）→「查看全部阅读进度 →」展开面板（本机已完成 + 已读列表 + 清空）→ 四格统计 9 大类 / 38 章 / 157 主题 / 34 篇已上线）；删除旧第一栏声明条、两栏英雄区与 `StageLoop` 引用、旧 `.mc-continue*` 与 `.mc-hero__stage` 死样式；新增 `.mc-progress-panel` / `.mc-readlist*` 样式与窄屏两列统计。`progress.ts` 增 `READING_KEY = 'mc:reading:v1'`、`readReading()`、`recordReading()`（历史最大值 + 刷新 `at`），`clearProgress()` 一并清；主题页 `[slug].astro` 按 `<article>` 滚动位置记录百分比（rAF 节流、`pagehide` 兜底）；首页 `pageshow(persisted)` / `visibilitychange` 重渲染。
+- **验证**：`npm run build` 通过（187 页）；版本 `0.30.0 → 0.31.0`；`README.md` / `DESIGN.md` / `plan/RPD_需求文档.md` 同步。
+- **可复用素材**：首屏想让人一秒看懂，就把最重要的事实拆成三行超大标题（每行一个短句 + 句点收尾），其余信息往下一层次排；「继续阅读」别只存完成态（done），单独记一个「读到百分之几」的滚动进度，回访才有可信的百分比。
+
+## 2026-12-15 会话条目：去掉「1:1 复刻」措辞，只留原站链接（v0.31.1）
+
+- **用户要求**：大类页的「1:1 复刻 · 原文对照」标签和「本大类对应数学乐原站栏目」说明都不要了，不要写「一比一复刻」这类话，留一个能跳转到原站的链接就行。
+- **改动**：`[section].astro` 与 `[slug].astro` 页头只留「数学乐原文 · X ↗」链接；主题页页脚、`Base.astro` 页脚、`index.astro` 首屏与关于段、`[line]/index.astro`、`about.astro`、`site.ts` description、`sources.ts` statement 里的「1:1 复刻站 / 中文复刻 / 原文对照」措辞统一改为中性的「中文学习站 + 数学乐原站链接」；删掉 `.mc-topic__source-tag` 样式。
+- **验证**：`npm run build` 187 页通过；`dist` 课程页已无「1:1 复刻」字样，大类页仅剩原站链接。
+- **可复用素材**：对外文案别把「做法」（1:1 复刻/照录）当卖点写在页面上，用户只想要结果和一条回原站的链接。
+
+## 2026-12-15 会话条目：面包屑字号调大（v0.31.2）
+
+- **用户要求**：面包屑文字太小了。
+- **改动**：`topics.css` `.mc-topic__crumbs` 12px → 16px，字距 0.16em → 0.04em，间距 8px → 10px，加 `flex-wrap: wrap`。
+- **验证**：`npm run build` 187 页通过。
+
+## 2026-12-15 会话条目：新增「改版大于等于原页」规则 + 首页补齐原站模块（v0.32.0）
+
+- **用户要求**：新增规则——按要求设计的页面内容要大于等于原有页面，现有模块一个都不能少，可扩展新增但不能少；先完成首页，再按顺序逐页来。
+- **改动**：`.trae/rules/project_rules.md` 新增「改版『大于等于原页』（硬性）」小节（先列清单 → 一个不能少 → 可扩展不可减少/隐藏 → 改版后逐项核对）；`index.astro` 按原站 mathsisfun.com 首页模块清单补齐：14 个分类入口（`.mc-tiles`）、2026 四个数字等式（`.mc-facts`）、访客留言轮播（`.mc-visitors` + 新文件 `web/src/data/visitor-quotes.ts` 照录原站 50 条引语）、底部六个小栏目（教师页 / 可涂色数字表 / 小游戏 / 站点信息 / 乘法表 / 动手与交流）+ 数学工具 :: 数学链接 + Math/Maths 说明；恢复旧版 `StageLoop` 作图到「读法」区（`.mc-reading` 两栏）；本机进度面板默认展开不隐藏；修 `ORIGIN.zhHome` 残留引用改指 mathsisfun 原站；`DESIGN.md` / `README.md` 同步。
+- **验证**：`npm run build` 通过（187 页）；`dist/index.html` 含 14 个入口、数字等式、留言轮播、六个小栏目与 StageLoop，无 undefined 链接；版本 `0.31.2 → 0.32.0`。
+- **可复用素材**：改版页面时先列「原页模块清单」当验收表——新设计的首屏再亮眼，少了原页任何一块都算退步；首页补回的不只是模块数量，还有原站那块「2026 四个等式 + 访客留言」的轻巧气质。
+
+## 2026-12-16 会话条目：首页快捷导航并入顶栏栏目、取消独立登录按钮（v0.33.1）
+
+- **用户要求**：首页 / 代数 / 数据 / 几何 / 物理 / 字典 / 游戏 / 谜题 这些和栏目保持到一起去，登录两个字取消。
+- **改动**：`Base.astro` 新增 `NavItem` 类型与 `homeSubjectItems`（仅 `isHome` 时出现，8 项展开进 `navItems` 最前，外链项透传 `target="_blank" rel="noopener"`）；首页「课程」改为 `active: isModule`，只保留「首页」高亮。`index.astro` 删除 `.mc-quicknav` 整块（含独立「登录」按钮）、`[data-home-login]` 脚本与全部 `.mc-quicknav*` CSS。`global.css` 增 `@media (max-width:1100px)` 导航收紧、`@media (max-width:760px)` `.mc-topbar__end` flex + `.mc-nav` 横向滚动。版本 `0.33.0 → 0.33.1`。
+- **验证**：`npm run build` 187 页通过；线上首页 `data-nav` 11 项齐全、`home` 为唯一 active，`mc-quicknav` / `data-home-login` 计数 0；`health.sh math.chesterlee.cn` 全绿。
+- **可复用素材**：顶部导航项变多时不要另起第二排「快捷导航」抢视线——并进同一排导航、首页只高亮当前项；窄屏用「横向滚动 + 隐藏滚动条」代替换行挤压。
+
+## 2026-12-16 会话条目：「数」大类页按数学乐 numbers/index.html 1:1 复刻（v0.35.0）
+
+- **用户要求**：`/topics/numbers/` 与数学乐 `numbers/index.html` 不完全一致；按之前规则先复刻原页，再做更多调整（至少大于等于原页）；这是「一级列表页」，要保持完全一致；图片能拿过来就拿过来。
+- **改动**：抓取原页 HTML 与 14 张图片（存 `web/public/images/numbers|style|fractions|geometry|algebra/`）；新增 `web/src/components/sections/NumbersIndex.astro` 照原页逐段复刻 21 个小节（标题「数的世界」、开头句、三个目录框、计数 / 怎样加减乘除 / 更多运算 / 小数 / 百分比 / 分数 / 估算 / 排序 / 比与比例 / 代数 / 数的类型 / 特殊的数 / 无理数 / 其他数制 / 数论 / 数学奇趣 / 工具与其他形式 / 代数·首页相关框），全部内容链接指向原站；`[section].astro` 加 `faithfulIndex` 分支：面包屑 + 居中标题 + 原文链接 + 复刻正文 + 保留「本站课程导航」7 章旧入口 + 页脚「本页图示来自数学乐原页」；`topics.css` 新增 `.mc-mif-*` 样式；`README.md` / `DESIGN.md` 同步；版本 `0.34.1 → 0.35.0`。
+- **验证**：`npm run build` 通过（187 页）；脚本比对原页与构建产物：h2/h3 结构与数量一致（21 个），正文链接 92 条全部命中原站地址、无多余链接，77 个列表项与 15 张正文图片均已落盘存在。
+- **可复用素材**：复刻列表页先把原页 HTML 抓下来做机器比对（标题层级串 + 链接集合 + 图片清单），比肉眼逐行看快得多；原页浮动配图和彩色大字（1010 / F87A / XVI / ≈）是这种「数学乐式列表页」的气质来源，不能只抄文字。
+
+## 2026-12-16 会话条目：首页搜索框挪进顶栏右侧（v0.34.1）
+
+- **用户要求**：搜索框夹在首屏品牌与大标题之间很割裂 → 选择「放到顶栏右侧」。
+- **改动**：`Base.astro` 顶栏 `.mc-topbar__end` 在 nav 之后插入 `isHome` 专属的 `.mc-topbar-search` 表单（放大镜 + 输入框 + 搜索按钮）；`index.astro` 删除 `.mc-hero__search` 表单与全部 `.mc-hero__search*` CSS，提交脚本保留；`global.css` 新增 `.mc-topbar-search*` 样式（胶囊 + 粗边 + 硬阴影，输入框 `clamp(96px,11vw,168px)`），≤1100px 收起（课程目录里仍有搜索框）。
+- **验证**：`npm run build` 187 页通过；线上首页 `mc-topbar-search` 3 次、`mc-hero__search` 0 次；版本 `0.34.1`。
+- **可复用素材**：搜索框属于「导航工具」而不是「首屏叙事」——和导航放同一排，首屏只留给大字和声明；放不下时优先收起搜索框，别挤坏导航。
+
+## 2026-12-16 会话条目：首页 14 个入口配图改简笔画 SVG（v0.36.0）
+
+- **用户要求**：首页「原站的 14 个入口，一个不少」里的原站位图，按前面约定的 Dan Koe 风简笔画风格重做。
+- **改动**：`SectionArt.astro` 新增 `index` / `puzzles` / `games` / `dictionary` / `worksheets` 5 个 SVG 图标（其余 9 个大类复用已有图标）；`index.astro` 的 `homeTiles` 去掉 gif 字段改 `art`，模板换成 `<SectionArt>`；删除 `web/public/images/home/icon-*.gif` 13 张；`.mc-tiles` 最小列宽 150px → 190px 修文字溢出；`README.md` 回写；版本 `0.35.0 → 0.36.0`。
+- **验证**：`npm run build` 187 页通过；首页 `mc-tile__icon` 14 处、`images/home` 引用 0；`shuxuele` 全站残留 0。
+- **可复用素材**：图标风格统一从「复用已有组件 + 只补缺口」入手，比 14 个全部重画更省且天然一致；网格里图标+中英文混排时给列宽留足（≥190px），否则文字会从卡片里溢出来。

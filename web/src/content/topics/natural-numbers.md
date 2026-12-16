@@ -81,17 +81,17 @@ updated: "2026-12-14"
 
 ## 数到 100
 
-接着学：[数的名称（100以内）](https://www.shuxuele.com/numbers/counting-names-100.html)。
+接着学：[数的名称（100以内）](https://www.mathsisfun.com/numbers/counting-names-100.html)。
 
 ## 数到 1,000 以上
 
-接着学：[数到 1,000 以上](https://www.shuxuele.com/numbers/counting-names-1000.html)。
+接着学：[数到 1,000 以上](https://www.mathsisfun.com/numbers/counting-names-1000.html)。
 
 ## 学习计数很好玩！
 
-- 刚开始学：试试[数昆虫](https://www.shuxuele.com/games/counting-bugs.html)、[寻找昆虫](https://www.shuxuele.com/games/finding-bugs.html)和[幼儿园练习题](https://www.shuxuele.com/worksheets/kindergarten.php)
-- 熟悉 1–100：玩[数到 100 游戏](https://www.shuxuele.com/numbers/counting-table.html)
-- 涂色练习：[数字图表](https://www.shuxuele.com/numbers/number-chart.php)
-- 自己出图：[自己创造数字图表](https://www.shuxuele.com/activity/number-chart.html)
-- 进阶：[跳过计数](https://www.shuxuele.com/numbers/skip-counting.html)
-- 全部：[数索引](https://www.shuxuele.com/numbers/index.html)
+- 刚开始学：试试[数昆虫](https://www.mathsisfun.com/games/counting-bugs.html)、[寻找昆虫](https://www.mathsisfun.com/games/finding-bugs.html)和[幼儿园练习题](https://www.mathsisfun.com/worksheets/kindergarten.php)
+- 熟悉 1–100：玩[数到 100 游戏](https://www.mathsisfun.com/numbers/counting-table.html)
+- 涂色练习：[数字图表](https://www.mathsisfun.com/numbers/number-chart.php)
+- 自己出图：[自己创造数字图表](https://www.mathsisfun.com/activity/number-chart.html)
+- 进阶：[跳过计数](https://www.mathsisfun.com/numbers/skip-counting.html)
+- 全部：[数索引](https://www.mathsisfun.com/numbers/index.html)

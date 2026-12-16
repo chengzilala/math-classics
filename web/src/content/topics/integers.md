@@ -76,7 +76,7 @@ updated: "2026-12-15"
 
 ## 数数 （用来数的数）
 
-数数是 Whole Numbers，但 **不包括零**，因为你不能 "数" [零](https://www.shuxuele.com/numbers/zero.html).
+数数是 Whole Numbers，但 **不包括零**，因为你不能 "数" [零](https://www.mathsisfun.com/numbers/zero.html).
 
 所以它们是 **1, 2, 3, 4, 5, ...** （等等）。
 
@@ -207,7 +207,7 @@ updated: "2026-12-15"
 
 ## 其他类型的数
 
-去 [数的进化](https://www.shuxuele.com/numbers/evolution-of-numbers.html) 了解关于其他类型数的有趣描述
+去 [数的进化](https://www.mathsisfun.com/numbers/evolution-of-numbers.html) 了解关于其他类型数的有趣描述
 
 <div class="mc-orig-questions">
 <span class="mc-orig-questions__badge">到你了：<small>（英语）</small></span>
@@ -225,9 +225,9 @@ updated: "2026-12-15"
 
 <div class="mc-orig-related">
 <span class="mc-orig-related__badge">这里是更多：</span>
-<a href="https://www.shuxuele.com/number-line.html" target="_blank" rel="noopener">实数直线</a>
-<a href="https://www.shuxuele.com/positive-negative-integers.html" target="_blank" rel="noopener">正数和负数的加法和减法</a>
-<a href="/topics/numbers/">数索引</a><a class="mc-orig-related__src" href="https://www.shuxuele.com/numbers/index.html" target="_blank" rel="noopener">原文↗</a>
-<a href="/topics/algebra/">代数索引</a><a class="mc-orig-related__src" href="https://www.shuxuele.com/algebra/index.html" target="_blank" rel="noopener">原文↗</a>
+<a href="https://www.mathsisfun.com/number-line.html" target="_blank" rel="noopener">实数直线</a>
+<a href="https://www.mathsisfun.com/positive-negative-integers.html" target="_blank" rel="noopener">正数和负数的加法和减法</a>
+<a href="/topics/numbers/">数索引</a><a class="mc-orig-related__src" href="https://www.mathsisfun.com/numbers/index.html" target="_blank" rel="noopener">原文↗</a>
+<a href="/topics/algebra/">代数索引</a><a class="mc-orig-related__src" href="https://www.mathsisfun.com/algebra/index.html" target="_blank" rel="noopener">原文↗</a>
 <p class="mc-orig-related__note">特别说明：本站按数学乐目录逐步补全。「实数直线」「正数和负数的加法和减法」本站尚未收录，先打开数学乐原文；「数索引」「代数索引」进本站对应课程目录（旁附原文链接）。</p>
 </div>

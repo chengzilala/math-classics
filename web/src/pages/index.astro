@@ -1,13 +1,17 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import StageLoop from '../components/StageLoop.astro';
 import TopicsHub from '../components/TopicsHub.astro';
+import StageLoop from '../components/StageLoop.astro';
+import SectionArt from '../components/SectionArt.astro';
 import { site } from '../site';
 import { curriculum, allTopics } from '../data/curriculum';
 import { ORIGIN } from '../data/sources';
+import { VISITOR_QUOTES } from '../data/visitor-quotes';
 
-// 首页（RPD v2.0）= 课程入口：九大类目录 + 搜索 + 继续学习 + 本机进度。
+// 首页（RPD v2.0）= 大字首屏（复刻声明 + 继续阅读 + 统计数字）+ 课程目录入口
+// + 原站首页的全部模块（14 个分类入口 / 2026 数字趣事 / 访客留言 / 教师页等小栏目）。
+// 规则「改版大于等于原页」：原站首页与本站旧版有的模块一个都不能少。
 // 旧的九章 / 孙子入口不再出现在首页与导航，路由保留（/jiuzhang/、/sunzi/）。
 const written = new Set((await getCollection('topics')).map((entry) => entry.data.id));
 const writtenTopics = allTopics
@@ -15,46 +19,305 @@ const writtenTopics = allTopics
   .map((topic) => ({ id: topic.slug, title: topic.title, href: topic.href }));
 
 const sectionCount = curriculum.length;
+const chapterCount = curriculum.reduce((n, section) => n + section.chapters.length, 0);
 const topicCount = allTopics.length;
 const writtenCount = writtenTopics.length;
 const firstTopic = writtenTopics[0] ?? null;
 const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
+
+// 分享链接（社交分享行用）
+const shareUrl = `${site.url}/`;
+const shareText = '数学乐（MathsIsFun）的中文学习站，完全免费';
+const shareLinks = {
+  facebook: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`,
+  x: `https://twitter.com/intent/tweet?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(shareText)}`,
+  whatsapp: `https://wa.me/?text=${encodeURIComponent(`${shareText} ${shareUrl}`)}`,
+  email: `mailto:?subject=${encodeURIComponent(shareText)}&body=${encodeURIComponent(shareUrl)}`,
+};
+
+// 原站首页（mathsisfun.com）14 个分类入口，顺序与原名照原页；本站已建的大类链站内，其余链原站。
+// 入口配图统一用 Dan Koe 风简笔画 SVG（SectionArt，颜色走主题 token，浅/深色自动适配）。
+const homeTiles = [
+  { zh: '索引', en: 'Index', href: `${ORIGIN.enHome}links/index.html`, external: true, art: 'index' },
+  { zh: '数据', en: 'Data', href: '/topics/data/', art: 'data' },
+  { zh: '几何', en: 'Geometry', href: '/topics/geometry/', art: 'geometry' },
+  { zh: '数', en: 'Numbers', href: '/topics/numbers/', art: 'numbers' },
+  { zh: '谜题', en: 'Puzzles', href: `${ORIGIN.enHome}puzzles/index.html`, external: true, art: 'puzzles' },
+  { zh: '钱', en: 'Money', href: '/topics/money/', art: 'money' },
+  { zh: '代数', en: 'Algebra', href: '/topics/algebra/', art: 'algebra' },
+  { zh: '微积分', en: 'Calculus', href: '/topics/calculus/', art: 'calculus' },
+  { zh: '物理', en: 'Physics', href: '/topics/physics/', art: 'physics' },
+  { zh: '游戏', en: 'Games', href: `${ORIGIN.enHome}games/index.html`, external: true, art: 'games' },
+  { zh: '字典', en: 'Dictionary', href: `${ORIGIN.enHome}definitions/index.html`, external: true, art: 'dictionary' },
+  { zh: '练习纸', en: 'Worksheets', href: `${ORIGIN.enHome}worksheets/index.html`, external: true, art: 'worksheets' },
+  { zh: '测量', en: 'Measurement', href: '/topics/measurement/', art: 'measurement' },
+  { zh: '活动', en: 'Activities', href: '/topics/activities/', art: 'activities' },
+];
+
+// 原站首页底部小栏目（教师页 / 可涂色数字表 / 4 In A Line 与 Tilers / 站点信息 / 乘法表 / 论坛 / 工具与链接）
+// 文案按原页逐句照录（译成中文），不再补原页没有的说明句。
+const EXTRA = ORIGIN.enHome;
+const siteExtras = [
+  {
+    title: "教师页",
+    en: "Teacher's Page",
+    href: `${EXTRA}teacher-resources.html`,
+    lines: ['激发你的课堂，', '读读我们的建议！'],
+  },
+  {
+    title: '可涂色数字表',
+    en: 'Colorable Number Chart',
+    href: `${EXTRA}numbers/number-chart.html`,
+    lines: [],
+  },
+  {
+    title: '4 In A Line · Tilers',
+    en: 'Games',
+    href: `${EXTRA}games/index.html`,
+    lines: [],
+    links: [
+      { label: '4 In A Line →', href: `${EXTRA}games/connect4.html` },
+      { label: 'Tilers →', href: `${EXTRA}games/tilers.html` },
+    ],
+  },
+  {
+    title: '站点信息',
+    en: 'Site Info',
+    href: `${EXTRA}new.html`,
+    lines: ['最后更新：2026 年 1 月 1 日', '服务 25 年', '始于 2000 年 4 月 19 日'],
+    links: [{ label: '查看最近新增 →', href: `${EXTRA}new.html` }],
+  },
+  {
+    title: '乘法表',
+    en: 'The Times Tables',
+    href: `${EXTRA}tables.html`,
+    lines: [
+      '把《乘法表》打印出来，贴在练习本上。',
+      '用互动小测检验你的乘法表。',
+      '玩玩直线方程的性质。',
+    ],
+    links: [
+      { label: '打印《乘法表》→', href: `${EXTRA}tables.html` },
+      { label: '乘法表小测 →', href: `${EXTRA}timestable.html` },
+      { label: '直线方程性质 →', href: `${EXTRA}data/straight_line_graph.html` },
+    ],
+  },
+  {
+    title: 'Math is Fun 论坛',
+    en: 'Forum',
+    href: 'https://www.mathisfunforum.com',
+    lines: ['逛逛 Math is Fun 论坛。'],
+  },
+];
 ---
 
 <Base title={site.name} full>
   <div class="mc-home">
-    <aside class="mc-replica" aria-label="复刻站声明" data-replica-notice>
-      <p class="mc-replica__badge">1:1 复刻站 · 完全免费</p>
-      <p class="mc-replica__text">
-        {ORIGIN.statement}
-      </p>
-      <p class="mc-replica__links">
-        原文链接：
-        <a href={ORIGIN.zhHome} target="_blank" rel="noopener">{ORIGIN.zhName} ↗</a>
-        <span aria-hidden="true">·</span>
-        <a href={ORIGIN.enHome} target="_blank" rel="noopener">{ORIGIN.enName} ↗</a>
-      </p>
-    </aside>
-
-    <section id="start" class="mc-hero" aria-labelledby="home-title">
-      <div class="mc-hero__copy">
-        <p class="mc-eyebrow">MATH FOR FUN · 数学乐</p>
-        <h1 id="home-title">数学<em>乐</em></h1>
-        <p class="mc-hero__lead">
-          把数学当玩具：一页讲透一个概念，先看例子，再动手拖一拖，最后做几道小题——玩着玩着就会了。
+    <section id="start" class="mc-hero" aria-labelledby="home-title" data-replica-notice>
+      <div class="mc-hero__inner">
+        <p class="mc-hero__brand" aria-hidden="true">
+          <span class="mc-hero__logo">
+            <svg viewBox="0 0 48 48">
+              <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 10 L15 16"></path>
+                <path d="M14 18 V25 H37"></path>
+                <path d="M26 25 V39 L21 37"></path>
+                <path d="M18 31 L13 38"></path>
+                <path d="M34 31 L38 37"></path>
+              </g>
+            </svg>
+          </span>
+          <span class="mc-hero__name">{site.name}</span>
+          <span class="mc-hero__lang">中文</span>
         </p>
-        <ul class="mc-hero__facts">
-          <li><b>{sectionCount}</b><span>大类</span></li>
-          <li><b>{topicCount}</b><span>个主题</span></li>
-          <li><b>{writtenCount}</b><span>篇已上线</span></li>
-        </ul>
+
+        <p class="mc-hero__kicker">非官方 · 中文数学学习档案</p>
+
+        <h1 id="home-title" class="mc-hero__title">
+          <span>数学乐<i>。</i></span>
+          <span>中文版<i>。</i></span>
+          <span>完全免费<i>。</i></span>
+        </h1>
+
+        <p class="mc-hero__statement">
+          本站是数学乐（<a href={ORIGIN.enHome} target="_blank" rel="noopener">MathsIsFun</a>）的中文学习站，完全免费。
+        </p>
+        <p class="mc-hero__lead">
+          课程目录与原站一一对应，内容逐步补全。<br />
+          零广告、不登录也能用，进度只存在你的本机。
+        </p>
+
         <div class="mc-hero__actions">
-          <a class="mc-btn mc-btn--solid" href="#modules">从课程目录开始</a>
-          {firstTopic && <a class="mc-btn" href={firstTopic.href}>先看一页 →</a>}
+          {firstTopic && (
+            <a class="mc-btn mc-btn--solid mc-hero__cta" href={firstTopic.href}>
+              从第一篇开始
+            </a>
+          )}
+          <a class="mc-btn mc-hero__cta mc-hero__cta--ghost" href="#modules">按课程目录读</a>
+          <a
+            class="mc-hero__origin"
+            href={ORIGIN.enHome}
+            target="_blank"
+            rel="noopener"
+          >
+            原文来自 mathsisfun.com ↗
+          </a>
         </div>
+
+        <!-- 原站首页的社交分享行（Facebook / X / WhatsApp / Email / Link Here） -->
+        <div class="mc-share" aria-label="分享本站">
+          <a
+            class="mc-share__btn"
+            href={shareLinks.facebook}
+            target="_blank"
+            rel="noopener"
+            aria-label="分享到 Facebook"
+            title="Facebook"
+          >f</a>
+          <a
+            class="mc-share__btn"
+            href={shareLinks.x}
+            target="_blank"
+            rel="noopener"
+            aria-label="分享到 X"
+            title="X"
+          >X</a>
+          <a
+            class="mc-share__btn"
+            href={shareLinks.whatsapp}
+            target="_blank"
+            rel="noopener"
+            aria-label="分享到 WhatsApp"
+            title="WhatsApp"
+          >WA</a>
+          <a
+            class="mc-share__btn"
+            href={shareLinks.email}
+            aria-label="通过邮件分享"
+            title="Email"
+          >@</a>
+          <button
+            type="button"
+            class="mc-share__btn mc-share__btn--link"
+            data-copy-link
+            title="复制本站链接"
+          >Link Here</button>
+        </div>
+
+        <div class="mc-continue-card" data-continue-card>
+          <a class="mc-continue-card__link" data-continue-link href={firstTopic?.href ?? '#modules'}>
+            <span class="mc-continue-card__label" data-continue-label>继续阅读</span>
+            <strong class="mc-continue-card__title" data-continue-title>
+              {firstTopic ? firstTopic.title : '第一篇待上线'}
+            </strong>
+            <span class="mc-continue-card__pct" data-continue-percent>已读 0%</span>
+          </a>
+          <span class="mc-continue-card__bar" aria-hidden="true"><i data-continue-fill></i></span>
+        </div>
+
+        <button
+          type="button"
+          class="mc-progress-toggle"
+          data-progress-toggle
+          aria-expanded="true"
+          aria-controls="progress"
+        >
+          收起阅读进度 ↑
+        </button>
+
+        <section
+          id="progress"
+          class="mc-progress-panel"
+          data-progress
+          data-ids={topicIds.join(',')}
+          aria-label="全部阅读进度"
+        >
+          <div class="mc-homeprogress" data-progress-summary>
+            <span class="mc-homeprogress__label">本机已完成</span>
+            <b><span data-progress-count>0</span> / {topicCount}</b>
+            <span
+              class="mc-homeprogress__bar"
+              role="progressbar"
+              aria-label="本机学习进度"
+              aria-valuemin="0"
+              aria-valuemax={topicCount}
+              data-progress-bar
+            >
+              <i data-progress-fill></i>
+            </span>
+            <button type="button" class="mc-homeprogress__clear" data-progress-clear>清空</button>
+          </div>
+          <ul class="mc-readlist" data-readlist></ul>
+          <p class="mc-progress-panel__empty" data-readlist-empty>
+            还没有阅读记录。点开任意一篇，这里会记住你读到哪一页。
+          </p>
+        </section>
       </div>
-      <div class="mc-hero__stage">
-        <StageLoop />
+
+      <ul class="mc-stats" aria-label="站点规模">
+        <li><b>{sectionCount}</b><span>大类</span></li>
+        <li><b>{chapterCount}</b><span>章</span></li>
+        <li><b>{topicCount}</b><span>主题</span></li>
+        <li><b>{writtenCount}</b><span>篇已上线</span></li>
+      </ul>
+    </section>
+
+    <!-- 原站首页模块：14 个分类入口（顺序与原名照原页） -->
+    <section id="tiles" class="mc-home-section" aria-labelledby="tiles-title">
+      <header class="mc-home-head">
+        <p class="mc-eyebrow">HOME · 首页入口</p>
+        <h2 id="tiles-title">原站的 <em>14 个入口</em>，一个不少</h2>
+        <p>数学乐首页这一屏的分类入口全部保留：本站已建的大类直接进课程页，其余入口先链到原站对应页面。</p>
+      </header>
+
+      <ul class="mc-tiles">
+        {
+          homeTiles.map((tile) => (
+            <li>
+              <a
+                class:list={['mc-tile', { 'mc-tile--plain': !tile.art }]}
+                href={tile.href}
+                {...(tile.external ? { target: '_blank', rel: 'noopener' } : {})}
+              >
+                {tile.art && (
+                  <span class="mc-tile__icon" aria-hidden="true">
+                    <SectionArt slug={tile.art} />
+                  </span>
+                )}
+                <span class="mc-tile__text">
+                  <strong>{tile.zh}</strong>
+                  <span class="mc-tile__en">
+                    {tile.en}
+                    {tile.external ? ' · 原文↗' : ''}
+                  </span>
+                </span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <!-- 原站首页模块：2026 数字趣事 + 访客留言 -->
+    <section id="number-fun" class="mc-home-section" aria-labelledby="fun-title">
+      <header class="mc-home-head">
+        <p class="mc-eyebrow">NUMBERS · 数字趣事</p>
+        <h2 id="fun-title">2026 的 <em>四个等式</em></h2>
+      </header>
+
+      <div class="mc-facts">
+        <p>2 × 1013 = <b>2026</b></p>
+        <p>2 个平方之和：1<sup>2</sup> + 45<sup>2</sup> = <b>2026</b></p>
+        <p>3 个平方之和：15<sup>2</sup> + 24<sup>2</sup> + 35<sup>2</sup> = <b>2026</b></p>
+        <p>4 个平方之和：1<sup>2</sup> + 5<sup>2</sup> + 20<sup>2</sup> + 40<sup>2</sup> = <b>2026</b></p>
+      </div>
+
+      <div class="mc-visitors">
+        <h3>访客留言</h3>
+        <blockquote class="mc-visitors__quote" data-visitor-quote>
+          “{VISITOR_QUOTES[0]}”
+        </blockquote>
+        <script type="application/json" id="visitor-quotes" set:html={JSON.stringify(VISITOR_QUOTES)} />
       </div>
     </section>
 
@@ -66,28 +329,6 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
 
       <TopicsHub />
 
-      <p class="mc-continue">
-        <span class="mc-continue__label">继续学习</span>
-        <a class="mc-continue__link" data-continue-link href={firstTopic?.href ?? '#modules'}>
-          {firstTopic ? `从这里开始：${firstTopic.title} →` : '第一篇待上线'}
-        </a>
-      </p>
-
-      <div class="mc-homeprogress" data-progress data-ids={topicIds.join(',')}>
-        <span class="mc-homeprogress__label">本机进度</span>
-        <b><span data-progress-count>0</span> / {topicCount}</b>
-        <span
-          class="mc-homeprogress__bar"
-          role="progressbar"
-          aria-label="本机学习进度"
-          aria-valuemin="0"
-          aria-valuemax={topicCount}
-          data-progress-bar
-        >
-          <i data-progress-fill></i>
-        </span>
-        <button type="button" class="mc-homeprogress__clear" data-progress-clear>清空</button>
-      </div>
       <script type="application/json" id="written-topics" set:html={JSON.stringify(writtenTopics)} />
     </section>
 
@@ -97,41 +338,92 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
         <h2 id="reading-title">一页五步</h2>
       </header>
 
-      <ol class="mc-howsteps">
-        <li>
-          <span class="mc-howsteps__no">01</span>
-          <h3>定义</h3>
-        </li>
-        <li>
-          <span class="mc-howsteps__no">02</span>
-          <h3>例子</h3>
-        </li>
-        <li>
-          <span class="mc-howsteps__no">03</span>
-          <h3>自己试试看</h3>
-        </li>
-        <li>
-          <span class="mc-howsteps__no">04</span>
-          <h3>分步讲解</h3>
-        </li>
-        <li>
-          <span class="mc-howsteps__no">05</span>
-          <h3>做练习</h3>
-        </li>
-      </ol>
+      <div class="mc-reading">
+        <ol class="mc-howsteps">
+          <li>
+            <span class="mc-howsteps__no">01</span>
+            <h3>定义</h3>
+          </li>
+          <li>
+            <span class="mc-howsteps__no">02</span>
+            <h3>例子</h3>
+          </li>
+          <li>
+            <span class="mc-howsteps__no">03</span>
+            <h3>自己试试看</h3>
+          </li>
+          <li>
+            <span class="mc-howsteps__no">04</span>
+            <h3>分步讲解</h3>
+          </li>
+          <li>
+            <span class="mc-howsteps__no">05</span>
+            <h3>做练习</h3>
+          </li>
+        </ol>
+
+        <div class="mc-stage">
+          <StageLoop />
+        </div>
+      </div>
+    </section>
+
+    <!-- 原站首页模块：底部小栏目（教师页 / 数字表 / 游戏 / 更新信息 / 乘法表 / 论坛） -->
+    <section id="more" class="mc-home-section" aria-labelledby="more-title">
+      <header class="mc-home-head">
+        <p class="mc-eyebrow">MORE FROM MATH IS FUN · 原站更多栏目</p>
+        <h2 id="more-title">首页底部的 <em>六个小栏目</em></h2>
+      </header>
+
+      <ul class="mc-extra">
+        {
+          siteExtras.map((box) => (
+            <li class="mc-extra__card">
+              <a class="mc-extra__title" href={box.href} target="_blank" rel="noopener">
+                <strong>{box.title}</strong>
+                <span>{box.en} ↗</span>
+              </a>
+              {box.lines.map((line) => (
+                <p>{line}</p>
+              ))}
+              {box.links && box.links.length > 0 && (
+                <p class="mc-extra__links">
+                  {box.links.map((link) => (
+                    <a href={link.href} target="_blank" rel="noopener">
+                      {link.label}
+                    </a>
+                  ))}
+                </p>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+
+      <p class="mc-more-foot">
+        <a href={`${EXTRA}math-tools.html`} target="_blank" rel="noopener">数学工具 ↗</a>
+        <span aria-hidden="true">::</span>
+        <a href={`${EXTRA}links/external.html`} target="_blank" rel="noopener">数学链接 ↗</a>
+      </p>
+      <p class="mc-more-note">
+        <i>数学（Mathematics）</i>在美国通常叫 <i>Math</i>，在英国叫 <i>Maths</i>。
+      </p>
+      <p class="mc-more-note">
+        原站版权：Copyright © 2025 Rod Pierce
+      </p>
     </section>
 
     <section id="about" class="mc-home-section mc-about" aria-labelledby="about-title">
       <div class="mc-about__head">
         <p class="mc-eyebrow">ABOUT · 关于</p>
-        <h2 id="about-title">数学乐的中文 1:1 复刻站</h2>
+        <h2 id="about-title">关于本站</h2>
       </div>
       <div class="mc-about__body">
         <p>
-          不藏着掖着：本站就是数学乐（MathsIsFun 中文版 <a href={ORIGIN.zhHome} target="_blank" rel="noopener">shuxuele.com</a> / <a href={ORIGIN.enHome} target="_blank" rel="noopener">mathsisfun.com</a>）的中文 1:1 复刻站，按原站的九大类目录、主题范围、页面顺序与交互形态逐页对齐重做。
+          本站是非官方、非商业的中文数学学习站，课程目录对应数学乐（<a href={ORIGIN.enHome} target="_blank" rel="noopener">mathsisfun.com</a>）原站，内容参考原站对应页面逐步补全。
         </p>
         <p>
-          我们做的是免费的事：零广告、不登录也能用，进度只存本机。讲解文字、例题、图示与交互代码为本站原创重写；每个主题页都附对应原文链接，方便随时对照原站。
+          我们做的是免费的事：零广告、不登录也能用，进度只存本机；每个主题页都附原站对应页面的链接，方便随时跳转过去看。
         </p>
         <p id="errata">
           发现错漏请走<a href={site.errataHref}>勘误入口</a>。
@@ -147,10 +439,17 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
 </Base>
 
 <script>
-  import { readProgress, clearProgress } from '../scripts/progress';
+  import { readProgress, readReading, clearProgress } from '../scripts/progress';
 
   const panel = document.querySelector<HTMLElement>('[data-progress]');
+  const toggle = document.querySelector<HTMLButtonElement>('[data-progress-toggle]');
   const continueLink = document.querySelector<HTMLAnchorElement>('[data-continue-link]');
+  const continueLabel = document.querySelector<HTMLElement>('[data-continue-label]');
+  const continueTitle = document.querySelector<HTMLElement>('[data-continue-title]');
+  const continuePercent = document.querySelector<HTMLElement>('[data-continue-percent]');
+  const continueFill = document.querySelector<HTMLElement>('[data-continue-fill]');
+  const readlist = document.querySelector<HTMLUListElement>('[data-readlist]');
+  const readEmpty = document.querySelector<HTMLElement>('[data-readlist-empty]');
   const writtenEl = document.getElementById('written-topics');
   const writtenTopics = (() => {
     try {
@@ -160,8 +459,15 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
     }
   })();
 
+  type TopicStat = {
+    topic: (typeof writtenTopics)[number];
+    percent: number;
+    at: string;
+  };
+
   const render = () => {
     const progress = readProgress();
+    const reading = readReading();
 
     if (panel) {
       const ids = (panel.dataset.ids ?? '').split(',').filter(Boolean);
@@ -174,176 +480,313 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
       if (bar) bar.setAttribute('aria-valuenow', String(done));
     }
 
-    if (continueLink && writtenTopics.length) {
-      // 继续学习：取最近一次做完的主题；没有记录就从第一篇已写完的开始
-      let latest: { at: string; topic: (typeof writtenTopics)[number] } | null = null;
-      for (const topic of writtenTopics) {
-        const entry = progress[`topic-${topic.id}`];
-        if (entry?.done && (!latest || entry.at > latest.at)) latest = { at: entry.at, topic };
+    // 继续阅读：最近读过（或做过题）的一篇；完全没记录就停在第一篇已上线
+    const visited: TopicStat[] = writtenTopics
+      .map((topic) => {
+        const key = `topic-${topic.id}`;
+        const read = reading[key];
+        const done = progress[key];
+        const percent = read
+          ? Math.min(100, Math.max(0, Math.round(read.percent)))
+          : done?.done
+            ? 100
+            : null;
+        if (percent === null) return null;
+        return { topic, percent, at: read?.at ?? done?.at ?? '' };
+      })
+      .filter((item): item is TopicStat => item !== null)
+      .sort((a, b) => b.at.localeCompare(a.at));
+
+    const target = visited[0] ?? null;
+
+    if (continueLink) {
+      if (target) {
+        continueLink.href = target.topic.href;
+        if (continueLabel) continueLabel.textContent = '继续阅读';
+        if (continueTitle) continueTitle.textContent = target.topic.title;
+        if (continuePercent) continuePercent.textContent = `已读 ${target.percent}%`;
+        if (continueFill) continueFill.style.width = `${target.percent}%`;
+      } else if (writtenTopics[0]) {
+        continueLink.href = writtenTopics[0].href;
+        if (continueLabel) continueLabel.textContent = '从这里开始';
+        if (continueTitle) continueTitle.textContent = writtenTopics[0].title;
+        if (continuePercent) continuePercent.textContent = '已读 0%';
+        if (continueFill) continueFill.style.width = '0%';
       }
-      const target = latest?.topic ?? writtenTopics[0];
-      continueLink.textContent = `${latest ? '继续' : '从这里开始'}：${target.title} →`;
-      continueLink.href = target.href;
+    }
+
+    if (readlist && readEmpty) {
+      readlist.innerHTML = '';
+      if (visited.length) {
+        readEmpty.hidden = true;
+        for (const item of visited) {
+          const li = document.createElement('li');
+          const link = document.createElement('a');
+          link.className = 'mc-readlist__row';
+          link.href = item.topic.href;
+
+          const title = document.createElement('span');
+          title.className = 'mc-readlist__title';
+          title.textContent = item.topic.title;
+
+          const pct = document.createElement('span');
+          pct.className = 'mc-readlist__pct';
+          pct.textContent = `已读 ${item.percent}%`;
+
+          const bar = document.createElement('span');
+          bar.className = 'mc-readlist__bar';
+          const fill = document.createElement('i');
+          fill.style.width = `${item.percent}%`;
+          bar.appendChild(fill);
+
+          link.append(title, pct, bar);
+          li.appendChild(link);
+          readlist.appendChild(li);
+        }
+      } else {
+        readEmpty.hidden = false;
+      }
     }
   };
 
   render();
+
+  toggle?.addEventListener('click', () => {
+    if (!panel) return;
+    const open = panel.hidden;
+    panel.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? '收起阅读进度 ↑' : '查看全部阅读进度 →';
+  });
 
   panel?.querySelector<HTMLButtonElement>('[data-progress-clear]')?.addEventListener('click', () => {
     if (!confirm('清空本机进度？只影响你自己的浏览器。')) return;
     clearProgress();
     render();
   });
+
+  // 从主题页回来（bfcache）或切回本页时刷新一次
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) render();
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') render();
+  });
+
+  // 原站首页「访客留言」轮播：每 8 秒换一条
+  const quoteEl = document.querySelector<HTMLElement>('[data-visitor-quote]');
+  const quotesRaw = document.getElementById('visitor-quotes');
+  if (quoteEl && quotesRaw) {
+    let quotes: string[] = [];
+    try {
+      quotes = JSON.parse(quotesRaw.textContent || '[]') as string[];
+    } catch {}
+    if (quotes.length > 1) {
+      let qi = 0;
+      window.setInterval(() => {
+        qi = (qi + 1) % quotes.length;
+        quoteEl.textContent = `“${quotes[qi]}”`;
+      }, 8000);
+    }
+  }
+
+  // 顶栏搜索框（在原站首页头部的位置）：把关键词交给课程目录的搜索框，滚过去并直接出结果
+  const homeSearch = document.querySelector<HTMLFormElement>('[data-home-search]');
+  const homeSearchInput = document.querySelector<HTMLInputElement>('[data-home-search-input]');
+  homeSearch?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const keyword = homeSearchInput?.value.trim() ?? '';
+    const target = document.querySelector<HTMLInputElement>('#topic-search');
+    if (!target) return;
+    if (!keyword) {
+      target.focus();
+      return;
+    }
+    target.value = keyword;
+    target.dispatchEvent(new Event('input', { bubbles: true }));
+    document.getElementById('modules')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    window.setTimeout(() => target.focus({ preventScroll: true }), 380);
+  });
+
+  // 社交分享行的「Link Here」：复制当前页链接
+  const copyBtn = document.querySelector<HTMLButtonElement>('[data-copy-link]');
+  copyBtn?.addEventListener('click', async () => {
+    const text = location.href;
+    let copied = false;
+    try {
+      await navigator.clipboard.writeText(text);
+      copied = true;
+    } catch {
+      copied = false;
+    }
+    if (!copied) {
+      const helper = document.createElement('textarea');
+      helper.value = text;
+      helper.setAttribute('readonly', '');
+      helper.style.position = 'fixed';
+      helper.style.opacity = '0';
+      document.body.appendChild(helper);
+      helper.select();
+      try {
+        copied = document.execCommand('copy');
+      } catch {
+        copied = false;
+      }
+      helper.remove();
+    }
+    const original = copyBtn.dataset.label ?? copyBtn.textContent ?? 'Link Here';
+    copyBtn.dataset.label = original;
+    copyBtn.textContent = copied ? '已复制' : '复制失败';
+    window.setTimeout(() => {
+      copyBtn.textContent = original;
+    }, 1600);
+  });
 </script>
 
 <style>
   .mc-home {
-    /* 给固定顶栏让位，首栏复刻声明不被遮住 */
+    /* 给固定顶栏让位 */
     padding-top: 68px;
   }
 
-  /* ---------- 首页第一栏：复刻站声明 ---------- */
-  .mc-replica {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px 16px;
-    max-width: var(--wrap);
-    margin: 18px auto 0;
-    padding: 12px 18px;
-    border: 2px solid var(--outline);
-    border-radius: var(--r);
-    background: var(--panel-2);
-    box-shadow: var(--mc-shadow-pop);
-    font-size: 13px;
-    line-height: 1.8;
-  }
-
-  .mc-replica__badge {
-    margin: 0;
-    padding: 2px 11px;
-    border: 2px solid var(--outline);
-    border-radius: 999px;
-    background: var(--sun);
-    color: var(--fg);
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 0.06em;
-    white-space: nowrap;
-  }
-
-  .mc-replica__text {
-    flex: 1 1 320px;
-    margin: 0;
-    color: var(--mc-ink-soft);
-  }
-
-  .mc-replica__links {
-    margin: 0;
-    font-size: 12px;
-    color: var(--mc-muted);
-    white-space: nowrap;
-  }
-
-  .mc-replica__links a {
-    color: var(--mc-accent);
-  }
-
-  .mc-replica__links span {
-    margin: 0 4px;
-  }
-
-  /* 声明之后英雄区顶部留白收一档（原来那档是替顶栏让位的） */
-  .mc-replica + .mc-hero {
-    padding-top: clamp(64px, 9vh, 96px);
-  }
-
-  /* ---------- 英雄区 ---------- */
+  /* ---------- 首页第一屏：大字模式 ---------- */
   .mc-hero {
-    position: relative;
-    display: grid;
-    grid-template-columns: var(--hero-cols);
-    gap: var(--hero-gap);
-    align-items: var(--hero-align);
-    width: 100%;
-    max-width: var(--hero-max);
-    margin-inline: auto;
-    padding: var(--hero-pt) 0 var(--hero-pb);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: clamp(28px, 5vh, 56px) var(--mc-gutter) 0;
   }
 
-  .mc-hero h1 {
+  .mc-hero__inner {
+    width: 100%;
+    max-width: 840px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .mc-hero__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
     margin: 0;
     font-family: var(--mc-serif);
-    font-size: var(--hero-size);
-    font-weight: var(--hero-weight);
-    line-height: var(--hero-line);
-    letter-spacing: var(--hero-track);
-    padding-left: var(--hero-pad-left);
+    font-size: clamp(20px, 2.4vw, 26px);
+    font-weight: var(--head-weight);
+    letter-spacing: 0.02em;
+    color: var(--mc-ink);
   }
 
-  .mc-hero h1 em {
-    font-style: normal;
-    color: var(--mc-accent);
-    /* 手绘荧光笔高亮：只涂字的下半截 */
-    background: linear-gradient(transparent 62%, color-mix(in srgb, var(--sun) 82%, transparent) 62%);
-    padding: 0 0.06em;
-    border-radius: 6px;
+  .mc-hero__logo {
+    display: inline-grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 2px solid var(--outline);
+    border-radius: 13px;
+    background: var(--sun);
+    box-shadow: 2px 2px 0 var(--outline);
+    color: var(--fg);
+    transform: rotate(-3deg);
   }
 
-  .mc-hero__lead {
-    max-width: 30rem;
-    margin: var(--lead-mt) 0 0;
-    font-size: var(--lead-size);
-    line-height: var(--lead-line);
-    color: var(--mc-ink-soft);
-    text-wrap: pretty;
+  .mc-hero__logo svg {
+    width: 30px;
+    height: 30px;
   }
 
-  .mc-hero__facts {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--facts-gap);
-    margin: var(--facts-mt) 0 0;
-    padding: 0;
-    list-style: none;
+  .mc-hero__lang {
+    padding-left: 12px;
+    border-left: 2px solid var(--line-strong);
+    font-family: var(--font-label);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--mc-muted);
   }
 
-  .mc-hero__facts li {
-    display: flex;
-    align-items: baseline;
-    gap: 7px;
-  }
-
-  .mc-hero__facts b {
-    font-family: var(--mc-serif);
-    font-size: var(--facts-size);
-    font-weight: var(--facts-weight);
-    line-height: 1.1;
-    letter-spacing: var(--facts-track);
-    color: var(--mc-accent);
-  }
-
-  .mc-hero__facts li:nth-child(2) b {
-    color: var(--coral);
-  }
-
-  .mc-hero__facts li:nth-child(3) b {
-    color: var(--ok);
-  }
-
-  .mc-hero__facts span {
+  .mc-hero__kicker {
+    margin: 20px 0 0;
     font-family: var(--font-label);
     font-size: 12px;
     font-weight: 700;
-    letter-spacing: var(--facts-label-track);
+    letter-spacing: 0.16em;
+    color: var(--mc-muted);
+  }
+
+  .mc-hero__title {
+    margin: 14px 0 0;
+    font-family: var(--mc-serif);
+    font-size: clamp(44px, 8.2vw, 92px);
+    font-weight: var(--head-weight);
+    line-height: 1.04;
+    letter-spacing: -0.01em;
+    color: var(--mc-ink);
+  }
+
+  .mc-hero__title span {
+    display: block;
+  }
+
+  .mc-hero__title i {
+    font-style: normal;
+    color: var(--mc-accent);
+  }
+
+  .mc-hero__statement {
+    margin: clamp(16px, 2.6vh, 26px) 0 0;
+    font-family: var(--mc-serif);
+    font-size: clamp(17px, 2.1vw, 22px);
+    font-weight: 800;
+    line-height: 1.6;
+    color: var(--mc-ink);
+  }
+
+  .mc-hero__statement a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-decoration-color: var(--mc-accent);
+  }
+
+  .mc-hero__statement a:hover {
+    color: var(--mc-accent);
+  }
+
+  .mc-hero__lead {
+    margin: 10px auto 0;
+    max-width: 38rem;
+    font-size: 14.5px;
+    line-height: 1.95;
     color: var(--mc-muted);
   }
 
   .mc-hero__actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    margin-top: var(--actions-mt);
+    align-items: center;
+    justify-content: center;
+    gap: 12px 16px;
+    margin-top: clamp(20px, 3.2vh, 32px);
+  }
+
+  .mc-hero__cta {
+    min-height: 46px;
+    padding: 0 26px;
+    border-radius: var(--r-pill);
+    font-size: 15px;
+  }
+
+  .mc-hero__origin {
+    font-size: 13px;
+    color: var(--mc-muted);
+    text-decoration: underline;
+    text-decoration-color: var(--line-strong);
+    text-underline-offset: 4px;
+  }
+
+  .mc-hero__origin:hover {
+    color: var(--mc-accent);
   }
 
   .mc-btn--solid {
@@ -358,16 +801,249 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
     color: var(--btn-solid-hover-color);
   }
 
-  .mc-hero__stage {
-    height: var(--stage-h);
-    padding: var(--stage-pad);
+  /* 原站首页的社交分享行（f / X / WA / @ / Link Here） */
+  .mc-share {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .mc-share__btn {
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
     border: 2px solid var(--outline);
-    border-radius: var(--r-lg);
-    background-color: var(--mc-panel);
-    background-image: var(--stage-bg-image);
-    background-size: var(--stage-bg-size);
-    background-position: center;
-    box-shadow: var(--mc-shadow-pop-strong);
+    border-radius: var(--r-pill);
+    background: var(--mc-panel);
+    box-shadow: 1px 1px 0 var(--outline);
+    color: var(--mc-ink-soft);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .mc-share__btn:hover {
+    border-color: var(--mc-accent);
+    color: var(--mc-accent);
+  }
+
+  .mc-share__btn--link {
+    width: auto;
+    padding: 0 12px;
+  }
+
+  /* 继续阅读：截图里那条胶囊，底部带已读进度 */
+  .mc-continue-card {
+    position: relative;
+    width: min(100%, 520px);
+    margin: clamp(20px, 3.2vh, 30px) auto 0;
+    border: 2px solid var(--outline);
+    border-radius: 16px;
+    background: var(--mc-panel);
+    box-shadow: var(--mc-shadow-pop);
+    overflow: hidden;
+  }
+
+  .mc-continue-card__link {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 12px 18px 14px;
+    color: var(--mc-ink);
+  }
+
+  .mc-continue-card__link:hover {
+    color: var(--mc-ink);
+  }
+
+  .mc-continue-card__label {
+    flex: none;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--ok);
+  }
+
+  .mc-continue-card__title {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-family: var(--mc-serif);
+    font-size: 16px;
+    font-weight: 800;
+  }
+
+  .mc-continue-card__pct {
+    flex: none;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--mc-muted);
+  }
+
+  .mc-continue-card__bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4px;
+    background: var(--bg-2);
+  }
+
+  .mc-continue-card__bar i {
+    display: block;
+    width: 0;
+    height: 100%;
+    background: var(--ok);
+    transition: width 0.3s ease;
+  }
+
+  .mc-progress-toggle {
+    margin: 12px 0 0;
+    padding: 2px 4px;
+    border: 0;
+    background: none;
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--mc-muted);
+    cursor: pointer;
+  }
+
+  .mc-progress-toggle:hover {
+    color: var(--mc-accent);
+  }
+
+  /* 全部阅读进度面板（默认 hidden，点「查看全部阅读进度 →」展开） */
+  .mc-progress-panel {
+    width: min(100%, 720px);
+    margin: 14px auto 0;
+    text-align: left;
+  }
+
+  .mc-progress-panel[hidden] {
+    display: none;
+  }
+
+  .mc-progress-panel .mc-homeprogress {
+    margin-top: 0;
+  }
+
+  .mc-readlist {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .mc-readlist__row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4px 14px;
+    padding: 10px 14px 12px;
+    border: 1.5px solid var(--mc-line);
+    border-radius: 12px;
+    background: var(--mc-panel);
+    color: var(--mc-ink);
+  }
+
+  .mc-readlist__row:hover {
+    border-color: var(--mc-accent);
+    color: var(--mc-ink);
+  }
+
+  .mc-readlist__title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-family: var(--mc-serif);
+    font-size: 14.5px;
+    font-weight: 800;
+  }
+
+  .mc-readlist__pct {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--mc-muted);
+  }
+
+  .mc-readlist__bar {
+    grid-column: 1 / -1;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--bg-2);
+    overflow: hidden;
+  }
+
+  .mc-readlist__bar i {
+    display: block;
+    height: 100%;
+    background: var(--ok);
+  }
+
+  .mc-progress-panel__empty {
+    margin: 14px 0 0;
+    font-size: 13px;
+    color: var(--mc-muted);
+    text-align: center;
+  }
+
+  /* 统计数字：首屏底部的大字数字行 */
+  .mc-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: min(100%, 760px);
+    margin: clamp(26px, 4.5vh, 44px) auto 0;
+    padding: clamp(18px, 3vh, 26px) 0 clamp(22px, 3.5vh, 34px);
+    border-top: 1px solid var(--mc-line);
+    list-style: none;
+  }
+
+  .mc-stats li {
+    position: relative;
+    text-align: center;
+  }
+
+  .mc-stats li + li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 14%;
+    bottom: 14%;
+    width: 1px;
+    background: var(--mc-line);
+  }
+
+  .mc-stats b {
+    display: block;
+    font-family: var(--mc-serif);
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: var(--head-weight);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    color: var(--mc-ink);
+  }
+
+  .mc-stats span {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--mc-muted);
   }
 
   /* ---------- 通用分段 ---------- */
@@ -595,29 +1271,246 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
     color: var(--mc-accent);
   }
 
-  /* ---------- 继续学习 ---------- */
-  .mc-continue {
+  /* ---------- 原站首页：14 个分类入口 ---------- */
+  .mc-tiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .mc-tile {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    min-height: 74px;
+    padding: 10px 14px;
+    border: 2px solid var(--outline);
+    border-radius: 14px;
+    background: var(--mc-panel);
+    box-shadow: 2px 2px 0 var(--outline);
+    color: var(--mc-ink);
+    text-align: left;
+    transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease),
+      border-color var(--dur) var(--ease);
+  }
+
+  .mc-tile:hover {
+    border-color: var(--mc-accent);
+    color: var(--mc-ink);
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0 var(--outline);
+  }
+
+  .mc-tile__icon {
+    display: block;
+    flex: none;
+    width: 44px;
+    height: 44px;
+  }
+
+  .mc-tile__text {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+    gap: 2px;
+    align-items: flex-start;
+  }
+
+  .mc-tile--plain {
+    justify-content: center;
+  }
+
+  .mc-tile--plain .mc-tile__text {
+    flex: none;
+    align-items: center;
+    text-align: center;
+  }
+
+  .mc-tile strong {
+    font-family: var(--mc-serif);
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.3;
+  }
+
+  .mc-tile__en {
+    font-family: var(--font-label);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--mc-muted);
+  }
+
+  /* ---------- 原站首页：2026 数字趣事 + 访客留言 ---------- */
+  .mc-facts {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: clamp(18px, 3vh, 28px) 20px;
+    border: 2px solid var(--outline);
+    border-radius: var(--r-lg);
+    background: var(--mc-panel);
+    box-shadow: var(--mc-shadow-pop);
+    text-align: center;
+    font-size: clamp(16px, 2vw, 20px);
+    font-weight: 700;
+    line-height: 2.1;
+  }
+
+  .mc-facts p {
+    margin: 0;
+  }
+
+  .mc-facts b {
+    color: var(--mc-accent);
+    font-weight: 800;
+  }
+
+  .mc-facts sup {
+    font-size: 0.65em;
+  }
+
+  .mc-visitors {
+    max-width: 40rem;
+    margin: 26px auto 0;
+    text-align: center;
+  }
+
+  .mc-visitors h3 {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    color: var(--mc-muted);
+  }
+
+  .mc-visitors__quote {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 92px;
+    margin: 10px 0 0;
+    padding: 16px 22px;
+    border: 2px dashed var(--line-strong);
+    border-radius: var(--r-lg);
+    background: var(--bg-2);
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.9;
+    color: var(--mc-ink-soft);
+  }
+
+  /* ---------- 原站首页：底部六个小栏目 ---------- */
+  .mc-extra {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .mc-extra__card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 18px 18px 16px;
+    border: 2px solid var(--outline);
+    border-radius: 16px;
+    background: var(--mc-panel);
+    box-shadow: var(--mc-shadow-pop);
+  }
+
+  .mc-extra__title {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    color: var(--mc-ink);
+  }
+
+  .mc-extra__title:hover {
+    color: var(--mc-accent);
+  }
+
+  .mc-extra__title strong {
+    font-family: var(--mc-serif);
+    font-size: 17px;
+    font-weight: 800;
+  }
+
+  .mc-extra__title span {
+    font-family: var(--font-label);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--mc-muted);
+  }
+
+  .mc-extra__card p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--mc-ink-soft);
+  }
+
+  .mc-extra__links {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
-    gap: 10px 16px;
-    margin: 22px 0 0;
+    gap: 4px 14px;
+    margin-top: auto !important;
+    padding-top: 8px;
+    font-weight: 700;
+  }
+
+  .mc-extra__links a {
+    color: var(--mc-accent);
+  }
+
+  .mc-more-foot {
+    margin: 26px 0 0;
+    text-align: center;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--mc-muted);
+  }
+
+  .mc-more-foot span {
+    margin: 0 8px;
+  }
+
+  .mc-more-note {
+    margin: 10px 0 0;
+    text-align: center;
     font-size: 13px;
     color: var(--mc-muted);
   }
 
-  .mc-continue__label {
-    font-family: var(--font-label);
-    font-size: 11px;
-    letter-spacing: 0.14em;
-  }
-
-  .mc-continue__link {
-    color: var(--mc-accent);
-    font-weight: 500;
-  }
-
   /* ---------- 读法 ---------- */
+  .mc-reading {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+    gap: clamp(24px, 4vw, 48px);
+    align-items: center;
+  }
+
+  .mc-stage {
+    height: 360px;
+    padding: 20px;
+    border: 2px solid var(--outline);
+    border-radius: var(--r-lg);
+    background-color: var(--mc-panel);
+    background-image: radial-gradient(var(--line) 1.6px, transparent 1.6px);
+    background-size: 20px 20px;
+    background-position: center;
+    box-shadow: var(--mc-shadow-pop-strong);
+  }
+
   /* 独立类名：global.css 里的 .mc-steps 是命题页的两列网格，首页不能复用，否则正文被挤成竖排。 */
   .mc-howsteps {
     display: flex;
@@ -690,13 +1583,12 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
 
   /* ---------- 窄屏 ---------- */
   @media (max-width: 900px) {
-    .mc-hero {
+    .mc-reading {
       grid-template-columns: minmax(0, 1fr);
     }
 
-    .mc-hero__stage {
+    .mc-stage {
       height: 300px;
-      order: -1;
     }
 
     .mc-modgrid {
@@ -715,9 +1607,32 @@ const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
   }
 
   @media (max-width: 560px) {
-    .mc-hero__stage {
-      height: 280px;
-      padding: 12px;
+    .mc-stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px 0;
+    }
+
+    .mc-stats li:nth-child(3)::before {
+      display: none;
+    }
+
+    .mc-continue-card__title {
+      font-size: 14.5px;
+    }
+
+    .mc-tiles {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .mc-tile {
+      gap: 8px;
+      padding: 8px 10px;
+    }
+
+    .mc-tile__icon {
+      width: 34px;
+      height: 34px;
     }
 
     .mc-modcard {

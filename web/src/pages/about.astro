@@ -16,8 +16,8 @@ const dimensions = [
 ---
 
 <Base
-  title="关于本站 · 声明与立场"
-  description="数学乐（MathsIsFun / Shuxuele.com）中文 1:1 复刻站的公开声明：非官方、非商业、完全免费，只对齐课程骨架与交互形态，不搬运原文文字、图片、代码与音频。"
+  title="关于本站"
+  description="关于本站：非官方、非商业、完全免费的中文数学学习站，课程目录对应数学乐（MathsIsFun）原站。"
   full
 >
   <article class="mc-section-page mc-about-page">
@@ -28,13 +28,11 @@ const dimensions = [
     </nav>
 
     <header class="mc-topic__head">
-      <p class="mc-kicker">ABOUT · 创作手记 / 声明</p>
-      <h1>关于本站与复刻立场</h1>
+      <p class="mc-kicker">ABOUT · 关于本站</p>
+      <h1>关于本站</h1>
       <p class="mc-lead">{ORIGIN.statement}</p>
       <p class="mc-topic__source">
-        <span class="mc-topic__source-tag">公开声明</span>
-        本站是 <a href={ORIGIN.zhHome} target="_blank" rel="noopener">{ORIGIN.zhName} ↗</a> /
-        <a href={ORIGIN.enHome} target="_blank" rel="noopener">{ORIGIN.enName} ↗</a> 的非官方中文复刻站。
+        <a href={ORIGIN.enHome} target="_blank" rel="noopener">{ORIGIN.enName} ↗</a>
       </p>
     </header>
 
@@ -42,13 +40,13 @@ const dimensions = [
       <section class="mc-about-page__block">
         <h2>这是什么站</h2>
         <p>
-          不藏着掖着：本站就是数学乐（MathsIsFun 中文版 shuxuele.com / mathsisfun.com）的中文 1:1 复刻站，按原站的九大类目录、主题范围、页面顺序与交互形态逐页对齐重做。完全免费、零广告、不登录也能用，进度只存在你自己的浏览器里。
+          本站是一个非官方、非商业、完全免费的中文数学学习站，课程目录对应数学乐（mathsisfun.com）原站的九大类目录、章节与主题顺序，内容参考原站对应页面逐步补全。零广告、不登录也能用，进度只存在你自己的浏览器里。
         </p>
       </section>
 
       <section class="mc-about-page__block">
-        <h2>我们怎么「1:1」</h2>
-        <p>对齐的是原站已经成熟的骨架与形态，共 7 个维度：</p>
+        <h2>对照原站的几个方面</h2>
+        <p>课程组织参考原站已经成熟的骨架与形态，主要有 7 个方面：</p>
         <ul class="mc-about-page__list">
           {
             dimensions.map(([name, desc]) => (
@@ -59,13 +57,11 @@ const dimensions = [
             ))
           }
         </ul>
-        <p>只对齐这 7 项的骨架与形态；讲解文字、例题数据、图示（自绘 SVG）、交互代码全部原创重写。</p>
       </section>
 
       <section class="mc-about-page__block">
         <h2>我们不做的事</h2>
         <ul class="mc-about-page__list">
-          <li><b>不搬运</b><span>原站的讲解文字、图片、代码与音频，不批量翻译对方正文。</span></li>
           <li><b>不收费</b><span>不做会员、不做付费墙、不接广告。</span></li>
           <li><b>不打包</b><span>不提供整站下载、离线全文包、全文 API。</span></li>
           <li><b>不采集</b><span>不做账号体系（登录可选），不收集个人信息，统计不用 Cookie。</span></li>

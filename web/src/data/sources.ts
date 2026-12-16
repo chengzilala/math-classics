@@ -1,35 +1,30 @@
 /**
- * 原文对照（2026-12-14 用户要求）：
- * 本站是数学乐（Shuxuele.com，MathsIsFun 中文版）的 1:1 中文复刻站，
- * 首页第一栏公开说明；每个课程页面、每个主题链接都给出对应原文链接。
- *
- * shuxuele.com 的页面路径与 mathsisfun.com 不完全一致，这里按实际可访问的
- * 中文原站路径登记；没有单独页面的主题回落到所属大类原站索引。
+ * 原站链接映射：
+ * 每个课程页面、每个主题链接都给出对应的数学乐原站链接（mathsisfun.com）。
+ * 没有单独页面的主题回落到所属大类原站索引。
  */
 
 export const ORIGIN = {
-  zhName: '数学乐（Shuxuele.com）',
-  zhHome: 'https://www.shuxuele.com/',
   enName: 'MathsIsFun',
   enHome: 'https://www.mathsisfun.com/',
   statement:
-    '本站是数学乐（MathsIsFun · Shuxuele.com）的中文 1:1 复刻站：按原站的课程体系、页面顺序与交互形态对齐重做，完全免费、零广告、不登录也能用。',
+    '本站是非官方、非商业的中文数学学习站，课程目录对应数学乐（MathsIsFun）原站，完全免费、零广告、不登录也能用。',
 };
 
 /** 九大类 → 数学乐对应大类索引页 */
 export const SECTION_SOURCE: Record<string, string> = {
-  numbers: 'https://www.shuxuele.com/numbers/index.html',
-  algebra: 'https://www.shuxuele.com/algebra/index.html',
-  geometry: 'https://www.shuxuele.com/geometry/index.html',
-  measurement: 'https://www.shuxuele.com/measure/index.html',
-  data: 'https://www.shuxuele.com/data/index.html',
-  activities: 'https://www.shuxuele.com/activity/index.html',
-  calculus: 'https://www.shuxuele.com/calculus/index.html',
-  money: 'https://www.shuxuele.com/money/index.html',
-  physics: 'https://www.shuxuele.com/physics/index.html',
+  numbers: 'https://www.mathsisfun.com/numbers/index.html',
+  algebra: 'https://www.mathsisfun.com/algebra/index.html',
+  geometry: 'https://www.mathsisfun.com/geometry/index.html',
+  measurement: 'https://www.mathsisfun.com/measure/index.html',
+  data: 'https://www.mathsisfun.com/data/index.html',
+  activities: 'https://www.mathsisfun.com/activity/index.html',
+  calculus: 'https://www.mathsisfun.com/calculus/index.html',
+  money: 'https://www.mathsisfun.com/money/index.html',
+  physics: 'https://www.mathsisfun.com/physics/index.html',
 };
 
-const ORIGIN_BASE = 'https://www.shuxuele.com/';
+const ORIGIN_BASE = 'https://www.mathsisfun.com/';
 
 /** 主题 → 数学乐对应原文页（只登记已核对可访问的页面） */
 export const TOPIC_SOURCE: Record<string, string> = {
@@ -62,7 +57,7 @@ export const TOPIC_SOURCE: Record<string, string> = {
   'algebraic-expressions': `${ORIGIN_BASE}algebra/introduction.html`,
   'substitution': `${ORIGIN_BASE}algebra/substitution.html`,
   'like-terms': `${ORIGIN_BASE}algebra/like-terms.html`,
-  'order-of-operations': `${ORIGIN_BASE}algebra/operation-order.html`,
+  'order-of-operations': `${ORIGIN_BASE}operation-order-pemdas.html`,
   'balance-equations': `${ORIGIN_BASE}algebra/add-subtract-balance.html`,
   'linear-equations': `${ORIGIN_BASE}algebra/linear-equations.html`,
   'equation-word-problems': `${ORIGIN_BASE}algebra/word-questions.html`,
@@ -161,7 +156,7 @@ export const TOPIC_SOURCE: Record<string, string> = {
 
 /** 取某主题的原文链接；没有单独页面的主题回落到大类原站索引 */
 export function topicSource(slug: string, sectionSlug: string): string {
-  return TOPIC_SOURCE[slug] ?? SECTION_SOURCE[sectionSlug] ?? ORIGIN.zhHome;
+  return TOPIC_SOURCE[slug] ?? SECTION_SOURCE[sectionSlug] ?? ORIGIN.enHome;
 }
 
 /** 某主题是否已有对应原站单独页面（用于文案区分「对应页面 / 对应栏目」） */
@@ -171,5 +166,5 @@ export function hasTopicPage(slug: string): boolean {
 
 /** 取某大类的原文索引链接 */
 export function sectionSource(sectionSlug: string): string {
-  return SECTION_SOURCE[sectionSlug] ?? ORIGIN.zhHome;
+  return SECTION_SOURCE[sectionSlug] ?? ORIGIN.enHome;
 }
