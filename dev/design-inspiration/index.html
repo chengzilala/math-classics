@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>数学学习站 · 设计与色彩参考素材库</title>
+<style>
+  :root {
+    --bg: #f6f1e7;
+    --panel: #fffdf8;
+    --ink: #1e1b16;
+    --ink-2: #4d463b;
+    --muted: #8a8071;
+    --line: #e3d9c6;
+    --accent: #1f4e86;
+    --radius: 16px;
+    --serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+    --sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+  header.top {
+    border-bottom: 1px solid var(--line);
+    background: color-mix(in srgb, var(--bg) 88%, white);
+    position: sticky; top: 0; z-index: 20;
+    backdrop-filter: blur(8px);
+  }
+  .top-inner { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 14px 0; }
+  .top-brand { font-family: var(--serif); font-weight: 700; letter-spacing: .04em; font-size: 17px; }
+  .top-brand span { color: var(--muted); font-family: var(--sans); font-weight: 400; font-size: 13px; margin-left: 8px; letter-spacing: 0; }
+  .top-note { font-size: 12px; color: var(--muted); white-space: nowrap; }
+
+  .hero { padding: 56px 0 36px; }
+  .hero .eyebrow { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+  .hero h1 { font-family: var(--serif); font-size: clamp(32px, 4.4vw, 52px); line-height: 1.18; margin: 12px 0 14px; font-weight: 700; }
+  .hero p { max-width: 760px; margin: 0; color: var(--ink-2); font-size: 16px; }
+  .hero .meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13px; color: var(--muted); }
+
+  .takeaways { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 8px 0 44px; }
+  .takeaway { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 18px 16px; }
+  .takeaway b { display: block; font-family: var(--serif); font-size: 17px; margin-bottom: 4px; }
+  .takeaway span { display: block; font-size: 13.5px; color: var(--ink-2); line-height: 1.6; }
+
+  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    border: 1px solid var(--line); background: transparent; color: var(--ink-2);
+    border-radius: 999px; padding: 7px 14px; font-size: 13px; cursor: pointer; font-family: inherit;
+  }
+  .chip:hover { border-color: #c9bca4; }
+  .chip.is-on { background: var(--ink); border-color: var(--ink); color: #fffdf8; }
+  .count { font-size: 12px; color: var(--muted); }
+
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; padding-bottom: 56px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 1px 0 rgba(0,0,0,.02);
+  }
+  .shot { display: block; aspect-ratio: 1280 / 820; background: #ece5d6; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform .5s ease; }
+  .card:hover .shot img { transform: scale(1.025); }
+  .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .head h2 { margin: 0; font-family: var(--serif); font-size: 21px; line-height: 1.3; }
+  .head h2 small { display: block; font-family: var(--sans); font-weight: 400; font-size: 12px; color: var(--muted); margin-top: 2px; letter-spacing: 0; }
+  .go { font-size: 12.5px; white-space: nowrap; text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 1px; }
+  .go:hover { border-color: var(--accent); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 11.5px; color: var(--ink-2); background: #f1eadc; border-radius: 999px; padding: 3px 9px; }
+  .why { margin: 2px 0 0; padding: 0; list-style: none; font-size: 13.5px; color: var(--ink-2); display: grid; gap: 4px; }
+  .why li { position: relative; padding-left: 14px; }
+  .why li::before { content: ""; position: absolute; left: 0; top: .68em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); opacity: .55; }
+  .palette { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
+  .sw { display: flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 3px 9px 3px 4px; cursor: pointer; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: var(--ink-2); }
+  .sw i { width: 20px; height: 20px; border-radius: 50%; border: 1px solid rgba(0,0,0,.12); display: block; }
+  .sw:hover { border-color: #bfb199; }
+
+  .ext { border-top: 1px solid var(--line); padding: 26px 0 60px; font-size: 14px; color: var(--ink-2); }
+  .ext h3 { font-family: var(--serif); font-size: 19px; margin: 0 0 8px; color: var(--ink); }
+  .toast { position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 12px); background: var(--ink); color: #fffdf8; font-size: 13px; padding: 8px 14px; border-radius: 999px; opacity: 0; pointer-events: none; transition: .25s; }
+  .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 900px) {
+    .takeaways { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 720px) {
+    .grid { grid-template-columns: 1fr; }
+    .top-note { display: none; }
+    .hero { padding-top: 36px; }
+    .takeaways { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="top-brand">数学乐 · 设计素材库<span>Inspiration Library</span></div>
+    <div class="top-note">截图采集于 2026-12-16 · 仅供内部设计参考</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">Color &amp; UI References for Math Learning</div>
+    <h1>数学学习站<br />设计与色彩参考</h1>
+    <p>收集了 15 个数学 / 教育产品里做得好的站点：每个都有真实首屏截图、品牌取色板和「值得借鉴的点」，点卡片可直达原站继续看。目标不是照搬，而是找出「色彩如何参与学习方式」的规律。</p>
+    <div class="meta">
+      <span>15 个站点</span>
+      <span>数学平台 12 · 学习产品 UI 2 · 可视化 1</span>
+      <span>点击色块可复制 HEX</span>
+    </div>
+  </section>
+
+  <section class="takeaways">
+    <div class="takeaway"><b>底色先定气质</b><span>暖纸白显得安静耐读（Brilliant、TED-Ed）；深靛 / 海军蓝显得专注、有夜间沉浸感（Mathigon、Seeing Theory）。</span></div>
+    <div class="takeaway"><b>主色只给行动</b><span>绿色、橙色、紫色等高饱和色几乎只出现在主按钮和当前状态上，正文区域保持中性，眼睛不累。</span></div>
+    <div class="takeaway"><b>用颜色划分知识</b><span>数学乐、PhET、Khan 都给每个栏目 / 学科一个固定色，长期使用会形成「颜色 = 领域」的记忆。</span></div>
+    <div class="takeaway"><b>数学图形就是装饰</b><span>Mathigon、GeoGebra、Desmos 直接用多面体、分形、函数图像、圆点图当主视觉，比卡通插画更贴题。</span></div>
+  </section>
+
+  <div class="bar">
+    <div class="filters" id="filters"></div>
+    <div class="count" id="count"></div>
+  </div>
+
+  <section class="grid" id="grid"></section>
+
+  <section class="ext">
+    <h3>延伸看</h3>
+    <p>3Blue1Brown（<a href="https://www.3blue1brown.com/" target="_blank" rel="noopener">3blue1brown.com</a>）：深黑蓝底 + 青 / 黄粉笔色，把数学视频做成深夜电影感，适合参考深色主题里的「内容型页面」。<br />还想找通用排版与配色灵感，可再看 <a href="https://muuuuu.org/" target="_blank" rel="noopener">MUUUUU.ORG</a> 与 <a href="https://www.awwwards.com/" target="_blank" rel="noopener">Awwwards</a> 的教育 / 数据可视化分类。</p>
+  </section>
+</main>
+
+<div class="toast" id="toast">已复制</div>
+
+<script>
+const CATS = { all: '全部', math: '数学学习平台', ui: '学习产品 UI', viz: '数据可视化' };
+
+const SITES = [
+  {
+    slug: 'polypad', name: 'Polypad', sub: '虚拟数学教具画布', cat: 'math',
+    url: 'https://polypad.amplify.com/',
+    tags: ['亮蓝', '奶油白', '工具感'],
+    why: [
+      '白底 + 亮蓝主操作 + 奶油色插画底，画面干净，不抢教具本身',
+      '主按钮圆角很大、颜色饱和，和灰字说明形成明确主次',
+      '大量留白，让「打开就能玩」的工具属性一眼可见',
+    ],
+    palette: ['#4C8DE8', '#90B4E4', '#FBE9D8', '#FFFFFF', '#2A2A2A']
+  },
+  {
+    slug: 'seeing-theory', name: 'Seeing Theory', sub: '布朗大学概率统计可视化', cat: 'viz',
+    url: 'https://seeing-theory.brown.edu/cn.html#firstPage',
+    tags: ['深海军蓝', '彩色圆点', '数据即主视觉'],
+    why: [
+      '深海军蓝底上用高饱和多色圆点铺满首屏，色彩本身就是「概率与分布」的内容',
+      '深色底降低眩光，彩色点成为唯一视觉焦点，长期看也舒服',
+      '章节导航极简，颜色只服务于数据可视化，不额外装饰',
+    ],
+    palette: ['#1C2333', '#F2C14E', '#E76F51', '#2A9D8F', '#4E8AC9']
+  },
+  {
+    slug: 'mathigon', name: 'Mathigon', sub: '数学游乐场 · 互动教材', cat: 'math',
+    url: 'https://mathigon.org/',
+    tags: ['深色暖光', '互动教具', '分形主视觉'],
+    why: [
+      '深色不是纯黑，而是带红的酒褐底 + 金色、珊瑚粉，暖而不冷',
+      '分形、多面体等数学图形直接当主视觉，比卡通插画更贴题',
+      'Polypad 卡片用奶油白浮在深底上，标题、说明、按钮层级分明',
+    ],
+    palette: ['#1B0A12', '#5A1D12', '#FFB03B', '#E85D75', '#FFF4E6']
+  },
+  {
+    slug: 'brilliant', name: 'Brilliant', sub: '互动解题 · 个人导师', cat: 'math',
+    url: 'https://brilliant.org/',
+    tags: ['奶油纸底', '衬线标题', '克制留白'],
+    why: [
+      '奶油白底 + 深墨字，正文像印在纸上，长时间阅读不刺眼',
+      '标题用衬线体、重点词斜体，配极小的大写眉题，编辑感强',
+      '绿色只给主按钮，紫蓝 / 黄色只出现在知识点小卡片上，克制又有记忆点',
+    ],
+    palette: ['#F7F5EF', '#111C19', '#3FA454', '#7B7BFF', '#F5C542']
+  },
+  {
+    slug: 'desmos', name: 'Desmos', sub: '免费函数图形计算器', cat: 'math',
+    url: 'https://www.desmos.com/',
+    tags: ['品牌蓝', '白卡浮起', '波浪分隔'],
+    why: [
+      '一整块饱和蓝作为首屏情绪，白色函数图卡浮在上面，重点非常明确',
+      '蓝色区与白色内容区之间用波浪边过渡，品牌感来自图形而不是插画',
+      '工具入口统一单色方块图标，一屏排开也不乱',
+    ],
+    palette: ['#2B5BC7', '#1D3F8F', '#7EA6E8', '#FFFFFF', '#141414']
+  },
+  {
+    slug: 'mathsisfun', name: 'Math Is Fun', sub: '原站 · 轻松彩色教材', cat: 'math',
+    url: 'https://www.mathsisfun.com/',
+    tags: ['原站参照', '浅天蓝', '栏目分色'],
+    why: [
+      '浅天蓝天空 + 草绿草地做底，轻快但不会太卡通',
+      '每个栏目、每类例子框有固定色（蓝 / 黄 / 绿），颜色承担「这是什么类型的知识」的功能',
+      '导航做成大图标方块，找内容靠形状和颜色一起认',
+    ],
+    palette: ['#BFE3F4', '#A8CCE4', '#6CA22C', '#E8C85A', '#F5EEDC']
+  },
+  {
+    slug: 'nrich', name: 'NRICH', sub: '剑桥数学问题解决项目', cat: 'math',
+    url: 'https://nrich.maths.org/',
+    tags: ['学术钴蓝', '极简白底', '层级清晰'],
+    why: [
+      '深钴蓝压住顶栏和导航，内容区纯白，靠字号与留白建立秩序',
+      '蓝色只留作链接与强调，可信赖的学术气质来自克制',
+      '大标题（Enriching mathematics for all learners）一句话把定位说清',
+    ],
+    palette: ['#1E5AA8', '#3A78C9', '#DCE9F7', '#FFFFFF', '#1A1A1A']
+  },
+  {
+    slug: 'aops', name: 'Art of Problem Solving', sub: '竞赛数学 · 专业培训', cat: 'math',
+    url: 'https://artofproblemsolving.com/',
+    tags: ['海军蓝', '金色点缀', '荣誉感'],
+    why: [
+      '海军蓝打底 + 金色奖牌 / 星级，是最稳妥的「学术高级感」配色',
+      '大色块分割内容区（蓝 / 白 / 深蓝），信息密度高仍然整齐',
+      '行动按钮延续同一蓝色并加深，不额外引入新颜色',
+    ],
+    palette: ['#163B5C', '#0F2A44', '#E0A93B', '#6B7A8C', '#F3F6F8']
+  },
+  {
+    slug: 'khan-academy', name: 'Khan Academy', sub: '系统化在线课程', cat: 'math',
+    url: 'https://www.khanacademy.org/',
+    tags: ['靛蓝紫', '草绿行动色', '系统课程'],
+    why: [
+      '深靛蓝紫的大区块承载品牌叙事，白字对比强、有专注感',
+      '行动按钮用高饱和草绿，和蓝紫底形成冷暖对比，一眼找到「下一步」',
+      '课程路径用统一色的小图标串联，形成体系感而不是零散页面',
+    ],
+    palette: ['#1B1B4B', '#2D2D6B', '#14BF96', '#F4F4FA', '#FFFFFF']
+  },
+  {
+    slug: 'phet', name: 'PhET', sub: '科罗拉多大学互动模拟', cat: 'math',
+    url: 'https://phet.colorado.edu/en/',
+    tags: ['白底', '马卡龙色', '学科分区'],
+    why: [
+      '每个学科配一个低饱和粉彩圆角色块：物理粉、数学黄、化学蓝、生物紫',
+      '颜色活泼但饱和度控制得低，一屏多色也不刺眼',
+      '用真实课堂照片做首屏，和淡彩界面形成「真实场景 + 轻界面」的平衡',
+    ],
+    palette: ['#F7C7CE', '#F7E8A8', '#BFD9F2', '#BFE3D2', '#CDBFE8']
+  },
+  {
+    slug: 'geogebra', name: 'GeoGebra', sub: '数学工具与资源平台', cat: 'math',
+    url: 'https://www.geogebra.org/',
+    tags: ['紫蓝主色', '淡彩插画', '手绘感'],
+    why: [
+      '紫色主按钮 + 淡紫 / 淡黄 / 薄荷色手绘插画，降低「数学工具」的距离感',
+      '首屏一分为二：左边标题与按钮、右边人物几何插画，重点集中',
+      '资源分类做成浅色胶囊标签，颜色淡、数量多也不杂乱',
+    ],
+    palette: ['#6C5CE7', '#B7B0E8', '#F5D76E', '#8CCDC9', '#FFFFFF']
+  },
+  {
+    slug: 'youcubed', name: 'YouCubed', sub: '斯坦福数学教育项目', cat: 'math',
+    url: 'https://www.youcubed.org/',
+    tags: ['深蓝大标题', '暖橙 CTA', '学术但温暖'],
+    why: [
+      '纯白底 + 大字号深蓝标题，阅读舒适、重点突出',
+      '整页中性色里只放一颗暖棕橙按钮，视线自然落到行动点',
+      'logo 用教育感的小图标 + 衬线字，专业但不冷',
+    ],
+    palette: ['#123B63', '#546C9C', '#C25E3A', '#DCE7F5', '#FFFFFF']
+  },
+  {
+    slug: 'plus-magazine', name: 'Plus Magazine', sub: '剑桥数学杂志', cat: 'math',
+    url: 'https://plus.maths.org/',
+    tags: ['紫色识别', '杂志排版', '内容卡片'],
+    why: [
+      '紫色作为品牌识别色只用在 logo 与顶部点睛，不铺满全站',
+      '黑色细顶栏 + 白色正文区，像杂志一样把文章卡片排在视觉中心',
+      '轮播图用浅灰紫底 + 大图，放松的阅读节奏',
+    ],
+    palette: ['#8D4AA8', '#D9536E', '#2A2A2A', '#F1EEF4', '#FFFFFF']
+  },
+  {
+    slug: 'duolingo', name: 'Duolingo', sub: '学习游戏化标杆', cat: 'ui',
+    url: 'https://www.duolingo.com/',
+    tags: ['草绿主色', '多色角色', '反馈感'],
+    why: [
+      '高饱和草绿做主色，配明黄 / 天蓝 / 橙的多彩角色，传达「学习有奖励」',
+      '按钮做成立体圆角，颜色只给最关键的「开始」动作',
+      '首屏极简：左边一句价值 + 两个按钮，右边角色群像，五秒看懂',
+    ],
+    palette: ['#58CC02', '#58A700', '#FFC800', '#1CB0F6', '#FFFFFF']
+  },
+  {
+    slug: 'ted-ed', name: 'TED-Ed', sub: '教育视频与课程库', cat: 'ui',
+    url: 'https://ed.ted.com/',
+    tags: ['奶油黄底', '墨绿字', '红色标签'],
+    why: [
+      '大面积奶油黄 + 墨绿字，暖色调但有精神，和常见白底教育站区分开',
+      '红色只用于标签与强调，撞色鲜明又不闹',
+      '首屏右侧放一幅单色线条插画，和左侧大字形成呼吸感',
+    ],
+    palette: ['#F2E4C2', '#1B1B16', '#3E8E8A', '#E03E3E', '#FFFFFF']
+  }
+];
+
+const grid = document.getElementById('grid');
+const filters = document.getElementById('filters');
+const count = document.getElementById('count');
+let current = 'all';
+
+function renderFilters() {
+  filters.innerHTML = Object.entries(CATS).map(([key, label]) =>
+    `<button class="chip ${key === current ? 'is-on' : ''}" data-cat="${key}">${label}</button>`
+  ).join('');
+  filters.querySelectorAll('.chip').forEach(btn => {
+    btn.addEventListener('click', () => {
+      current = btn.dataset.cat;
+      renderFilters();
+      renderGrid();
+    });
+  });
+}
+
+function renderGrid() {
+  const list = SITES.filter(s => current === 'all' || s.cat === current);
+  count.textContent = `显示 ${list.length} / ${SITES.length} 个`;
+  grid.innerHTML = list.map(s => `
+    <article class="card">
+      <a class="shot" href="${s.url}" target="_blank" rel="noopener" aria-label="${s.name} 原站">
+        <img src="shots/${s.slug}.jpg" alt="${s.name} 首屏截图" loading="lazy" />
+      </a>
+      <div class="body">
+        <div class="head">
+          <h2>${s.name}<small>${s.sub}</small></h2>
+          <a class="go" href="${s.url}" target="_blank" rel="noopener">打开原站 ↗</a>
+        </div>
+        <div class="tags">${s.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
+        <ul class="why">${s.why.map(w => `<li>${w}</li>`).join('')}</ul>
+        <div class="palette">${s.palette.map(hex =>
+          `<button class="sw" data-hex="${hex}" title="点击复制 ${hex}"><i style="background:${hex}"></i>${hex}</button>`
+        ).join('')}</div>
+      </div>
+    </article>
+  `).join('');
+  grid.querySelectorAll('.sw').forEach(btn => {
+    btn.addEventListener('click', () => copyHex(btn.dataset.hex));
+  });
+}
+
+const toast = document.getElementById('toast');
+let toastTimer;
+function copyHex(hex) {
+  const done = () => {
+    toast.textContent = `已复制 ${hex}`;
+    toast.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('is-on'), 1400);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(hex).then(done).catch(() => fallbackCopy(hex, done));
+  } else {
+    fallbackCopy(hex, done);
+  }
+}
+function fallbackCopy(text, done) {
+  const ta = document.createElement('textarea');
+  ta.value = text; document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); } catch (e) {}
+  document.body.removeChild(ta); done();
+}
+
+renderFilters();
+renderGrid();
+</script>
+</body>
+</html>

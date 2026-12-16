@@ -1,110 +1,106 @@
 ---
 id: equation-word-problems
 title: 方程应用题
-seo_title: "方程应用题怎么列？设未知数四步图文讲解 + 在线练习"
+faithful: true
+seo_title: "方程应用题是什么？读题、列式与解应用题图文讲解"
 section: algebra
 chapter: equations
 category: 代数
 level: 初中
-summary: 解应用题先把要求的量设为字母，再按题意列出方程，解出后回到题目里检验并作答。
+summary: "方程应用题就是把文字里的数量关系写成方程，再解出来回答问题。"
 interaction: equation-word
-interaction_note: 拖动滑块试不同的笔单价 x，看 3 支笔加 2 元书签的总价何时等于 11 元。
+interaction_note: "拖动滑块试不同的笔单价 x，看 3 支笔加 2 元书签的总价何时等于 11 元。"
 examples:
-  - question: 3 支同样的笔和 1 个 2 元的书签一共 11 元，每支笔多少元？
+  - question: "一个人拿着一些气球，风把其中 5 个吹走了，他还剩 6 个。他一开始拿了几个气球？"
+    answer: "11 个"
+    note: "设一开始有 x 个，吹走 5 个后剩 6 个：x − 5 = 6，所以 x = 11。"
+  - question: "一个数加上 4 等于 9，这个数是多少？"
+    answer: "5"
+    note: "设这个数为 x：x + 4 = 9，x = 5。"
+  - question: "一个数减去 3 等于 8，这个数是多少？"
+    answer: "11"
+    note: "设这个数为 x：x − 3 = 8，x = 11。"
+  - question: "3 支同样的笔和 1 个 2 元的书签一共 11 元，每支笔多少元？"
     answer: "3 元"
-    note: 设每支笔 x 元，列方程 3x + 2 = 11，3x = 9，x = 3。
-  - question: 一个数的 2 倍加 5 等于 17，这个数是多少？
-    answer: "6"
-    note: 设这个数为 n，2n + 5 = 17，2n = 12，n = 6。
-  - question: 长方形周长是 20 厘米，长是 6 厘米，宽是多少？
-    answer: "4 厘米"
-    note: 设宽为 w 厘米，2(6 + w) = 20，6 + w = 10，w = 4。
-  - question: 小明有 15 元，买 x 本 3 元的本子后还剩 3 元，买了几本？
-    answer: "4 本"
-    note: 列方程 15 - 3x = 3，3x = 12，x = 4。
+    note: "设每支笔 x 元：3x + 2 = 11，3x = 9，x = 3。"
 exercises:
   - kind: concept
-    question: 列方程解应用题，第一步通常做什么？
+    question: "解应用题时，把要求的未知量设成字母后，下一步通常做什么？"
     options:
-      - "把要求的未知量设成字母"
-      - "直接猜一个答案"
-      - "先把题目里所有数字加起来"
-      - "随便写一个式子"
+      - "按题意列出方程"
+      - "直接猜答案"
+      - "把题目抄一遍"
+      - "随便选一个运算"
     answer: 0
-    hint: 不知道的量先起个名字，才好写进等式。
-    note: 四步走：设未知数 → 找等量关系列方程 → 解方程 → 检验并作答。
+    hint: "设好未知数后，要把文字里的关系「翻译」成等式。"
+    note: "设未知数之后，按题目里的数量关系列出方程，再解方程。"
   - kind: calc
-    question: 4 支同样的笔和 1 个 3 元的书签一共 19 元，每支笔多少元？
+    question: "气球被风吹走 5 个后还剩 6 个，一开始有几个？"
     options:
-      - "4 元"
-      - "5 元"
-      - "16 元"
-      - "3 元"
+      - "11 个"
+      - "1 个"
+      - "6 个"
+      - "5 个"
     answer: 0
-    hint: 设每支笔 x 元，列方程 4x + 3 = 19。
-    note: 4x = 16，x = 4 元。验算：4 × 4 + 3 = 19。
+    hint: "设一开始有 x 个：x − 5 = 6。"
+    note: "x − 5 = 6，所以 x = 6 + 5 = 11。"
   - kind: transfer
-    question: 一个数的 3 倍减去 4 等于 20，这个数是多少？
+    question: "一个数加上 4 等于 9，列方程求这个数，下面哪个方程正确？"
     options:
-      - "8"
-      - "6"
-      - "12"
-      - "16"
+      - "x + 4 = 9"
+      - "x − 4 = 9"
+      - "4x = 9"
+      - "x + 9 = 4"
     answer: 0
-    hint: 设这个数为 n，列出方程 3n - 4 = 20。
-    note: 3n = 24，n = 8。验算：3 × 8 - 4 = 20。
+    hint: "「加上 4 等于 9」就是 x + 4 = 9。"
+    note: "设这个数为 x，「加上 4 等于 9」写成 x + 4 = 9，解得 x = 5。"
 checks:
-  - label: 3 支笔加 2 元书签共 11 元
+  - label: "气球总数：6 + 5"
+    value: "6 + 5"
+    expect: "11"
+  - label: "解 x − 5 = 6"
+    solve: "x - 5 = 6"
+    for: x
+    expect: "11"
+  - label: "解 x + 4 = 9"
+    solve: "x + 4 = 9"
+    for: x
+    expect: "5"
+  - label: "解 x − 3 = 8"
+    solve: "x - 3 = 8"
+    for: x
+    expect: "11"
+  - label: "解 3x + 2 = 11"
     solve: "3*x + 2 = 11"
     for: x
     expect: "3"
-  - label: 一个数的 2 倍加 5 等于 17
-    solve: "2*n + 5 = 17"
-    for: n
-    expect: "6"
-  - label: 周长 20 长 6 的宽
-    solve: "2*(6 + w) = 20"
-    for: w
-    expect: "4"
-  - label: 15 元买 3 元本子剩 3 元
-    solve: "15 - 3*x = 3"
-    for: x
-    expect: "4"
-updated: "2026-12-14"
+  - label: "验算：3 支 3 元的笔加 2 元书签"
+    value: "3 * 3 + 2"
+    expect: "11"
+updated: "2026-12-16"
 ---
 
-## 四步走：设、列、解、验
+<p>你能回答这样的问题吗：</p>
 
-应用题文字多，但套路很稳：
+<div class="mc-orig-center mc-orig-large">「一个人拿着一些气球，但风把其中 5 个吹走了。他还剩 6 个气球。他一开始拿了多少个？」</div>
 
-1. **设**：把题目要求的量设成字母，比如设每支笔 x 元；
-2. **列**：找出题目里的等量关系，写成方程；
-3. **解**：用等式两边同做一件事的办法解出 x；
-4. **验**：把答案放回题目读一遍，看合不合理，再写答。
+<p>到这里练一练：</p>
 
-## 设未知数的小技巧
+<div style="display: flex; flex-direction: column; gap: 14px; margin: 20px 0;">
+<div style="display: flex; align-items: center; gap: 14px;"><img src="/images/style/plus.svg" alt="加法" height="44" width="44"><a href="https://www.mathsisfun.com/algebra/word-questions-addition.html" target="_blank" rel="noopener">应用题——加法</a></div>
+<div style="display: flex; align-items: center; gap: 14px;"><img src="/images/style/minus.svg" alt="减法" height="44" width="44"><a href="https://www.mathsisfun.com/algebra/word-questions-subtraction.html" target="_blank" rel="noopener">应用题——减法</a></div>
+<div style="display: flex; align-items: center; gap: 14px;"><img src="/images/style/word.svg" alt="综合" height="46" width="44"><a href="https://www.mathsisfun.com/algebra/word-questions-1.html" target="_blank" rel="noopener">应用题——综合</a></div>
+</div>
 
-- 题目问什么，通常就设什么；
-- 字母后面最好带上单位的意思，写清楚「设每支笔 x 元」；
-- 数量关系越直接，方程越好列。
+<p>&nbsp;</p>
+<p>想看更多数学题，可以到 Mathopolis 的<a href="https://www.mathopolis.com/questions/index.php" target="_blank" rel="noopener">数学题库</a>去看看。</p>
+<p><br></p>
 
-## 例：3 支笔加书签
-
-题目：3 支同样的笔和 1 个 2 元的书签一共 11 元，每支笔多少元？
-
-- 设每支笔 x 元，3 支笔就是 3x 元；
-- 笔的钱 + 书签的钱 = 总钱数：3x + 2 = 11；
-- 两边减 2：3x = 9；
-- 两边除以 3：x = 3。
-
-## 列式前先找等量关系
-
-先别急着写数字，用一句话说出「什么等于什么」，再把它变成式子。
-
-| 题目里的说法 | 对应的式子 |
-|---|---|
-| 一共 11 元 | 3x + 2 = 11 |
-| 一个数的 2 倍加 5 是 17 | 2n + 5 = 17 |
-| 买完后还剩 3 元 | 15 - 3x = 3 |
-
-列完后把答案代回去检查：3 × 3 + 2 正好是 11，说明每支笔 3 元是对的。
+<div class="mc-orig-related">
+<span class="mc-orig-related__badge">这里是更多：</span>
+<ul class="mc-orig-related__list">
+<li><a href="https://www.mathsisfun.com/algebra/index.html" target="_blank" rel="noopener">代数索引</a></li>
+<li><a href="https://www.mathsisfun.com/numbers/index.html" target="_blank" rel="noopener">数索引</a></li>
+</ul>
+<p class="mc-orig-related__note">特别说明：本站按数学乐目录逐步补全。以上 2 项先打开数学乐原文。</p>
+</div>

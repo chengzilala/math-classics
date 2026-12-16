@@ -78,7 +78,7 @@ export const curriculum: Section[] = [
         title: '百分比',
         topics: [
           { slug: 'percent', title: '百分比', level: '小学' },
-          { slug: 'percent-change', title: '涨跌与折扣', level: '小学高年级' },
+          { slug: 'percent-change', title: '百分比变化', level: '小学高年级' },
         ],
       },
       {

@@ -52,7 +52,22 @@ const searchIndex = curriculum.flatMap((section) =>
   <div class="mc-topics__sections">
     {
       sections.map((section) => (
-        <section class="mc-section-card" aria-labelledby={`sec-${section.slug}`}>
+        <section
+          class="mc-section-card"
+          aria-labelledby={`sec-${section.slug}`}
+          data-hub-section
+          data-chapters={JSON.stringify(
+            section.chapters
+              .map((chapter) => ({
+                slug: chapter.slug,
+                title: chapter.title,
+                topics: chapter.topics
+                  .filter((topic) => written.has(topic.slug))
+                  .map((topic) => topic.slug),
+              }))
+              .filter((chapter) => chapter.topics.length > 0),
+          )}
+        >
           <header class="mc-section-card__head">
             <span class="mc-section-card__art" aria-hidden="true">
               <SectionArt slug={section.slug} />
@@ -62,6 +77,7 @@ const searchIndex = curriculum.flatMap((section) =>
                 <a href={`/topics/${section.slug}/`}>{section.title}</a>
               </h2>
               <p>{section.tagline}</p>
+              <p class="mc-section-card__mine" data-hub-section-mine hidden />
             </div>
             <div class="mc-section-card__progress" aria-label={`已上线 ${section.done}/${section.topicCount}`}>
               <span>
@@ -81,6 +97,8 @@ const searchIndex = curriculum.flatMap((section) =>
                     class="mc-section-card__chapter"
                     href={`/topics/${section.slug}/#ch-${chapter.slug}`}
                     title={`已上线 ${chapterDone}/${chapter.topics.length}`}
+                    data-hub-chapter
+                    data-chapter-slug={chapter.slug}
                   >
                     <span>{chapter.title}</span>
                     <span
@@ -89,6 +107,7 @@ const searchIndex = curriculum.flatMap((section) =>
                     >
                       {chapterDone}/{chapter.topics.length}
                     </span>
+                    <span class="mc-section-card__mine-chip" data-hub-chapter-mine hidden />
                   </a>
                 </li>
               );
@@ -119,6 +138,12 @@ const searchIndex = curriculum.flatMap((section) =>
 </div>
 
 <script type="application/json" id="topic-index" set:html={JSON.stringify(searchIndex)} />
+
+<script>
+  // 课程目录里的「我的进度」：读本机 mc:reading:v2 填到卡片与章节标签上。
+  import { initHubMine } from '../scripts/section-progress';
+  initHubMine();
+</script>
 
 <script>
   const input = document.querySelector<HTMLInputElement>('[data-topic-search]');

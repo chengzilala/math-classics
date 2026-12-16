@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="224.40036"
+   height="197.01625"
+   version="1.1"
+   style="font-size:20.8px;font-family:'Comic Sans MS';fill:#0084c8;stroke-width:0.18px"
+   id="svg40958"
+   sodipodi:docname="x-y-2-diagram.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview40960"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="2.8599702"
+     inkscape:cx="100.87518"
+     inkscape:cy="158.91774"
+     inkscape:window-width="1422"
+     inkscape:window-height="719"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg40958" />
+  <defs
+     id="defs40906">
+    <marker
+       id="aa1"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="stroke:#0084c8;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path40894" />
+    </marker>
+    <marker
+       id="aa4"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="stroke:#0084c8;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path40897" />
+    </marker>
+    <marker
+       id="aa2"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="stroke:#0084c8;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path40900" />
+    </marker>
+    <marker
+       id="aa3"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="stroke:#0084c8;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path40903" />
+    </marker>
+  </defs>
+  <rect
+     x="168.87364"
+     y="141.05949"
+     width="54.400002"
+     height="54.400002"
+     style="fill:#10b8fa;fill-opacity:0.68;stroke:#000000;stroke-width:0.38"
+     id="rect40908" />
+  <rect
+     x="75.373657"
+     y="47.559509"
+     width="93.5"
+     height="93.5"
+     style="fill:#62a0ea;fill-opacity:0.62;stroke:#000000;stroke-width:0.38"
+     id="rect40910" />
+  <rect
+     x="168.87364"
+     y="47.559509"
+     width="54.400002"
+     height="93.5"
+     style="fill:#ffd714;fill-opacity:0.62;stroke:#000000;stroke-width:0.38"
+     id="rect40912" />
+  <rect
+     x="141.05949"
+     y="-168.87364"
+     width="54.400002"
+     height="93.5"
+     transform="rotate(90)"
+     style="fill:#ffd714;fill-opacity:0.62;stroke:#000000;stroke-width:0.38"
+     id="rect40914" />
+  <text
+     x="111.53196"
+     y="98.673347"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:25px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000000"
+     id="text40916">a</text>
+  <text
+     x="123.23203"
+     y="92.17334"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000000;stroke-width:0.16px"
+     id="text40918">2</text>
+  <text
+     x="184.83203"
+     y="177.87337"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:25px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000000"
+     id="text40920">b</text>
+  <text
+     x="197.23207"
+     y="168.37337"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000000;stroke-width:0.17px"
+     id="text40922">2</text>
+  <text
+     x="181.73206"
+     y="99.273346"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:25px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000000"
+     id="text40924">ab</text>
+  <text
+     x="107.73203"
+     y="176.17337"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:25px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#000000"
+     id="text40926">ab</text>
+  <text
+     x="121.93198"
+     y="16.9743"
+     transform="scale(1.0002495,0.99975056)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:22.9px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';stroke:#0084c8"
+     id="text40928">(a+b)</text>
+  <text
+     x="-2.068079"
+     y="128.27335"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:22.9px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';stroke:#0084c8"
+     id="text40930">(a+b)</text>
+  <text
+     x="114.23203"
+     y="42.47332"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#145c94"
+     id="text40932">a</text>
+  <text
+     x="184.43201"
+     y="42.773319"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#145c94"
+     id="text40934">b</text>
+  <text
+     x="55.231998"
+     y="98.273346"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#145c94"
+     id="text40936">a</text>
+  <text
+     x="53.83197"
+     y="175.27338"
+     transform="scale(1.0002495,0.99975055)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#145c94"
+     id="text40938">b</text>
+  <path
+     style="fill:#19aeff;stroke:#0084c8;stroke-width:0.94px"
+     d="M 75.373655,41.35951 V 1.6595096"
+     id="path40940" />
+  <path
+     style="fill:#19aeff;stroke:#19aeff;stroke-width:0.94px"
+     d="M 223.27365,41.35951 V 1.6595096"
+     id="path40942" />
+  <path
+     style="stroke:#0084c8;stroke-width:1.25;marker-end:url(#aa1)"
+     d="m 178.27365,10.55951 h 43.7"
+     id="path40944" />
+  <path
+     style="stroke:#0084c8;stroke-width:1.22;marker-end:url(#aa2)"
+     d="M 118.77365,10.55951 H 77.073655"
+     id="path40946" />
+  <path
+     style="stroke:#0084c8;stroke-width:1.07px"
+     d="m 69.173655,195.45951 h -52"
+     id="path40948" />
+  <path
+     style="stroke:#0084c8;stroke-width:1.05px"
+     d="m 69.073655,47.55951 h -49.5"
+     id="path40950" />
+  <path
+     style="stroke:#0084c8;stroke-width:1.41;marker-end:url(#aa3)"
+     d="m 23.573655,104.65951 v -55.8"
+     id="path40952" />
+  <path
+     style="stroke:#0084c8;stroke-width:1.42;marker-end:url(#aa4)"
+     d="m 23.573655,137.35951 v 56.9"
+     id="path40954" />
+</svg>

@@ -28,6 +28,15 @@ const index = curriculum.findIndex((item) => item.slug === section.slug);
 const prev = index > 0 ? curriculum[index - 1] : null;
 const next = index < curriculum.length - 1 ? curriculum[index + 1] : null;
 
+// 目录层学习进度用：只传已上线主题（待上线没有进度可记）
+const mineChapters = section.chapters
+  .map((chapter) => ({
+    slug: chapter.slug,
+    title: chapter.title,
+    topics: chapter.topics.filter((topic) => written.has(topic.slug)).map((topic) => topic.slug),
+  }))
+  .filter((chapter) => chapter.topics.length > 0);
+
 // 「数」大类页 = 数学乐 numbers/index.html 一级列表页 1:1 中文复刻。
 const faithfulIndex = section.slug === 'numbers';
 const faithfulTitle = '数的世界';
@@ -56,6 +65,13 @@ const faithfulDescription = '数字技能非常宝贵。计数。可涂色的数
             </a>
           </p>
         </header>
+
+        <div
+          class="mc-section-mine"
+          data-section-mine
+          data-chapters={JSON.stringify(mineChapters)}
+          hidden
+        />
 
         <section class="mc-topic__block">
           <div class="mc-topic__prose mc-topic__prose--faithful mc-mif-index">
@@ -105,11 +121,18 @@ const faithfulDescription = '数字技能非常宝贵。计数。可涂色的数
           </div>
         </header>
 
+        <div
+          class="mc-section-mine"
+          data-section-mine
+          data-chapters={JSON.stringify(mineChapters)}
+          hidden
+        />
+
         <div class="mc-section-page__body">
           {section.chapters.map((chapter) => {
             const chapterDone = chapter.topics.filter((topic) => written.has(topic.slug)).length;
             return (
-              <section class="mc-chapter" aria-labelledby={`ch-${chapter.slug}`}>
+              <section class="mc-chapter" data-mine-chapter aria-labelledby={`ch-${chapter.slug}`}>
                 <header class="mc-chapter__head">
                   <h2 id={`ch-${chapter.slug}`}>{chapter.title}</h2>
                   <span class="mc-chapter__count">
@@ -122,6 +145,7 @@ const faithfulDescription = '数字技能非常宝贵。计数。可涂色的数
                       <a
                         href={`/topics/${section.slug}/${topic.slug}/`}
                         class:list={['mc-chapter__link', { 'is-done': written.has(topic.slug) }]}
+                        data-topic-slug={written.has(topic.slug) ? topic.slug : undefined}
                       >
                         <span class="mc-chapter__dot" aria-hidden="true" />
                         {topic.title}
@@ -154,3 +178,10 @@ const faithfulDescription = '数字技能非常宝贵。计数。可涂色的数
     )
   }
 </Base>
+
+<script>
+  // 目录层进度：章节汇总 + 每篇状态 + 大类顶部「我的学习进度」。
+  import { initChapterMine, initSectionMine } from '../../scripts/section-progress';
+  initSectionMine();
+  initChapterMine();
+</script>

@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="185.5986"
+   height="85.275185"
+   id="svg2"
+   version="1.1"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="system-linear-elimination-0.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="3.1302201"
+     inkscape:cx="86.894848"
+     inkscape:cy="16.452517"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     showborder="true"
+     inkscape:window-width="1422"
+     inkscape:window-height="719"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <defs
+     id="defs4">
+    <marker
+       style="overflow:visible"
+       id="Arrow1Mend"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Mend">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path3195"
+         inkscape:connector-curvature="0" />
+    </marker>
+  </defs>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Layer 1"
+     transform="translate(1316.4065,-1885.2568)">
+    <flowRoot
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:39.1991px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:end;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:end;display:inline;overflow:visible;visibility:visible;opacity:1;fill:#b3defd;fill-opacity:0.357447;fill-rule:nonzero;stroke:none;stroke-width:10.6;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate"
+       id="flowRoot4184"
+       xml:space="preserve"
+       transform="matrix(0.5,0,0,0.5,-624.176,840.189)"><flowRegion
+         id="flowRegion4186"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';stroke-width:10.6"><rect
+           y="2267.68"
+           x="-2608.09"
+           height="130.568"
+           width="121.127"
+           id="rect4188"
+           style="stroke-width:10.6;-inkscape-font-specification:'Trebuchet MS';font-family:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal" /></flowRegion><flowPara
+         id="flowPara4190"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';stroke-width:10.6" /></flowRoot>
+    <text
+       id="text3148"
+       y="1900.23"
+       x="-1227.559"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       xml:space="preserve"><tspan
+         y="1900.23"
+         x="-1227.559"
+         id="tspan3150"
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#5faeff;stroke-width:2.85">a    + a    + a     =  b</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#e5a50a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1293.7205"
+       y="1900.23"
+       id="text3354"><tspan
+         sodipodi:role="line"
+         id="tspan3356"
+         x="-1293.7205"
+         y="1900.23"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#e5a50a;stroke-width:2.85">x</tspan></text>
+    <text
+       id="text3358"
+       y="1900.23"
+       x="-1240.8826"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#e5a50a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       xml:space="preserve"><tspan
+         y="1900.23"
+         x="-1240.8826"
+         id="tspan3360"
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#e5a50a;stroke-width:2.85">y</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#e5a50a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1188.2861"
+       y="1900.23"
+       id="text3362"><tspan
+         sodipodi:role="line"
+         id="tspan3364"
+         x="-1188.2861"
+         y="1900.23"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#e5a50a;stroke-width:2.85">z</tspan></text>
+    <text
+       id="text4597"
+       y="1803.39"
+       x="-286.23499"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#636466;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       xml:space="preserve" />
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1306.1907"
+       y="1903.2234"
+       id="text51091"><tspan
+         sodipodi:role="line"
+         id="tspan51089"
+         x="-1306.1907"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1303.5729"
+       y="1903.2234"
+       id="text51427"><tspan
+         sodipodi:role="line"
+         id="tspan51425"
+         x="-1303.5729"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1300.9158"
+       y="1903.2234"
+       id="text51431"><tspan
+         sodipodi:role="line"
+         id="tspan51429"
+         x="-1300.9158"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1253.7982"
+       y="1903.2234"
+       id="text51435"><tspan
+         sodipodi:role="line"
+         id="tspan51433"
+         x="-1253.7982"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1251.1804"
+       y="1903.2234"
+       id="text51439"><tspan
+         sodipodi:role="line"
+         id="tspan51437"
+         x="-1251.1804"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1248.5233"
+       y="1903.2234"
+       id="text51443"><tspan
+         sodipodi:role="line"
+         id="tspan51441"
+         x="-1248.5233"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1202.0447"
+       y="1903.2234"
+       id="text51447"><tspan
+         sodipodi:role="line"
+         id="tspan51445"
+         x="-1202.0447"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1199.4269"
+       y="1903.2234"
+       id="text51451"><tspan
+         sodipodi:role="line"
+         id="tspan51449"
+         x="-1199.4269"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1196.7698"
+       y="1903.2234"
+       id="text51455"><tspan
+         sodipodi:role="line"
+         id="tspan51453"
+         x="-1196.7698"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">3</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1137.5125"
+       y="1903.2234"
+       id="text51459"><tspan
+         sodipodi:role="line"
+         id="tspan51457"
+         x="-1137.5125"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1134.8947"
+       y="1903.2234"
+       id="text51463"><tspan
+         sodipodi:role="line"
+         id="tspan51461"
+         x="-1134.8947"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1132.2375"
+       y="1903.2234"
+       id="text51467"><tspan
+         sodipodi:role="line"
+         id="tspan51465"
+         x="-1132.2375"
+         y="1903.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">1</tspan></text>
+    <text
+       id="text51599"
+       y="1934.23"
+       x="-1227.559"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       xml:space="preserve"><tspan
+         y="1934.23"
+         x="-1227.559"
+         id="tspan51597"
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#5faeff;stroke-width:2.85">a    + a    + a     =  b</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#e5a50a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1293.7205"
+       y="1934.23"
+       id="text51603"><tspan
+         sodipodi:role="line"
+         id="tspan51601"
+         x="-1293.7205"
+         y="1934.23"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#e5a50a;stroke-width:2.85">x</tspan></text>
+    <text
+       id="text51607"
+       y="1934.23"
+       x="-1240.8826"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#e5a50a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       xml:space="preserve"><tspan
+         y="1934.23"
+         x="-1240.8826"
+         id="tspan51605"
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#e5a50a;stroke-width:2.85">y</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#e5a50a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1188.2861"
+       y="1934.23"
+       id="text51611"><tspan
+         sodipodi:role="line"
+         id="tspan51609"
+         x="-1188.2861"
+         y="1934.23"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#e5a50a;stroke-width:2.85">z</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1306.1907"
+       y="1937.2234"
+       id="text51615"><tspan
+         sodipodi:role="line"
+         id="tspan51613"
+         x="-1306.1907"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1303.5729"
+       y="1937.2234"
+       id="text51619"><tspan
+         sodipodi:role="line"
+         id="tspan51617"
+         x="-1303.5729"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1300.9158"
+       y="1937.2234"
+       id="text51623"><tspan
+         sodipodi:role="line"
+         id="tspan51621"
+         x="-1300.9158"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1253.7982"
+       y="1937.2234"
+       id="text51627"><tspan
+         sodipodi:role="line"
+         id="tspan51625"
+         x="-1253.7982"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1251.1804"
+       y="1937.2234"
+       id="text51631"><tspan
+         sodipodi:role="line"
+         id="tspan51629"
+         x="-1251.1804"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1248.5233"
+       y="1937.2234"
+       id="text51635"><tspan
+         sodipodi:role="line"
+         id="tspan51633"
+         x="-1248.5233"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1202.0447"
+       y="1937.2234"
+       id="text51639"><tspan
+         sodipodi:role="line"
+         id="tspan51637"
+         x="-1202.0447"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1199.4269"
+       y="1937.2234"
+       id="text51643"><tspan
+         sodipodi:role="line"
+         id="tspan51641"
+         x="-1199.4269"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1196.7698"
+       y="1937.2234"
+       id="text51647"><tspan
+         sodipodi:role="line"
+         id="tspan51645"
+         x="-1196.7698"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">3</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1137.5125"
+       y="1937.2234"
+       id="text51651"><tspan
+         sodipodi:role="line"
+         id="tspan51649"
+         x="-1137.5125"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1134.8947"
+       y="1937.2234"
+       id="text51655"><tspan
+         sodipodi:role="line"
+         id="tspan51653"
+         x="-1134.8947"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1132.2375"
+       y="1937.2234"
+       id="text51659"><tspan
+         sodipodi:role="line"
+         id="tspan51657"
+         x="-1132.2375"
+         y="1937.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">1</tspan></text>
+    <text
+       id="text51663"
+       y="1966.23"
+       x="-1227.559"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       xml:space="preserve"><tspan
+         y="1966.23"
+         x="-1227.559"
+         id="tspan51661"
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#5faeff;stroke-width:2.85">a    + a    + a     =  b</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#e5a50a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1293.7205"
+       y="1966.23"
+       id="text51667"><tspan
+         sodipodi:role="line"
+         id="tspan51665"
+         x="-1293.7205"
+         y="1966.23"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#e5a50a;stroke-width:2.85">x</tspan></text>
+    <text
+       id="text51671"
+       y="1966.23"
+       x="-1240.8826"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#e5a50a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       xml:space="preserve"><tspan
+         y="1966.23"
+         x="-1240.8826"
+         id="tspan51669"
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#e5a50a;stroke-width:2.85">y</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.308px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#e5a50a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1188.2861"
+       y="1966.23"
+       id="text51675"><tspan
+         sodipodi:role="line"
+         id="tspan51673"
+         x="-1188.2861"
+         y="1966.23"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';fill:#e5a50a;stroke-width:2.85">z</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1306.1907"
+       y="1969.2234"
+       id="text51679"><tspan
+         sodipodi:role="line"
+         id="tspan51677"
+         x="-1306.1907"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">3</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1303.5729"
+       y="1969.2234"
+       id="text51683"><tspan
+         sodipodi:role="line"
+         id="tspan51681"
+         x="-1303.5729"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1300.9158"
+       y="1969.2234"
+       id="text51687"><tspan
+         sodipodi:role="line"
+         id="tspan51685"
+         x="-1300.9158"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1253.7982"
+       y="1969.2234"
+       id="text51691"><tspan
+         sodipodi:role="line"
+         id="tspan51689"
+         x="-1253.7982"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">3</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1251.1804"
+       y="1969.2234"
+       id="text51695"><tspan
+         sodipodi:role="line"
+         id="tspan51693"
+         x="-1251.1804"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1248.5233"
+       y="1969.2234"
+       id="text51699"><tspan
+         sodipodi:role="line"
+         id="tspan51697"
+         x="-1248.5233"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1202.0447"
+       y="1969.2234"
+       id="text51703"><tspan
+         sodipodi:role="line"
+         id="tspan51701"
+         x="-1202.0447"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">3</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1199.4269"
+       y="1969.2234"
+       id="text51707"><tspan
+         sodipodi:role="line"
+         id="tspan51705"
+         x="-1199.4269"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1196.7698"
+       y="1969.2234"
+       id="text51711"><tspan
+         sodipodi:role="line"
+         id="tspan51709"
+         x="-1196.7698"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">3</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1137.5125"
+       y="1969.2234"
+       id="text51715"><tspan
+         sodipodi:role="line"
+         id="tspan51713"
+         x="-1137.5125"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">3</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1134.8947"
+       y="1969.2234"
+       id="text51719"><tspan
+         sodipodi:role="line"
+         id="tspan51717"
+         x="-1134.8947"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">,</tspan></text>
+    <text
+       xml:space="preserve"
+       style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:125%;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-indent:0;text-align:center;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;overflow:visible;visibility:visible;fill:#5faeff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.85;marker:none;enable-background:accumulate"
+       x="-1132.2375"
+       y="1969.2234"
+       id="text51723"><tspan
+         sodipodi:role="line"
+         id="tspan51721"
+         x="-1132.2375"
+         y="1969.2234"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';fill:#5faeff;stroke-width:2.85">1</tspan></text>
+  </g>
+</svg>

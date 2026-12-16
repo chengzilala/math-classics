@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="286"
+   height="78.5"
+   version="1.1"
+   id="svg17"
+   sodipodi:docname="quadratic-formula.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview17"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="4.4370629"
+     inkscape:cx="212.52797"
+     inkscape:cy="39.102443"
+     inkscape:window-width="1422"
+     inkscape:window-height="721"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg17" />
+  <defs
+     id="defs1" />
+  <text
+     x="-1.28731"
+     y="54.137276"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#ce5c00;stroke-width:1px"
+     id="text1">x</text>
+  <text
+     x="24.959993"
+     y="65.028397"
+     transform="scale(1.2379553,0.8077836)"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#ce5c00;stroke-width:1px"
+     id="text2">=</text>
+  <text
+     x="241.91269"
+     y="36.837349"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#62a0ea;stroke-width:1px"
+     id="text3">a</text>
+  <text
+     x="87.212692"
+     y="36.837349"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#ce5c00;stroke-width:1px"
+     id="text4">b</text>
+  <text
+     x="260.0127"
+     y="36.837349"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#62a0ea;stroke-width:1px"
+     id="text5">c</text>
+  <text
+     x="161.21269"
+     y="36.837349"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#62a0ea;stroke-width:1px"
+     id="text6">b</text>
+  <text
+     x="173.91269"
+     y="77.337349"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#ce5c00;stroke-width:1px"
+     id="text7">a</text>
+  <text
+     x="219.5127"
+     y="36.837349"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#62a0ea;stroke-width:1px"
+     id="text8">4</text>
+  <text
+     x="151.5127"
+     y="78.437325"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#ce5c00;stroke-width:1px"
+     id="text9">2</text>
+  <text
+     x="199.21269"
+     y="36.837349"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#62a0ea;stroke-width:1px"
+     id="text10">-</text>
+  <g
+     transform="matrix(0.2632038,0,0,0.2632038,146.41032,-331.2787)"
+     id="g12">
+    <text
+       x="-112.7"
+       y="1425.2"
+       style="color:#000000;font-size:144px;font-family:'Comic Sans MS';overflow:visible;fill:#c4a000;stroke-width:1px"
+       id="text11">-</text>
+    <text
+       x="-111.3"
+       y="1386.8"
+       style="color:#000000;font-size:144px;font-family:'Comic Sans MS';overflow:visible;fill:#c4a000;stroke-width:1px"
+       id="text12">+</text>
+  </g>
+  <text
+     x="181.81268"
+     y="24.0373"
+     style="color:#000000;font-style:italic;font-size:25px;font-family:'Comic Sans MS';overflow:visible;fill:#62a0ea;stroke-width:1px"
+     id="text13">2</text>
+  <g
+     transform="matrix(0.2632038,0,0,0.25747417,154.53901,-314.985)"
+     id="g15">
+    <path
+       style="color:#000000;font-size:145.6px;font-family:'Comic Sans MS';overflow:visible;fill:#8f5902;stroke-width:6"
+       d="m -57.8,1339.5 c 5.4,-4.3 9.4,-11.7 15,-14.8 4.3,0.7 8.7,1.3 13,2 -5,4.8 -9.2,12.4 -15.1,15.2 -4.3,-0.8 -8.6,-1.6 -13,-2.4 z"
+       id="path13" />
+    <path
+       style="color:#000000;font-size:145.6px;font-family:'Comic Sans MS';overflow:visible;fill:#8f5902;stroke-width:6"
+       d="m -29.2,1322 c 3.5,16.1 9.3,31.6 10.7,48.1 2.4,4.6 -1.8,4.4 -4.9,5.1 -2.8,0.6 -5.7,1.2 -8.5,1.7 -1.2,-12.3 -3.7,-24.4 -7.3,-36.2 -0.6,-5 -4.7,-12.2 -2.9,-15.9 4.3,-0.9 8.6,-1.9 12.9,-2.8 z"
+       id="path14" />
+    <path
+       style="color:#000000;font-size:145.6px;font-family:'Comic Sans MS';overflow:visible;fill:#8f5902;stroke-width:6"
+       d="m -31.8,1380 c 3.6,-23.8 12.9,-46.1 17.9,-69.6 4.1,-17.5 9,-34.7 13.2,-52.1 3,-10.4 5.1,-21 6.7,-31.7 4.6,-1 9.3,-1.9 13.9,-2.9 -1.6,13.1 -4.6,26.1 -8.3,38.8 -4.6,19 -10,37.8 -14.3,56.9 -4.7,19.3 -12.1,38 -15.3,57.7 -4.6,1 -9.3,1.9 -13.9,2.9 z"
+       id="path15" />
+  </g>
+  <path
+     style="font-size:144px;font-family:'Comic Sans MS';fill:#8f5902;fill-opacity:0.75;stroke:#8f5902;stroke-width:2.63"
+     d="m 159.01269,1.3373 h 119.4"
+     id="path16" />
+  <path
+     style="font-size:144px;font-family:'Comic Sans MS';fill:none;fill-opacity:1;stroke:#ce5c00;stroke-width:2.37;stroke-opacity:1"
+     d="m 64.71269,46.2373 h 221.3"
+     id="path17" />
+  <text
+     x="72.412689"
+     y="36.437325"
+     style="color:#000000;font-style:italic;font-size:35px;font-family:'Comic Sans MS';overflow:visible;fill:#ce5c00;stroke-width:1px"
+     id="text17">-</text>
+</svg>

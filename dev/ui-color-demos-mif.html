@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>数学乐 · 参考原站配色的舒适版 Demo</title>
+<style>
+  /* 参考 MathsIsFun 原站配色体系，做三套更舒服的版本：
+     原站基调 = 浅蓝纸面 + 纯白内容区 + 数学乐蓝（链接）+ 深蓝（大标题）+ 沙黄（例子框）+ 少量红/橙/绿点缀
+     共同做法：降低饱和度与对比刺激、去掉粗边硬阴影、加一点背景数学符号暗纹 */
+  :root {
+    --r-sm: 8px;
+    --r: 14px;
+    --r-lg: 18px;
+    --r-pill: 999px;
+    --font-ui: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Verdana, Arial, sans-serif;
+    --font-head: Verdana, "PingFang SC", "Microsoft YaHei", sans-serif;
+    --font-latin: Verdana, Georgia, serif;
+    --wrap: 1080px;
+    --sym-size: 300px;
+  }
+
+  /* 方案一：原站柔化（浅蓝纸面 · 数学乐蓝 · 沙黄例子框） */
+  body[data-theme="a"] {
+    --bg: #f4f8fd;
+    --bg-edge: #e6f0fa;
+    --panel: #ffffff;
+    --panel-2: #f8fbfe;
+    --ink: #26313d;
+    --ink-2: #43505e;
+    --muted: #667585;
+    --line: #dbe6f1;
+    --line-strong: #bfd2e4;
+    --blue: #2f6fbd;
+    --blue-deep: #1f4e86;
+    --blue-soft: #e9f2fc;
+    --red: #b84b3f;
+    --orange: #b9721c;
+    --sand: #fdf2d2;
+    --sand-2: #fffaf0;
+    --green: #2f8a5c;
+    --sym: #7b9cc0;
+    --sym-opacity: 0.05;
+    --tint-1: #ffffff;
+    --tint-2: #ffffff;
+    --tint-3: #ffffff;
+  }
+
+  /* 方案二：暖白书页（暖白纸 + 原站蓝/沙黄/朱红） */
+  body[data-theme="b"] {
+    --bg: #fbf9f3;
+    --bg-edge: #f1ebdc;
+    --panel: #ffffff;
+    --panel-2: #faf7ee;
+    --ink: #2b2a26;
+    --ink-2: #48453e;
+    --muted: #6f6a5f;
+    --line: #e8e1d0;
+    --line-strong: #cfc5ae;
+    --blue: #2c6cab;
+    --blue-deep: #1c4a7c;
+    --blue-soft: #eaf1f8;
+    --red: #b04a3b;
+    --orange: #a56c22;
+    --sand: #f9edcb;
+    --sand-2: #fdf8ec;
+    --green: #2e8558;
+    --sym: #a08f73;
+    --sym-opacity: 0.055;
+    --tint-1: #ffffff;
+    --tint-2: #ffffff;
+    --tint-3: #ffffff;
+  }
+
+  /* 方案三：晴空淡彩（原站浅蓝渐变边 + 淡彩模块卡片） */
+  body[data-theme="c"] {
+    --bg: #f5f9fe;
+    --bg-edge: #e1edfb;
+    --panel: #ffffff;
+    --panel-2: #f8fbff;
+    --ink: #26313d;
+    --ink-2: #43505e;
+    --muted: #667585;
+    --line: #d9e4f0;
+    --line-strong: #bad0e3;
+    --blue: #2c70bd;
+    --blue-deep: #1b4d86;
+    --blue-soft: #e8f2fd;
+    --red: #bd5142;
+    --orange: #b4741d;
+    --sand: #fbf0cf;
+    --sand-2: #fffaf0;
+    --green: #2e8a5a;
+    --sym: #7b9cc0;
+    --sym-opacity: 0.05;
+    --tint-1: #f3f8ff;
+    --tint-2: #fff9ea;
+    --tint-3: #eff8f2;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--font-ui);
+    font-size: 16px;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+    /* 原站的浅蓝「两边略深、中间很浅」纸面感，柔化成更淡的渐变 */
+    background: linear-gradient(to right, var(--bg-edge) 0%, var(--bg) 10%, var(--bg) 90%, var(--bg-edge) 100%);
+    transition: background 0.25s ease, color 0.25s ease;
+  }
+
+  /* 背景数学符号暗纹：低对比、稀疏，像纸面的底纹 */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-color: var(--sym);
+    opacity: var(--sym-opacity);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cg fill='%23000' font-family='Verdana,Georgia,serif' font-size='22'%3E%3Ctext x='14' y='44'%3E%E2%88%91%3C/text%3E%3Ctext x='128' y='34'%3E%E2%88%AB%3C/text%3E%3Ctext x='246' y='62'%3E%CF%80%3C/text%3E%3Ctext x='70' y='118'%3E%E2%88%9A%3C/text%3E%3Ctext x='196' y='132'%3E%E2%88%9E%3C/text%3E%3Ctext x='24' y='196'%3E%E2%96%B3%3C/text%3E%3Ctext x='132' y='208'%3E%E2%88%A0%3C/text%3E%3Ctext x='238' y='222'%3E%CE%B8%3C/text%3E%3Ctext x='78' y='276'%3E%E2%89%88%3C/text%3E%3Ctext x='192' y='282'%3E%C3%B7%3C/text%3E%3C/g%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cg fill='%23000' font-family='Verdana,Georgia,serif' font-size='22'%3E%3Ctext x='14' y='44'%3E%E2%88%91%3C/text%3E%3Ctext x='128' y='34'%3E%E2%88%AB%3C/text%3E%3Ctext x='246' y='62'%3E%CF%80%3C/text%3E%3Ctext x='70' y='118'%3E%E2%88%9A%3C/text%3E%3Ctext x='196' y='132'%3E%E2%88%9E%3C/text%3E%3Ctext x='24' y='196'%3E%E2%96%B3%3C/text%3E%3Ctext x='132' y='208'%3E%E2%88%A0%3C/text%3E%3Ctext x='238' y='222'%3E%CE%B8%3C/text%3E%3Ctext x='78' y='276'%3E%E2%89%88%3C/text%3E%3Ctext x='192' y='282'%3E%C3%B7%3C/text%3E%3C/g%3E%3C/svg%3E");
+    -webkit-mask-repeat: repeat;
+    mask-repeat: repeat;
+    -webkit-mask-size: var(--sym-size) var(--sym-size);
+    mask-size: var(--sym-size) var(--sym-size);
+  }
+
+  /* ===== Demo 切换条 ===== */
+  .demo-bar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    background: color-mix(in srgb, var(--panel) 92%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+  }
+  .demo-bar b { font-weight: 700; color: var(--muted); margin-right: 6px; letter-spacing: 0.06em; }
+  .demo-bar button {
+    padding: 5px 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--r-pill);
+    background: transparent;
+    color: var(--ink-2);
+    font: inherit;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .demo-bar button:hover { border-color: var(--blue); color: var(--blue); }
+  .demo-bar button[aria-pressed="true"] {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: #fff;
+  }
+
+  .page { position: relative; z-index: 1; }
+
+  /* ===== 顶栏 ===== */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding: 16px 24px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+  .brand__mark {
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: var(--blue-soft);
+    color: var(--blue-deep);
+    font-weight: 700;
+    font-size: 17px;
+  }
+  .brand__name { font-family: var(--font-head); font-size: 19px; font-weight: 700; letter-spacing: 0.04em; }
+  .brand__latin { font-family: var(--font-latin); font-size: 10px; letter-spacing: 0.2em; color: var(--muted); }
+  .nav { display: flex; gap: 6px; font-size: 14px; }
+  .nav a {
+    padding: 5px 12px;
+    border-radius: var(--r-pill);
+    color: var(--ink-2);
+    text-decoration: none;
+  }
+  .nav a.is-active { background: var(--blue-soft); color: var(--blue-deep); font-weight: 700; }
+  .nav a:hover { color: var(--blue); }
+
+  /* ===== 声明条 ===== */
+  .notice { max-width: var(--wrap); margin: 6px auto 0; padding: 0 24px; }
+  .notice__inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    align-items: baseline;
+    padding: 10px 16px;
+    border-radius: var(--r);
+    background: var(--sand-2);
+    border: 1px solid var(--line);
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: var(--muted);
+  }
+  .notice__tag { color: var(--blue-deep); font-weight: 700; white-space: nowrap; }
+  .notice a { color: var(--blue); text-decoration: none; }
+  .notice a:hover { text-decoration: underline; }
+
+  /* ===== 英雄区 ===== */
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 44px;
+    align-items: center;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding: 52px 24px 46px;
+  }
+  .eyebrow {
+    display: inline-block;
+    margin: 0 0 10px;
+    padding: 3px 12px;
+    border-radius: var(--r-pill);
+    background: var(--blue-soft);
+    color: var(--blue-deep);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+  .hero h1 {
+    margin: 0;
+    font-family: var(--font-head);
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+    color: var(--blue-deep);
+  }
+  .hero h1 span { color: var(--red); }
+  .hero__lead { margin: 18px 0 0; max-width: 29em; font-size: 16.5px; color: var(--ink-2); }
+  .stats { display: flex; gap: 26px; margin: 24px 0 0; padding: 0; list-style: none; }
+  .stats b { display: block; font-family: var(--font-head); font-size: 24px; color: var(--blue); font-variant-numeric: tabular-nums; }
+  .stats span { font-size: 12.5px; color: var(--muted); letter-spacing: 0.04em; }
+  .actions { display: flex; gap: 12px; margin-top: 26px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 22px;
+    border: 1px solid var(--blue);
+    border-radius: var(--r-pill);
+    background: var(--blue);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+  .btn:hover { background: var(--blue-deep); border-color: var(--blue-deep); }
+  .btn--ghost { background: var(--panel); color: var(--blue-deep); border-color: var(--line-strong); }
+  .btn--ghost:hover { background: var(--blue-soft); color: var(--blue-deep); border-color: var(--blue); }
+
+  /* 公式/作图展台 */
+  .stage {
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    background: var(--panel);
+    box-shadow: 0 2px 6px rgba(31, 78, 134, 0.05);
+  }
+  .stage svg { display: block; width: 100%; height: auto; }
+  .stage figcaption { margin-top: 8px; font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; }
+
+  /* ===== 模块卡片 ===== */
+  .section { max-width: var(--wrap); margin: 0 auto; padding: 42px 24px; border-top: 1px solid var(--line); }
+  .section h2 { margin: 0 0 6px; font-family: var(--font-head); font-size: 24px; color: var(--red); letter-spacing: 0.02em; }
+  .section__sub { margin: 0 0 22px; font-size: 13px; color: var(--muted); }
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .card {
+    padding: 20px 20px 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--panel);
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s ease, background 0.2s ease;
+  }
+  .card:nth-child(3n + 1) { background: var(--tint-1); }
+  .card:nth-child(3n + 2) { background: var(--tint-2); }
+  .card:nth-child(3n) { background: var(--tint-3); }
+  .card:hover { border-color: var(--blue); }
+  .card__no {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 1px 9px;
+    border-radius: var(--r-pill);
+    background: var(--blue-soft);
+    color: var(--blue-deep);
+    font-family: var(--font-latin);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+  }
+  .card h3 { margin: 0 0 6px; font-family: var(--font-head); font-size: 18px; color: var(--ink); }
+  .card p { margin: 0; font-size: 13px; line-height: 1.75; color: var(--muted); }
+  .card__meta {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--line);
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+  }
+
+  /* ===== 阅读正文 ===== */
+  .reader { max-width: 46rem; }
+  .reader h2 { color: var(--blue-deep); font-size: 30px; margin-top: 0; }
+  .reader h3 { margin: 26px 0 10px; font-family: var(--font-head); font-size: 20px; font-weight: 700; color: var(--orange); }
+  .reader p { margin: 0 0 14px; color: var(--ink-2); }
+  .reader a {
+    color: var(--blue);
+    background: var(--blue-soft);
+    padding: 1px 6px;
+    border-radius: 8px;
+    text-decoration: none;
+  }
+  .reader a:hover { text-decoration: underline; }
+
+  /* 原站「沙黄例子框」的柔化版 */
+  .example {
+    margin: 16px 0;
+    padding: 16px 20px;
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--sand-2);
+  }
+  .example__tag {
+    display: inline-block;
+    margin-bottom: 6px;
+    padding: 1px 10px;
+    border-radius: var(--r-pill);
+    background: var(--sand);
+    color: var(--orange);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+  .example p { margin: 0 0 6px; }
+  .footnote { font-size: 12.5px; color: var(--muted); }
+  .formula {
+    margin: 12px 0 0;
+    padding: 10px 16px;
+    border-radius: var(--r-sm);
+    background: var(--blue-soft);
+    color: var(--blue-deep);
+    font-family: var(--font-latin);
+    font-size: 16px;
+    letter-spacing: 0.03em;
+  }
+
+  footer {
+    max-width: var(--wrap);
+    margin: 20px auto 0;
+    padding: 24px 24px 38px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  @media (max-width: 860px) {
+    body { background: var(--bg); }
+    .hero { grid-template-columns: 1fr; gap: 30px; padding-top: 38px; }
+    .cards { grid-template-columns: 1fr; }
+    .stats { gap: 18px; }
+  }
+</style>
+</head>
+<body data-theme="a">
+<div class="demo-bar" role="group" aria-label="选择配色方案">
+  <b>参考原站配色</b>
+  <button type="button" data-set="a" aria-pressed="true">一 · 原站柔化</button>
+  <button type="button" data-set="b" aria-pressed="false">二 · 暖白书页</button>
+  <button type="button" data-set="c" aria-pressed="false">三 · 晴空淡彩</button>
+</div>
+
+<div class="page">
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand__mark">乐</span>
+      <span>
+        <span class="brand__name">数学乐</span><br />
+        <span class="brand__latin">MATH FOR FUN</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#" class="is-active">课程</a>
+      <a href="#">读法</a>
+      <a href="#">关于</a>
+    </nav>
+  </header>
+
+  <div class="notice">
+    <div class="notice__inner">
+      <span class="notice__tag">1:1 复刻站 · 完全免费</span>
+      <span>本站是数学乐（MathsIsFun / Shuxuele.com）的中文 1:1 复刻站：按原站课程体系、页面顺序与交互形态对齐重做，完全免费、零广告、不登录也能用。</span>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">MATHS IS FUN · 数学乐</p>
+      <h1>数学<span>乐</span></h1>
+      <p class="hero__lead">把数学当玩具：一页讲透一个概念，先看例子，再动手拖一拖，最后做几道小题——玩着玩着就会了。</p>
+      <ul class="stats">
+        <li><b>9</b><span>大类</span></li>
+        <li><b>157</b><span>个主题</span></li>
+        <li><b>34</b><span>篇已上线</span></li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="#reader">从课程目录开始</a>
+        <a class="btn btn--ghost" href="#reader">先看一页 →</a>
+      </div>
+    </div>
+    <figure class="stage">
+      <svg viewBox="0 0 420 300" role="img" aria-label="勾股定理示意图">
+        <g stroke="var(--line)" stroke-width="1" stroke-dasharray="3 8">
+          <line x1="20" y1="250" x2="400" y2="250" />
+          <line x1="120" y1="30" x2="120" y2="280" />
+        </g>
+        <polygon points="120,250 120,90 290,250" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="2" />
+        <path d="M120 230 L140 230 L140 250" fill="none" stroke="var(--green)" stroke-width="1.5" />
+        <g font-family="Verdana, Georgia, serif" font-size="16" fill="var(--ink-2)">
+          <text x="80" y="175">a</text>
+          <text x="200" y="272">b</text>
+          <text x="212" y="160" fill="var(--blue-deep)">c</text>
+        </g>
+        <text x="284" y="152" font-family="Verdana, Georgia, serif" font-size="17" fill="var(--blue-deep)">a² + b² = c²</text>
+      </svg>
+      <figcaption><span>勾股定理 · 三边关系</span><span>静态示意图</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="section">
+    <h2>课程目录</h2>
+    <p class="section__sub">九大类 · 按数学乐原站顺序</p>
+    <div class="cards">
+      <a class="card" href="#">
+        <span class="card__no">01</span>
+        <h3>数与小数</h3>
+        <p>从计数、整数到分数、小数与百分数，把数的家族一个个认全。</p>
+        <div class="card__meta"><span>12 / 38 已上线</span><span>原文 ↗</span></div>
+      </a>
+      <a class="card" href="#">
+        <span class="card__no">02</span>
+        <h3>代数</h3>
+        <p>用字母代表未知数，像解谜一样一步步把 x 找出来。</p>
+        <div class="card__meta"><span>6 / 32 已上线</span><span>原文 ↗</span></div>
+      </a>
+      <a class="card" href="#">
+        <span class="card__no">03</span>
+        <h3>几何</h3>
+        <p>点、线、面、角与图形：看得见、画得出的数学。</p>
+        <div class="card__meta"><span>10 / 28 已上线</span><span>原文 ↗</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="reader">
+    <div class="reader">
+      <p class="eyebrow">数与小数 · 小学</p>
+      <h2>分数</h2>
+      <p>分数表示把一个整体平均分成若干份后取其中的几份：分母说平均分成几份，分子说取了几份。</p>
+      <h3>例子</h3>
+      <div class="example">
+        <span class="example__tag">例</span>
+        <p>一个披萨平均切成 8 块，你吃了 3 块，吃了多少？</p>
+        <p><a href="#">3/8（八分之三）</a></p>
+        <p class="footnote">分母 8 表示切成 8 份，分子 3 表示取了其中 3 份。</p>
+      </div>
+      <div class="example">
+        <span class="example__tag">例</span>
+        <p>5/8 怎么读？</p>
+        <p>八分之五</p>
+        <p class="footnote">读分数先读分母、再读分子；写的时候分子在上、分母在下。</p>
+      </div>
+      <h3>分数的加法</h3>
+      <p>分母相同时，分子直接相加，分母不变；分母不同时，先通分再相加。</p>
+      <p class="formula">1/4 + 2/4 = 3/4　　a/b + c/b = (a + c)/b</p>
+      <p>想继续练一练？回到本页顶部的交互面板，拖动分子分母，看看分数条怎么变。</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>本站非官方 · 非商业 · 完全免费</span>
+    <span>参考范围与勘误入口 · 闽ICP备00000000号</span>
+  </footer>
+</div>
+
+<script>
+  const buttons = document.querySelectorAll('.demo-bar button');
+  function applyTheme(set) {
+    document.body.dataset.theme = set;
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.set === set)));
+  }
+  buttons.forEach((btn) => btn.addEventListener('click', () => applyTheme(btn.dataset.set)));
+  const init = new URLSearchParams(location.search).get('set');
+  if (init) applyTheme(init);
+</script>
+</body>
+</html>

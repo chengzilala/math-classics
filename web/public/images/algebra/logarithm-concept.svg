@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="424.4"
+   height="86"
+   version="1.1"
+   id="svg14"
+   sodipodi:docname="logarithm-concept.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview14"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.6359966"
+     inkscape:cx="261.00298"
+     inkscape:cy="4.2787374"
+     inkscape:window-width="1422"
+     inkscape:window-height="721"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg14" />
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible;"
+       orient="auto"
+       id="id01">
+      <path
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#edd400; stroke:#edd400; stroke-width:1pt;"
+         id="path1" />
+    </marker>
+  </defs>
+  <rect
+     x="255.32886"
+     y="-0.0096269483"
+     rx="25.9"
+     ry="24.1"
+     width="169.10001"
+     height="72.699997"
+     style="color:#000000;overflow:visible;opacity:0.1;fill:#fce94f;stroke-width:2.5;stroke-linecap:round"
+     id="rect1" />
+  <rect
+     x="0.028843896"
+     y="-0.0096269483"
+     rx="30.700001"
+     ry="24.1"
+     width="200.8"
+     height="72.699997"
+     style="color:#000000;overflow:visible;opacity:0.1;fill:#fce94f;stroke-width:2.5;stroke-linecap:round"
+     id="rect2" />
+  <text
+     x="317.82886"
+     y="36.390366"
+     style="color:#000000;font-size:26px;font-family:'Trebuchet MS';overflow:visible;fill:#3071d8;stroke-width:1px"
+     id="text2">(  ) =</text>
+  <text
+     x="307.64008"
+     y="53.745377"
+     style="color:#000000;font-style:italic;font-size:22px;font-family:'Trebuchet MS';overflow:visible;fill:#edd400;stroke-width:1px"
+     id="text3">2</text>
+  <text
+     x="328.66138"
+     y="38.124119"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:26px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#729fcf;stroke-width:1px"
+     id="text4">8</text>
+  <text
+     x="390.32886"
+     y="36.890366"
+     style="color:#000000;font-style:normal;font-size:26px;font-family:'Trebuchet MS';overflow:visible;fill:#c17d11;stroke-width:1px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-stretch:normal;font-variant:normal"
+     id="text5">3</text>
+  <text
+     x="20.928854"
+     y="26.890368"
+     style="color:#000000;font-style:normal;font-size:26px;font-family:'Trebuchet MS';overflow:visible;fill:#edd400;stroke-width:1px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-stretch:normal;font-variant:normal"
+     id="text6">2 x 2 x 2</text>
+  <text
+     x="162.72885"
+     y="26.790377"
+     style="color:#000000;font-style:normal;font-size:26px;font-family:'Trebuchet MS';overflow:visible;fill:#729fcf;stroke-width:1px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-stretch:normal;font-variant:normal"
+     id="text7">8</text>
+  <text
+     x="135.72885"
+     y="27.090364"
+     style="color:#000000;font-size:26px;font-family:'Trebuchet MS';overflow:visible;fill:#3071d8;stroke-width:1px"
+     id="text8">=</text>
+  <path
+     d="m 17.02885,30.39037 c 0.2,0.3 0.3,0.6 0.5,0.8 0.2,0.4 0.5,0.8 0.8,1.2 0.3,0.4 0.6,0.8 1,1.1 0.4,0.4 0.8,0.7 1.3,1.1 0.4,0.4 0.9,0.7 1.4,1 0.5,0.3 1,0.6 1.5,0.9 0.6,0.3 1.2,0.5 1.8,0.8 0.7,0.3 1.4,0.4 2.1,0.6 0.8,0.2 1.7,0.4 2.6,0.5 1,0.2 2,0.2 3.1,0.3 1.1,0.1 2.2,0.2 3.3,0.2 1.1,0 2.1,0.1 3.2,0.2 1,0 2,0.1 2.9,0.1 0.9,0 1.8,0 2.7,0.1 0.8,0 1.7,0 2.5,0.1 0.8,0 1.6,0 2.4,0 0.8,0 1.6,0 2.3,-0.1 0.8,0 1.5,-0.2 2.3,-0.2 0.7,0 1.4,-0.2 2.2,-0.3 0.7,-0.1 1.4,-0.2 2,-0.3 0.6,-0.1 1.3,0 1.9,-0.1 0.6,0 1.2,0.1 1.7,0.2 0.5,0 1,0.2 1.5,0.4 0.4,0.1 0.8,0.3 1.2,0.5 0.4,0.2 0.7,0.5 1.1,0.7 0.3,0.3 0.7,0.5 1,0.8 0.3,0.2 0.6,0.4 0.9,0.7 0.2,0.2 0.4,0.4 0.7,0.6 0.2,0.2 0.3,0.4 0.5,0.6 0.1,0.1 0.2,0.3 0.3,0.4 0.1,0.1 0.2,0.3 0.3,0.5 0,0.2 0.1,0.3 0.2,0.5 0,0.2 0,0.3 0.1,0.5 0,0.1 0,0.2 0,0.4 0,0 0,0.2 0,0.2 0,0 0,0.1 0,0.1 0,0 0,0 0,0 -0.2,-0.7 -1.6,0 -2.4,0.1 0,-0.2 0.1,-0.4 0.2,-0.6 0,-0.4 0.2,-0.7 0.3,-1 0.1,-0.4 0.3,-0.8 0.4,-1.2 0.1,-0.3 0.3,-0.7 0.4,-1 0.1,-0.3 0.3,-0.6 0.5,-0.9 0.1,-0.3 0.4,-0.5 0.5,-0.7 0.2,-0.3 0.5,-0.4 0.7,-0.6 0.3,-0.2 0.6,-0.3 0.9,-0.4 0.9,-0.3 1.9,-0.5 2.8,-0.7 0.3,0 0.6,0 0.8,-0.1 0.3,0 0.6,0 0.9,0 0.3,0 0.6,0 0.9,0 0.3,0 0.6,0 0.9,0 0.3,0 0.7,0 1,0 0.4,0 0.8,0 1.2,0 0.4,0 0.8,0 1.2,0 0.4,0 0.9,0 1.3,0 0.5,0 0.9,0 1.4,0 0.5,0 1,0 1.5,0 0.5,0 1.1,0 1.6,0 0.6,0 1.2,0 1.8,0 0.6,0 1.1,0 1.7,0 0.6,0 1.2,0 1.8,0 0.6,0 1.3,0 1.9,0 0.7,0 1.3,0 2,0 0.7,0 1.4,0 2.1,0 0.7,0 1.4,0 2.1,0 0.6,0 1.2,0 1.7,0 0.4,0 0.9,0 1.3,0 0.4,0 0.8,0 1.2,0 0.4,0 0.8,0 1.2,0 0.4,0 0.8,0 1.1,0 0.4,0 0.7,0 1.1,0 0.4,0 0.7,0 1.1,-0.1 0.4,0 0.8,-0.1 1.2,-0.2 0.4,0 0.8,-0.1 1.1,-0.2 0.3,0 0.6,-0.1 0.9,-0.2 -0.3,0 -0.7,0.2 -1,0.2 0.4,-0.1 0.8,-0.3 1.2,-0.5 0.4,-0.2 0.8,-0.4 1.1,-0.5 0.3,-0.1 0.6,-0.3 0.9,-0.5 0.3,-0.2 0.6,-0.3 0.9,-0.5 0.3,-0.1 0.5,-0.3 0.7,-0.4 0.2,0 0.4,-0.2 0.6,-0.4 0.2,-0.1 0.4,-0.3 0.6,-0.5 0.2,-0.2 0.3,-0.4 0.5,-0.6 0.2,-0.2 0.3,-0.4 0.5,-0.6 0.1,-0.2 0.2,-0.4 0.4,-0.5 0.1,-0.2 0.2,-0.4 0.3,-0.6 0,-0.2 0.1,-0.4 0.2,-0.6 0,-0.1 0,-0.3 0.1,-0.4 0,0 0,-0.2 0,-0.3 0,0 0,-0.1 0,-0.2 0,-0.1 0,-0.2 0,-0.3 l 2.5,0.2 c 0,0 0,-0.2 0,0 0,0 0,0.1 0,0.2 0,0 0,0.2 0,0.3 0,0.1 0,0.3 -0.1,0.4 0,0.2 -0.1,0.4 -0.2,0.6 0,0.2 -0.2,0.5 -0.3,0.7 -0.1,0.2 -0.2,0.5 -0.4,0.7 -0.2,0.2 -0.3,0.4 -0.5,0.6 -0.2,0.2 -0.4,0.4 -0.5,0.6 -0.2,0.2 -0.4,0.4 -0.6,0.6 -0.2,0.2 -0.4,0.4 -0.6,0.5 -0.3,0.1 -0.5,0.3 -0.8,0.4 -0.3,0.2 -0.6,0.3 -0.9,0.5 -0.3,0.2 -0.6,0.3 -0.9,0.5 -0.4,0.2 -0.8,0.4 -1.1,0.6 -0.4,0.2 -0.8,0.4 -1.2,0.6 -0.9,0.3 -1.8,1 -2.9,0.8 -0.3,0 -0.6,0.1 -1,0.2 -0.4,0 -0.8,0.1 -1.2,0.2 -0.4,0 -0.8,0.1 -1.2,0.1 -0.4,0 -0.8,0 -1.2,0 -0.4,0 -0.7,0 -1.1,0 -0.4,0 -0.8,0 -1.2,0 -0.4,0 -0.8,0 -1.2,0 -0.4,0 -0.8,0 -1.2,0 -0.4,0 -0.9,0 -1.3,0 -0.6,0 -1.2,0 -1.8,0 -0.7,0 -1.4,0 -2.1,0 -0.7,0 -1.4,0 -2.1,0 -0.7,0 -1.3,0 -2,0 -0.6,0 -1.3,0 -1.9,0 -0.6,0 -1.2,0 -1.7,0 -0.6,0 -1.1,0 -1.7,0 -0.6,0 -1.2,0 -1.8,0 -0.5,0 -1.1,0 -1.6,0 -0.5,0 -1,0 -1.5,0 -0.5,0 -1,0 -1.4,0 -0.4,0 -0.9,0 -1.3,0 -0.4,0 -0.8,0 -1.2,0 -0.4,0 -0.8,0 -1.2,0 -0.3,0 -0.7,0 -1,0 -0.3,0 -0.6,0 -0.9,0 -0.3,0 -0.6,0 -0.9,0 -0.3,0 -0.6,0 -0.9,0 -0.2,0 -0.5,0.1 -0.7,0.2 0.3,0 1.4,-0.4 1,-0.3 -0.3,0 -0.6,0.1 -0.9,0.3 -0.2,0.1 -0.4,0.2 -0.6,0.3 -0.2,0.2 -0.4,0.3 -0.5,0.5 -0.2,0.3 -0.4,0.5 -0.5,0.8 -0.1,0.3 -0.3,0.6 -0.4,0.9 -0.2,0.4 -0.3,0.7 -0.5,1.1 -0.1,0.3 -0.2,0.6 -0.3,1 0,0.2 -0.1,0.4 -0.2,0.7 -0.4,0 -2.4,1.3 -2.5,0.4 0,0 0,0 0,0 0,0 0,-0.1 0,-0.1 0,0 0,-0.2 0,-0.2 0,-0.1 0,-0.2 0,-0.3 0,-0.1 0,-0.3 -0.1,-0.4 0,-0.1 0,-0.3 -0.1,-0.4 0,-0.1 0,-0.2 -0.2,-0.3 -0.1,-0.1 -0.2,-0.3 -0.3,-0.4 -0.2,-0.2 -0.3,-0.4 -0.5,-0.5 -0.2,-0.2 -0.4,-0.4 -0.6,-0.5 -0.3,-0.2 -0.6,-0.4 -0.8,-0.6 -0.3,-0.3 -0.6,-0.5 -1,-0.8 -0.3,-0.2 -0.6,-0.4 -0.9,-0.5 -0.4,-0.1 -0.7,-0.3 -1.1,-0.4 -0.5,0 -0.9,-0.2 -1.4,-0.3 -0.5,0 -1.1,-0.1 -1.6,0 -0.6,0 -1.2,0 -1.8,0.2 -0.7,0 -1.3,0.2 -2,0.3 -0.7,0.1 -1.5,0.2 -2.2,0.3 -0.8,0 -1.5,0.2 -2.3,0.2 -0.8,0 -1.6,0 -2.4,0 -0.8,0 -1.6,0 -2.4,0 -0.8,0 -1.7,0 -2.5,-0.1 -0.9,0 -1.8,0 -2.7,-0.1 -1,0 -2,-0.1 -2.9,-0.2 -1.1,0 -2.1,-0.1 -3.2,-0.2 -1.1,0 -2.2,-0.2 -3.3,-0.3 -1,-0.1 -2.1,-0.2 -3.1,-0.4 -0.9,-0.2 -1.8,-0.3 -2.7,-0.6 -0.7,-0.2 -1.5,-0.4 -2.2,-0.7 -0.6,-0.3 -1.3,-0.5 -1.9,-0.9 -0.5,-0.3 -1.1,-0.6 -1.6,-1 -0.5,-0.4 -1,-0.7 -1.4,-1.1 -0.5,-0.4 -0.9,-0.8 -1.3,-1.2 -0.3,-0.4 -0.7,-0.8 -1,-1.3 -0.3,-0.4 -0.6,-0.8 -0.8,-1.2 -0.2,-0.3 -0.3,-0.6 -0.5,-0.9 l 2.3,-0.8 z"
+     style="color:#000000;overflow:visible;fill:#c17d11;stroke-width:2.5;stroke-linecap:round"
+     id="path8" />
+  <text
+     x="58.528843"
+     y="67.890381"
+     style="color:#000000;font-style:italic;font-size:26px;font-family:Trebuchet MS;overflow:visible;fill:#c17d11;stroke-width:1px"
+     id="text9">3</text>
+  <path
+     d="m 211.22885,34.79037 c 4.4,-1.2 8.9,-1.6 13.5,-1.3 3.9,0.4 7.8,1.4 11.8,1.6 2.8,0.3 5.5,-0.3 8.1,-1 0.9,-0.2 2.1,-0.6 1.1,0.4 -0.4,0.5 -0.8,1 -1.2,1.4 -2.7,0.6 -5.4,1.3 -8.2,1.2 -4,-0.1 -8,-1.1 -11.9,-1.6 -3.9,-0.4 -7.9,0 -11.8,0.7 -0.9,0 -2.5,0.7 -2.9,0.6 0.5,-0.7 1.1,-1.4 1.6,-2 z"
+     style="color:#000000;overflow:visible;fill:#204a87;stroke-width:2.5;stroke-linecap:round"
+     id="path9" />
+  <path
+     d="m 237.22885,30.89037 c 1,1.2 2.3,2 3.8,2.3 1.4,0.2 2.8,0.7 4.2,0.4 -0.6,0.7 -1.2,1.4 -1.8,2.1 -1.8,0 -3.6,-0.5 -5.3,-1 -1.3,-0.5 -2.8,-1.7 -3.3,-2.6 0.8,-0.4 1.5,-0.8 2.3,-1.2 z"
+     style="color:#000000;overflow:visible;fill:#204a87;stroke-width:2.5;stroke-linecap:round"
+     id="path10" />
+  <path
+     d="m 235.32885,41.49037 c 1.1,-1.7 2.6,-3.1 4.2,-4.3 1.1,-0.9 2.1,-1.9 3.4,-2.4 0.9,0.3 1.7,0.6 2.6,0.9 -2.2,0.6 -3.6,2.5 -5.4,3.7 -0.9,0.6 -1.4,2 -2.4,2.3 -0.8,0 -1.6,-0.2 -2.4,-0.3 z"
+     style="color:#000000;overflow:visible;fill:#204a87;stroke-width:2.5;stroke-linecap:round"
+     id="path11" />
+  <path
+     d="m 209.52885,35.39037 c 2.5,-1.7 5.5,-2.6 8,-4.3 0.8,-0.2 1.3,-1.4 2.1,-0.9 0.7,0.2 1.3,0.4 2,0.5 -1,0.8 -2.2,1.7 -3.4,2.3 -2,1.2 -4.2,2.1 -6.2,3.1 -0.9,-0.2 -1.7,-0.5 -2.6,-0.7 z"
+     style="color:#000000;overflow:visible;fill:#204a87;stroke-width:2.5;stroke-linecap:round"
+     id="path12" />
+  <path
+     d="m 212.52885,34.69037 c 2.6,0.6 5.2,1 7.6,2.2 1.3,0.8 2.5,1.9 3.3,3.2 -0.2,-0.4 -0.8,0.4 -1.2,0.6 -0.4,0.1 -0.9,0.9 -1.2,0.6 -1.1,-1.7 -2.8,-2.9 -4.7,-3.4 -1.9,-0.5 -3.8,-0.9 -5.8,-1.4 0.7,-0.6 1.4,-1.2 2.1,-1.8 z"
+     style="color:#000000;overflow:visible;fill:#204a87;stroke-width:2.5;stroke-linecap:round"
+     id="path13" />
+  <text
+     x="271.82886"
+     y="36.390366"
+     style="color:#000000;font-style:italic;font-size:26px;font-family:Trebuchet MS;overflow:visible;fill:#3071d8;stroke-width:1px"
+     id="text13">log</text>
+  <text
+     x="340.83011"
+     y="82.234131"
+     style="color:#000000;font-style:italic;font-size:22px;font-family:'Trebuchet MS';overflow:visible;fill:#edd400;stroke-width:1px"
+     id="text14">base</text>
+  <path
+     d="m 338.30759,75.334129 -15.6,-17.9"
+     style="fill:none;stroke:#edd400;stroke-width:1px;marker-end:url(#id01)"
+     id="path14" />
+</svg>

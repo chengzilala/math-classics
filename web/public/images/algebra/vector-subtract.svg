@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="266.19769"
+   height="108.76288"
+   version="1.1"
+   style="font-size:28px;font-family:'Comic Sans MS';stroke-width:1pt"
+   id="svg24"
+   sodipodi:docname="vector-subtract.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview26"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:current-layer="svg24"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.5860656"
+     inkscape:cx="79.85103"
+     inkscape:cy="43.889065"
+     inkscape:window-width="1422"
+     inkscape:window-height="719"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1" />
+  <defs
+     id="defs8">
+    <marker
+       id="aa1"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="stroke:#000000"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path2" />
+    </marker>
+    <marker
+       id="aa2"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#ff9900;stroke:#ff9900"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="aa18062"
+       inkscape:stockid="aa18062">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#005c94;fill-opacity:1;stroke:#005c94;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path2004" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="aa13588"
+       inkscape:stockid="aa13588">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#005c94;fill-opacity:1;stroke:#005c94;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path2007" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       inkscape:stockid="aa135885567"
+       id="aa135885567">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#ff4141;fill-opacity:1;stroke:#ff4141;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path7870" />
+    </marker>
+  </defs>
+  <path
+     style="fill:none;stroke:#005c94;stroke-width:3.01;marker-end:url(#aa18062)"
+     d="M 27.046146,107.40629 164.42669,41.410624"
+     id="path10" />
+  <path
+     style="fill:none;stroke:#005c94;stroke-width:3.01;marker-end:url(#aa13588)"
+     d="m 168.59328,39.339358 92,31.9"
+     id="path12" />
+  <path
+     style="fill:#ff9900;stroke:#ff9900;stroke-width:3;marker-end:url(#aa2)"
+     d="M 26.993272,107.43936 71.66776,8.6442726"
+     id="path14"
+     sodipodi:nodetypes="cc" />
+  <text
+     x="96.947151"
+     y="93.940941"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Bold';overflow:visible;fill:#005c94;stroke-width:1px"
+     id="text16">a</text>
+  <text
+     x="204.98615"
+     y="43.732548"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Bold';overflow:visible;fill:#005c94;stroke-width:1px"
+     id="text18">b</text>
+  <text
+     x="-0.11529626"
+     y="55.82288"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Bold';overflow:visible;fill:#ff9900;stroke-width:1px"
+     id="text20">a−b</text>
+  <path
+     style="fill:none;stroke:#ff4141;stroke-width:3.01;marker-end:url(#aa135885567)"
+     d="m 168.59328,39.339358 -92,-31.9000004"
+     id="path7694" />
+  <text
+     x="120.30151"
+     y="22.46472"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Bold';overflow:visible;fill:#ff4141;stroke-width:1px"
+     id="text7720">−b</text>
+</svg>

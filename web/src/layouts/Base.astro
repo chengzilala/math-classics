@@ -82,12 +82,6 @@ const navItems: NavItem[] = [
     // 首页已有「首页」高亮，不再让「课程」同时高亮
     active: isModule,
   },
-  {
-    key: 'reading',
-    label: '读法',
-    href: isHome ? '#reading' : '/#reading',
-    active: false,
-  },
   { key: 'about', label: '关于', href: isHome ? '#about' : '/#about', active: false },
 ];
 ---
@@ -230,7 +224,17 @@ const navItems: NavItem[] = [
           </svg>
         </button>
         {/* 可选登录：不登录也能正常使用；账户服务不可用时这个按钮保持隐藏 */}
-        <button type="button" class="mc-account" data-account hidden>登录</button>
+        <div class="mc-account-wrap" data-account-wrap>
+          <button type="button" class="mc-account" data-account hidden>登录</button>
+          <div class="mc-account-menu" data-account-menu role="menu" hidden>
+            <a href="/progress/" role="menuitem">我的学习进度</a>
+            <a href="#" data-account-center role="menuitem" target="_blank" rel="noopener">
+              账户中心 ↗
+            </a>
+            <span class="mc-account-menu__sep" aria-hidden="true"></span>
+            <button type="button" data-account-logout role="menuitem">退出登录</button>
+          </div>
+        </div>
       </div>
     </header>
 
@@ -381,23 +385,37 @@ const navItems: NavItem[] = [
         var btn = document.querySelector('[data-account]');
         if (!btn || !window.PSAuth) return;
 
+        var wrap = document.querySelector('[data-account-wrap]');
+        var menu = document.querySelector('[data-account-menu]');
+        var centerLink = document.querySelector('[data-account-center]');
+        var logoutBtn = document.querySelector('[data-account-logout]');
+
         var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
         var cfg = local ? accountLocal : accountProd;
         var accountPageUrl = cfg.accountUrl + '?productId=' + encodeURIComponent(accountProductId);
+        if (centerLink) centerLink.href = accountPageUrl;
 
         var user = null;
+        var open = false;
         PSAuth.init({
           apiBase: cfg.apiBase,
           loginUrl: cfg.loginUrl,
           productId: accountProductId
         });
 
+        function setOpen(v) {
+          open = !!(v && user);
+          if (menu) menu.hidden = !open;
+          if (user) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          btn.classList.toggle('is-open', open);
+        }
+
         function render() {
           btn.hidden = false;
           btn.textContent = '';
           btn.classList.toggle('is-avatar', Boolean(user));
           if (user) {
-            // 已登录只留头像，不再显示昵称
+            // 已登录只留头像，不显示昵称；点开是「我的学习进度 / 账户中心 / 退出登录」
             if (user.avatar) {
               var avatar = document.createElement('img');
               avatar.className = 'mc-account-avatar';
@@ -407,19 +425,28 @@ const navItems: NavItem[] = [
             } else {
               btn.textContent = '我';
             }
-            btn.title = '已登录 ' + user.uid + '，点击进入我的账户';
+            btn.title = '已登录 ' + user.uid + '，点击打开账户菜单';
+            btn.setAttribute('aria-label', '账户菜单');
+            btn.setAttribute('aria-haspopup', 'menu');
             btn.dataset.state = 'in';
           } else {
             btn.textContent = '登录';
-            btn.title = '用统一账户登录，跨设备同步进度（可选）';
+            btn.title = '用统一账户登录（可选）';
             btn.dataset.state = 'out';
+            btn.removeAttribute('aria-label');
+            btn.removeAttribute('aria-haspopup');
+            btn.removeAttribute('aria-expanded');
+            setOpen(false);
           }
+          if (user) setOpen(open);
         }
 
         function sync() {
           return PSAuth.getUser().then(function (current) {
             user = current;
             render();
+            // 通知 progress-sync.ts：登录态有变化，登录后立刻拉取 / 推送学习进度
+            window.dispatchEvent(new Event('mc-auth-changed'));
           }).catch(function () {
             // 账户服务不可用时不显示入口，做题不受影响
             btn.hidden = true;
@@ -440,15 +467,47 @@ const navItems: NavItem[] = [
           if (event.key === 'ps_token') sync();
         });
 
-        btn.addEventListener('click', function () {
+        btn.addEventListener('click', function (event) {
+          event.preventDefault();
+          event.stopPropagation();
           if (!user) {
             PSAuth.requireLogin();
             return;
           }
-          // 已登录：进账户中心「我的账户」（带 productId，沿用本站配色），退出登录也在那边操作
-          location.href = accountPageUrl;
+          setOpen(!open);
+        });
+
+        if (logoutBtn) {
+          logoutBtn.addEventListener('click', function () {
+            setOpen(false);
+            if (!confirm('退出当前账户？')) return;
+            PSAuth.logout().then(function () {
+              user = null;
+              render();
+              window.dispatchEvent(new Event('mc-auth-changed'));
+            }).catch(function () {
+              user = null;
+              render();
+              window.dispatchEvent(new Event('mc-auth-changed'));
+            });
+          });
+        }
+
+        document.addEventListener('click', function (event) {
+          if (!open || !wrap) return;
+          if (wrap.contains(event.target)) return;
+          setOpen(false);
+        });
+        document.addEventListener('keydown', function (event) {
+          if (event.key !== 'Escape' || !open) return;
+          setOpen(false);
+          btn.focus();
         });
       })();
+    </script>
+    <script>
+      import { initProgressSync } from '../scripts/progress-sync';
+      initProgressSync();
     </script>
     <script src="https://account.chesterlee.cn/assets/ac-stats.js" defer></script>
   </body>

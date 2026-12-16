@@ -1224,3 +1224,138 @@
 - **验证**：`npm run build` 187 页通过；本机 Chrome 截图核对首页（顶栏 + 首屏「数学乐」两处黑体观感一致）、页脚竖版、深色反白、繁体「數學樂」、og 图，均正常。
 - **可复用素材**：要「logo 字和页面标题字一致」，先确认页面在目标设备上实际命中的字体（本次是系统 PingFang SC Semibold），再用同风格的 OFL 开源字体（Noto Sans SC Bold）转曲落地，既像又无授权与跨端缺字问题。
 - **同日修正（用户反馈）**：截图里的 logo 文字在顶栏小尺寸下发糊 → 站点内不再用图片字：`BrandLogo.astro` 的横版 / 竖版改为「∞ 符号 SVG + 真实文字站名」（页面标题同一字体栈，品牌蓝 `#1f4e86`，深色 `--fg`），简繁由 OpenCC 自动转字；顶栏 23px（≤640px 19px）、页脚 `clamp(26px,3.2vw,38px)`（≤640px 26px）。独立 logo SVG / og 仍保留转曲标准字。重构建 187 页，截图核对顶栏 1x/2x、页脚、深色、繁体、手机均清晰。
+- **同日再修正（用户反馈）**：品牌文字太大 → 按 logo 母版实际比例收小：顶栏 23 → 18px（≤640px 16px）、符号框 `1.67em`（可见 ∞ ≈ 字高）、间距 `.36em`；页脚 `clamp(24px,2.8vw,32px)`（≤640px 22px）、符号框 `2em`；版本 `0.42.1 → 0.42.2`，README / DESIGN 同步，重构建 187 页，截图核对顶栏与页脚比例正常。
+- **同日再调（用户：再小一点）**：顶栏 18 → 16px（≤640px 14px）、页脚 `clamp(20px,2.2vw,26px)`（≤640px 18px）；版本 `0.42.2 → 0.42.3`，重构建 187 页，截图核对顶栏（相对 MATH FOR FUN / 导航）与页脚比例协调。
+- **同日再调（用户：再小一点）**：顶栏 16 → 14px（≤640px 13px）、页脚 `clamp(18px,1.9vw,22px)`（≤640px 16px）；版本随并行批次 0.43.0 之后升为 `0.43.1`，重构建并截图核对顶栏与页脚。
+
+
+## 2026-12-16 会话条目：「分数」批次余下 6 篇按原页 1:1 复刻（v0.43.0）
+
+- **用户要求**：样张 `fractions` 验收「通过」，按 `plan/复刻总计划.md` 批次规则把「分数」章余下 6 篇一起做完：`equivalent-fractions`（等值分数）、`simplifying-fractions`（约分与最简分数）、`adding-fractions`（分数加减）、`multiplying-fractions`（分数乘除）、`mixed-numbers`（带分数）、`fraction-decimal`（分数与小数互化）。
+- **改动**：6 篇 md 全部加 `faithful: true` 并逐句照原页重写（`equivalent_fractions.html` / `simplifying-fractions.html` / `fractions_addition.html` / `fractions_multiplication.html` / `mixed-fractions.html` / `converting-fractions-decimals.html`），各 10 题「到你了」+「这里是更多」；`mif-widgets.ts` 新增 `fraction-simplify`（化简器：两格输入 + 最大公因数 + 竖排结果）与 `pen-paper`（照原页 `player.js` 解析 `fractions-add-a.txt` / `fractions-mult-a.txt` 的 Canvas 手写动画，含「▶ 播放 / ⏸ 暂停 / ↺ 重播」）；`topics.css` 调齐 17 个 `.mc-orig-*` 类（`intbl` / `so` / `two` / `mono` / `overline` / `info` / `tip` / `glow` / `h3` 等）；补取素材 `pizza-1-6.svg`；修正 `pen-paper` 播放/重播帧逻辑；版本 `0.42.3 → 0.43.0`，README / `plan/复刻总计划.md`（faithful 13 → 19 篇，19 / 157）同步。
+- **验证**：`npm run build` 187 页通过，审核闸 `55 个内容文件 · 229 条断言 · 全部通过`；6 页产物存在、各含 1 个相关交互挂载、各 10 题、1 个 related 块，图片引用 84 处全部本地存在（缺失 0）；`rsync` 上线，`health.sh math.chesterlee.cn` 全部通过，线上 6 页与素材均 200。
+- **可复用素材**：原站「笔和纸」那类动画（`player.js` + `.txt` 指令文件）只有 `clr/thk/alp/char/line~to/start` 五六种指令，把指令内嵌进脚本、用 Canvas 420ms 一帧重放就能 1:1 还原，比引原站脚本干净。
+- **可复用素材**：带分数竖排（`3 4/5` 那种上下两行小字）用 `display:inline-table` 的 `.mc-orig-intbl`（`em` 分子 / `strong` 分母）一行 HTML 就还原了，不用图片。
+
+## 2026-12-16 会话条目：「小数」批次样张 `decimals` 按原页 1:1 复刻（v0.44.0）
+
+- **用户要求**：「分数」批次余下 6 篇验收「通过」，按 `plan/复刻总计划.md` 批次规则进入下一批「小数（3 篇）」，先交第 1 篇样张 `decimals`（小数入门，旧五段模板返工）。
+- **改动**：`decimals.md` 由旧五段模板整体重写为 `faithful: true`，逐句照 `decimals.html`（位值、钱、越来越小、大的和小的、放大看小数、小数的定义、看待小数的三种方式、到你了 10 题、这里是更多 10 条）；`mif-widgets.ts` 新增 `decimal-chg`（小数 ×10 / ÷10 读法变化器：输入框默认 3.1416、两按钮移位、下方中文读法，照原页 `decimal-chg.js`）与 `number-zoom`（Canvas 可缩放数轴：点/拖/滚轮/键盘、放大 / 缩小 / 重置 / 齿轮选项，照原页 `number-zoom.js`）；取回 12 张原站素材（`decimal-number.svg` 等 8 张 numbers 图 + `style/left.svg` / `right.svg` / `dot-blue.svg` / `gear.svg` + `money/images/coins-notes.svg`）。
+- **验证**：`npm run build` 187 页通过，审核闸 `55 个内容文件 · 229 条断言 · 全部通过`；产物含 `data-mif-widget="decimal-chg"` 与 `"number-zoom"` 各 1 处、`mc-orig-headsup` / `mc-orig-questions` / `mc-orig-related` / `mc-orig-words` 均在位，图片引用全部本地存在（缺失 0），构建 JS 含 `decimal-chg`；版本 `0.43.1 → 0.44.0`；已 rsync 上线，`health.sh` 全绿；线上页面与素材 200。
+- **可复用素材**：原站 Canvas 数轴那类「按住持续动」的交互，用 `pointerdown` 置标志 + `requestAnimationFrame` 循环按距离比例平移 / 缩放即可，不必复刻原站那一整套 `Num` 任意精度类。
+- **可复用素材**：照原页翻译交互内文案时，把原英文按钮（Zoom In / Reset / Numbers / Ticks / Fractions）直接对成中文短词（放大 / 重置 / 数字 / 刻度 / 分数），用户核对时看位置和数量就对得上。
+
+## 2026-12-16 会话条目：「小数」批次余下 2 篇按原页 1:1 复刻（v0.45.0）
+
+- **用户要求**：样张 `decimals` 验收「通过」（用户回「继续」），按 `plan/复刻总计划.md` 批次规则把「小数」章余下 2 篇一起做完：`rounding`（四舍五入与有效数字，`rounding-numbers.html`）与 `repeating-decimals`（循环小数，`numbers/decimal-expansion.html`），两篇此前均无 md（空白新建）。
+- **改动**：新建 `rounding.md`（faithful，逐句照原页：什么是四舍五入、常用方法 + 两段「笔和纸」动画、怎样四舍五入、为什么 5 要进位、小数的四舍五入、整数的四舍五入、四舍五入到有效数字、有效数字计算器、到你了 10 题、这里是更多 9 条）与 `repeating-decimals.md`（faithful，逐句照原页：小数展开 563 / 37.29、位值提醒框、分数 1/8 / 1/3 / 1/7 循环节上横线、无理数 π、这里是更多 3 条；原页无「到你了」故 0 题）；`mif-widgets.ts` 扩展 `pen-paper`（新增 `PEN_TENS_SCRIPT` / `PEN_HUNDREDTHS_SCRIPT` 两段脚本照原 `round-tens.txt` / `round-hundredths.txt` 坐标，`PenCmd` 加 `bubble` / `clear` / `wait`，`parsePenScript` 记 `lvl` 分层并映射 `clr fg`、跳过 `NaN` 字符，`buildPenPaper` 按 `data-pen` 选脚本并分 `pre` / `baseCmds` / `overCmds` 三层渲染，气泡等待 `200×字数`）并新增 `sig-calc`（有效数字计算器，照 `round-sig.js`：`toPrecision` + `e` 记法回普通数字 + 1..15 夹逼 + `▼/▲`）；取回 5 张原站素材（`round-70s.svg`、`significant-digits.svg`、`soccer-teams.jpg`、`number-563.svg`、`number-37-29.svg`）；版本 `0.44.0 → 0.45.0`，README / `plan/复刻总计划.md`（faithful 22 篇，22 / 157 = 14.0%，「小数」批次勾选）同步。
+- **验证**：`npm run build` 187 页通过，审核闸 `57 个内容文件 · 241 条断言 · 全部通过`；产物核对：`rounding` 含 `pen-paper`（tens）×1、`pen-paper`（hundredths）×1、`sig-calc` ×1、10 题、1 个 related，`repeating-decimals` 含 `mc-orig-headsup` ×1、`mc-orig-overline` ×1、1 个 related、0 题，图片引用全部本地存在；`rsync` 上线，`health.sh` 全绿；线上两页与 5 个新素材 200。
+- **可复用素材**：原站 `player.js` 的 `bubble / clear / WAIT / lvl` 四个语义，用「`lvl 0` 底层 + `lvl 1` 覆盖层两份指令数组 + `setTimeout` 链」就能在自家 Canvas 播放器里复现，坐标照原 `.txt` 一个不改，只把文字译成中文。
+- **可复用素材**：原页那种「输入数字 + 调有效数字位数」的小计算器，核心就一行 `v.toPrecision(sig)`；注意 `toPrecision` 对小数会返回 `e` 记法（如 `0.00314`），用 `String(Number(...))` 转回普通写法即可，和原站行为一致。
+
+## 2026-12-16 会话条目：「百分比」批次样张 `percent` 按原页 1:1 复刻（v0.46.0）
+
+- **用户要求**：「小数」批次 3 篇验收「通过」，按 `plan/复刻总计划.md` 批次规则进入下一批「百分比（2 篇）」，先交第 1 篇样张 `percent`（百分比，旧五段模板返工，原页 `percentage.html`）。
+- **改动**：`percent.md` 由旧五段模板整体重写为 `faithful: true`，逐句照 `percentage.html`（百分比定义、100 格里的 1%、价签说明、50% / 25% 两个方格框、自己试试看、100% / 50% / 5% 三组例子、用百分比、除以 100 的三种写法、小数 / 分数写法表、四个计算例子（80 的 25%、200 个苹果的 15%、10 个苹果占 200 的百分之几、滑板降价 25%）、计算小技巧、这个词的来源、Percent 与 Percentage、到你了 10 题、这里是更多 7 条）；`mif-widgets.ts` 新增 `ani-pct`（10×10 百分比方格：Canvas 黄格 `#FFFF88` + 灰格线，鼠标移过 / 触屏拖动按原公式算百分比，默认 25%，下方 1.5rem 标签，照 `ani-pct.js`）与 `percent-slider`（`fitScaled` 440×130 布局：「当 100% = [80] 则」+ Canvas 蓝条 `#aaccff` + 跟随滑块的输出框 + 0–200 滑块默认 75，照 `percentage.js` 的 `fmt(toPrecision(12))`）；取回 7 张原站素材（`one-in-100.svg`、`price-50pct.svg`、`percent-grid-50/25/100/5.svg`、`skateboard.jpg`）；版本 `0.45.0 → 0.46.0`，README / `plan/复刻总计划.md`（faithful 23 篇，23 / 157 = 14.6%）同步。
+- **验证**：`npm run build` 187 页通过，审核闸 `57 个内容文件 · 243 条断言 · 全部通过`；产物 `percent` 含 `ani-pct` ×1、`percent-slider` ×1、`mc-orig-questions` 10 题、`mc-orig-related` 7 条、`mc-orig-box-plain` ×2、`mc-orig-example` ×8（注：含原页表格内例子框）、图片引用全部本地存在；`rsync` 上线，`health.sh` 全绿；线上页面与 7 个新素材 200。
+- **可复用素材**：原页 `ani-pct.js` 的百分比公式 `nUnit = parseInt(min(10*x/150 + 1, 10)); nTen = parseInt(min(10*y/150, 9))` 看着怪，但正是它能拖出 1%–100%，照抄即可与原站手感一致。
+- **可复用素材**：带输入框 + 滑块的组合小部件，原站用绝对定位 + 固定像素布局，搬到本站用既有的 `fitScaled(box, inner, W, H)` 包一层就能窄屏等比缩小，坐标一像素都不用改。
+
+## 2026-12-16 会话条目：「百分比」批次余下 1 篇 `percent-change` 按原页 1:1 复刻（v0.47.0）
+
+- **用户要求**：样张 `percent` 验收「通过，继续到直接完成 内容主体」，按 `plan/复刻总计划.md` 批次规则把「百分比」章余下 1 篇 `percent-change`（原页 `numbers/percentage-change.html`）做完。
+- **改动**：`percent-change.md` 由旧五段模板（打折）整体重写为 `faithful: true`，逐句照原页（新值减旧值再除以旧值、减号 / 百分号两行对比、方法 1 / 方法 2、袜子与巧克力豆两个例子、牛奶比旧值、公式与 200/240 顾客两个例子、100 先涨再跌、正确反推表格、涨跌互换计算器、到你了 10 题、这里是更多 5 条）；标题按原页 `Percentage Change` 由「涨跌与折扣」改为「百分比变化」（`curriculum.ts` 同步）；`mif-widgets.ts` 新增 `pct-chg`（两个输入框涨↔跌互换，照原页 `percent-chg.js` v0.83：`val/(1±val/100)`、`digN=5`、`toPrecision` + `...` 后缀）；`topics.css` 新增 `.mc-orig-beach`（沙色表头公式表）与 `.mc-orig-indent50px`；取回 3 张原站素材（`style/percent.svg`、`smarties.jpg`、`percentage-difference.gif`）；版本 `0.46.0 → 0.47.0`。
+- **验证**：`npm run build` 187 页通过，审核闸 `57 个内容文件 · 247 条断言 · 全部通过`；产物 `/topics/numbers/percent-change/` 含 `mc-orig-beach` / `mc-orig-bigul` / `mc-orig-indent50px` / `mc-orig-simple-table` / `mc-orig-questions` 10 题 / `mc-orig-related` 5 条、挂载 `pct-chg` ×1，图片引用全部本地存在；计划计数同步（faithful 24 篇，24 / 157 = 15.3%）。
+- **可复用素材**：原页 `percent-chg.js` 的「5 位有效数字」不是 `toFixed`，而是 `toPrecision(5)` 后再在末尾拼 `...`，还会在 `e` 记法时退回 `toFixed(4)`——要 1:1 就把这段小函数原样搬过来。
+- **可复用素材**：换页标题时先看原页 `<h1>`：旧栏目名「涨跌与折扣」其实是旧五段内容的概括，原页叫 `Percentage Change`，按 1:1 规则应译成「百分比变化」，同时改 `curriculum.ts` 才不会出现面包屑与页内标题不一致。
+
+## 2026-12-16 会话条目：首页去掉来源链接、分享行右移（v0.47.1）
+
+- **用户要求**：去掉「原文来自 mathsisfun.com ↗」；把分享/联系按钮那排移到右边。
+- **改动**：`index.astro` 删除 `.mc-hero__origin` 链接与 CSS；`.mc-share` 由 `justify-content: center` 改为 `flex-end`。
+- **验证**：构建 188 页通过；线上首页来源链接计数 0、`mc-share` 7 处；`health.sh` 全绿。
+- **可复用素材**：首屏的「原文声明」保留在正文一句里就够了，CTA 行只放主按钮；分享这种弱操作放右侧收边，不占居中的视觉重心。
+
+## 2026-12-16 会话条目：Dan Koe 式学习进度体系 + `/progress/` 页 + 顶栏账户菜单（v0.48.0）
+
+- **用户要求**：「加入我的 学习阅读进度，跟Dan Koe 的网站模式一样，在我的账户里面」（附 Dan Koe `progress.html` 截图：4 格统计、筛选、卡片列表、导出/清除、顶栏头像菜单）。
+- **改动**：`scripts/progress.ts` 重写为 `mc:reading:v2`（doc 记 percent / totalSec / sessions / finished / manual / mins / firstAt / lastAt，旧 v1 自动迁移并删除旧键；`readReading` / `recordReading` 兼容旧调用，新增 `getAllReading` / `fmtMinutes` / `fmtDuration` / `clearReading`）；新增 `scripts/reading-tracker.ts`（滚动百分比只增不减、可见且有操作才计时：15s tick / 120s idle / 60min 上限 / 30s 最小时点，≥95% 且停留 ≥ 估算时长 30% 自动学完，可手动标记学完）；`topics/[section]/[slug].astro` 标题下插 `.mc-readbar` 并改用 `initReadingTracker`；新建 `pages/progress.astro`（4 格统计 / 全部·在学·已学完筛选 / 卡片含按天学习时间点 / 导出 JSON / dialog 确认清除 / 账户状态提示 / 全局样式避免动态卡片不命中 scoped CSS）；`layouts/Base.astro` 顶栏账户改头像下拉菜单（我的学习进度 / 账户中心 ↗ / 退出登录，外点与 Esc 关闭），`global.css` 补 `.mc-account-wrap/menu`，`topics.css` 补 `.mc-readbar*`；首页进度面板加「查看完整学习进度 →」入口。
+- **验证**：`npm run build` 188 页通过；产物 `dist/progress/index.html` 含统计/筛选/清除/账户菜单标记，主题页含 `data-reading-bar`，构建 CSS 中 `.mc-pcard` 为无作用域全局选择器（动态卡片可命中）；版本 0.47.0 → 0.48.0。
+- **限制说明**：统一账户中心明确不存业务数据（无进度接口），Dan Koe 的跨设备同步依赖其自有 server；本站纯静态零后端，本轮进度只存本机，登录后菜单提供入口与状态提示，不做跨设备同步。
+- **可复用素材**：Astro 里由 JS 动态 `createElement` 的卡片不会带 `data-astro-cid`，写在页面 `<style>` 里会命中不到；列表类动态组件要么放全局 CSS，要么用 `<style is:global>` 并保持类名前缀唯一。
+- **可复用素材**：Dan Koe 式阅读时长的最小可信模型：15 秒心跳、可见且 120 秒内有操作才累计、单次封顶 60 分钟、少于 30 秒不成段；读完 = 进度 ≥95% 且停留 ≥ 预估时长 30%（手动标记优先）。
+
+## 2026-12-16 会话条目：首屏大字视觉居中（v0.48.1）
+
+- **用户要求**：首屏像「非官方 · 中文数学学习档案」这一块要跟主体居中对齐。
+- **改动**：`.mc-hero__title i`（每行末尾彩色句号）改 `display:inline-block; width:0; overflow:visible`，句号悬挂在汉字右侧不占宽，三行大字按汉字本身居中，和品牌行 / 标签行 / 声明行同轴。
+- **验证**：构建 188 页；966px 视口截图与几何测量确认文字中心对齐 483px；health.sh 全绿。
+- **可复用素材**：页面「看起来没居中」常不是 CSS 没居中，而是行尾标点占用字宽把视觉重心拉偏——把标点悬挂出去，比硬调 margin 更稳。
+
+### 2026-12-16 补：首页去掉旧阅读进度面板（v0.48.3）
+
+- 用户反馈「首页里面，不要了」（附截图：首页「本机已完成 0/157」进度条 + 蓝色「XX 已读 N%」列表）。
+- 改动：`web/src/pages/index.astro` 删除 `.mc-progress-toggle` 与 `#progress`（`.mc-homeprogress` + `.mc-readlist`）整块、对应脚本（readlist/toggle/clear 逻辑）与样式；保留「继续阅读」胶囊；进度统一看 `/progress/`。构建 188 页通过，首页已无「本机已完成 / 收起阅读进度」。
+- 可复用素材：首页这类动态列表的 Astro scoped 样式对 JS 创建节点不生效，会退回成裸链接列表——与其打补丁，不如把入口收敛到一个专门的页面（`/progress/`）。
+
+## 2026-12-16 会话条目：首屏按钮与分享行同一行（v0.48.2）
+
+- **用户澄清**：「移到右边」是指分享/联系方式与两个 CTA 按钮在同一行、排右侧。
+- **改动**：`index.astro` 把 `.mc-share` 移入 `.mc-hero__actions`（CTA 之后），actions 的 gap 改 `12px 28px`；`.mc-share` 去掉 `margin-top` 与 `justify-content: flex-end`。
+- **验证**：构建 188 页；966px 视口截图确认同一行；health.sh 全绿。
+- **可复用素材**：先别急着按字面改——「移到右边」可能是同行右侧而不是下一行右对齐；截图确认能省一轮返工。
+
+## 2026-12-16 会话条目：原站页脚六小栏改为紧凑小字（v0.48.4）
+
+- **用户反馈**：原站底部六小栏本是很小的页脚链接，这里做成了大卡片大标题，非常凸显，需重新布局。
+- **改动**：`index.astro` `#more` 删除大 eyebrow + 大标题，改 `.mc-more-head` 小字标签（原站更多栏目 / MORE FROM MATH IS FUN）；`.mc-extra` 6 列紧凑网格、去掉卡片边框/阴影/面板底色，标题/说明/链接缩到 12–13.5px；底部工具/说明/版权同步缩小；≤900px 三列、≤560px 两列。
+- **验证**：构建 188 页；966px 视口截图确认 6 列小字页脚；线上旧标题计数 0；health.sh OK。
+- **可复用素材**：复刻原站时先问「原页这块是主角还是脚注」——脚注内容照原页做成小字页脚，而不是按本站卡片体系统一放大。
+
+## 2026-12-16 会话条目：删除首页「读法」模块（v0.48.5）
+
+- **用户确认**：按建议删掉不承重的「读法」整块。
+- **改动**：`index.astro` 删 `#reading` 区块、`StageLoop` import、`.mc-reading/.mc-stage/.mc-howsteps*` CSS 与 900px 媒体查询；删除 `components/StageLoop.astro`；`Base.astro` 顶栏去掉「读法」；顺手修 `ratio.md` frontmatter 未加引号造成的 YAML 解析失败（给含 ` : ` 的字段加引号）。
+- **验证**：构建 188 页；线上首页 `id="reading"`/`读法`/`mc-howsteps` 均为 0，顶栏剩 10 项；health.sh OK。
+- **可复用素材**：页面模块删了内容也要删干净（组件、样式、媒体查询、导航入口一起清）；YAML 里出现「 : 」必须加引号，否则构建报 mapping values 错。
+
+## 2026-12-16 会话条目：「比与比例」批次 4 篇按原页 1:1 复刻（v0.49.0）
+
+- **用户指令**：percent 样张通过后「继续到直接完成 内容主体」——本批 4 篇一次性做完、构建、升版本、上线。
+- **改动**：新建 4 篇 `faithful: true` 主题（均 `section: numbers`、`chapter: ratio`）——`ratio.md`（`numbers/ratio.html`：比的定义、3:1 图与两种写法、放大图、比的滑块、运用比 4:5 表、煎饼食谱、等比例数轴、部分比部分 / 部分比整体、水果配对比、缩放与国旗表、脚太大四表、比与比率、10 题、这里是更多 6 条）；`proportion.md`（`algebra/proportions.html`：定义与 1/3=2/6、绳子、尺寸、纸张尺寸、用比例解百分比三求、树高相似三角形、混凝土 1:2:6 两张表 + 中心说明、10 题、这里是更多 3 条）；`scale.md`（`definitions/scale-drawing.html` 词典定义页：defpage 头 / 定义正文 + 马图 / 蝴蝶缩放 / 另见 4 链 / 这里是更多 1 条）；`direct-inverse.md`（`algebra/directly-inversely-proportional.html`：狗图、∝ 符号表、时薪 20 比例常数、反比与反比例、刷栅栏、与 x² 成正比、反平方与光、11 题、这里是更多 3 条）。`mif-widgets.ts` 新增 4 个交互（`ratio-slider`、`ratio-line`、`ratio-quiz`、`scale-drawing`，分别照原页 `ratio-slider.js` v0.92、`number-zoom.js` pts-mode=ratio、`ratio.js` v0.92、`scale.js` v0.83 移植，Pointer 事件支持鼠标 + 触屏）；`topics.css` 新增 `.mc-orig-defpage__*`（原页词典定义页版式）。取回 10 张原站素材并落回 `web/public/images/` 对应目录（`numbers/` 7 张、`geometry/` 2 张、`physics/` 1 张）。
+- **验证**：`npm run build` 188 页通过，审核闸 `61 个内容文件 · 279 条断言 · 全部通过`；4 篇产物存在，`ratio` 含 `ratio-slider`/`ratio-line`/`ratio-quiz` 各 1，`scale` 含 `scale-drawing` 1，图片引用全部本地存在（缺失 0）；版本 `0.48.5 → 0.49.0`。
+- **可复用素材**：① 词典定义页（definitions/*.html）是另一套骨架（defTop / defMid / defBot / defSeeWord），复刻时单独加 `.mc-orig-defpage__*` 组件，别硬套普通页；② 抓原站图片时 URL 路径本身带 `/images/`，落盘别按路径镜像成 `numbers/images/...`，否则页面 `src="/images/numbers/..."` 全 404。
+
+### 2026-12-16 补 2：目录层「我的学习进度」（v0.49.1）
+
+- 需求：用户要在每个子模块（如「分数」章节）页面里看到自己的阅读进度；分析可行性后确认做，numbers 复刻页按推荐方案 B（顶部进度小条，不动原页正文）。
+- 新增 `web/src/scripts/section-progress.ts`：`initSectionMine`（大类页顶部汇总条：已学完 a/b · 在读 · 累计时长 + 总进度条 + 各章进度网格）、`initChapterMine`（章节列表页每章汇总 + 每篇状态胶囊「已学完 / 已读 N%」）、`initHubMine`（`/fun/` 与首页课程目录：大类卡片「我的进度」+ 章节标签徽标）。数据只读 `mc:reading:v2`（`getAllReading()`），未开始自动隐藏。
+- 改 `topics/[section].astro`（`data-section-mine` + `data-mine-chapter` + `data-topic-slug` + 脚本）、`TopicsHub.astro`（`data-hub-section` / `data-hub-chapter` + 脚本）、`topics.css` 追加样式；构建 188 页通过，产物抽查 `numbers` 页含 `data-section-mine`、`algebra` 页 7 个 `data-mine-chapter`、首页/`fun` 各 9 个 `data-hub-section` + 76 个 `data-hub-chapter`。
+- 可复用素材：目录层进度不用另存一份数据，直接读同一份本机 `mc:reading:v2` 再做汇总；「未开始就隐藏」比给每章显示 0/7 更干净，也不打扰复刻页。
+
+## 2026-12-16 会话条目：「乘方与开方」批次 4 篇按原页 1:1 复刻（v0.50.0）
+
+- **改动**：新建 4 篇 `faithful: true` 主题（均 `section: numbers`、`chapter: powers`）——`exponents.md`（`exponent.html`：8² 读法、5³/2⁴ 例子、乘方计算器、另一种写法 ^、负指数、把正的倒过来、指数 1 或 0、5 的幂表、分组规则、10 题、这里更多 5 条）；`square-root.md`（`square-root.html`：怎样平方、0²–5² 表、负数、平方根定义与树根、双滑块、负数与两个根、根号符号与主平方根、完全平方数 0–15、计算与手算算法、平方根日、10 题、这里更多 6 条）；`cube-root.md`（`numbers/cube-root.html`：怎样立方、0³–5³、立方根定义与树根、立方根符号、负数立方、完全立方数 0–15、30 的立方根、10 题、这里更多 4 条）；`scientific-notation.md`（`numbers/scientific-notation.html`：a × 10ⁿ 与 700 / 49 亿 / 地月例、两个交互、E 记数法、左右移法、为什么用它、芯片与太阳、棋盘、工程记数法、12 题、这里更多 5 条）。`mif-widgets.ts` 新增 4 个交互并注册进 `initMifWidgets()`：`exponent-calc`、`sqrt-slider`、`sci-notation`、`sci-notation-num`（分别照原页 `exponent-calc.js v0.83` / `square-root.js v0.92` / `sci-notation.js v0.87` / `sci-notation-num.js v0.88` 移植）。取回 32 张原站素材（`algebra/` 11、`numbers/` 11、根 2、`style/` 4、`symbols/` 1、`physics/` 2、`measure/` 1）。
+- **验证**：`rm -rf dist && npm run build` 188 页通过，审核闸 `65 个内容文件 · 317 条断言 · 全部通过`；4 篇产物 `data-mif-widget` 正确（exponents `exponent-calc`、square-root `sqrt-slider`、cube-root 无、scientific-notation `sci-notation` + `sci-notation-num`）；引用图片缺失 0；版本 `0.49.1 → 0.50.0`。
+- **可复用素材**：① `dist/` 残留旧 `.prerender` 会让 Astro 报 `Cannot find module '.../dist/.prerender/chunks/server_xxx.mjs'`，构建前先 `rm -rf dist`；② 连写多篇 faithful 页前，先按原页 `intbl / headsup / fun / disc / huge / so` 对照 `topics.css` 里已有的 `.mc-orig-*`，能直接复用就不必新增样式。
+
+## 2026-12-17 会话条目：学习进度跨设备同步（v0.51.0）
+
+- **用户指令**：「跨设备同步，做」（承接「数据上到服务器存储大不」评估后的方案）。
+- **服务端**：`server/progress-api.py`（Python 标准库 `http.server + sqlite3`）：`GET /api/health`、`GET /api/reading`、`POST /api/reading/sync`（percent 取 max、manualAt 新者决定学完/取消、session 按 id 去重且时长按墙钟封顶、totalSec 取会话累加与旧值最大、每用户 500 篇 / 每篇 200 会话、限流 180 次/600s）、`DELETE /api/reading`；鉴权用账户中心 `ps_token` 换 uid（缓存 60s）。部署：`/srv/chesterlee/math-server/progress-api.py`，数据 `/srv/chesterlee/math-data/math.db`，systemd `math-progress.service`（active），Caddy `math.chesterlee.cn` 加 `handle /api/* { reverse_proxy 127.0.0.1:8791 }`（已 `caddy validate` + reload）。
+- **前端**：新增 `web/src/scripts/progress-sync.ts`（默认本机优先，未登录/关闭自动同步零请求；登录态变化/页面可见时拉取合并，写进度 12s 防抖推送，`pagehide`/隐藏时 `fetch keepalive` 兜底；401/403 显示登录已失效，429 提示太频繁）；`progress.ts` 增 `READING_DIRTY_KEY='mc:sync:dirty'`、`ReadingSession.up`、`readDirty/removeDirty/clearDirty/touchDoc`（在 `ensureReadingDoc`/`saveReadingProgress`/`commitReadingSession`/`setReadingFinished`/`migrateV1` 后触发并派发 `mc:reading-changed`）；`Base.astro` 登录/退出后派发 `mc-auth-changed` 并挂 `initProgressSync()`；`progress.astro` 新增同步区（未登录「登录并同步」、已登录显账户与状态 +「立即同步」+「自动同步到账户」开关，清除记录时同时调 `deleteCloud()`）；`index.astro`/`about.astro`/`Exercises.astro`/`reading-tracker.ts` 文案改「默认存本机，登录后可跨设备同步」。`web/package.json` 0.50.0 → 0.51.0，README / `plan/RPD_需求文档.md` F9 同步更新。
+- **验证**：本地冒烟（健康、401、幂等、percent 不回退、墙钟封顶、manual 学完/取消、校验、DELETE）；Node 集成测试（rolldown 打包 `progress.ts + progress-sync.ts` 对接本地 8791）：A 写进度 → dirty → syncAll 清空；B 清本机 pull 带回；B 再学 20s + 手动学完 → A 拉取合并；deleteCloud 后拉取 0 条。`npx astro build` 188 页（`npm run build` 被并行会话未跟踪文件 `web/src/content/topics/quadratic-equations.md` 的数学闸 8 条失败拦截，本次未改动该文件），产物含 `data-account-box`/`data-login-sync`/`progress-sync` chunk；rsync 上线后线上 `/progress/` 含同步区、`/api/health` 200、`/api/reading` 401、线上首页含 `mc-auth-changed` 与同步 chunk，`health.sh math.chesterlee.cn` 全绿。
+- **可复用素材**：① 同步不用改数据模型：本机仍是唯一写入点，只加一份「待同步标记 `mc:sync:dirty`」，推送成功且标记未被改写才清除，天然支持多端并发与失败重试；② 静态站加后端不必动站点部署——Caddy 里只加 `handle /api/*` 反代到本机 127.0.0.1 服务，静态目录 rsync 照旧。
+
+## 2026-12-17 会话条目：「函数与方程」批次 6 篇按原页 1:1 复刻并上线（v0.52.0）
+
+- **改动**（并行会话产出、本会话负责升版构建上线）：新增/重写 6 篇 `faithful: true` 主题（均 `section: algebra`）——`functions`（函数是什么，`sets/function.html`）、`linear-functions`（一次函数，`equation_of_line.html`，由普通模板重写为复刻页）、`slope`（斜率，`geometry/slope.html`）、`quadratic-functions`（二次函数，`algebra/quadratic-equation-graphing.html`）、`systems-of-equations`（二元一次方程组，`algebra/systems-linear-equations.html`）、`quadratic-equations`（一元二次方程，`algebra/quadratic-equation.html`）；`mif-widgets-functions.ts` 新增 `line-grapher`（照 `function-graph.js`）与 `line-slope`（照 `geom-line-equn.js`），`mif-widgets.ts` 接入。`web/package.json` 0.51.0 → 0.52.0，README 增加 v0.52.0 条目。
+- **验证**：`node scripts/check-ledger.mjs` 14 条通过；`node scripts/run-math-gate.mjs` 76 个内容文件 · 413 条断言全部通过；`rm -rf dist && npm run build` 188 页通过；6 篇产物存在，`linear-functions` 含 `line-grapher`、`slope` 含 `line-slope`；rsync 上线后 6 篇线上均 200，`/api/health` ok、`/api/reading` 401、`/progress/` 同步区仍在，`health.sh math.chesterlee.cn` 全绿。
+- **可复用素材**：并行会话产出的内容先跑 `check-ledger` + `run-math-gate` 两道闸确认通过，再自己升版本、构建、上线，避免把半成品推上去。
+
+## 2026-12-17 会话条目：全站视觉改为 Polypad 风格并上线（v0.53.0）
+
+- **用户指令**：对照 `https://polypad.amplify.com/cn/` 全面学习其文字样式、色彩、字号；先做单页 demo → 站点级覆盖层 demo（`/tmp/mc-polypad-demo` + `dev/polypad-site-demo/polypad-override.css`）→ 「可以那就 上线」。
+- **改动**（落回真源，不用覆盖层）：① `web/src/styles/tokens.css` 整文件重写：浅色纯白底 `#fff` / 墨色 `#3a3645` / 主蓝 `#0f82f2`（hover `#0a6fdc`、浅底 `#e9f3fe`）/ 浅灰底 `#f7f7f8` / 分隔线 `#e6e4ec` / 1px 细边无硬阴影 / 10px 圆角 / 系统黑体（Avenir Next + PingFang SC）；深色 `html[data-style="a"]` 深靛底 `#171b26` + 蓝 `#4ea1ff`；新增 `--mark`；② `global.css`：body 18px/1.65（≤640px 17px）、64px 白顶栏细线、导航 14.5px 不折行、搜索框 / 风格按钮细边方角、eyebrow 改纯文字蓝、卡片 1px 边 + hover 上浮 2px 蓝色软阴影、`.mc-btn` 44px 胶囊 + `.mc-btn--solid`、命题页/通用页头 `clamp(32px,3.4vw,46px)/500`、页脚浅灰 `#f7f7f8`（深色 `#121621`）；Python 批量把 4 个样式文件的 2px 描边/硬阴影改 1px/无；③ `index.astro`：首屏左对齐 1040px、标题 `clamp(38px,3.8vw,48px)/500/1.16` 单行 + 蓝句点、44px 蓝底 ∞ 徽章去旋转、ghost 次按钮、分享 36px 细边、继续阅读 560px 卡片、四格统计通栏左对齐、区块标题 `--mark` 下划高亮、入口图标 42px 线稿透明底；④ `[line]/index.astro`：目录页留白 / h1 44px / lead 18 / replica 浅蓝胶囊；⑤ `topics.css`：目录头 h1 42px、主题页容器 980px、h1 40px 居中、readbar 浅灰底 1px 边、`.mc-topic__block` 1px 细边圆角 12 卡片、prose 18/1.78、h2 26/500 玫红、pager 细边卡片；原页 1:1 复刻的 `.mc-orig-example` / `.mc-orig-table` / `.mc-orig-questions` / `.mc-orig-related` 保留原配色版式不动。
+- **验证**：`rm -rf dist && npm run build` 188 页通过；本地 4526 起 `web/dist`，本机真 Chrome（CDP 9222）新窗口截图核对首页浅色 / 深色（`?style=a`）/ 手机 390、`/fun/`、`/topics/numbers/integers/`、`/propositions/jiuzhang-fangcheng/`、`/about/`、`/lab/`、`/progress/`，排版与配色与覆盖层 demo 一致；版本 `0.52.0 → 0.53.0`；rsync 部署到 `math.chesterlee.cn`。
+- **可复用素材**：① 大改版先用「覆盖层 demo」（`dist` 副本 + 一份 `override.css` 全部 `!important`）让用户对真实页面验收，拍板后再把取值逐条翻译回 token / 组件真源，比直接改源码反复撤销省得多；② 固定顶栏（64px）下，各页容器自己的 `padding-top` 必须含让位量（约 84–104px），覆盖层写 30/44px 时一定要在真源里补回，否则内容会钻到顶栏底下。

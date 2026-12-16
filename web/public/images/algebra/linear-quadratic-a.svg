@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="198.53439"
+   height="198.90485"
+   version="1.1"
+   id="svg33613"
+   sodipodi:docname="linear-quadratic-a.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview33615"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="4.5785518"
+     inkscape:cx="99.267197"
+     inkscape:cy="183.57333"
+     inkscape:window-width="1422"
+     inkscape:window-height="719"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg33613" />
+  <defs
+     id="defs33557">
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id01">
+      <path
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="stroke:#000000;stroke-width:1pt"
+         id="path33554" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id011785"
+       inkscape:stockid="id011785">
+      <path
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#1c71d8;fill-opacity:1;stroke:#1c71d8;stroke-width:1pt;stroke-opacity:1"
+         id="path34556" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id015942"
+       inkscape:stockid="id015942">
+      <path
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#1c71d8;fill-opacity:1;stroke:#1c71d8;stroke-width:1pt;stroke-opacity:1"
+         id="path34559" />
+    </marker>
+  </defs>
+  <polyline
+     points="250.00 0.00000, 250.00 400.00, "
+     transform="matrix(0.546984,0,0,0.478647,-132.96418,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.2"
+     id="polyline33559" />
+  <polyline
+     points="350.00 0.00000, 350.00 400.00, "
+     transform="matrix(0.546984,0,0,0.478647,-132.96418,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.2"
+     id="polyline33561" />
+  <polyline
+     points="400.00 0.00000, 400.00 400.00, "
+     transform="matrix(0.546984,0,0,0.478647,-132.96418,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.2"
+     id="polyline33563" />
+  <polyline
+     points="450.00 0.00000, 450.00 400.00, "
+     transform="matrix(0.546984,0,0,0.478647,-132.96418,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.2"
+     id="polyline33565" />
+  <polyline
+     points="500.00 0.00000, 500.00 400.00, "
+     transform="matrix(0.546984,0,0,0.478647,-132.96418,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.2"
+     id="polyline33567" />
+  <polyline
+     points="550.00 0.00000, 550.00 400.00, "
+     transform="matrix(0.546984,0,0,0.478647,-132.96418,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.2"
+     id="polyline33569" />
+  <polyline
+     points="600.00 0.00000, 600.00 400.00, "
+     transform="matrix(0.546984,0,0,0.478647,-132.96418,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.2"
+     id="polyline33571" />
+  <polyline
+     points="0.00000 350.00, 600.00 350.00, "
+     transform="matrix(0.319074,0,0,0.547025,3.7778164,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.24"
+     id="polyline33573" />
+  <polyline
+     points="0.00000 300.00, 600.00 300.00, "
+     transform="matrix(0.319074,0,0,0.547025,3.7778164,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.24"
+     id="polyline33575" />
+  <polyline
+     points="0.00000 250.00, 600.00 250.00, "
+     transform="matrix(0.319074,0,0,0.547025,3.7778164,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.24"
+     id="polyline33577" />
+  <polyline
+     points="0.00000 200.00, 600.00 200.00, "
+     transform="matrix(0.319074,0,0,0.547025,3.7778164,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.24"
+     id="polyline33579" />
+  <polyline
+     points="0.00000 150.00, 600.00 150.00, "
+     transform="matrix(0.319074,0,0,0.547025,3.7778164,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.24"
+     id="polyline33581" />
+  <polyline
+     points="0.00000 100.00, 600.00 100.00, "
+     transform="matrix(0.319074,0,0,0.547025,3.7778164,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.24"
+     id="polyline33583" />
+  <polyline
+     points="0.00000 50.000, 600.00 50.000, "
+     transform="matrix(0.319074,0,0,0.547025,3.7778164,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.24"
+     id="polyline33585" />
+  <polyline
+     points="0.00000 0.00000, 600.00 0.00000, "
+     transform="matrix(0.319074,0,0,0.547025,3.7818164,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.24"
+     id="polyline33587" />
+  <polyline
+     points="300.00 0.00000, 300.00 400.00, "
+     transform="matrix(0.546984,0,0,0.478647,-132.96418,5.3889932)"
+     style="fill:#dcddde;stroke:#000000;stroke-width:0.2"
+     id="polyline33589" />
+  <path
+     d="M 1.7758164,142.13149 H 195.17582"
+     style="fill:none;fill-opacity:0.75;stroke:#1c71d8;stroke-width:1.62;marker-end:url(#id015942)"
+     id="path33591" />
+  <path
+     d="M 31.175816,198.90485 V 10.471678"
+     style="fill:none;fill-opacity:0.75;stroke:#1c71d8;stroke-width:1.56041;marker-end:url(#id011785)"
+     id="path33593" />
+  <text
+     x="172.26115"
+     y="138.33208"
+     transform="scale(0.9999605,1.0000395)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.4px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#1c71d8;stroke:none;stroke-width:0.54px"
+     id="text33595">x</text>
+  <text
+     x="38.370476"
+     y="26.398443"
+     transform="scale(0.9999605,1.0000395)"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.4px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#1c71d8;stroke:none;stroke-width:0.54px"
+     id="text33597">y</text>
+  <text
+     x="26.294489"
+     y="160.92215"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#1c71d8;stroke:none;stroke-width:1px"
+     id="text33599">0</text>
+  <text
+     x="161.97585"
+     y="160.73149"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#1c71d8;stroke:none;stroke-width:1px"
+     id="text33601">5</text>
+  <text
+     x="11.575816"
+     y="13.431495"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#1c71d8;stroke:none;stroke-width:1px"
+     id="text33603">5</text>
+  <text
+     x="16.586567"
+     y="148.25813"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#1c71d8;stroke:none;stroke-width:1px"
+     id="text33605">0</text>
+  <path
+     d="M 0.71755003,32.394737 197.81685,128.71081"
+     style="fill:none;stroke:#f5c211;stroke-width:3.26865"
+     id="path33607" />
+  <text
+     x="73.555817"
+     y="18.952641"
+     transform="rotate(27.4739)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#f5c211;stroke:none;stroke-width:1px"
+     id="text33609">y = 3.5 − 0.5x</text>
+</svg>

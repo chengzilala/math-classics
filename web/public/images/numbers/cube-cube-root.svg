@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="181.044"
+   height="84.3531"
+   version="1.1"
+   style="font-family:'Comic Sans MS';fill:#729fcf;stroke-width:6.8"
+   id="svg44"
+   sodipodi:docname="cube-cube-root.svg"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview46"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:snap-global="false"
+     inkscape:current-layer="svg44" />
+  <defs
+     id="defs18">
+    <linearGradient
+       id="id2">
+      <stop
+         offset="0"
+         style="stop-color:white;stop-opacity:1"
+         id="stop2" />
+      <stop
+         offset="0.788"
+         style="stop-color:white;stop-opacity:0.75"
+         id="stop4" />
+      <stop
+         offset="1"
+         style="stop-color:white;stop-opacity:0"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="id1">
+      <stop
+         offset="0"
+         style="stop-color:white;stop-opacity:1"
+         id="stop9" />
+      <stop
+         offset="0.706"
+         style="stop-color:white;stop-opacity:0.82"
+         id="stop11" />
+      <stop
+         offset="1"
+         style="stop-color:white;stop-opacity:0"
+         id="stop13" />
+    </linearGradient>
+    <radialGradient
+       id="id3"
+       r="30.3457"
+       fx="108.014"
+       fy="31.7316"
+       cx="108"
+       cy="31.7"
+       gradientTransform="matrix(1.47458,0,0,0.536111,-74.8846,0.029788)"
+       xlink:href="#id1"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       id="id4"
+       r="52.2582"
+       fx="96.504"
+       fy="57.2636"
+       cx="96.5"
+       cy="57.3"
+       gradientTransform="matrix(1.20871,0,0,0.339978,-18.3617,45.7077)"
+       xlink:href="#id2"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#0084c8;stroke-width:6.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 176.596,55.2629 c 0,0 -27.938,15.1657 -86.4741,14.8997 C 31.5854,69.8966 7.37383,51.804 7.37383,51.804"
+     id="path3126"
+     sodipodi:nodetypes="czc" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#c4a000;stroke-width:6.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 1.52033,28.6582 c 0,0 30.33207,-14.368 88.86857,-14.102 58.5361,0.2661 82.7481,18.3591 82.7481,18.3591"
+     id="path875"
+     sodipodi:nodetypes="czc" />
+  <ellipse
+     cx="84.3713"
+     cy="17.0958"
+     rx="44.7466"
+     ry="16.2285"
+     transform="matrix(0.999948,-0.010187,0.057193,0.998363,0,0)"
+     style="color:#000000;fill:url(#id3);stroke-width:1.17888;stroke-linecap:round"
+     id="ellipse36" />
+  <text
+     x="62.7791"
+     y="22.7294"
+     style="color:#000000;font-style:italic;font-size:19.3px;fill:#c4a000;stroke-width:0.24px"
+     id="text38">Cube</text>
+  <ellipse
+     cx="98.2808"
+     cy="65.187"
+     rx="63.2"
+     ry="17.8"
+     transform="matrix(0.999906,0.0137,-0.005861,0.999983,0,0)"
+     style="color:#000000;fill:url(#id4);stroke-width:1.65;stroke-linecap:round"
+     id="ellipse40" />
+  <text
+     x="50.0292"
+     y="73.0579"
+     style="color:#000000;font-style:italic;font-size:19.3px;fill:#0084c8;stroke-width:0.24px"
+     id="text42">Cube Root</text>
+  <path
+     style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#c4a000;stroke-width:6.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+     d="m 159.436,12.1616 c 0,0 8.514,13.0201 18.358,24.4787 -12.982,-1.5461 -28.204,1.5964 -28.204,1.5964"
+     id="path1676"
+     sodipodi:nodetypes="ccc" />
+  <path
+     style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#0084c8;stroke-width:6.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+     d="m 21.6075,74.9552 c 0,0 -8.514,-13.021 -18.35797,-24.479 12.98197,1.546 28.20397,-1.597 28.20397,-1.597"
+     id="path3128"
+     sodipodi:nodetypes="ccc" />
+</svg>

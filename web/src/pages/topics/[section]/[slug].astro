@@ -139,6 +139,24 @@ const sourceLabel = hasTopicPage(topic.slug)
       <p class="mc-topic__source">
         <a href={sourceHref} target="_blank" rel="noopener">{sourceLabel} ↗</a>
       </p>
+      {
+        t && (
+          <div
+            class="mc-readbar"
+            data-reading-bar
+            data-topic-title={t.title}
+            data-topic-slug={topic.slug}
+            data-topic-section={section.title}
+            data-topic-href={`/topics/${section.slug}/${topic.slug}/`}
+          >
+            <span class="mc-readbar__stat" data-reading-status>尚未开始记录</span>
+            <button type="button" class="mc-readbar__finish" data-reading-finish hidden>
+              标记学完
+            </button>
+            <a class="mc-readbar__link" href="/progress/">学习进度 →</a>
+          </div>
+        )
+      }
     </header>
 
     {
@@ -419,53 +437,8 @@ const sourceLabel = hasTopicPage(topic.slug)
     initMifWidgets();
   </script>
   <script>
-    // 本机阅读进度：按滚动位置记下这篇读到百分之几，首页「继续阅读」读它。
-    import { recordReading } from '../../../scripts/progress';
-
-    const article = document.querySelector<HTMLElement>('[data-topic-id]');
-    const topicId = article?.dataset.topicId;
-
-    if (article && topicId) {
-      const compute = () => {
-        const rect = article.getBoundingClientRect();
-        const viewport = window.innerHeight;
-        const top = rect.top + window.scrollY;
-        const start = top;
-        const end = top + rect.height - viewport;
-        let percent: number;
-        if (end <= start) {
-          // 整篇一屏放得下：看到大半就算读完
-          const visible =
-            Math.min(top + rect.height, window.scrollY + viewport) -
-            Math.max(top, window.scrollY);
-          percent = visible >= rect.height * 0.6 ? 100 : (visible / Math.max(rect.height, 1)) * 100;
-        } else {
-          percent = ((window.scrollY - start) / (end - start)) * 100;
-        }
-        return Math.min(100, Math.max(0, Math.round(percent)));
-      };
-
-      const initial = Math.max(1, compute());
-      recordReading(topicId, initial);
-
-      let last = initial;
-      let ticking = false;
-      const flush = () => {
-        ticking = false;
-        const percent = compute();
-        if (percent <= last) return;
-        last = percent;
-        recordReading(topicId, percent);
-      };
-      const onScroll = () => {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(flush);
-      };
-
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll);
-      window.addEventListener('pagehide', () => recordReading(topicId, compute()));
-    }
+    // 本机学习进度：记下每篇读到哪、累计学了多久、每次学习时间点。
+    import { initReadingTracker } from '../../../scripts/reading-tracker';
+    initReadingTracker();
   </script>
 </Base>

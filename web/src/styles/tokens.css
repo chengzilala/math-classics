@@ -1,182 +1,180 @@
 /* 设计语言 token · 唯一真源
    规则见项目根 DESIGN.md；双主题只换值不换名。
-   默认（浅色）= 数学乐式「简笔风趣卡通风」：奶油纸底 + 圆润粗体 + 大圆角粗描边 + 错位硬阴影
-   深色（data-style="a"）= 同一套卡通骨架的「黑板夜灯」配色，只换颜色值。 */
+   默认（浅色）= Polypad 式清爽阅读风：纯白底 + 深灰墨字 + 细线卡片 + 主蓝点睛
+   深色（data-style="a"）= 同一套骨架的深靛配色，只换颜色值。 */
 :root {
   color-scheme: light;
 
   /* —— 三处主变量 —— */
-  --accent: #2f7ad6;
-  --font: ui-rounded, "Hiragino Maru Gothic ProN", "Chalkboard SE", "Comic Sans MS",
-    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  --r: 16px;
+  --accent: #0f82f2;
+  --font: "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --r: 9px;
 
-  /* —— 字体家族（标题用圆体/手写感，读起来不严肃） —— */
-  --font-serif: "Yuanti SC", "HanziPen SC", "Hannotate SC", ui-rounded,
-    "Hiragino Maru Gothic ProN", "Chalkboard SE", "Comic Sans MS", "PingFang SC",
-    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  --font-label: ui-rounded, "Chalkboard SE", "Comic Sans MS", "PingFang SC",
-    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  /* —— 字体家族（全站一套无衬线，标题靠字号与字重拉层级） —— */
+  --font-serif: "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --font-label: "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
 
   /* —— 骨架 —— */
   --wrap: 1160px;
   --text: 44rem;
   --gutter: clamp(20px, 4vw, 48px);
-  --nav-h: 68px;
-  --r-sm: 10px;
-  --r-lg: 22px;
+  --nav-h: 64px;
+  --r-sm: 6px;
+  --r-lg: 12px;
   --r-pill: 999px;
-  --r-control: 12px;
+  --r-control: 8px;
   --ease: cubic-bezier(.2, .7, .2, 1);
   --dur-fast: 150ms;
   --dur: 250ms;
   --dur-slow: 450ms;
-  --blur: 14px;
+  --blur: 0px;
 
-  /* —— 表面与文字（浅色默认：奶油纸 + 墨棕字） —— */
-  --bg: #fffdf5;
-  --bg-2: #fff4d9;
+  /* —— 表面与文字（纯白底 + 深灰墨字） —— */
+  --bg: #ffffff;
+  --bg-2: #f7f7f8;
   --panel: #ffffff;
-  --panel-2: #fffbe9;
-  --fg: #2a241c;
-  --fg-2: #51483c;
-  --muted: #8a7d68;
-  --line: #efe2c6;
-  --line-strong: #b9a98a;
-  --outline: #332e26;
-  --shadow-pop: 4px 4px 0 rgba(51, 46, 38, 0.16);
-  --shadow-pop-strong: 6px 7px 0 rgba(51, 46, 38, 0.22);
-  --accent-2: #1d5ea8;
-  --accent-soft: #e7f1ff;
+  --panel-2: #f7f7f8;
+  --fg: #3a3645;
+  --fg-2: #3a3645;
+  --muted: #77738a;
+  --line: #e6e4ec;
+  --line-strong: #c9c6d4;
+  --outline: #dcd9e6;
+  --shadow-pop: none;
+  --shadow-pop-strong: none;
+  --accent-2: #0a6fdc;
+  --accent-soft: #e9f3fe;
   --on-accent: #ffffff;
-  --topbar-bg: rgba(255, 253, 245, 0.9);
-  --topbar-scrolled: rgba(255, 253, 245, 0.98);
+  --topbar-bg: #ffffff;
+  --topbar-scrolled: #ffffff;
+  --mark: #ffe7c2;
 
-  /* —— 卡通点缀色（只做小面积提亮：徽章 / 高亮 / 标签） —— */
-  --sun: #ffc531;
-  --coral: #ff7a59;
-  --leaf: #3cb371;
-  --grape: #8b6fe8;
-  --sky: #7cc4ff;
+  /* —— 点缀色（蓝 / 橙 / 绿 / 玫红） —— */
+  --sun: #fd8c00;
+  --coral: #cd0e66;
+  --leaf: #22ab24;
+  --grape: #7a5af8;
+  --sky: #0f82f2;
 
   /* —— 语义色（仅反馈） —— */
-  --info: #2f7ad6;
-  --ok: #2f9e5b;
-  --wrong: #d9483b;
+  --info: #0f82f2;
+  --ok: #22ab24;
+  --wrong: #cd0e66;
 
-  /* —— 排版（圆润粗标题 + 轻松字距） —— */
-  --head-weight: 800;
-  --head-track: 0.01em;
+  /* —— 排版（中等字重标题 + 零字距） —— */
+  --head-weight: 500;
+  --head-track: 0;
   --brand-size: 20px;
-  --brand-track: 0.02em;
+  --brand-track: 0.01em;
   --eyebrow-weight: 700;
-  --eyebrow-track: 0.06em;
+  --eyebrow-track: 0.12em;
   --eyebrow-color: var(--accent);
   --eyebrow-dash: "";
-  --hero-size: clamp(50px, 7vw, 104px);
-  --hero-weight: 800;
-  --hero-line: 1.05;
+  --hero-size: clamp(36px, 3.6vw, 46px);
+  --hero-weight: 500;
+  --hero-line: 1.14;
   --hero-track: -0.01em;
   --hero-pad-left: 0;
-  --h2-size: clamp(28px, 3.2vw, 42px);
-  --sec-gap: 32px;
-  --section-pad: clamp(56px, 8vh, 96px);
-  --card-title-track: 0.01em;
+  --h2-size: clamp(26px, 2.4vw, 34px);
+  --sec-gap: 26px;
+  --section-pad: 50px;
+  --card-title-track: 0;
 
   /* —— 首页版式 —— */
   --hero-cols: minmax(0, 1.08fr) minmax(0, 0.92fr);
   --hero-align: end;
-  --hero-max: 1160px;
-  --hero-pt: clamp(64px, 9vh, 96px);
-  --hero-pb: clamp(48px, 7vh, 72px);
+  --hero-max: 1040px;
+  --hero-pt: 46px;
+  --hero-pb: 40px;
   --hero-gap: clamp(32px, 5vw, 64px);
-  --lead-mt: 20px;
-  --lead-size: 18px;
-  --lead-line: 1.9;
-  --stage-h: clamp(320px, 44vh, 440px);
+  --lead-mt: 10px;
+  --lead-size: 20px;
+  --lead-line: 1.55;
+  --stage-h: 340px;
   --stage-pad: 12px;
-  --stage-bg-image: radial-gradient(var(--line) 1.6px, transparent 1.6px);
+  --stage-bg-image: none;
   --stage-bg-size: 20px 20px;
   --facts-gap: 12px 26px;
   --facts-mt: 26px;
-  --facts-size: 26px;
-  --facts-weight: 800;
+  --facts-size: 30px;
+  --facts-weight: 500;
   --facts-track: 0;
   --facts-label-track: 0.04em;
-  --actions-mt: 30px;
-  --section-border-top: 2px dashed var(--line);
+  --actions-mt: 26px;
+  --section-border-top: 1px solid var(--line);
   --section-border-bottom: 0;
 
-  /* —— 卡片 / 控件（白底 + 粗描边 + 大圆角 + 硬阴影） —— */
-  --card-gap: 26px;
-  --card-min-h: 220px;
-  --card-pad: 26px 22px 20px;
+  /* —— 卡片 / 控件（白底 + 1px 细边 + 无阴影 + 小圆角） —— */
+  --card-gap: 18px;
+  --card-min-h: 0;
+  --card-pad: 22px 22px 20px;
   --card-bg: var(--panel);
-  --card-border: 2px solid var(--outline);
-  --card-border-top: 2px solid var(--outline);
-  --card-radius: 18px;
+  --card-border: 1px solid var(--line);
+  --card-border-top: 1px solid var(--line);
+  --card-radius: 10px;
   --card-hover-bg: var(--panel);
-  --card-title-size: clamp(22px, 2vw, 28px);
+  --card-title-size: clamp(19px, 1.7vw, 22px);
   --card-bracket-display: none;
   --no-font: var(--font);
   --no-size: 13px;
-  --no-weight: 800;
-  --no-opacity: 1;
+  --no-weight: 600;
+  --no-opacity: 0.55;
   --no-color: var(--fg);
   --no-top: 16px;
   --no-right: 16px;
-  --progress-radius: 999px;
+  --progress-radius: 10px;
   --progress-pad: 12px 16px;
   --btn-solid-bg: var(--accent);
   --btn-solid-color: var(--on-accent);
-  --btn-solid-border: var(--outline);
-  --btn-solid-hover-bg: var(--panel);
-  --btn-solid-hover-color: var(--accent);
-  --btn-solid-hover-border: var(--outline);
+  --btn-solid-border: transparent;
+  --btn-solid-hover-bg: var(--accent-2);
+  --btn-solid-hover-color: var(--on-accent);
+  --btn-solid-hover-border: transparent;
   --step-radius: 999px;
   --step-font: var(--font);
   --step-bg: var(--sun);
-  --step-border: 2px solid var(--outline);
+  --step-border: 1px solid var(--outline);
   --footer-align: left;
   --footer-main-cols: minmax(0, 0.8fr) minmax(0, 1.2fr);
   --footer-legal-justify: space-between;
   --footer-big-size: clamp(30px, 3.4vw, 44px);
-  --footer-big-weight: 800;
+  --footer-big-weight: 500;
   --footer-big-track: 0.01em;
   --footer-big-pad: 0;
   --footer-big-color: var(--fg);
 }
 
-/* 深色（黑板夜灯）：同一套卡通骨架，只换颜色值 */
+/* 深色（深靛）：同一套骨架，只换颜色值 */
 html[data-style="a"] {
   color-scheme: dark;
-  --accent: #ffd166;
-  --accent-2: #ffe39b;
-  --accent-soft: #3a3524;
-  --on-accent: #23201b;
+  --accent: #4ea1ff;
+  --accent-2: #77b8ff;
+  --accent-soft: #1d3152;
+  --on-accent: #ffffff;
 
-  --bg: #1e2430;
-  --bg-2: #262d3c;
-  --panel: #2b3343;
-  --panel-2: #333c4f;
-  --fg: #f6f1e4;
-  --fg-2: #d3d9e6;
-  --muted: #9aa5ba;
-  --line: #3a4356;
-  --line-strong: #66738c;
-  --outline: #0d111a;
-  --shadow-pop: 4px 4px 0 rgba(0, 0, 0, 0.35);
-  --shadow-pop-strong: 6px 7px 0 rgba(0, 0, 0, 0.45);
-  --topbar-bg: rgba(30, 36, 48, 0.9);
-  --topbar-scrolled: rgba(30, 36, 48, 0.97);
+  --bg: #171b26;
+  --bg-2: #1d2231;
+  --panel: #1f2533;
+  --panel-2: #252c3d;
+  --fg: #e9e7f0;
+  --fg-2: #c9c6d6;
+  --muted: #9390a8;
+  --line: #2e3547;
+  --line-strong: #4a536b;
+  --outline: #3a4358;
+  --shadow-pop: none;
+  --shadow-pop-strong: none;
+  --topbar-bg: #171b26;
+  --topbar-scrolled: #171b26;
+  --mark: #37507a;
 
-  --sun: #ffd166;
-  --coral: #ff8a6b;
-  --leaf: #6fd08c;
-  --grape: #b39cff;
-  --sky: #7cc4ff;
+  --sun: #fd8c00;
+  --coral: #ff6aa8;
+  --leaf: #22ab24;
+  --grape: #9b85ff;
+  --sky: #4ea1ff;
 
-  --info: #7cc4ff;
-  --ok: #6fd08c;
-  --wrong: #ff8a6b;
+  --info: #4ea1ff;
+  --ok: #22ab24;
+  --wrong: #ff6aa8;
 }

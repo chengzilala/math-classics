@@ -1,0 +1,581 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="537.49158"
+   height="244.90704"
+   version="1.1"
+   style="font-size:15.1px;font-family:'Comic Sans MS';fill:none;stroke-width:2.37"
+   id="svg5998"
+   sodipodi:docname="system-linear-types.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview6000"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="2.8284271"
+     inkscape:cx="135.94128"
+     inkscape:cy="228.57227"
+     inkscape:window-width="1422"
+     inkscape:window-height="719"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5998" />
+  <defs
+     id="defs5770">
+    <marker
+       id="id1"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="stroke:#000000;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path5767" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Arrow52784"
+       markerWidth="5.8874264"
+       markerHeight="6.6094756"
+       viewBox="0 0 5.8874262 6.6094758"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid"
+       id="Arrow52784">
+      <path
+         transform="scale(0.5)"
+         style="fill:#145c94;fill-opacity:1;fill-rule:evenodd;stroke:#145c94;stroke-width:1pt;stroke-opacity:1"
+         d="m 6,0 c -3,1 -7,3 -9,5 0,0 0,-4 2,-5 -2,-1 -2,-5 -2,-5 2,2 6,4 9,5 z"
+         id="path14132" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Arrow55325"
+       markerWidth="5.8874264"
+       markerHeight="6.6094756"
+       viewBox="0 0 5.8874262 6.6094758"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid"
+       id="Arrow55325">
+      <path
+         transform="scale(0.5)"
+         style="fill:#145c94;fill-opacity:1;fill-rule:evenodd;stroke:#145c94;stroke-width:1pt;stroke-opacity:1"
+         d="m 6,0 c -3,1 -7,3 -9,5 0,0 0,-4 2,-5 -2,-1 -2,-5 -2,-5 2,2 6,4 9,5 z"
+         id="path14135" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Arrow57174"
+       markerWidth="5.8874264"
+       markerHeight="6.6094756"
+       viewBox="0 0 5.8874262 6.6094758"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid"
+       id="Arrow57174">
+      <path
+         transform="scale(0.5)"
+         style="fill:#145c94;fill-opacity:1;fill-rule:evenodd;stroke:#145c94;stroke-width:1pt;stroke-opacity:1"
+         d="m 6,0 c -3,1 -7,3 -9,5 0,0 0,-4 2,-5 -2,-1 -2,-5 -2,-5 2,2 6,4 9,5 z"
+         id="path14138" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Arrow54120"
+       markerWidth="5.8874264"
+       markerHeight="6.6094756"
+       viewBox="0 0 5.8874262 6.6094758"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid"
+       id="Arrow54120">
+      <path
+         transform="scale(0.5)"
+         style="fill:#145c94;fill-opacity:1;fill-rule:evenodd;stroke:#145c94;stroke-width:1pt;stroke-opacity:1"
+         d="m 6,0 c -3,1 -7,3 -9,5 0,0 0,-4 2,-5 -2,-1 -2,-5 -2,-5 2,2 6,4 9,5 z"
+         id="path14141" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Arrow59670"
+       markerWidth="5.8874264"
+       markerHeight="6.6094756"
+       viewBox="0 0 5.8874262 6.6094758"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid"
+       id="Arrow59670">
+      <path
+         transform="scale(0.5)"
+         style="fill:#145c94;fill-opacity:1;fill-rule:evenodd;stroke:#145c94;stroke-width:1pt;stroke-opacity:1"
+         d="m 6,0 c -3,1 -7,3 -9,5 0,0 0,-4 2,-5 -2,-1 -2,-5 -2,-5 2,2 6,4 9,5 z"
+         id="path14144" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Arrow54690"
+       markerWidth="5.8874264"
+       markerHeight="6.6094756"
+       viewBox="0 0 5.8874262 6.6094758"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid"
+       id="Arrow54690">
+      <path
+         transform="scale(0.5)"
+         style="fill:#145c94;fill-opacity:1;fill-rule:evenodd;stroke:#145c94;stroke-width:1pt;stroke-opacity:1"
+         d="m 6,0 c -3,1 -7,3 -9,5 0,0 0,-4 2,-5 -2,-1 -2,-5 -2,-5 2,2 6,4 9,5 z"
+         id="path14147" />
+    </marker>
+  </defs>
+  <g
+     id="g7288"
+     transform="translate(216.58178,-79.096793)">
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,229.67623 H -80.391088"
+       id="path10" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,198.1661 H -80.391088"
+       id="path12" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,292.69647 H -80.391088"
+       id="path18" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,261.18635 H -80.391088"
+       id="path20" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,245.48986 H -80.391088"
+       id="path24" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,213.97973 H -80.391088"
+       id="path26" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,182.46961 H -80.391088"
+       id="path28" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,276.99998 H -80.391088"
+       id="path34" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -159.22833,292.69647 V 182.35248"
+       id="path38" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -190.7398,292.69647 V 182.35248"
+       id="path40" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -96.205398,292.69647 V 182.35248"
+       id="path46" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -127.71686,292.69647 V 182.35248"
+       id="path48" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -143.53117,292.69647 V 182.35248"
+       id="path52" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -175.04264,292.69647 V 182.35248"
+       id="path54" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.5541,292.69647 V 182.35248"
+       id="path56" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -80.391088,292.69647 V 182.35248"
+       id="path60" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -111.90256,292.69647 V 182.35248"
+       id="path62" />
+  </g>
+  <g
+     id="g8155"
+     transform="translate(397.33178,-79.096793)">
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,229.67623 H -80.391088"
+       id="path8121" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,198.1661 H -80.391088"
+       id="path8123" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,292.69647 H -80.391088"
+       id="path8125" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,261.18635 H -80.391088"
+       id="path8127" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,245.48986 H -80.391088"
+       id="path8129" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,213.97973 H -80.391088"
+       id="path8131" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,182.46961 H -80.391088"
+       id="path8133" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,276.99998 H -80.391088"
+       id="path8135" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -159.22833,292.69647 V 182.35248"
+       id="path8137" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -190.7398,292.69647 V 182.35248"
+       id="path8139" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -96.205398,292.69647 V 182.35248"
+       id="path8141" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -127.71686,292.69647 V 182.35248"
+       id="path8143" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -143.53117,292.69647 V 182.35248"
+       id="path8145" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -175.04264,292.69647 V 182.35248"
+       id="path8147" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.5541,292.69647 V 182.35248"
+       id="path8149" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -80.391088,292.69647 V 182.35248"
+       id="path8151" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -111.90256,292.69647 V 182.35248"
+       id="path8153" />
+  </g>
+  <g
+     id="g8197"
+     transform="translate(590.08178,-79.096793)">
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,229.67623 H -80.391088"
+       id="path8163" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,198.1661 H -80.391088"
+       id="path8165" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,292.69647 H -80.391088"
+       id="path8167" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,261.18635 H -80.391088"
+       id="path8169" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,245.48986 H -80.391088"
+       id="path8171" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,213.97973 H -80.391088"
+       id="path8173" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,182.46961 H -80.391088"
+       id="path8175" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.20267,276.99998 H -80.391088"
+       id="path8177" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -159.22833,292.69647 V 182.35248"
+       id="path8179" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -190.7398,292.69647 V 182.35248"
+       id="path8181" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -96.205398,292.69647 V 182.35248"
+       id="path8183" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -127.71686,292.69647 V 182.35248"
+       id="path8185" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -143.53117,292.69647 V 182.35248"
+       id="path8187" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -175.04264,292.69647 V 182.35248"
+       id="path8189" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -206.5541,292.69647 V 182.35248"
+       id="path8191" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -80.391088,292.69647 V 182.35248"
+       id="path8193" />
+    <path
+       style="font-size:11.3px;font-family:'Comic Sans MS';fill:none;stroke:#808080;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.297398"
+       d="M -111.90256,292.69647 V 182.35248"
+       id="path8195" />
+  </g>
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#145c94;stroke-width:1;stroke-dasharray:none;marker-end:url(#Arrow54690)"
+     d="M 180.5,197.81405 H 324.1"
+     id="path5814" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#145c94;stroke-width:1;stroke-dasharray:none;marker-end:url(#Arrow59670)"
+     d="m 222.1,222.89577 v -107.249"
+     id="path5816" />
+  <text
+     x="312.99997"
+     y="209.0141"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#145c94;stroke-width:0.5px"
+     id="text5818">x</text>
+  <text
+     x="210.89999"
+     y="122.81402"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#145c94;stroke-width:0.5px"
+     id="text5820">y</text>
+  <path
+     style="color:#000000;overflow:visible;stroke:#0169c9;stroke-width:1.32099"
+     d="M 186.47015,202.75965 329.28471,109.27431"
+     id="path5822" />
+  <path
+     style="color:#000000;overflow:visible;fill:#f44800;stroke:#f44800;stroke-width:1.328;stroke-dasharray:none"
+     d="m 245.90343,105.99546 29.7726,102.75604"
+     id="path5824" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#145c94;stroke-width:1;stroke-dasharray:none;marker-end:url(#Arrow54120)"
+     d="M 373,197.81405 H 516.6"
+     id="path5868" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#145c94;stroke-width:1;stroke-dasharray:none;marker-end:url(#Arrow57174)"
+     d="M 414.7,222.27234 V 115.63971"
+     id="path5870" />
+  <text
+     x="505.59995"
+     y="209.0141"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#145c94;stroke-width:0.5px"
+     id="text5872">x</text>
+  <text
+     x="403.49997"
+     y="122.81402"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#145c94;stroke-width:0.5px"
+     id="text5874">y</text>
+  <path
+     style="color:#000000;overflow:visible;stroke:#f44800;stroke-width:1.33;stroke-dasharray:none"
+     d="m 382.5,215.91405 154.6,-101.2"
+     id="path5876" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#145c94;stroke-width:1;stroke-dasharray:none;marker-end:url(#Arrow55325)"
+     d="M 0,197.81405 H 143.6"
+     id="path5920" />
+  <path
+     style="fill:none;fill-opacity:0.75;stroke:#145c94;stroke-width:1;stroke-dasharray:none;marker-end:url(#Arrow52784)"
+     d="M 41.6,224.14263 V 115.6609"
+     id="path5922" />
+  <text
+     x="132.49997"
+     y="209.0141"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#145c94;stroke-width:0.5px"
+     id="text5924">x</text>
+  <text
+     x="30.399998"
+     y="122.81402"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#145c94;stroke-width:0.5px"
+     id="text5926">y</text>
+  <path
+     style="color:#000000;overflow:visible;stroke:#0169c9;stroke-width:1.267;stroke-dasharray:none"
+     d="M 9.3827172,215.94045 157.15957,119.20683"
+     id="path5928" />
+  <path
+     style="color:#000000;overflow:visible;fill:#f44800;stroke:#f44800;stroke-width:1.248;stroke-dasharray:none"
+     d="M 47.461826,218.03651 160.96902,143.70864"
+     id="path5930" />
+  <text
+     x="316.99997"
+     y="179.11407"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.9px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#f0a513;stroke-width:1.25"
+     id="text5932">intersect</text>
+  <path
+     style="color:#000000;overflow:visible;fill:#f0a513;stroke-width:2.65"
+     d="m 269.9,158.71405 c 0.1,0 0.3,0 0.4,0.1 0.1,0 0.3,0.1 0.4,0.1 0.1,0 0.3,0.1 0.4,0.1 0.1,0 0.3,0.1 0.4,0.1 0.1,0.1 0.3,0.1 0.4,0.1 0.1,0 0.3,0.1 0.4,0.1 0.1,0.1 0.3,0.1 0.4,0.1 0.2,0 0.3,0.1 0.4,0.1 0.2,0 0.3,0.1 0.4,0.2 0.2,0 0.3,0.1 0.4,0.2 0.2,0.1 0.3,0.1 0.5,0.2 0.2,0.1 0.3,0.2 0.4,0.2 0.1,0.1 0.3,0.2 0.4,0.2 0.1,0.1 0.3,0.2 0.4,0.2 0.1,0.1 0.3,0.2 0.4,0.3 0.1,0.1 0.2,0.2 0.4,0.3 0.1,0.1 0.2,0.2 0.4,0.3 0.1,0.1 0.2,0.2 0.4,0.3 0.1,0.1 0.2,0.3 0.3,0.4 0.1,0.1 0.2,0.3 0.3,0.4 0.1,0.1 0.2,0.3 0.3,0.4 0.1,0.2 0.2,0.3 0.3,0.5 0.1,0.2 0.2,0.3 0.3,0.5 0.1,0.2 0.2,0.3 0.3,0.5 0.1,0.2 0.2,0.3 0.2,0.5 0.1,0.2 0.2,0.3 0.2,0.5 0.1,0.2 0.1,0.3 0.2,0.5 0.1,0.1 0.1,0.3 0.2,0.4 0.1,0.1 0.1,0.3 0.2,0.4 0.1,0.1 0.1,0.3 0.2,0.4 0.1,0.1 0.1,0.3 0.2,0.4 0.1,0.1 0.1,0.2 0.2,0.4 0.1,0.1 0.2,0.3 0.2,0.4 0.1,0.1 0.2,0.3 0.2,0.4 0.1,0.1 0.2,0.2 0.2,0.3 0.1,0.1 0.1,0.2 0.2,0.3 0.1,0.1 0.1,0.2 0.2,0.3 0.1,0.1 0.2,0.2 0.2,0.3 0.1,0.1 0.2,0.2 0.2,0.3 0.1,0.1 0.2,0.2 0.2,0.3 0.1,0.1 0.2,0.2 0.3,0.3 0.1,0.1 0.2,0.2 0.3,0.3 0.1,0.1 0.2,0.2 0.3,0.3 0.1,0.1 0.2,0.2 0.3,0.3 0.1,0.1 0.2,0.2 0.3,0.2 0.1,0.1 0.2,0.2 0.3,0.2 0.1,0.1 0.2,0.1 0.3,0.2 0.1,0.1 0.2,0.1 0.3,0.2 0.1,0.1 0.2,0.1 0.3,0.2 0.1,0.1 0.2,0.1 0.3,0.2 0.1,0 0.2,0.1 0.3,0.1 0.1,0 0.2,0.1 0.3,0.1 0.1,0 0.2,0.1 0.3,0.1 0.1,0 0.2,0.1 0.3,0.1 0.1,0 0.2,0.1 0.3,0.1 0.1,0 0.2,0.1 0.3,0.1 0.1,0 0.2,0.1 0.3,0.1 0.1,0 0.2,0.1 0.3,0.1 0.1,0 0.2,0.1 0.3,0.1 0.1,0.1 0.2,0.1 0.3,0.1 0.1,0 0.2,0 0.2,0.1 0.1,0 0.1,0 0.2,0.1 0.1,0 0.2,0 0.2,0.1 0.1,0 0.1,0 0.2,0.1 0,0 0.1,0 0.2,0 0,0 0.1,0 0.1,0 0.1,0 0.1,0 0.1,0 0,0 0.1,0.1 0.1,0.1 0,0 -0.8,1.7 -0.8,1.7 v 0 c 0,0 0.1,0.1 0.1,0 -0.1,0 -0.1,0 -0.1,0 0,0 -0.1,0 -0.1,0 -0.1,0 -0.1,0 -0.2,0 -0.1,0 -0.1,0 -0.2,-0.1 -0.1,0 -0.1,-0.1 -0.2,-0.1 -0.1,0 -0.2,0 -0.3,-0.1 -0.1,0 -0.2,-0.1 -0.3,-0.1 -0.1,0 -0.2,-0.1 -0.3,-0.1 -0.1,0 -0.2,-0.1 -0.3,-0.1 -0.1,0 -0.2,-0.1 -0.3,-0.1 -0.1,-0.1 -0.2,-0.1 -0.3,-0.1 -0.1,0 -0.2,-0.1 -0.3,-0.1 -0.1,-0.1 -0.2,-0.1 -0.3,-0.1 -0.1,0 -0.2,-0.1 -0.3,-0.1 -0.1,0 -0.2,-0.1 -0.3,-0.1 -0.1,0 -0.2,-0.1 -0.4,-0.2 -0.1,0 -0.2,-0.1 -0.4,-0.2 -0.1,-0.1 -0.2,-0.1 -0.3,-0.2 -0.1,-0.1 -0.2,-0.1 -0.4,-0.2 -0.1,-0.1 -0.2,-0.2 -0.3,-0.2 -0.1,-0.1 -0.2,-0.2 -0.3,-0.2 -0.1,-0.1 -0.2,-0.2 -0.3,-0.3 -0.1,-0.1 -0.2,-0.2 -0.4,-0.3 -0.1,-0.1 -0.2,-0.2 -0.3,-0.3 -0.1,-0.1 -0.2,-0.2 -0.3,-0.3 -0.1,-0.1 -0.2,-0.2 -0.3,-0.3 -0.1,-0.1 -0.2,-0.2 -0.3,-0.4 -0.1,-0.1 -0.2,-0.2 -0.3,-0.3 -0.1,-0.1 -0.2,-0.2 -0.2,-0.3 -0.1,-0.1 -0.2,-0.2 -0.3,-0.3 -0.1,-0.1 -0.2,-0.2 -0.3,-0.4 -0.1,-0.1 -0.2,-0.2 -0.2,-0.4 -0.1,-0.1 -0.2,-0.2 -0.2,-0.4 -0.1,-0.1 -0.2,-0.3 -0.3,-0.4 -0.1,-0.1 -0.2,-0.3 -0.2,-0.4 -0.1,-0.1 -0.2,-0.3 -0.2,-0.4 -0.1,-0.1 -0.1,-0.3 -0.2,-0.4 -0.1,-0.1 -0.2,-0.3 -0.2,-0.4 -0.1,-0.1 -0.1,-0.3 -0.2,-0.4 -0.1,-0.1 -0.1,-0.3 -0.2,-0.4 -0.1,-0.1 -0.1,-0.3 -0.2,-0.4 -0.1,-0.2 -0.1,-0.3 -0.2,-0.5 -0.1,-0.1 -0.1,-0.3 -0.2,-0.4 -0.1,-0.1 -0.1,-0.3 -0.2,-0.4 -0.1,-0.1 -0.2,-0.3 -0.2,-0.4 -0.1,-0.1 -0.2,-0.3 -0.2,-0.4 -0.1,-0.1 -0.2,-0.2 -0.3,-0.4 -0.1,-0.1 -0.2,-0.2 -0.2,-0.3 -0.1,-0.1 -0.2,-0.2 -0.2,-0.3 -0.1,-0.1 -0.2,-0.2 -0.3,-0.3 -0.1,-0.1 -0.2,-0.2 -0.3,-0.2 -0.1,-0.1 -0.2,-0.2 -0.3,-0.2 -0.1,-0.1 -0.2,-0.1 -0.3,-0.2 -0.1,-0.1 -0.2,-0.1 -0.3,-0.2 -0.1,-0.1 -0.2,-0.1 -0.3,-0.2 -0.1,-0.1 -0.2,-0.1 -0.4,-0.2 -0.1,-0.1 -0.2,-0.1 -0.4,-0.2 -0.1,0 -0.3,-0.1 -0.4,-0.1 -0.1,0 -0.3,-0.1 -0.4,-0.1 -0.1,-0.1 -0.3,-0.1 -0.4,-0.1 -0.2,0 -0.3,-0.1 -0.4,-0.1 -0.1,-0.1 -0.3,-0.1 -0.4,-0.1 -0.1,0 -0.3,-0.1 -0.4,-0.1 -0.1,-0.1 -0.3,-0.1 -0.4,-0.1 -0.1,0 -0.2,-0.1 -0.4,-0.1 -0.1,0 -0.2,0 -0.3,-0.1 -0.1,0 -0.2,0 -0.3,0 0,0 0.2,-1.9 0.2,-1.9 z"
+     id="path5934" />
+  <path
+     style="color:#000000;overflow:visible;fill:#f0a513;stroke-width:2.65"
+     d="m 267.8,157.51405 c 0.1,0 0.2,0 0.3,0.1 0.1,0.1 0.3,0.1 0.4,0.1 0.1,0 0.3,0.1 0.4,0.1 0.1,0 0.3,0 0.4,0.1 0.2,0.1 0.3,0.1 0.5,0.1 0.2,0 0.4,0 0.5,0 0.2,0 0.4,0 0.6,0.1 0.2,0 0.4,0 0.5,0 0.2,0 0.4,0 0.6,0.1 0.2,0 0.4,0 0.6,0 0.2,0 0.3,0 0.5,0 0.2,0 0.3,0 0.5,0 0.1,0 0.3,0 0.4,0 0.1,0 0.3,0 0.4,0 0.1,0 0.3,0 0.4,0 0.1,0 0.2,0 0.3,0 0.1,0 0.2,0 0.3,-0.1 0.1,0 0.2,0 0.3,0 0,0 0.1,0 0.1,0 0.1,0 0.1,0 0.2,-0.1 0.1,0 0.1,0 0.2,-0.1 0.1,0 0.1,0 0.2,-0.1 0.1,0 0.1,0 0.2,-0.1 0,0 0.1,0 0.2,-0.1 0,0 0.1,-0.1 0.2,-0.1 0.1,0 0.1,0 0.1,0 0.1,0 0,0 0,0 0,0 0,0 0,0 0,0 0.1,0 0.1,-0.1 0.1,0 0.1,0 0.1,-0.1 0,0 0.1,0 0.1,-0.1 0,0 0.8,1.7 0.8,1.7 v 0 c 0,0 0.1,0 0.1,0 0,0 -0.1,0 -0.1,0.1 0,0.1 -0.1,0.1 -0.1,0.1 -0.1,0 -0.1,0.1 -0.2,0.1 -0.1,0 -0.1,0.1 -0.2,0.1 0,0 -0.1,0.1 -0.1,0.1 0,0 -0.1,0 -0.1,0 0,0 -0.1,0 -0.2,0.1 -0.1,0 -0.2,0.1 -0.2,0.1 -0.1,0 -0.1,0.1 -0.2,0.1 -0.1,0 -0.2,0.1 -0.2,0.1 -0.1,0 -0.2,0.1 -0.3,0.1 -0.1,0 -0.2,0.1 -0.4,0.1 -0.1,0 -0.2,0 -0.3,0 -0.1,0 -0.2,0 -0.4,0 -0.1,0 -0.3,0 -0.4,0 -0.1,0 -0.3,0 -0.4,0 -0.2,0 -0.3,0 -0.5,0 -0.2,0 -0.3,0 -0.5,0 -0.2,0 -0.3,0 -0.5,0 -0.2,0 -0.4,0 -0.5,0 -0.2,0 -0.4,0 -0.6,0 -0.2,0 -0.4,0 -0.6,0 -0.2,0 -0.4,0 -0.6,0 -0.2,0 -0.4,-0.1 -0.5,-0.1 -0.2,0 -0.4,0 -0.6,-0.1 -0.2,0 -0.4,0 -0.6,-0.1 -0.2,0 -0.3,0 -0.5,-0.1 -0.2,0 -0.3,-0.1 -0.5,-0.1 -0.1,0 -0.3,-0.1 -0.4,-0.1 -0.1,0 -0.3,-0.1 -0.4,-0.1 0,0 0.6,-1.8 0.6,-1.8 z"
+     id="path5936" />
+  <path
+     style="color:#000000;overflow:visible;fill:#f0a513;stroke-width:2.65"
+     d="m 268.7,157.71405 c 0.1,0 0.2,0.1 0.3,0.1 0.1,0.1 0.2,0.1 0.4,0.2 0.1,0.1 0.3,0.1 0.4,0.2 0.1,0.1 0.3,0.1 0.4,0.2 0.1,0.1 0.3,0.2 0.4,0.3 0.1,0.1 0.3,0.2 0.4,0.3 0.1,0.1 0.2,0.2 0.3,0.3 0.1,0.1 0.2,0.2 0.3,0.3 0.1,0.1 0.2,0.2 0.3,0.3 0.1,0.1 0.2,0.2 0.3,0.3 0.1,0.1 0.2,0.2 0.3,0.4 0.1,0.1 0.2,0.3 0.3,0.4 0.1,0.1 0.2,0.3 0.2,0.4 0.1,0.1 0.2,0.2 0.2,0.3 0.1,0.1 0.1,0.2 0.2,0.3 0.1,0.1 0.1,0.2 0.2,0.4 0.1,0.1 0.1,0.2 0.2,0.3 0.1,0.1 0.1,0.2 0.2,0.3 0,0.1 0.1,0.2 0.2,0.3 0,0.1 0.1,0.2 0.1,0.3 0,0.1 0.1,0.2 0.1,0.3 0,0.1 0.1,0.2 0.1,0.3 0,0.1 0,0.2 0.1,0.3 0,0.1 0.1,0.2 0.1,0.2 0,0.1 0,0.2 0,0.3 0,0.1 0,0.2 0,0.3 0,0.1 0,0.2 0,0.3 0,0.1 0,0.2 0,0.2 0,0.1 0,0.2 0,0.3 0,0.1 0,0.2 0,0.2 0,0.1 0,0.1 0,0.2 0,0 0,0.1 0,0.2 0,0.1 0,0.1 0,0.1 0,0 0,0.1 0,0.1 0,0 0,0.1 0,0 0,0 -1.9,0.3 -1.9,0.3 v 0 c 0,-0.1 0,-0.1 0,-0.2 0,0 0,-0.1 0,-0.1 0,0 0,-0.1 0,-0.1 0,0 0,-0.1 0,-0.2 0,-0.1 0,-0.1 0,-0.2 0,-0.1 0,-0.1 0,-0.2 0,-0.1 0,-0.1 0,-0.2 0,-0.1 0,-0.1 0,-0.2 0,-0.1 0,-0.2 0,-0.2 0,-0.1 0,-0.1 -0.1,-0.2 0,-0.1 0,-0.1 0,-0.2 0,-0.1 0,-0.1 0,-0.2 0,-0.1 0,-0.1 -0.1,-0.2 0,-0.1 0,-0.2 -0.1,-0.2 0,-0.1 -0.1,-0.2 -0.1,-0.2 0,-0.1 -0.1,-0.2 -0.1,-0.3 0,-0.1 -0.1,-0.2 -0.1,-0.3 0,-0.1 -0.1,-0.2 -0.1,-0.3 0,-0.1 -0.1,-0.2 -0.1,-0.3 -0.1,-0.1 -0.1,-0.2 -0.2,-0.3 -0.1,-0.1 -0.1,-0.2 -0.2,-0.3 -0.1,-0.1 -0.1,-0.2 -0.2,-0.3 -0.1,-0.1 -0.1,-0.2 -0.2,-0.3 -0.1,-0.1 -0.1,-0.2 -0.2,-0.3 -0.1,-0.1 -0.2,-0.2 -0.2,-0.3 -0.1,-0.1 -0.2,-0.2 -0.2,-0.3 -0.1,-0.1 -0.1,-0.2 -0.2,-0.2 -0.1,-0.1 -0.2,-0.2 -0.3,-0.2 -0.1,-0.1 -0.2,-0.2 -0.3,-0.2 -0.1,-0.1 -0.2,-0.1 -0.3,-0.2 -0.1,-0.1 -0.2,-0.1 -0.3,-0.2 -0.1,-0.1 -0.2,-0.1 -0.3,-0.2 -0.1,0 -0.2,-0.1 -0.3,-0.1 -0.1,-0.1 -0.2,-0.1 -0.3,-0.1 -0.1,0 -0.2,-0.1 -0.3,-0.1 0,0 0.7,-1.8 0.7,-1.8 z"
+     id="path5938" />
+  <text
+     x="296.84134"
+     y="387.72922"
+     transform="rotate(-33.6594)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.9px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#f0a513;stroke-width:1.25"
+     id="text5940">same line</text>
+  <text
+     x="-7.1586394"
+     y="199.62924"
+     transform="rotate(-33.6594)"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.9px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#f0a513;stroke-width:1.25"
+     id="text5942">parallel</text>
+  <text
+     x="456.99997"
+     y="65.21405"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#0065a4;stroke-width:2.65"
+     id="text5946">&quot;Dependent&quot;</text>
+  <text
+     x="280.09995"
+     y="64.014038"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#0065a4;stroke-width:2.65"
+     id="text5948">&quot;Independent&quot;</text>
+  <text
+     x="367.09995"
+     y="14.914062"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#0065a4;stroke-width:2.65"
+     id="text5950">&quot;Consistent&quot;</text>
+  <text
+     x="91.300018"
+     y="14.414062"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#0065a4;stroke-width:2.65"
+     id="text5952">&quot;Inconsistent&quot;</text>
+  <g
+     transform="matrix(0.5,0,0,0.5,1139.985,-556.67095)"
+     id="g5958">
+    <path
+       style="color:#000000;overflow:visible;fill:#0065a4;stroke-width:5.3"
+       d="m -1732.1,1262.6 c -8.2,8.2 -5.9,20.3 -2.6,30.1 1.4,5.2 0.9,10.7 -1,15.7 -6,-0.2 -7.6,-2.3 -5.4,-7.7 0,-11.2 -7.1,-22.2 -2,-33.4 3,-6.3 5,-13.1 10.9,-4.8 z"
+       id="path5954" />
+    <path
+       style="color:#000000;overflow:visible;fill:#0065a4;stroke-width:5.3"
+       d="m -1747.3,1292 c 7.8,8.5 11.3,20 11,31.4 -11.4,1.6 -3.1,-11 -0.9,-17.3 3.7,-6.5 8.7,-12.4 14.9,-16.6 1.7,5.5 5,6.2 -0.7,9.5 -7.6,6.6 -11.1,16.2 -13.4,25.7 -9.7,6.1 -6.1,-8.2 -8,-13.3 0.8,-7 -12.5,-13.5 -4.7,-17.9 0.5,-0.4 1.5,-1.2 1.8,-1.5 z"
+       id="path5956" />
+  </g>
+  <g
+     transform="matrix(0.5,0,0,0.5,1335.721,-556.59895)"
+     id="g5964">
+    <path
+       style="color:#000000;overflow:visible;fill:#0065a4;stroke-width:5.3"
+       d="m -1732.1,1262.6 c -8.2,8.2 -5.9,20.3 -2.6,30.1 1.4,5.2 0.9,10.7 -1,15.7 -6,-0.2 -7.6,-2.3 -5.4,-7.7 0,-11.2 -7.1,-22.2 -2,-33.4 3,-6.3 5,-13.1 10.9,-4.8 z"
+       id="path5960" />
+    <path
+       style="color:#000000;overflow:visible;fill:#0065a4;stroke-width:5.3"
+       d="m -1747.3,1292 c 7.8,8.5 11.3,20 11,31.4 -11.4,1.6 -3.1,-11 -0.9,-17.3 3.7,-6.5 8.7,-12.4 14.9,-16.6 1.7,5.5 5,6.2 -0.7,9.5 -7.6,6.6 -11.1,16.2 -13.4,25.7 -9.7,6.1 -6.1,-8.2 -8,-13.3 0.8,-7 -12.5,-13.5 -4.7,-17.9 0.5,-0.4 1.5,-1.2 1.8,-1.5 z"
+       id="path5962" />
+  </g>
+  <g
+     transform="matrix(0.5,0,0,0.5,1138.652,-380.95995)"
+     id="g5970">
+    <path
+       style="color:#000000;overflow:visible;fill:#0065a4;stroke-width:5.3"
+       d="m -1716.8,854.5 c 8.9,-19 31.3,-27.4 51.3,-24.9 24.9,1.7 53,3.1 73.8,-13.3 5.2,-4 8.7,-9.6 10.9,-15.6 6.1,1.2 7.4,4.3 3.5,9.2 -12.5,20.7 -39.3,27.6 -62,27.5 -21.5,0.7 -47.7,-7.1 -64.5,10.8 -5.8,5 -4.8,11.9 -13,6.3 z"
+       id="path5966" />
+    <path
+       style="color:#000000;overflow:visible;fill:#0065a4;stroke-width:5.3"
+       d="m -1709.2,827.8 c -1.4,9.8 0.1,20 -3.6,29.4 -9.9,-6.9 11.7,-11.4 18.8,-12.3 6.2,-1.9 9.1,0 7.9,6.5 -10,-0.2 -19.8,2.5 -28,8.4 -10.6,0.6 -1.7,-11.6 -3,-17.6 1,-5.6 -2.8,-18 6.4,-14.5 0.5,0 1,0.2 1.5,0.2 z"
+       id="path5968" />
+  </g>
+  <g
+     transform="matrix(-0.5,0,0,0.5,-406.45,-380.01695)"
+     id="g5976">
+    <path
+       style="color:#000000;overflow:visible;fill:#0065a4;stroke-width:5.3"
+       d="m -1716.8,854.5 c 8.9,-19 31.3,-27.4 51.3,-24.9 24.9,1.7 53,3.1 73.8,-13.3 5.2,-4 8.7,-9.6 10.9,-15.6 6.1,1.2 7.4,4.3 3.5,9.2 -12.5,20.7 -39.3,27.6 -62,27.5 -21.5,0.7 -47.7,-7.1 -64.5,10.8 -5.8,5 -4.8,11.9 -13,6.3 z"
+       id="path5972" />
+    <path
+       style="color:#000000;overflow:visible;fill:#0065a4;stroke-width:5.3"
+       d="m -1709.2,827.8 c -1.4,9.8 0.1,20 -3.6,29.4 -9.9,-6.9 11.7,-11.4 18.8,-12.3 6.2,-1.9 9.1,0 7.9,6.5 -10,-0.2 -19.8,2.5 -28,8.4 -10.6,0.6 -1.7,-11.6 -3,-17.6 1,-5.6 -2.8,-18 6.4,-14.5 0.5,0 1,0.2 1.5,0.2 z"
+       id="path5974" />
+  </g>
+  <g
+     id="g5982"
+     transform="translate(1991.4,-886.78595)">
+    <path
+       style="color:#000000;overflow:visible;fill:#0065a4;stroke-width:2.65"
+       d="m -1897.7,909.7 c -2.1,3 -2.9,6.8 -3.1,10.4 0.1,4.5 2.5,8.5 3.8,12.8 2.5,6.7 7.5,12.5 8.5,19.8 0.8,3.3 0.6,6.7 0.5,10.1 -0.3,5.1 -1.6,10.2 -1.4,15.4 -0.5,0.5 -1.9,10e-4 -2.8,0.1 -1.2,0.3 -0.5,-1.2 -0.7,-1.9 0.1,-4.1 1.1,-8.1 1.3,-12.2 0.4,-2.7 0.4,-5.5 0.4,-8.2 -0.5,-4.5 -2,-8.9 -4.4,-12.8 -2.4,-4.2 -4.4,-8.5 -5.9,-13.1 -1.7,-4.3 -3.4,-9 -2.1,-13.6 0.6,-3 1.4,-6.1 3.3,-8.6 1,0.6 1.9,1.3 2.9,1.9 -0.1,0 -0.3,0 -0.4,0 z"
+       id="path5978" />
+    <path
+       style="color:#000000;overflow:visible;fill:#0065a4;stroke-width:2.65"
+       d="m -1896.7,967.7 c 1.9,4 4.1,7.8 5.7,12 0.6,1.9 0.6,4 0.6,6 -0.4,-1.5 -4.6,0.3 -2.6,-2.4 1.5,-4 3,-8.1 6.3,-11 1.3,-0.7 3.2,-4.2 4.5,-2.5 0.3,0.8 2.5,1.7 1.1,2.3 -3.3,2.4 -6.2,5.5 -7.5,9.5 -0.7,2.6 -2.2,6.5 -5.3,4.5 -0.2,-2.2 0.3,-4.6 -0.9,-6.6 -1.5,-3.3 -3.3,-6.6 -4.9,-9.9 0.9,-0.6 2.1,-1.2 2.9,-1.9 z"
+       id="path5980" />
+  </g>
+  <text
+     x="256.39999"
+     y="244.61407"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:22px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#0197fd;stroke-width:2.65"
+     id="text5988">One Solution</text>
+  <text
+     x="470.30002"
+     y="244.61407"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:22px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#0197fd;stroke-width:2.65"
+     id="text5990">Solutions</text>
+  <text
+     x="403.58578"
+     y="253.13538"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:48px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#0197fd;stroke-width:2.65"
+     id="text5992">∞</text>
+  <text
+     x="72.499969"
+     y="244.61407"
+     style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:22px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';text-align:center;text-anchor:middle;overflow:visible;fill:#0197fd;stroke-width:2.65"
+     id="text5994">No Solution</text>
+</svg>

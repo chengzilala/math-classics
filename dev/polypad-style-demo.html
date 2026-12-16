@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>数学乐 · Polypad 风格字体与色彩 Demo</title>
+<style>
+  :root {
+    /* 学自 Polypad（polypad.amplify.com/cn）实测截图与计算样式 */
+    --bg: #ffffff;
+    --bg-soft: #f7f7f8;
+    --ink: #3a3645;
+    --ink-2: #20242f;
+    --muted: #77738a;
+    --line: #e6e4ec;
+    --blue: #0f82f2;
+    --blue-dark: #0a6fdc;
+    --magenta: #cd0e66;
+    --purple: #9c0d63;
+    --orange: #fd8c00;
+    --green: #22ab24;
+    --blue-bg: #e9f3fe;
+    --rose-bg: #fce9f1;
+    --orange-bg: #fff2e0;
+    --green-bg: #e8f6e9;
+    --sans: "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+    --radius: 8px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 18px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img, svg { display: block; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  /* ── 顶栏：白底 64px、细分隔线、克制按钮（照 Polypad） ── */
+  header.top {
+    position: sticky; top: 0; z-index: 30;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+  }
+  .top-inner { height: 64px; display: flex; align-items: center; gap: 24px; }
+  .brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-size: 20px; font-weight: 700; letter-spacing: .01em; text-decoration: none; }
+  .brand:hover { text-decoration: none; }
+  .brand svg { width: 28px; height: auto; color: var(--blue); }
+  .brand small { font-size: 12px; font-weight: 400; color: var(--muted); letter-spacing: .08em; margin-left: 4px; }
+  nav.main-nav { display: flex; align-items: center; gap: 26px; margin-left: 26px; font-size: 16px; color: var(--ink); }
+  nav.main-nav a { color: var(--ink); text-decoration: none; padding: 6px 0; }
+  nav.main-nav a.is-on { color: var(--blue); font-weight: 600; }
+  .top-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+  .search { display: flex; align-items: center; gap: 6px; height: 38px; padding: 0 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); font-size: 14px; min-width: 180px; background: #fff; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; height: 40px; padding: 0 16px; border-radius: 6px; font-family: inherit; font-size: 15.5px; font-weight: 500; cursor: pointer; border: 1px solid transparent; text-decoration: none; white-space: nowrap; }
+  .btn:hover { text-decoration: none; }
+  .btn-ghost { background: #fff; color: var(--ink-2); border-color: #d7d5de; }
+  .btn-ghost:hover { border-color: #b9b6c4; }
+  .btn-magenta { background: var(--purple); color: #fff; }
+  .btn-magenta:hover { background: var(--magenta); }
+  .btn-blue { background: var(--blue); color: #fff; border-radius: 999px; height: 44px; padding: 0 24px; font-size: 18px; }
+  .btn-blue:hover { background: var(--blue-dark); }
+
+  /* ── 首屏：左文案 + 右数学拼贴（Polypad 式大留白） ── */
+  .hero { padding: 62px 0 56px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr); gap: 48px; align-items: center; }
+  .hero-badge { width: 64px; height: 64px; border-radius: 14px; background: var(--blue); color: #fff; display: grid; place-items: center; margin-bottom: 26px; box-shadow: 0 6px 16px rgba(15,130,242,.25); }
+  .hero-badge svg { width: 34px; height: 34px; }
+  .hero h1 { font-size: clamp(38px, 3.3vw, 46px); line-height: 1.12; font-weight: 500; letter-spacing: -.01em; margin: 0 0 26px; color: var(--ink); }
+  .hero p { font-size: 20px; line-height: 1.55; margin: 0 0 20px; max-width: 33em; }
+  .hero .actions { display: flex; align-items: center; gap: 18px; margin-top: 30px; }
+  .hero .link-arrow { font-size: 18px; font-weight: 500; }
+  .hl { font-weight: 700; }
+  .hl-blue { color: var(--blue); } .hl-magenta { color: var(--magenta); }
+  .hl-orange { color: var(--orange); } .hl-green { color: var(--green); }
+
+  .collage { position: relative; width: 100%; aspect-ratio: 1.12 / 1; max-width: 640px; margin-left: auto; }
+  .tile { position: absolute; display: grid; place-items: center; color: #fff; font-weight: 700; box-shadow: 0 2px 0 rgba(0,0,0,.06); }
+  .t-sq { width: 72px; height: 72px; border-radius: 6px; font-size: 32px; }
+  .t-round { width: 66px; height: 66px; border-radius: 50%; font-size: 26px; }
+  .t-card { border-radius: 6px; padding: 10px 14px; font-size: 15px; color: var(--ink); background: #fff; border: 1px solid var(--line); box-shadow: 0 4px 14px rgba(58,54,69,.08); }
+  .t-card b { color: var(--magenta); }
+
+  /* ── 通用区块标题 ── */
+  .section { padding: 54px 0; }
+  .section.soft { background: var(--bg-soft); }
+  .sec-head { max-width: 720px; margin-bottom: 34px; }
+  .sec-head .kicker { font-size: 14px; font-weight: 700; letter-spacing: .14em; color: var(--blue); text-transform: uppercase; margin-bottom: 8px; }
+  .sec-head h2 { font-size: clamp(28px, 2.4vw, 34px); line-height: 1.25; font-weight: 500; margin: 0 0 12px; }
+  .sec-head p { font-size: 18px; margin: 0; color: var(--muted); }
+
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+  .feature { padding: 4px 0; }
+  .f-icon { width: 54px; height: 54px; border-radius: 12px; display: grid; place-items: center; color: #fff; font-size: 24px; font-weight: 700; margin-bottom: 16px; }
+  .feature h3 { font-size: 22px; line-height: 1.35; font-weight: 600; margin: 0 0 8px; }
+  .feature p { font-size: 17px; line-height: 1.7; margin: 0; color: var(--ink); }
+
+  /* ── 课程目录卡片 ── */
+  .cats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .cat { display: block; padding: 18px 18px 16px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); text-decoration: none; transition: .18s; }
+  .cat:hover { text-decoration: none; border-color: var(--blue); box-shadow: 0 6px 18px rgba(15,130,242,.10); transform: translateY(-2px); }
+  .cat .dot { width: 34px; height: 34px; border-radius: 8px; display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 18px; margin-bottom: 14px; }
+  .cat h4 { font-size: 19px; margin: 0 0 4px; font-weight: 600; }
+  .cat p { margin: 0; font-size: 14.5px; color: var(--muted); line-height: 1.5; }
+
+  /* ── 内容页排版示例 ── */
+  .article { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 54px; align-items: start; }
+  .article .crumb { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+  .article h1 { font-size: clamp(32px, 2.8vw, 40px); line-height: 1.2; font-weight: 500; margin: 0 0 14px; }
+  .article .lead { font-size: 20px; line-height: 1.6; margin: 0 0 26px; }
+  .article h2 { font-size: 26px; font-weight: 500; margin: 34px 0 12px; }
+  .article p { font-size: 18px; line-height: 1.75; margin: 0 0 16px; }
+  .callout { border-radius: 8px; padding: 18px 20px; margin: 18px 0; border-left: 4px solid; }
+  .callout h3 { margin: 0 0 6px; font-size: 18px; font-weight: 700; }
+  .callout p { margin: 0; font-size: 17.5px; line-height: 1.65; }
+  .c-blue { background: var(--blue-bg); border-color: var(--blue); }
+  .c-blue h3 { color: var(--blue); }
+  .c-orange { background: var(--orange-bg); border-color: var(--orange); }
+  .c-orange h3 { color: #d87300; }
+  .c-green { background: var(--green-bg); border-color: var(--green); }
+  .c-green h3 { color: #168a18; }
+  .c-magenta { background: var(--rose-bg); border-color: var(--magenta); }
+  .c-magenta h3 { color: var(--magenta); }
+  .fraction { display: inline-grid; place-items: center; vertical-align: middle; margin: 0 4px; line-height: 1.05; font-weight: 600; }
+  .fraction span:first-child { border-bottom: 2px solid currentColor; padding: 0 5px 1px; }
+  .fraction span:last-child { padding: 1px 5px 0; }
+  .aside { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; background: #fff; position: sticky; top: 84px; }
+  .aside h5 { margin: 0 0 10px; font-size: 14px; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+  .aside a { display: block; font-size: 15.5px; color: var(--ink); padding: 5px 0; }
+  .aside a.is-on { color: var(--blue); font-weight: 600; }
+
+  /* ── 字体规范速览 ── */
+  .spec { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 40px; }
+  .spec-row { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .spec-row .demo { white-space: nowrap; }
+  .spec-row .meta { font-size: 13px; color: var(--muted); font-family: ui-monospace, Menlo, monospace; white-space: nowrap; }
+  .h1-d { font-size: 42px; line-height: 1.1; font-weight: 500; }
+  .h2-d { font-size: 34px; line-height: 1.2; font-weight: 500; }
+  .h3-d { font-size: 26px; line-height: 1.3; font-weight: 500; }
+  .p20-d { font-size: 20px; line-height: 1.5; }
+  .p18-d { font-size: 18px; line-height: 1.65; }
+  .p15-d { font-size: 15.5px; line-height: 1.5; }
+  .p13-d { font-size: 13px; line-height: 1.5; color: var(--muted); }
+
+  .swatches { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+  .sw { display: flex; align-items: center; gap: 9px; border: 1px solid var(--line); border-radius: 999px; padding: 5px 13px 5px 6px; font-size: 13px; font-family: ui-monospace, Menlo, monospace; color: var(--ink); }
+  .sw i { width: 24px; height: 24px; border-radius: 50%; display: block; border: 1px solid rgba(0,0,0,.08); }
+
+  footer.foot { border-top: 1px solid var(--line); padding: 34px 0 46px; font-size: 15px; color: var(--muted); }
+  .foot-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+
+  @media (max-width: 980px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+    .collage { margin: 0 auto; }
+    .cats { grid-template-columns: repeat(2, 1fr); }
+    .article { grid-template-columns: 1fr; }
+    .aside { position: static; order: -1; }
+    nav.main-nav, .search { display: none; }
+  }
+  @media (max-width: 680px) {
+    body { font-size: 17px; }
+    .wrap { padding: 0 20px; }
+    .features { grid-template-columns: 1fr; gap: 28px; }
+    .spec { grid-template-columns: 1fr; }
+    .hero { padding-top: 40px; }
+    .hero p { font-size: 18px; }
+    .btn-magenta { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M128 90c-18-28-44-40-70-40C28 50 10 82 10 128s18 78 48 78c26 0 52-12 70-40 18 28 44 40 70 40 30 0 48-32 48-78s-18-78-48-78c-26 0-52 12-70 40zm-64 0c20 0 44 14 56 38-12 24-36 38-56 38-16 0-24-16-24-38s8-38 24-38zm128 0c16 0 24 16 24 38s-8 38-24 38c-20 0-44-14-56-38 12-24 36-38 56-38z"/></svg>
+      数学乐<small>MATH FOR FUN</small>
+    </a>
+    <nav class="main-nav">
+      <a href="#" class="is-on">首页</a>
+      <a href="#cats">课程</a>
+      <a href="#demo">读法</a>
+      <a href="#">关于</a>
+    </nav>
+    <div class="top-right">
+      <div class="search">⌕ 搜索 157 个主题</div>
+      <a class="btn btn-ghost" href="#">登录</a>
+      <a class="btn btn-magenta" href="#">开始学习</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-badge">
+        <svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M128 90c-18-28-44-40-70-40C28 50 10 82 10 128s18 78 48 78c26 0 52-12 70-40 18 28 44 40 70 40 30 0 48-32 48-78s-18-78-48-78c-26 0-52 12-70 40zm-64 0c20 0 44 14 56 38-12 24-36 38-56 38-16 0-24-16-24-38s8-38 24-38zm128 0c16 0 24 16 24 38s-8 38-24 38c-20 0-44-14-56-38 12-24 36-38 56-38z"/></svg>
+      </div>
+      <h1>欢迎来到<br />数学乐！</h1>
+      <p>用<span class="hl hl-magenta">最好的中文数学课</span>，释放你的<span class="hl hl-blue">数学直觉</span>！</p>
+      <p>我们把数学乐（MathsIsFun）的课程<span class="hl hl-orange">逐句照原页</span>做成中文版，按大类、按学段一页看懂一个概念，<span class="hl hl-green">完全免费使用</span>。</p>
+      <div class="actions">
+        <a class="btn btn-blue" href="#cats">开始学习 →</a>
+        <a class="link-arrow" href="#demo">看看一页长什么样</a>
+      </div>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <div class="tile t-sq" style="left:4%;top:6%;background:var(--blue);">∞</div>
+      <div class="tile t-sq" style="left:26%;top:0;background:var(--orange);font-size:28px;">π</div>
+      <div class="tile t-round" style="left:44%;top:8%;background:var(--green);">∑</div>
+      <div class="tile t-round" style="left:60%;top:2%;background:var(--magenta);">x²</div>
+      <div class="tile t-sq" style="left:80%;top:12%;background:#7a5af8;font-size:28px;">√</div>
+      <div class="tile t-sq" style="left:14%;top:34%;background:var(--green);font-size:28px;">+</div>
+      <div class="tile t-card" style="left:34%;top:28%;transform:rotate(-4deg);">1/2 + 1/3 = <b>5/6</b></div>
+      <div class="tile t-sq" style="left:64%;top:34%;background:var(--orange);font-size:28px;">4π</div>
+      <div class="tile t-round" style="left:82%;top:46%;background:var(--blue);">a²</div>
+      <div class="tile t-sq" style="left:8%;top:62%;background:var(--magenta);font-size:28px;">θ</div>
+      <div class="tile t-round" style="left:28%;top:72%;background:var(--blue);">÷</div>
+      <div class="tile t-card" style="left:42%;top:66%;transform:rotate(3deg);">面积 = <b>长 × 宽</b></div>
+      <div class="tile t-sq" style="left:70%;top:70%;background:#7a5af8;font-size:28px;">%</div>
+      <div class="tile t-round" style="left:16%;top:44%;background:var(--orange);font-size:20px;">1/2</div>
+      <div class="tile t-sq" style="left:52%;top:46%;background:#fff;border:2px solid var(--blue);color:var(--blue);font-size:24px;">△</div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Why Maths For Fun</div>
+      <h2>像玩一样，把数学学明白</h2>
+      <p>每一句都来自原站，不增不减；每个概念都有例子、图示和可以动手试的交互。</p>
+    </div>
+    <div class="features">
+      <div class="feature">
+        <div class="f-icon" style="background:var(--blue);">∞</div>
+        <h3><span class="hl hl-blue">157 个主题</span>，按大类排好</h3>
+        <p>代数、几何、数据、测量……从小学到高中的内容，按「大类 → 章 → 主题」一级级找，不会迷路。</p>
+      </div>
+      <div class="feature">
+        <div class="f-icon" style="background:var(--orange);">π</div>
+        <h3><span class="hl hl-orange">原汁原味</span>的中文课程</h3>
+        <p>标题、例子、表格、图示逐句照 MathsIsFun 原页复刻，每页都附原文链接，随时对照。</p>
+      </div>
+      <div class="feature">
+        <div class="f-icon" style="background:var(--green);">✓</div>
+        <h3><span class="hl hl-green">完全免费</span>，点开就能学</h3>
+        <p>不用登录、没有广告。看例子、拖一拖数轴、做几道题，三五分钟就能弄懂一个概念。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cats">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Courses</div>
+      <h2>从你最想弄懂的那一块开始</h2>
+      <p>每个大类有自己的代表色，点进去就是章节目录。</p>
+    </div>
+    <div class="cats">
+      <a class="cat" href="#"><span class="dot" style="background:var(--blue);">x</span><h4>代数</h4><p>方程、函数、数列 · 42 主题</p></a>
+      <a class="cat" href="#"><span class="dot" style="background:var(--orange);">△</span><h4>几何</h4><p>图形、角、面积与体积 · 38 主题</p></a>
+      <a class="cat" href="#"><span class="dot" style="background:var(--green);">▥</span><h4>数据</h4><p>统计、概率、图表 · 26 主题</p></a>
+      <a class="cat" href="#"><span class="dot" style="background:var(--magenta);">↔</span><h4>测量</h4><p>长度、面积、时间与单位 · 21 主题</p></a>
+      <a class="cat" href="#"><span class="dot" style="background:#7a5af8;">÷</span><h4>数与运算</h4><p>分数、小数、百分比 · 30 主题</p></a>
+      <a class="cat" href="#"><span class="dot" style="background:#0e9f9a;">∑</span><h4>高等数学</h4><p>微积分、矩阵、向量 · 18 主题</p></a>
+      <a class="cat" href="#"><span class="dot" style="background:#d8a300;">π</span><h4>物理</h4><p>运动、能量、波动 · 12 主题</p></a>
+      <a class="cat" href="#"><span class="dot" style="background:#6b6777;">✦</span><h4>更多</h4><p>字典、游戏、谜题 · 原站直达</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="demo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Article Sample</div>
+      <h2>内容页长这样</h2>
+      <p>正文 18px、行高 1.75；概念、例子、试一试各类提示框用四种高亮色区分，读到哪儿都知道这一段在讲什么。</p>
+    </div>
+    <article class="article">
+      <div>
+        <div class="crumb">数与运算 › 分数 › 认识分数</div>
+        <h1>分数</h1>
+        <p class="lead">分数表示<span class="hl hl-blue">整体的一部分</span>。比如把一个披萨平均切成 4 块，拿出 1 块，就是 <span class="fraction"><span>1</span><span>4</span></span>。</p>
+
+        <h2>什么是分数？</h2>
+        <p>分数由上面的<span class="hl hl-magenta">分子</span>和下面的<span class="hl hl-orange">分母</span>组成，中间一条横线叫分数线。分母表示把整体平均分成几份，分子表示取了几份。</p>
+
+        <div class="callout c-blue">
+          <h3>记住这个词</h3>
+          <p><strong>分子</strong> = 取的份数；<strong>分母</strong> = 一共分成几份。分母不能是 0。</p>
+        </div>
+
+        <h2>看一个例子</h2>
+        <p>把一个蛋糕平均切成 8 份，吃掉 3 份，吃掉的占整个蛋糕的 <span class="fraction"><span>3</span><span>8</span></span>，剩下的就是 <span class="fraction"><span>5</span><span>8</span></span>。</p>
+
+        <div class="callout c-orange">
+          <h3>例子</h3>
+          <p>3 个朋友平分 1 个苹果，每人得到 <span class="fraction"><span>1</span><span>3</span></span> 个苹果；如果再加入 1 个朋友，就变成每人 <span class="fraction"><span>1</span><span>4</span></span>，分的人越多，每份越小。</p>
+        </div>
+
+        <div class="callout c-green">
+          <h3>自己试试看</h3>
+          <p>拖动下面的滑块改变分母，看每一块怎么变小。分母从 2 变到 10 时，每块的面积会发生什么变化？</p>
+        </div>
+
+        <h2>容易弄错的地方</h2>
+        <div class="callout c-magenta">
+          <h3>别把分母当大小</h3>
+          <p>分母越大，每一份反而越小：<span class="fraction"><span>1</span><span>8</span></span> 比 <span class="fraction"><span>1</span><span>2</span></span> 小，因为同样一个整体被切成了更多份。</p>
+        </div>
+      </div>
+      <aside class="aside">
+        <h5>本页目录</h5>
+        <a href="#" class="is-on">什么是分数？</a>
+        <a href="#">看一个例子</a>
+        <a href="#">自己试试看</a>
+        <a href="#">容易弄错的地方</a>
+      </aside>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="spec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Type &amp; Color</div>
+      <h2>字号与配色一览</h2>
+      <p>全部取自 Polypad 中文页的实测值：正文 18–20px、标题 42px 常规字重、行高 1.5–1.75；白底 + 一个蓝主色 + 三种高亮色。</p>
+    </div>
+    <div class="spec">
+      <div class="spec-row"><span class="demo h1-d">欢迎来到 数学乐！</span><span class="meta">H1 42px / 1.1 / 500</span></div>
+      <div class="spec-row"><span class="demo h2-d">像玩一样学数学</span><span class="meta">H2 34px / 1.2 / 500</span></div>
+      <div class="spec-row"><span class="demo h3-d">分数的初步认识</span><span class="meta">H3 26px / 1.3 / 500</span></div>
+      <div class="spec-row"><span class="demo p20-d">首屏导语：用最好的中文数学课</span><span class="meta">Lead 20px / 1.5</span></div>
+      <div class="spec-row"><span class="demo p18-d">正文：分数表示整体的一部分。</span><span class="meta">Body 18px / 1.65</span></div>
+      <div class="spec-row"><span class="demo p15-d">按钮文字 · 次级信息</span><span class="meta">UI 15.5px / 1.5</span></div>
+      <div class="spec-row"><span class="demo p13-d">说明文字 · 面包屑 · 备注</span><span class="meta">Small 13px / 1.5</span></div>
+    </div>
+    <div class="swatches">
+      <span class="sw"><i style="background:#3a3645"></i>#3A3645 正文墨色</span>
+      <span class="sw"><i style="background:#0f82f2"></i>#0F82F2 主蓝 / 行动</span>
+      <span class="sw"><i style="background:#cd0e66"></i>#CD0E66 玫红高亮</span>
+      <span class="sw"><i style="background:#fd8c00"></i>#FD8C00 橙色高亮</span>
+      <span class="sw"><i style="background:#22ab24"></i>#22AB24 绿色高亮</span>
+      <span class="sw"><i style="background:#9c0d63"></i>#9C0D63 深玫红按钮</span>
+      <span class="sw"><i style="background:#f7f7f8"></i>#F7F7F8 浅灰底</span>
+      <span class="sw"><i style="background:#e6e4ec"></i>#E6E4EC 分隔线</span>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>数学乐 · 数学乐（MathsIsFun）的中文学习站，完全免费</div>
+    <div>本页为 Polypad 字体比例与色彩的试做 Demo（未上线）</div>
+  </div>
+</footer>
+
+</body>
+</html>

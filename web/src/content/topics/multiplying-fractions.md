@@ -1,6 +1,7 @@
 ---
 id: multiplying-fractions
 title: 分数乘除
+faithful: true
 seo_title: "分数乘除法怎么算？分子分母规则图文讲解 + 在线练习"
 section: numbers
 chapter: fractions
@@ -66,33 +67,149 @@ checks:
   - label: 分数乘整数
     value: "2/3 * 3"
     expect: "2"
-updated: "2026-10-30"
+updated: "2026-12-16"
 order: 5
 ---
 
-## 它在说什么
+<div class="mc-orig-video">
+<iframe src="https://www.youtube.com/embed/yVx_d30mjAE" title="分数相乘" loading="lazy" allowfullscreen></iframe>
+</div>
 
-加法是把同样的份数加起来，乘法是**取一个数的几分之几**：
+<p class="mc-orig-center"><i>上面的数相乘，下面的数相乘。</i></p>
 
-- 3/4 × 2/5 读作「四分之三的五分之二」；
-- 先把整块横着切 4 份取 3 份，再竖着切 5 份取 2 份，重叠的地方就是答案。
+### 分数相乘有三个简单步骤
 
-## 乘法：分子乘分子，分母乘分母
+<ul class="mc-orig-list-large">
+<li>1. 把上面的数（<i>分子</i>）相乘</li>
+<li>2. 把下面的数（<i>分母</i>）相乘</li>
+<li>3. 如果需要，<a href="https://www.mathsisfun.com/simplifying-fractions.html" target="_blank" rel="noopener">化简</a>分数</li>
+</ul>
 
-3/4 × 2/5 = (3 × 2)/(4 × 5) = 6/20 = 3/10。
+<div class="mc-orig-center">
+<iframe src="https://www.youtube-nocookie.com/embed/_7iIvH0GCdU?rel=0" title="分数相乘" width="352" height="198" loading="lazy" allowfullscreen></iframe>
+</div>
 
-分母相乘，是因为每一个方向都重新切了一次：4 份再切 5 份，整块变成 4 × 5 = 20 小格。
+<div class="mc-orig-example">
+<h3>例子：</h3>
 
-## 为什么这样算得对
+<div class="mc-orig-h3 mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>1</u><em>2</em></span> × <span class="mc-orig-f"><u>2</u><em>5</em></span></div>
 
-整块切成 4 × 5 = 20 格；横向取 3 列、纵向取 2 行，重叠的格子是 3 × 2 = 6 格。
+<p><b>第 1 步</b>。把上面的数相乘：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>1</u><em>2</em></span> × <span class="mc-orig-f"><u>2</u><em>5</em></span> = <span class="mc-orig-f"><u>1 × 2</u><em> </em></span> = <span class="mc-orig-f"><u>2</u><em> </em></span></p>
+<p><b>第 2 步</b>。把下面的数相乘：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>1</u><em>2</em></span> × <span class="mc-orig-f"><u>2</u><em>5</em></span> = <span class="mc-orig-f"><u>1 × 2</u><em>2 × 5</em></span> = <span class="mc-orig-f"><u>2</u><em>10</em></span></p>
+<p><br>
+<b>第 3 步</b>。<a href="https://www.mathsisfun.com/simplifying-fractions.html" target="_blank" rel="noopener">约分与最简分数</a>：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>2</u><em>10</em></span> = <span class="mc-orig-f"><u>1</u><em>5</em></span></p>
+</div>
 
-6 格对 20 格，就是 6/20——分子是重叠格数，分母是总格数。
+### 用披萨看
 
-## 除法：乘倒数
+<p>在这里你可以用披萨来看……</p>
+<p class="mc-orig-center"><img src="/numbers/images/frac-multiply-2-5.svg" alt="二分之一乘五分之二等于五分之一" height="310" width="312"></p>
+<p class="mc-orig-center">你看到五分之二的一半是十分之二了吗？<br>
+你也看到十分之二可以更简单地写成五分之一了吗？</p>
+<div class="mc-orig-gap"></div>
 
-除以一个分数，等于乘它的倒数（上下颠倒）：
+### 用笔和纸
 
-1/2 ÷ 3/4 = 1/2 × 4/3 = 4/6 = 2/3
+<p>下面是用笔和纸来做的方法（按播放按钮）：</p>
 
-可以这样理解：问「1/2 里有几个 3/4」，等价于问「1/2 乘以 4/3 是多少」。
+<div class="mc-mif-widget" data-mif-widget="pen-paper" data-pen="mult"></div>
+
+<div class="mc-orig-gap"></div>
+
+<div class="mc-orig-example">
+<h3>另一个例子：</h3>
+
+<div class="mc-orig-h3 mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>1</u><em>3</em></span> × <span class="mc-orig-f"><u>9</u><em>16</em></span></div>
+
+<p><b>第 1 步</b>。把上面的数相乘：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>1</u><em>3</em></span> × <span class="mc-orig-f"><u>9</u><em>16</em></span> = <span class="mc-orig-f"><u>1 × 9</u><em> </em></span> = <span class="mc-orig-f"><u>9</u><em> </em></span></p>
+<p><b>第 2 步</b>。把下面的数相乘：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>1</u><em>3</em></span> × <span class="mc-orig-f"><u>9</u><em>16</em></span> = <span class="mc-orig-f"><u>1 × 9</u><em>3 × 16</em></span> = <span class="mc-orig-f"><u>9</u><em>48</em></span></p>
+<p><br>
+<b>第 3 步</b>。化简分数：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>9</u><em>48</em></span> = <span class="mc-orig-f"><u>3</u><em>16</em></span></p>
+<p><br>
+<span class="mc-orig-center">（这次我们把上边和下边同时除以 3 来化简）</span></p>
+</div>
+
+<h2>口诀</h2>
+
+<p class="mc-orig-center mc-orig-larger"><i><span class="mc-orig-times">♫</span> 「分数相乘：没啥大问题，<br>
+上乘上，下乘下。</i><i><br>
+别忘了化简，<br>
+在说再见之前」<span class="mc-orig-times"> ♫</span></i></p>
+
+<h2>分数和整数</h2>
+
+<p>那分数<b>和</b>整数相乘呢？</p>
+<p><b>把整数写成分数：让它做分子，分母是 1。</b></p>
+<div class="mc-orig-center80">
+<p class="mc-orig-center mc-orig-large">例子：5 也就是 <span class="mc-orig-f"><u>5</u><em>1</em></span></p>
+</div>
+
+<p>然后照前面的方法继续做。</p>
+
+<div class="mc-orig-example">
+<h3>例子：</h3>
+
+<div class="mc-orig-h3 mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>2</u><em>3</em></span> &nbsp;×&nbsp; 5</div>
+
+<p>把 5 变成 <span class="mc-orig-f"><u>5</u><em>1</em></span>：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>2</u><em>3</em></span> × <span class="mc-orig-f"><u>5</u><em>1</em></span></p>
+<p>现在照常规继续做。</p>
+<p>上边和下边分别相乘：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>2</u><em>3</em></span> × <span class="mc-orig-f"><u>5</u><em>1</em></span> = <span class="mc-orig-f"><u>2 × 5</u><em>3 × 1</em></span> = <span class="mc-orig-f"><u>10</u><em>3</em></span></p>
+<p>这个分数已经是最简，不能再化简了。</p>
+<p class="mc-orig-center mc-orig-large">答案 = <span class="mc-orig-f"><u>10</u><em>3</em></span></p>
+</div>
+
+<p>或者你也可以把整数看成一个「上边的数」：</p>
+
+<div class="mc-orig-example">
+<h3>例子：</h3>
+
+<div class="mc-orig-h3 mc-orig-center mc-orig-large">3&nbsp;×&nbsp;<span class="mc-orig-f"><u>2</u><em>9</em></span></div>
+
+<p>上边和下边分别相乘：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>3</u><em> </em></span> × <span class="mc-orig-f"><u>2</u><em>9</em></span> = <span class="mc-orig-f"><u>3 × 2</u><em>9</em></span> = <span class="mc-orig-f"><u>6</u><em>9</em></span></p>
+<p>化简：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>6</u><em>9</em></span> = <span class="mc-orig-f"><u>2</u><em>3</em></span></p>
+</div>
+
+<div class="mc-orig-gap"></div>
+
+<h2>带分数</h2>
+
+<p>你也可以看看<a href="https://www.mathsisfun.com/mixed-fractions-multiply.html" target="_blank" rel="noopener">带分数相乘</a>怎么算。</p>
+<div class="mc-orig-gap"></div>
+
+<div class="mc-orig-questions">
+<span class="mc-orig-questions__badge">到你了：<small>（英语）</small></span>
+<a href="https://www.mathopolis.com/questions/q.php?id=1407&amp;site=1&amp;qs=1407_437_430_1408_1409_1410_3569_3570_3571_3572" target="_blank" rel="noopener">问题1&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=437&amp;site=1&amp;qs=1407_437_430_1408_1409_1410_3569_3570_3571_3572" target="_blank" rel="noopener">问题2&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=430&amp;site=1&amp;qs=1407_437_430_1408_1409_1410_3569_3570_3571_3572" target="_blank" rel="noopener">问题3&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1408&amp;site=1&amp;qs=1407_437_430_1408_1409_1410_3569_3570_3571_3572" target="_blank" rel="noopener">问题4&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1409&amp;site=1&amp;qs=1407_437_430_1408_1409_1410_3569_3570_3571_3572" target="_blank" rel="noopener">问题5&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1410&amp;site=1&amp;qs=1407_437_430_1408_1409_1410_3569_3570_3571_3572" target="_blank" rel="noopener">问题6&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3569&amp;site=1&amp;qs=1407_437_430_1408_1409_1410_3569_3570_3571_3572" target="_blank" rel="noopener">问题7&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3570&amp;site=1&amp;qs=1407_437_430_1408_1409_1410_3569_3570_3571_3572" target="_blank" rel="noopener">问题8&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3571&amp;site=1&amp;qs=1407_437_430_1408_1409_1410_3569_3570_3571_3572" target="_blank" rel="noopener">问题9&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3572&amp;site=1&amp;qs=1407_437_430_1408_1409_1410_3569_3570_3571_3572" target="_blank" rel="noopener">问题10&nbsp;</a>
+</div>
+
+<div class="mc-orig-related">
+<span class="mc-orig-related__badge">这里是更多：</span>
+<ul class="mc-orig-related__list">
+<li><a href="https://www.mathsisfun.com/fractions.html" target="_blank" rel="noopener">分数入门</a></li>
+<li><a href="https://www.mathsisfun.com/simplifying-fractions.html" target="_blank" rel="noopener">约分与最简分数</a></li>
+<li><a href="https://www.mathsisfun.com/equivalent_fractions.html" target="_blank" rel="noopener">等值分数</a></li>
+<li><a href="https://www.mathsisfun.com/fractions_addition.html" target="_blank" rel="noopener">分数相加</a></li>
+<li><a href="https://www.mathsisfun.com/fractions_subtraction.html" target="_blank" rel="noopener">分数相减</a></li>
+<li><a href="https://www.mathsisfun.com/fractions_division.html" target="_blank" rel="noopener">分数相除</a></li>
+<li><a href="https://www.mathsisfun.com/fractions-menu.html" target="_blank" rel="noopener">分数索引</a></li>
+</ul>
+<p class="mc-orig-related__note">特别说明：本站按数学乐目录逐步补全。以上 7 项先打开数学乐原文；其中「分数入门」「约分与最简分数」「等值分数」「分数相加」本站已有对应主题页，可从课程目录进入。</p>
+</div>

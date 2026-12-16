@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="174.6"
+   height="140.4"
+   version="1.1"
+   style="font-family:'Times New Roman';stroke-width:0.5"
+   id="svg67"
+   sodipodi:docname="graph-5x2p2xp1.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview69"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:current-layer="svg67"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.4577502"
+     inkscape:cx="116.16315"
+     inkscape:cy="52.893903"
+     inkscape:window-width="1422"
+     inkscape:window-height="721"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1" />
+  <defs
+     id="defs5">
+    <marker
+       id="aa1"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="stroke:black;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="aa14844"
+       inkscape:stockid="aa14844">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="stroke:#204a87;stroke-width:1pt;stroke-opacity:1;fill-opacity:1;fill:#204a87"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path1038" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="aa11109"
+       inkscape:stockid="aa11109">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="stroke:#204a87;stroke-width:1pt;stroke-opacity:1;fill-opacity:1;fill:#204a87"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path1041" />
+    </marker>
+  </defs>
+  <g
+     style="stroke:#19aeff;stroke-opacity:0.24"
+     transform="translate(-0.25,-0.152236)"
+     id="g47">
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 0.8,87.8 H 174.8"
+       id="path7" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 0.8,52.9 H 174.8"
+       id="path9" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 0.8,17.9 H 174.8"
+       id="path11" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 0.8,122.8 H 174.8"
+       id="path13" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 0.8,70.4 H 174.8"
+       id="path15" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 0.8,35.4 H 174.8"
+       id="path17" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 0.8,0.4 H 174.8"
+       id="path19" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 0.8,140.3 H 174.8"
+       id="path21" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 0.8,105.3 H 174.8"
+       id="path23" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 35.3,140.6 V 0.6"
+       id="path25" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 0.5,140.6 V 0.6"
+       id="path27" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 139.7,140.6 V 0.6"
+       id="path29" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 104.9,140.6 V 0.6"
+       id="path31" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 70.1,140.6 V 0.6"
+       id="path33" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 174.5,140.6 V 0.6"
+       id="path35" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 52.7,140.6 V 0.5"
+       id="path37" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 17.8,140.6 V 0.5"
+       id="path39" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 157.1,140.6 V 0.5"
+       id="path41" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 122.3,140.6 V 0.5"
+       id="path43" />
+    <path
+       style="fill:none;fill-opacity:0.75;stroke:#19aeff;stroke-opacity:0.24"
+       d="M 87.5,140.6 V 0.5"
+       id="path45" />
+  </g>
+  <path
+     style="fill:#2e3436;fill-opacity:0.75;stroke:#204a87;stroke-width:1.88;marker-end:url(#aa11109)"
+     d="M -2.793898,121.85278 H 167.53004"
+     id="path49" />
+  <path
+     style="fill:#2e3436;fill-opacity:0.75;stroke:#204a87;stroke-width:1.88;marker-end:url(#aa14844)"
+     d="M 87.826262,140.07132 V 5.0248636"
+     id="path51" />
+  <text
+     x="157.32495"
+     y="116.18013"
+     transform="scale(0.99770517,1.0023001)"
+     style="font-style:italic;font-weight:bold;font-size:17.5px;overflow:visible;fill:#204a87;stroke-width:0.84px"
+     id="text53">x</text>
+  <text
+     x="73.196785"
+     y="14.191249"
+     transform="scale(0.99770517,1.0023001)"
+     style="font-style:italic;font-weight:bold;font-size:17.5px;overflow:visible;fill:#204a87;stroke-width:0.84px"
+     id="text55">y</text>
+  <g
+     id="fns"
+     transform="matrix(0.62729142,0,0,0.62729142,-87.15193,-53.015915)"
+     style="stroke-width:1.91298647;stroke-dasharray:none">
+    <polyline
+       points="215.00 -1.6528, 216.00 7.3805, 217.00 16.237, 218.00 24.918, 219.00 33.422, 220.00 41.749, 221.00 49.900, 222.00 57.874, 223.00 65.672, 224.00 73.294, 225.00 80.739, 226.00 88.008, 227.00 95.100, 228.00 102.02, 229.00 108.75, 230.00 115.32, 231.00 121.70, 232.00 127.91, 233.00 133.95, 234.00 139.80, 235.00 145.48, 236.00 150.99, 237.00 156.32, 238.00 161.47, 239.00 166.44, 240.00 171.24, 241.00 175.86, 242.00 180.31, 243.00 184.57, 244.00 188.67, 245.00 192.58, 246.00 196.32, 247.00 199.88, 248.00 203.27, 249.00 206.48, 250.00 209.51, 251.00 212.37, 252.00 215.05, 253.00 217.55, 254.00 219.88, 255.00 222.03, 256.00 224.01, 257.00 225.80, 258.00 227.43, 259.00 228.87, 260.00 230.14, 261.00 231.23, 262.00 232.15, 263.00 232.89, 264.00 233.45, 265.00 233.84, 266.00 234.05, 267.00 234.08, 268.00 233.94, 269.00 233.62, 270.00 233.12, 271.00 232.45, 272.00 231.60, 273.00 230.57, 274.00 229.37, 275.00 227.99, 276.00 226.44, 277.00 224.71, 278.00 222.80, 279.00 220.71, 280.00 218.45, 281.00 216.02, 282.00 213.40, 283.00 210.61, 284.00 207.64, 285.00 204.50, 286.00 201.18, 287.00 197.69, 288.00 194.01, 289.00 190.16, 290.00 186.14, 291.00 181.94, 292.00 177.56, 293.00 173.00, 294.00 168.27, 295.00 163.36, 296.00 158.28, 297.00 153.02, 298.00 147.58, 299.00 141.97, 300.00 136.18, 301.00 130.21, 302.00 124.07, 303.00 117.75, 304.00 111.25, 305.00 104.58, 306.00 97.730, 307.00 90.705, 308.00 83.503, 309.00 76.125, 310.00 68.570, 311.00 60.838, 312.00 52.930, 313.00 44.846, 314.00 36.585, 315.00 28.148, 316.00 19.534, 317.00 10.744, 318.00 1.7772, 319.00 -7.3660, 320.00 -10.000, "
+       stroke-width="1.5"
+       stroke="#6666dd"
+       fill="none"
+       id="polyline85"
+       style="stroke-width:1.91298647;stroke-dasharray:none" />
+  </g>
+</svg>

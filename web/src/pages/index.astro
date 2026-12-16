@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import TopicsHub from '../components/TopicsHub.astro';
-import StageLoop from '../components/StageLoop.astro';
 import SectionArt from '../components/SectionArt.astro';
 import BrandLogo from '../components/BrandLogo.astro';
 import { site } from '../site';
@@ -24,7 +23,7 @@ const chapterCount = curriculum.reduce((n, section) => n + section.chapters.leng
 const topicCount = allTopics.length;
 const writtenCount = writtenTopics.length;
 const firstTopic = writtenTopics[0] ?? null;
-const topicIds = allTopics.map((topic) => `topic-${topic.slug}`);
+
 
 // 分享链接（社交分享行用）
 const shareUrl = `${site.url}/`;
@@ -137,7 +136,7 @@ const siteExtras = [
         </p>
         <p class="mc-hero__lead">
           课程目录与原站一一对应，内容逐步补全。<br />
-          零广告、不登录也能用，进度只存在你的本机。
+          零广告、不登录也能用，进度默认存本机，登录后可跨设备同步。
         </p>
 
         <div class="mc-hero__actions">
@@ -147,54 +146,46 @@ const siteExtras = [
             </a>
           )}
           <a class="mc-btn mc-hero__cta mc-hero__cta--ghost" href="#modules">按课程目录读</a>
-          <a
-            class="mc-hero__origin"
-            href={ORIGIN.enHome}
-            target="_blank"
-            rel="noopener"
-          >
-            原文来自 mathsisfun.com ↗
-          </a>
-        </div>
 
-        <!-- 原站首页的社交分享行（Facebook / X / WhatsApp / Email / Link Here） -->
-        <div class="mc-share" aria-label="分享本站">
-          <a
-            class="mc-share__btn"
-            href={shareLinks.facebook}
-            target="_blank"
-            rel="noopener"
-            aria-label="分享到 Facebook"
-            title="Facebook"
-          >f</a>
-          <a
-            class="mc-share__btn"
-            href={shareLinks.x}
-            target="_blank"
-            rel="noopener"
-            aria-label="分享到 X"
-            title="X"
-          >X</a>
-          <a
-            class="mc-share__btn"
-            href={shareLinks.whatsapp}
-            target="_blank"
-            rel="noopener"
-            aria-label="分享到 WhatsApp"
-            title="WhatsApp"
-          >WA</a>
-          <a
-            class="mc-share__btn"
-            href={shareLinks.email}
-            aria-label="通过邮件分享"
-            title="Email"
-          >@</a>
-          <button
-            type="button"
-            class="mc-share__btn mc-share__btn--link"
-            data-copy-link
-            title="复制本站链接"
-          >Link Here</button>
+          <!-- 原站首页的社交分享行（Facebook / X / WhatsApp / Email / Link Here）：和按钮同一行，排在右边 -->
+          <div class="mc-share" aria-label="分享本站">
+            <a
+              class="mc-share__btn"
+              href={shareLinks.facebook}
+              target="_blank"
+              rel="noopener"
+              aria-label="分享到 Facebook"
+              title="Facebook"
+            >f</a>
+            <a
+              class="mc-share__btn"
+              href={shareLinks.x}
+              target="_blank"
+              rel="noopener"
+              aria-label="分享到 X"
+              title="X"
+            >X</a>
+            <a
+              class="mc-share__btn"
+              href={shareLinks.whatsapp}
+              target="_blank"
+              rel="noopener"
+              aria-label="分享到 WhatsApp"
+              title="WhatsApp"
+            >WA</a>
+            <a
+              class="mc-share__btn"
+              href={shareLinks.email}
+              aria-label="通过邮件分享"
+              title="Email"
+            >@</a>
+            <button
+              type="button"
+              class="mc-share__btn mc-share__btn--link"
+              data-copy-link
+              title="复制本站链接"
+            >Link Here</button>
+          </div>
         </div>
 
         <div class="mc-continue-card" data-continue-card>
@@ -208,43 +199,6 @@ const siteExtras = [
           <span class="mc-continue-card__bar" aria-hidden="true"><i data-continue-fill></i></span>
         </div>
 
-        <button
-          type="button"
-          class="mc-progress-toggle"
-          data-progress-toggle
-          aria-expanded="true"
-          aria-controls="progress"
-        >
-          收起阅读进度 ↑
-        </button>
-
-        <section
-          id="progress"
-          class="mc-progress-panel"
-          data-progress
-          data-ids={topicIds.join(',')}
-          aria-label="全部阅读进度"
-        >
-          <div class="mc-homeprogress" data-progress-summary>
-            <span class="mc-homeprogress__label">本机已完成</span>
-            <b><span data-progress-count>0</span> / {topicCount}</b>
-            <span
-              class="mc-homeprogress__bar"
-              role="progressbar"
-              aria-label="本机学习进度"
-              aria-valuemin="0"
-              aria-valuemax={topicCount}
-              data-progress-bar
-            >
-              <i data-progress-fill></i>
-            </span>
-            <button type="button" class="mc-homeprogress__clear" data-progress-clear>清空</button>
-          </div>
-          <ul class="mc-readlist" data-readlist></ul>
-          <p class="mc-progress-panel__empty" data-readlist-empty>
-            还没有阅读记录。点开任意一篇，这里会记住你读到哪一页。
-          </p>
-        </section>
       </div>
 
       <ul class="mc-stats" aria-label="站点规模">
@@ -302,48 +256,12 @@ const siteExtras = [
       <script type="application/json" id="written-topics" set:html={JSON.stringify(writtenTopics)} />
     </section>
 
-    <section id="reading" class="mc-home-section" aria-labelledby="reading-title">
-      <header class="mc-home-head">
-        <p class="mc-eyebrow">HOW TO LEARN · 读法</p>
-        <h2 id="reading-title">一页五步</h2>
-      </header>
-
-      <div class="mc-reading">
-        <ol class="mc-howsteps">
-          <li>
-            <span class="mc-howsteps__no">01</span>
-            <h3>定义</h3>
-          </li>
-          <li>
-            <span class="mc-howsteps__no">02</span>
-            <h3>例子</h3>
-          </li>
-          <li>
-            <span class="mc-howsteps__no">03</span>
-            <h3>自己试试看</h3>
-          </li>
-          <li>
-            <span class="mc-howsteps__no">04</span>
-            <h3>分步讲解</h3>
-          </li>
-          <li>
-            <span class="mc-howsteps__no">05</span>
-            <h3>做练习</h3>
-          </li>
-        </ol>
-
-        <div class="mc-stage">
-          <StageLoop />
-        </div>
-      </div>
-    </section>
-
     <!-- 原站首页模块：底部小栏目（教师页 / 数字表 / 游戏 / 更新信息 / 乘法表 / 论坛） -->
-    <section id="more" class="mc-home-section" aria-labelledby="more-title">
-      <header class="mc-home-head">
-        <p class="mc-eyebrow">MORE FROM MATH IS FUN · 原站更多栏目</p>
-        <h2 id="more-title">首页底部的 <em>六个小栏目</em></h2>
-      </header>
+    <section id="more" class="mc-home-section mc-more" aria-labelledby="more-title">
+      <div class="mc-more-head">
+        <h2 id="more-title">原站更多栏目</h2>
+        <span>MORE FROM MATH IS FUN</span>
+      </div>
 
       <ul class="mc-extra">
         {
@@ -393,7 +311,7 @@ const siteExtras = [
           本站是非官方、非商业的中文数学学习站，课程目录对应数学乐（<a href={ORIGIN.enHome} target="_blank" rel="noopener">mathsisfun.com</a>）原站，内容参考原站对应页面逐步补全。
         </p>
         <p>
-          我们做的是免费的事：零广告、不登录也能用，进度只存本机；每个主题页都附原站对应页面的链接，方便随时跳转过去看。
+          我们做的是免费的事：零广告、不登录也能用，进度默认存本机（登录后可跨设备同步）；每个主题页都附原站对应页面的链接，方便随时跳转过去看。
         </p>
         <p id="errata">
           发现错漏请走<a href={site.errataHref}>勘误入口</a>。
@@ -409,17 +327,13 @@ const siteExtras = [
 </Base>
 
 <script>
-  import { readProgress, readReading, clearProgress } from '../scripts/progress';
+  import { readProgress, readReading } from '../scripts/progress';
 
-  const panel = document.querySelector<HTMLElement>('[data-progress]');
-  const toggle = document.querySelector<HTMLButtonElement>('[data-progress-toggle]');
   const continueLink = document.querySelector<HTMLAnchorElement>('[data-continue-link]');
   const continueLabel = document.querySelector<HTMLElement>('[data-continue-label]');
   const continueTitle = document.querySelector<HTMLElement>('[data-continue-title]');
   const continuePercent = document.querySelector<HTMLElement>('[data-continue-percent]');
   const continueFill = document.querySelector<HTMLElement>('[data-continue-fill]');
-  const readlist = document.querySelector<HTMLUListElement>('[data-readlist]');
-  const readEmpty = document.querySelector<HTMLElement>('[data-readlist-empty]');
   const writtenEl = document.getElementById('written-topics');
   const writtenTopics = (() => {
     try {
@@ -438,17 +352,6 @@ const siteExtras = [
   const render = () => {
     const progress = readProgress();
     const reading = readReading();
-
-    if (panel) {
-      const ids = (panel.dataset.ids ?? '').split(',').filter(Boolean);
-      const count = panel.querySelector<HTMLElement>('[data-progress-count]');
-      const fill = panel.querySelector<HTMLElement>('[data-progress-fill]');
-      const bar = panel.querySelector<HTMLElement>('[data-progress-bar]');
-      const done = ids.filter((id) => progress[id]?.done).length;
-      if (count) count.textContent = String(done);
-      if (fill) fill.style.width = ids.length ? `${(done / ids.length) * 100}%` : '0%';
-      if (bar) bar.setAttribute('aria-valuenow', String(done));
-    }
 
     // 继续阅读：最近读过（或做过题）的一篇；完全没记录就停在第一篇已上线
     const visited: TopicStat[] = writtenTopics
@@ -485,55 +388,9 @@ const siteExtras = [
       }
     }
 
-    if (readlist && readEmpty) {
-      readlist.innerHTML = '';
-      if (visited.length) {
-        readEmpty.hidden = true;
-        for (const item of visited) {
-          const li = document.createElement('li');
-          const link = document.createElement('a');
-          link.className = 'mc-readlist__row';
-          link.href = item.topic.href;
-
-          const title = document.createElement('span');
-          title.className = 'mc-readlist__title';
-          title.textContent = item.topic.title;
-
-          const pct = document.createElement('span');
-          pct.className = 'mc-readlist__pct';
-          pct.textContent = `已读 ${item.percent}%`;
-
-          const bar = document.createElement('span');
-          bar.className = 'mc-readlist__bar';
-          const fill = document.createElement('i');
-          fill.style.width = `${item.percent}%`;
-          bar.appendChild(fill);
-
-          link.append(title, pct, bar);
-          li.appendChild(link);
-          readlist.appendChild(li);
-        }
-      } else {
-        readEmpty.hidden = false;
-      }
-    }
   };
 
   render();
-
-  toggle?.addEventListener('click', () => {
-    if (!panel) return;
-    const open = panel.hidden;
-    panel.hidden = !open;
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.textContent = open ? '收起阅读进度 ↑' : '查看全部阅读进度 →';
-  });
-
-  panel?.querySelector<HTMLButtonElement>('[data-progress-clear]')?.addEventListener('click', () => {
-    if (!confirm('清空本机进度？只影响你自己的浏览器。')) return;
-    clearProgress();
-    render();
-  });
 
   // 从主题页回来（bfcache）或切回本页时刷新一次
   window.addEventListener('pageshow', (event) => {
@@ -599,34 +456,38 @@ const siteExtras = [
 <style>
   .mc-home {
     /* 给固定顶栏让位 */
-    padding-top: 68px;
+    padding-top: 64px;
   }
 
-  /* ---------- 首页第一屏：大字模式 ---------- */
+  /* ---------- 首页第一屏：左对齐、收敛字号（Polypad 风格） ---------- */
   .mc-hero {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: clamp(28px, 5vh, 56px) var(--mc-gutter) 0;
+    padding: 46px var(--mc-gutter) 0;
   }
 
   .mc-hero__inner {
     width: 100%;
-    max-width: 840px;
+    max-width: 1040px;
     margin-inline: auto;
-    text-align: center;
+    text-align: left;
   }
 
   .mc-hero__brand {
     display: inline-flex;
     align-items: center;
-    gap: 12px;
+    gap: 9px;
     margin: 0;
-    font-family: var(--mc-serif);
-    font-size: clamp(20px, 2.4vw, 26px);
+    font-family: var(--font);
+    font-size: 18px;
     font-weight: var(--head-weight);
-    letter-spacing: 0.02em;
+    letter-spacing: 0;
     color: var(--mc-ink);
+  }
+
+  .mc-hero__name {
+    font-weight: 700;
   }
 
   .mc-hero__logo {
@@ -634,71 +495,77 @@ const siteExtras = [
     place-items: center;
     width: 44px;
     height: 44px;
-    border: 2px solid var(--outline);
-    border-radius: 13px;
-    background: var(--sun);
-    box-shadow: 2px 2px 0 var(--outline);
-    color: var(--fg);
-    transform: rotate(-3deg);
+    border: 0;
+    border-radius: 10px;
+    background: var(--mc-accent);
+    box-shadow: none;
+    color: #fff;
   }
 
   .mc-hero__logo :global(.mc-logo-symbol) {
-    width: 30px;
-    height: 30px;
+    width: 26px;
+    height: 26px;
+    filter: brightness(0) invert(1);
   }
 
   .mc-hero__lang {
-    padding-left: 12px;
-    border-left: 2px solid var(--line-strong);
-    font-family: var(--font-label);
+    padding-left: 10px;
+    border-left: 1px solid var(--line-strong);
+    font-family: var(--font);
     font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
+    font-weight: 400;
+    letter-spacing: 0;
     color: var(--mc-muted);
   }
 
   .mc-hero__kicker {
     margin: 20px 0 0;
-    font-family: var(--font-label);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.16em;
-    color: var(--mc-muted);
+    font-family: var(--font);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--mc-accent);
   }
 
   .mc-hero__title {
-    margin: 14px 0 0;
-    font-family: var(--mc-serif);
-    font-size: clamp(44px, 8.2vw, 92px);
-    font-weight: var(--head-weight);
-    line-height: 1.04;
+    margin: 10px 0 0;
+    font-family: var(--font);
+    font-size: clamp(38px, 3.8vw, 48px);
+    font-weight: 500;
+    line-height: 1.16;
     letter-spacing: -0.01em;
     color: var(--mc-ink);
   }
 
   .mc-hero__title span {
-    display: block;
+    display: inline;
+  }
+
+  .mc-hero__title span + span::before {
+    content: " ";
   }
 
   .mc-hero__title i {
+    display: inline;
+    width: auto;
     font-style: normal;
     color: var(--mc-accent);
   }
 
   .mc-hero__statement {
-    margin: clamp(16px, 2.6vh, 26px) 0 0;
-    font-family: var(--mc-serif);
-    font-size: clamp(17px, 2.1vw, 22px);
-    font-weight: 800;
-    line-height: 1.6;
+    margin: 22px 0 0;
+    font-family: var(--font);
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.5;
     color: var(--mc-ink);
   }
 
   .mc-hero__statement a {
     color: inherit;
     text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
     text-decoration-color: var(--mc-accent);
   }
 
@@ -707,10 +574,10 @@ const siteExtras = [
   }
 
   .mc-hero__lead {
-    margin: 10px auto 0;
-    max-width: 38rem;
-    font-size: 14.5px;
-    line-height: 1.95;
+    margin: 10px 0 0;
+    max-width: 39rem;
+    font-size: 18px;
+    line-height: 1.7;
     color: var(--mc-muted);
   }
 
@@ -718,27 +585,26 @@ const siteExtras = [
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     gap: 12px 16px;
-    margin-top: clamp(20px, 3.2vh, 32px);
+    margin-top: 26px;
   }
 
   .mc-hero__cta {
-    min-height: 46px;
-    padding: 0 26px;
+    min-height: 44px;
+    padding: 0 22px;
     border-radius: var(--r-pill);
-    font-size: 15px;
+    font-size: 17px;
   }
 
-  .mc-hero__origin {
-    font-size: 13px;
-    color: var(--mc-muted);
-    text-decoration: underline;
-    text-decoration-color: var(--line-strong);
-    text-underline-offset: 4px;
+  .mc-hero__cta--ghost {
+    background: var(--mc-panel);
+    color: var(--mc-ink);
+    border-color: var(--line-strong);
   }
 
-  .mc-hero__origin:hover {
+  .mc-hero__cta--ghost:hover {
+    border-color: var(--mc-accent);
     color: var(--mc-accent);
   }
 
@@ -746,6 +612,7 @@ const siteExtras = [
     background: var(--btn-solid-bg);
     border-color: var(--btn-solid-border);
     color: var(--btn-solid-color);
+    padding: 0 24px;
   }
 
   .mc-btn--solid:hover {
@@ -754,30 +621,28 @@ const siteExtras = [
     color: var(--btn-solid-hover-color);
   }
 
-  /* 原站首页的社交分享行（f / X / WA / @ / Link Here） */
+  /* 原站首页的社交分享行（f / X / WA / @ / Link Here）：和主按钮同一行 */
   .mc-share {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: center;
     gap: 8px;
-    margin-top: 14px;
+    margin-top: 0;
   }
 
   .mc-share__btn {
     display: inline-grid;
     place-items: center;
-    width: 34px;
-    height: 34px;
+    width: 36px;
+    height: 36px;
     padding: 0;
-    border: 2px solid var(--outline);
+    border: 1px solid var(--line);
     border-radius: var(--r-pill);
     background: var(--mc-panel);
-    box-shadow: 1px 1px 0 var(--outline);
-    color: var(--mc-ink-soft);
+    color: var(--mc-ink);
     font: inherit;
     font-size: 12px;
-    font-weight: 800;
+    font-weight: 500;
     line-height: 1;
     text-decoration: none;
     cursor: pointer;
@@ -796,12 +661,12 @@ const siteExtras = [
   /* 继续阅读：截图里那条胶囊，底部带已读进度 */
   .mc-continue-card {
     position: relative;
-    width: min(100%, 520px);
-    margin: clamp(20px, 3.2vh, 30px) auto 0;
-    border: 2px solid var(--outline);
-    border-radius: 16px;
+    width: min(100%, 560px);
+    margin: 26px 0 0;
+    border: 1px solid var(--line);
+    border-radius: 10px;
     background: var(--mc-panel);
-    box-shadow: var(--mc-shadow-pop);
+    box-shadow: 0 2px 10px rgba(58, 54, 69, 0.05);
     overflow: hidden;
   }
 
@@ -809,7 +674,7 @@ const siteExtras = [
     display: flex;
     align-items: baseline;
     gap: 12px;
-    padding: 12px 18px 14px;
+    padding: 14px 18px 16px;
     color: var(--mc-ink);
   }
 
@@ -819,9 +684,9 @@ const siteExtras = [
 
   .mc-continue-card__label {
     flex: none;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 0.08em;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0;
     color: var(--ok);
   }
 
@@ -833,13 +698,13 @@ const siteExtras = [
     white-space: nowrap;
     font-family: var(--mc-serif);
     font-size: 16px;
-    font-weight: 800;
+    font-weight: 600;
   }
 
   .mc-continue-card__pct {
     flex: none;
-    font-size: 12px;
-    font-weight: 700;
+    font-size: 13px;
+    font-weight: 400;
     color: var(--mc-muted);
   }
 
@@ -849,7 +714,7 @@ const siteExtras = [
     right: 0;
     bottom: 0;
     height: 4px;
-    background: var(--bg-2);
+    background: #eef0f4;
   }
 
   .mc-continue-card__bar i {
@@ -860,122 +725,33 @@ const siteExtras = [
     transition: width 0.3s ease;
   }
 
-  .mc-progress-toggle {
-    margin: 12px 0 0;
-    padding: 2px 4px;
-    border: 0;
-    background: none;
-    font: inherit;
-    font-size: 12.5px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    color: var(--mc-muted);
-    cursor: pointer;
-  }
-
-  .mc-progress-toggle:hover {
-    color: var(--mc-accent);
-  }
-
-  /* 全部阅读进度面板（默认 hidden，点「查看全部阅读进度 →」展开） */
-  .mc-progress-panel {
-    width: min(100%, 720px);
-    margin: 14px auto 0;
-    text-align: left;
-  }
-
-  .mc-progress-panel[hidden] {
-    display: none;
-  }
-
-  .mc-progress-panel .mc-homeprogress {
-    margin-top: 0;
-  }
-
-  .mc-readlist {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin: 14px 0 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .mc-readlist__row {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 4px 14px;
-    padding: 10px 14px 12px;
-    border: 1.5px solid var(--mc-line);
-    border-radius: 12px;
-    background: var(--mc-panel);
-    color: var(--mc-ink);
-  }
-
-  .mc-readlist__row:hover {
-    border-color: var(--mc-accent);
-    color: var(--mc-ink);
-  }
-
-  .mc-readlist__title {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    font-family: var(--mc-serif);
-    font-size: 14.5px;
-    font-weight: 800;
-  }
-
-  .mc-readlist__pct {
-    font-size: 12px;
-    font-weight: 700;
-    color: var(--mc-muted);
-  }
-
-  .mc-readlist__bar {
-    grid-column: 1 / -1;
-    height: 4px;
-    border-radius: 999px;
-    background: var(--bg-2);
-    overflow: hidden;
-  }
-
-  .mc-readlist__bar i {
-    display: block;
-    height: 100%;
-    background: var(--ok);
-  }
-
-  .mc-progress-panel__empty {
-    margin: 14px 0 0;
-    font-size: 13px;
-    color: var(--mc-muted);
-    text-align: center;
-  }
-
   /* 统计数字：首屏底部的大字数字行 */
   .mc-stats {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    width: min(100%, 760px);
-    margin: clamp(26px, 4.5vh, 44px) auto 0;
-    padding: clamp(18px, 3vh, 26px) 0 clamp(22px, 3.5vh, 34px);
+    width: 100%;
+    margin: 34px 0 0;
+    padding: 22px 0 26px;
     border-top: 1px solid var(--mc-line);
     list-style: none;
   }
 
   .mc-stats li {
     position: relative;
-    text-align: center;
+    padding-left: 18px;
+    text-align: left;
+  }
+
+  .mc-stats li:first-child {
+    padding-left: 0;
   }
 
   .mc-stats li + li::before {
     content: "";
     position: absolute;
     left: 0;
-    top: 14%;
-    bottom: 14%;
+    top: 10%;
+    bottom: 10%;
     width: 1px;
     background: var(--mc-line);
   }
@@ -983,19 +759,19 @@ const siteExtras = [
   .mc-stats b {
     display: block;
     font-family: var(--mc-serif);
-    font-size: clamp(28px, 4vw, 44px);
-    font-weight: var(--head-weight);
-    line-height: 1.05;
-    letter-spacing: -0.01em;
+    font-size: clamp(26px, 2.4vw, 32px);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: 0;
     color: var(--mc-ink);
   }
 
   .mc-stats span {
     display: block;
-    margin-top: 6px;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
+    margin-top: 2px;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0;
     color: var(--mc-muted);
   }
 
@@ -1022,23 +798,23 @@ const siteExtras = [
     font-family: var(--mc-serif);
     font-size: var(--h2-size);
     font-weight: var(--head-weight);
-    line-height: 1.22;
+    line-height: 1.25;
     letter-spacing: var(--head-track);
   }
 
   .mc-home-head h2 em {
     font-style: normal;
-    color: var(--mc-accent);
-    background: linear-gradient(transparent 64%, color-mix(in srgb, var(--sun) 78%, transparent) 64%);
+    color: var(--mc-ink);
+    background: linear-gradient(transparent 72%, var(--mark) 72%);
     padding: 0 0.04em;
-    border-radius: 5px;
+    border-radius: 0;
   }
 
   .mc-home-head p:last-child {
-    margin: 14px 0 0;
+    margin: 10px 0 0;
     max-width: 38rem;
-    font-size: 14px;
-    line-height: 1.9;
+    font-size: 18px;
+    line-height: 1.65;
     color: var(--mc-muted);
   }
 
@@ -1074,8 +850,8 @@ const siteExtras = [
   .mc-modcard:focus-visible {
     border-color: var(--mc-accent);
     background: var(--card-hover-bg);
-    transform: translate(-2px, -3px);
-    box-shadow: var(--mc-shadow-pop-strong);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(15, 130, 242, 0.1);
   }
 
   .mc-modcard::before,
@@ -1112,7 +888,7 @@ const siteExtras = [
     top: var(--no-top);
     right: var(--no-right);
     padding: 1px 9px;
-    border: 2px solid var(--outline);
+    border: 1px solid var(--line);
     border-radius: 999px;
     background: var(--sun);
     font-family: var(--no-font);
@@ -1141,9 +917,9 @@ const siteExtras = [
 
   .mc-modcard p {
     margin: 12px 0 26px;
-    font-size: 13.5px;
-    line-height: 1.85;
-    color: var(--mc-ink-soft);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--mc-muted);
   }
 
   .mc-modcard__foot {
@@ -1167,63 +943,6 @@ const siteExtras = [
     color: var(--mc-muted);
   }
 
-  /* ---------- 本机进度 ---------- */
-  .mc-homeprogress {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px 16px;
-    margin-top: 22px;
-    padding: var(--progress-pad);
-    border: 2px solid var(--outline);
-    border-radius: var(--progress-radius);
-    background: var(--mc-panel);
-    box-shadow: var(--mc-shadow-pop);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    color: var(--mc-muted);
-  }
-
-  .mc-homeprogress b {
-    font-weight: 800;
-    color: var(--mc-ink);
-  }
-
-  .mc-homeprogress__bar {
-    flex: 1;
-    min-width: 120px;
-    height: 8px;
-    border: 1.5px solid var(--outline);
-    border-radius: var(--progress-radius);
-    background: var(--bg-2);
-    overflow: hidden;
-  }
-
-  .mc-homeprogress__bar i {
-    display: block;
-    width: 0;
-    height: 100%;
-    background: var(--mc-accent);
-    transition: width 0.3s ease;
-  }
-
-  .mc-homeprogress__clear {
-    padding: 2px 0;
-    border: 0;
-    background: none;
-    color: var(--mc-muted);
-    font: inherit;
-    letter-spacing: inherit;
-    cursor: pointer;
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
-
-  .mc-homeprogress__clear:hover {
-    color: var(--mc-accent);
-  }
-
   /* ---------- 原站首页：14 个分类入口 ---------- */
   .mc-tiles {
     display: grid;
@@ -1241,11 +960,10 @@ const siteExtras = [
     justify-content: flex-start;
     gap: 12px;
     min-height: 74px;
-    padding: 10px 14px;
-    border: 2px solid var(--outline);
-    border-radius: 14px;
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
     background: var(--mc-panel);
-    box-shadow: 2px 2px 0 var(--outline);
     color: var(--mc-ink);
     text-align: left;
     transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease),
@@ -1255,15 +973,15 @@ const siteExtras = [
   .mc-tile:hover {
     border-color: var(--mc-accent);
     color: var(--mc-ink);
-    transform: translate(-2px, -2px);
-    box-shadow: 4px 4px 0 var(--outline);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(15, 130, 242, 0.1);
   }
 
   .mc-tile__icon {
     display: block;
     flex: none;
-    width: 44px;
-    height: 44px;
+    width: 42px;
+    height: 42px;
   }
 
   .mc-tile__text {
@@ -1288,23 +1006,51 @@ const siteExtras = [
   .mc-tile strong {
     font-family: var(--mc-serif);
     font-size: 17px;
-    font-weight: 800;
+    font-weight: 600;
     line-height: 1.3;
   }
 
   .mc-tile__en {
     font-family: var(--font-label);
-    font-size: 10.5px;
-    font-weight: 700;
-    letter-spacing: 0.1em;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
     color: var(--mc-muted);
   }
 
-  /* ---------- 原站首页：底部六个小栏目 ---------- */
+  /* ---------- 原站页脚链接：小字页脚，不做大卡片 ---------- */
+  .mc-more {
+    padding-block: clamp(28px, 4vw, 44px);
+  }
+
+  .mc-more-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .mc-more-head h2 {
+    margin: 0;
+    font-family: var(--font-label);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--mc-muted);
+  }
+
+  .mc-more-head span {
+    font-family: var(--font-label);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    color: var(--mc-muted);
+    opacity: 0.75;
+  }
+
   .mc-extra {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px 28px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -1313,19 +1059,19 @@ const siteExtras = [
   .mc-extra__card {
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    padding: 18px 18px 16px;
-    border: 2px solid var(--outline);
-    border-radius: 16px;
-    background: var(--mc-panel);
-    box-shadow: var(--mc-shadow-pop);
+    gap: 3px;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
   }
 
   .mc-extra__title {
     display: flex;
     align-items: baseline;
     flex-wrap: wrap;
-    gap: 4px 8px;
+    gap: 2px 6px;
     color: var(--mc-ink);
   }
 
@@ -1334,33 +1080,34 @@ const siteExtras = [
   }
 
   .mc-extra__title strong {
-    font-family: var(--mc-serif);
-    font-size: 17px;
-    font-weight: 800;
+    font-family: var(--mc-sans);
+    font-size: 13.5px;
+    font-weight: 700;
   }
 
   .mc-extra__title span {
     font-family: var(--font-label);
-    font-size: 10.5px;
+    font-size: 9.5px;
     font-weight: 700;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.08em;
     color: var(--mc-muted);
   }
 
   .mc-extra__card p {
     margin: 0;
-    font-size: 13px;
-    line-height: 1.8;
-    color: var(--mc-ink-soft);
+    font-size: 12px;
+    line-height: 1.75;
+    color: var(--mc-muted);
   }
 
   .mc-extra__links {
     display: flex;
     flex-wrap: wrap;
-    gap: 4px 14px;
-    margin-top: auto !important;
-    padding-top: 8px;
-    font-weight: 700;
+    gap: 2px 10px;
+    margin-top: 4px !important;
+    padding-top: 0;
+    font-size: 12px;
+    font-weight: 600;
   }
 
   .mc-extra__links a {
@@ -1368,9 +1115,9 @@ const siteExtras = [
   }
 
   .mc-more-foot {
-    margin: 26px 0 0;
+    margin: 22px 0 0;
     text-align: center;
-    font-size: 13.5px;
+    font-size: 12px;
     font-weight: 700;
     color: var(--mc-muted);
   }
@@ -1380,68 +1127,10 @@ const siteExtras = [
   }
 
   .mc-more-note {
-    margin: 10px 0 0;
+    margin: 8px 0 0;
     text-align: center;
-    font-size: 13px;
+    font-size: 11.5px;
     color: var(--mc-muted);
-  }
-
-  /* ---------- 读法 ---------- */
-  .mc-reading {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
-    gap: clamp(24px, 4vw, 48px);
-    align-items: center;
-  }
-
-  .mc-stage {
-    height: 360px;
-    padding: 20px;
-    border: 2px solid var(--outline);
-    border-radius: var(--r-lg);
-    background-color: var(--mc-panel);
-    background-image: radial-gradient(var(--line) 1.6px, transparent 1.6px);
-    background-size: 20px 20px;
-    background-position: center;
-    box-shadow: var(--mc-shadow-pop-strong);
-  }
-
-  /* 独立类名：global.css 里的 .mc-steps 是命题页的两列网格，首页不能复用，否则正文被挤成竖排。 */
-  .mc-howsteps {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px clamp(28px, 4vw, 56px);
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .mc-howsteps li {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-
-  .mc-howsteps__no {
-    display: grid;
-    place-items: center;
-    width: 30px;
-    height: 30px;
-    border: var(--step-border);
-    border-radius: var(--step-radius);
-    background: var(--step-bg);
-    font-family: var(--step-font);
-    font-size: 12px;
-    letter-spacing: 0.04em;
-    color: var(--mc-accent);
-  }
-
-  .mc-howsteps h3 {
-    margin: 0;
-    font-family: var(--mc-serif);
-    font-size: 19px;
-    font-weight: 800;
-    letter-spacing: 0.02em;
   }
 
   /* ---------- 关于 ---------- */
@@ -1463,8 +1152,8 @@ const siteExtras = [
   .mc-about__body p {
     margin: 0 0 14px;
     max-width: 44rem;
-    font-size: 14px;
-    line-height: 1.95;
+    font-size: 18px;
+    line-height: 1.65;
     color: var(--mc-ink-soft);
   }
 
@@ -1478,20 +1167,16 @@ const siteExtras = [
 
   /* ---------- 窄屏 ---------- */
   @media (max-width: 900px) {
-    .mc-reading {
-      grid-template-columns: minmax(0, 1fr);
-    }
-
-    .mc-stage {
-      height: 300px;
-    }
-
     .mc-modgrid {
       grid-template-columns: minmax(0, 1fr);
     }
 
     .mc-about {
       grid-template-columns: minmax(0, 1fr);
+    }
+
+    .mc-extra {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
   }
 
@@ -1532,6 +1217,10 @@ const siteExtras = [
 
     .mc-modcard {
       min-height: 220px;
+    }
+
+    .mc-extra {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
 </style>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="181.6"
+   height="243.3"
+   version="1.1"
+   id="svg59"
+   sodipodi:docname="vector-ex1c.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview61"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="2.3756679"
+     inkscape:cx="89.448531"
+     inkscape:cy="121.86047"
+     inkscape:window-width="1422"
+     inkscape:window-height="719"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg59" />
+  <defs
+     id="defs5">
+    <marker
+       id="id1"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="stroke:#000000;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id12171"
+       inkscape:stockid="id12171">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#3071d8;fill-opacity:1;stroke:#3071d8;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path420" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id16633"
+       inkscape:stockid="id16633">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#3071d8;fill-opacity:1;stroke:#3071d8;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path423" />
+    </marker>
+  </defs>
+  <path
+     style="color:#000000;overflow:visible;fill:#ccff42;stroke:#19aeff;stroke-width:0.66"
+     d="m 82.56,111.52 a 22.1,22.1 0 0 1 10.9,19 h -22.1 z"
+     id="path7" />
+  <path
+     style="color:#000000;overflow:visible;fill:#ccff42;stroke:#19aeff;stroke-width:0.66"
+     d="m 93.56,131.42 a 22.1,22.1 0 0 1 -5.9,15 l -16.2,-15 z"
+     id="path9" />
+  <text
+     x="95.259979"
+     y="121.01995"
+     style="color:#000000;font-size:13.3px;font-family:'Trebuchet MS';overflow:visible;fill:#19aeff;stroke-width:0.5px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text11">60°</text>
+  <text
+     x="95.960052"
+     y="146.62006"
+     style="color:#000000;font-size:13.3px;font-family:'Trebuchet MS';overflow:visible;fill:#19aeff;stroke-width:0.5px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text13">45°</text>
+  <path
+     style="fill:#9ade00;stroke:#9ade00;stroke-width:0.85"
+     d="m 141.66,200.62 c -1.5,-1.5 -77,-77 -77,-77"
+     id="path15" />
+  <path
+     style="fill:#9ade00;stroke:#9ade00;stroke-width:0.85"
+     d="m 123.36,41.62 c -1.1,1.8 -54.4,94.3 -54.4,94.3"
+     id="path17" />
+  <g
+     transform="matrix(0.13054,-0.226101,0.226101,0.13054,-658.8,-53.95)"
+     id="g31">
+    <ellipse
+       cx="1291.2"
+       cy="2780.5"
+       rx="32.5"
+       ry="97.599998"
+       transform="matrix(1,0,0,0.92029,7.07107,223.758)"
+       style="color:#000000;overflow:visible;fill:#bdcdd4;stroke-width:1.56"
+       id="ellipse19" />
+    <circle
+       cx="1326.5"
+       cy="2777.7"
+       r="35.355301"
+       transform="translate(-1.41421,1.41421)"
+       style="color:#000000;overflow:visible;fill:#666666;stroke-width:1.56"
+       id="circle21" />
+    <ellipse
+       cx="1291.2"
+       cy="2780.5"
+       rx="32.5"
+       ry="97.599998"
+       transform="matrix(0.285297,0.48793,-0.575508,0.336505,2465.04,1169.61)"
+       style="color:#000000;overflow:visible;fill:#bdcdd4;stroke-width:1.56"
+       id="ellipse23" />
+    <ellipse
+       cx="1291.2"
+       cy="2780.5"
+       rx="32.5"
+       ry="97.599998"
+       transform="matrix(0.285297,-0.48793,-0.575508,-0.336505,2467.87,4391.45)"
+       style="color:#000000;overflow:visible;fill:#bdcdd4;stroke-width:1.56"
+       id="ellipse25" />
+    <ellipse
+       cx="1177.3"
+       cy="2769.2"
+       rx="24.700001"
+       ry="17"
+       transform="matrix(0.660812,-0.39422,0.364201,0.610492,-611.952,1538.54)"
+       style="color:#000000;overflow:visible;fill:#bdcdd4;stroke-width:1.56"
+       id="ellipse27" />
+    <ellipse
+       cx="1177.3"
+       cy="2769.2"
+       rx="24.700001"
+       ry="17"
+       transform="matrix(0.660812,0.39422,0.364201,-0.610492,-615.375,4014.96)"
+       style="color:#000000;overflow:visible;fill:#bdcdd4;stroke-width:1.56"
+       id="ellipse29" />
+  </g>
+  <g
+     transform="matrix(0.193024,0.193024,-0.193024,0.193024,511.41,-567.93)"
+     id="g45">
+    <ellipse
+       cx="1291.2"
+       cy="2780.5"
+       rx="32.5"
+       ry="97.599998"
+       transform="matrix(1,0,0,0.92029,-139.455,396.749)"
+       style="color:#000000;overflow:visible;fill:#b88100;stroke-width:1.56"
+       id="ellipse33" />
+    <circle
+       cx="1326.5"
+       cy="2777.7"
+       r="35.355301"
+       transform="translate(-147.94,174.405)"
+       style="color:#000000;overflow:visible;fill:#cccccc;stroke-width:1.56"
+       id="circle35" />
+    <ellipse
+       cx="1291.2"
+       cy="2780.5"
+       rx="32.5"
+       ry="97.599998"
+       transform="matrix(0.285297,0.48793,-0.575508,0.336505,2318.52,1342.6)"
+       style="color:#000000;overflow:visible;fill:#ff6600;stroke-width:1.56"
+       id="ellipse37" />
+    <ellipse
+       cx="1291.2"
+       cy="2780.5"
+       rx="32.5"
+       ry="97.599998"
+       transform="matrix(0.285297,-0.48793,-0.575508,-0.336505,2321.34,4564.44)"
+       style="color:#000000;overflow:visible;fill:#ff6600;stroke-width:1.56"
+       id="ellipse39" />
+    <ellipse
+       cx="1177.3"
+       cy="2769.2"
+       rx="24.700001"
+       ry="17"
+       transform="matrix(0.660812,-0.39422,0.364201,0.610492,-758.478,1711.53)"
+       style="color:#000000;overflow:visible;fill:#bdcdd4;stroke-width:1.56"
+       id="ellipse41" />
+    <ellipse
+       cx="1177.3"
+       cy="2769.2"
+       rx="24.700001"
+       ry="17"
+       transform="matrix(0.660812,0.39422,0.364201,-0.610492,-761.901,4187.95)"
+       style="color:#000000;overflow:visible;fill:#bdcdd4;stroke-width:1.56"
+       id="ellipse43" />
+  </g>
+  <path
+     style="fill:none;stroke:#3071d8;stroke-width:1.48;marker-end:url(#id12171);stroke-dasharray:none"
+     d="m 72.06,131.22 40.4,-71"
+     id="path47" />
+  <path
+     style="fill:none;stroke:#3071d8;stroke-width:1.48;marker-end:url(#id16633);stroke-dasharray:none"
+     d="m 71.76,131.62 35.2,34.2"
+     id="path49" />
+  <text
+     x="65.280891"
+     y="73.987518"
+     style="color:#000000;font-size:18.7px;font-family:'Trebuchet MS';overflow:visible;fill:#3071d8;stroke-width:1px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text51">200</text>
+  <text
+     x="69.460052"
+     y="179.71991"
+     style="color:#000000;font-size:18.7px;font-family:'Trebuchet MS';overflow:visible;fill:#3071d8;stroke-width:1px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text53">120</text>
+  <rect
+     x="0.46004882"
+     y="102.2199"
+     width="71.699997"
+     height="56.5"
+     style="color:#000000;overflow:visible;fill:#9ade00;stroke:#2d2d2d;stroke-width:0.85"
+     id="rect55" />
+</svg>
