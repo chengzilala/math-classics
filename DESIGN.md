@@ -56,7 +56,7 @@
   - 首页英雄标题 `--hero-size: clamp(50px, 7vw, 104px)` / 字重 800 / 行高 1.05 `[事实]`
   - 区块标题 h2 `--h2-size: clamp(28px, 3.2vw, 42px)`；`em` 用荧光笔黄底高亮（`linear-gradient` 下半段 `--sun`） `[事实]`
   - 首页栏目卡标题 `--card-title-size: clamp(22px, 2vw, 28px)` `[事实]`
-  - 品牌标识：`BrandLogo.astro` 三种变体——顶栏横版（`horizontal`，高 34px / ≤640px 28px）、页脚竖版（`stacked`，高 `clamp(84px, 9vw, 108px)` / ≤640px 84px）、首页符号（`symbol`，30px 黄底徽章）；静态 SVG 在 `web/public/assets/logo/`（`symbol.svg`、`horizontal|stacked-{hans,hant}.svg`），简繁按 `html[data-script]` 切换、深色 `html[data-style="a"]` 用 `filter: brightness(0) invert(1)` 反白；品牌字标准字为霞鹜文楷 Bold（已转曲，母版见 `dev/logo/`）`[事实]`
+  - 品牌标识：`BrandLogo.astro` 三种变体——顶栏横版（`horizontal`，∞ SVG + 真实文字站名，字号 23px / ≤640px 19px）、页脚竖版（`stacked`，字号 `clamp(26px, 3.2vw, 38px)` / ≤640px 26px）、首页符号（`symbol`，30px 黄底徽章）；站内文字用页面标题同一字体栈 + 品牌书卷蓝 `#1f4e86`（深色 `--fg`、符号 `filter: brightness(0) invert(1)` 反白），清晰且随简繁自动转换；独立 logo 静态 SVG 在 `web/public/assets/logo/`（`symbol.svg`、`horizontal|stacked-{hans,hant}.svg`，思源黑体 Noto Sans SC Bold 转曲，母版见 `dev/logo/`，用于 og / 素材）`[事实]`
   - 眉题 `.mc-eyebrow` 为药丸徽章（2px 粗边、圆角 999px、2px 硬阴影、前置黄点） `[事实]`
   - 正文 `16px`（手机 `15px`）/ 行高 1.8 `[事实]`
 - 阅读栏宽 `--text: 44rem`（≈704px）。 `[事实]`
@@ -100,6 +100,7 @@
 - 2026-12-15：**首页模块完整清单**（首屏大字 + 复刻声明 + 继续阅读 + 全部进度 + 四格统计 + 原站 14 个分类入口 + 2026 数字等式 + 访客留言轮播 + 九大类课程目录 + 一页五步 + `StageLoop` 作图 + 原站六个小栏目 + 关于）。
 - 2026-12-16：按用户要求删除首页 `#number-fun` 整节（2026 四个等式 + 访客留言轮播），14 个分类入口之后直接进课程目录。
 - 2026-12-16：**品牌标识全面接入**——C 无穷丝带 ∞ + 霞鹜文楷 Bold 标准字（母版 `dev/logo/`）取代旧「乐」方章：顶栏横版 / 页脚竖版 / 首页符号徽章，简繁两套字形 + 深色反白；favicon 全套 + `site.webmanifest`（`theme_color #1F4E86`）+ `og.png` 1200×630 重做。
+- 2026-12-16：**logo 标准字改用思源黑体 Noto Sans SC Bold**（用户认为首页黑体更合适）——替换霞鹜文楷，`dev/logo/fonts/noto-sans-sc-700{,-hant}.json` 转曲，重跑 `build_kit.py` 更新母版、站点 SVG 与 `og.png`。
 
 ## 内容页版式（2026-12-15 暂定）
 

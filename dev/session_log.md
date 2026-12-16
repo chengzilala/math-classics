@@ -1208,3 +1208,19 @@
 - **改动**：新建 `odd-even.md`（`numbers/even-odd.html`：配对、偶数、奇数、零是偶数吗提示框、加减表与乘法表橙蓝着色、奇+奇=偶图、奇趣事实、到你了 11 题 + 数轴/数索引相关框）；`factors-multiples.md` 从旧五段模板重写为 faithful（`numbers/factors-multiples.html`：因数和倍数两列表、6/12/3/5 例子框、π 例子、有多少？、这里是更多 4 条）；新建 `rational-numbers.md`（`rational-numbers.html`：定义 + 1.5=3/2 例子框、自造有理数滑块、7 行示例表、√2 与 π、小数发光框、正式定义 + p/q 展示 + 为什么 q 不能为零、6 行 p/q 表、使用有理数、有趣的事实、到你了 10 题、这里是更多 3 条）；`mif-widgets.ts` 新增 `rational-slider`（照 `rational.js` 行为：两个 −40..40 滑块、初始 1/3、`fmt` 取 14 位有效数字去尾零、超 10 位截末加 `...`、分母 0 显示 `not rational!`）；`topics.css` 补 `.mc-orig-simple-table th / mc-orig-tip / mc-orig-glow / mc-orig-f / mc-orig-times / mc-orig-orange / mc-orig-blue`；取回 9 张原页图 + `style/lightbulb.svg`。
 - **验证**：`npm run build` 187 页通过；产物图片引用 8 / 9 / 8 处全部本地存在（缺失 0）；`rational-slider` 字符串在构建 JS 包与页面中可见；版本 `0.40.0 → 0.41.0`；已 rsync 上线，`health.sh` 全绿。
 - **可复用素材**：原站 `.script` 类交互是把脚本路径塞进 div 再 `docInsert` 注入，复刻时直接读原 `.js` 抓「默认值 + 格式化算法」改写成本站 `data-mif-widget` 小部件最快；原站样式分支（如 `.tip / .glow / .f`）一次抄成 `.mc-orig-*` 后，逐页照原 HTML 结构翻标签即可。
+
+## 2026-12-16 会话条目：「分数」批次样张 `fractions` 按原页 1:1 复刻（v0.42.0）
+
+- **用户要求**：v0.41.0「数的认识」余下 3 篇验收「通过」，按 `plan/复刻总计划.md` 批次规则进入下一批「分数（7 篇旧模板返工）」，先做第 1 篇样张 `fractions`。
+- **改动**：`fractions.md` 由旧五段模板整体重写为 `faithful: true`，逐句照 `fractions.html`（副标题 + 三个披萨盒 + 上下数字解释 + 自己试一试交互 + 等值分数表 + 分子/分母 + 披萨分数例子框 + 分数相加两张表 + 点线提醒框 + 异分母相加两张表 + 两种通分方法 + 分数还能做些什么 + 到你了 10 题 + 这里是更多 8 条）；`mif-widgets.ts` 新增 `fraction-picker`（披萨 / 圆 / 正方形、点击切片翻转、份数 1–100 输入与 ▲▼、中文读法、最简形式、分数画布，照 `ani-frac-pick.js` 行为）；`topics.css` 按原站 `.headsup` 还原点线提醒框与 `thought-bang.svg`，新增 `.mc-orig-gap`；取回 12 张披萨 SVG。
+- **验证**：`npm run build` 187 页通过；产物图片引用 11 处全部本地存在（缺失 0）；`fraction-picker` 在构建 JS 与页面中可见，`thought-bang` 样式已进 CSS；版本 `0.41.0 → 0.42.0`；已 rsync 上线，`health.sh` 全绿；线上页面与素材均 200。
+- **可复用素材**：原页 `.script` 的 Canvas 交互（如 `ani-frac-pick.js`）照它的绘制尺寸与点击算法改写成 `data-mif-widget` 小部件，HTML 里只留一个空 div，页面结构与原页更干净地保持一致。
+- **可复用素材**：`fractions.html` 这类长页先用行号切块读原正文（只读 `<article id="content">` 那段），再按「h2 小节 → 段落 / 表格 / 例子框」逐块翻成 `.mc-orig-*` 类，写 md 时就不会漏块。
+
+## 2026-12-16 会话条目：logo 标准字换为思源黑体（v0.42.1）
+
+- **用户要求**：用户截了首页「∞ + 数学乐 + 中文」处，认为这里的「数学乐」字体更合适（实为站点标题字体栈：本机 PingFang SC Semibold 粗黑），要求把 logo 标准字同步成同风格。
+- **改动**：新增 `dev/logo/fonts/noto-sans-sc-700.json` 与 `noto-sans-sc-700-hant.json`（思源黑体 Noto Sans SC Bold，OFL 1.1，Google Fonts 子集转曲）；`build_kit.py` 的 `FONT_JSON` / `HANT_FONT_JSON` 改指新字形（删除旧 lxgw 文楷 JSON）；重跑产出新母版与 `web/public/assets/logo/{horizontal,stacked}-{hans,hant}.svg`（横 729×238 / 竖 328×337）；`BrandLogo.astro` 宽高同步；`og.png` 用新横版 logo 重截 1200×630；`guidelines.md` §5、`DESIGN.md`、`README.md`、代码注释同步；版本 `0.42.0 → 0.42.1`。
+- **验证**：`npm run build` 187 页通过；本机 Chrome 截图核对首页（顶栏 + 首屏「数学乐」两处黑体观感一致）、页脚竖版、深色反白、繁体「數學樂」、og 图，均正常。
+- **可复用素材**：要「logo 字和页面标题字一致」，先确认页面在目标设备上实际命中的字体（本次是系统 PingFang SC Semibold），再用同风格的 OFL 开源字体（Noto Sans SC Bold）转曲落地，既像又无授权与跨端缺字问题。
+- **同日修正（用户反馈）**：截图里的 logo 文字在顶栏小尺寸下发糊 → 站点内不再用图片字：`BrandLogo.astro` 的横版 / 竖版改为「∞ 符号 SVG + 真实文字站名」（页面标题同一字体栈，品牌蓝 `#1f4e86`，深色 `--fg`），简繁由 OpenCC 自动转字；顶栏 23px（≤640px 19px）、页脚 `clamp(26px,3.2vw,38px)`（≤640px 26px）。独立 logo SVG / og 仍保留转曲标准字。重构建 187 页，截图核对顶栏 1x/2x、页脚、深色、繁体、手机均清晰。

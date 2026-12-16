@@ -4,10 +4,10 @@
 产出（dev/logo/kit/svg/）：
   symbol.svg          符号母版（描边已扩为填充轮廓，主色 #1F4E86）
   symbol-small.svg    小尺寸简化版（加粗、摆正，给 favicon / app icon 用）
-  wordmark.svg        标准字「数学乐」（霞鹜文楷 Bold 转曲，可独立使用）
+  wordmark.svg        标准字「数学乐」（思源黑体 Noto Sans SC Bold 转曲，可独立使用）
   horizontal.svg      横版锁定（符号 + 数学乐）
   stacked.svg         竖版锁定（符号 上 / 数学乐 下）
-依赖：shapely；字形来自 fonts/lxgw-wenkai-700.json（无需本机字体）。
+依赖：shapely；字形来自 fonts/noto-sans-sc-700.json（无需本机字体）。
 """
 import json
 import math
@@ -22,8 +22,8 @@ OUT = ROOT / "kit" / "svg"
 OUT.mkdir(parents=True, exist_ok=True)
 
 BRAND = "#1F4E86"  # 书卷蓝
-FONT_JSON = ROOT / "fonts" / "lxgw-wenkai-700.json"  # 霞鹜文楷 Bold（OFL 1.1）转曲字形（简体）
-HANT_FONT_JSON = ROOT / "fonts" / "lxgw-wenkai-700-hant.json"  # 同字体繁体三字，供站点简繁切换用
+FONT_JSON = ROOT / "fonts" / "noto-sans-sc-700.json"  # 思源黑体 Noto Sans SC Bold（OFL 1.1）转曲字形（简体，贴近站点标题黑体）
+HANT_FONT_JSON = ROOT / "fonts" / "noto-sans-sc-700-hant.json"  # 同字体繁体三字，供站点简繁切换用
 SITE_ASSETS = ROOT.parents[1] / "web" / "public" / "assets" / "logo"  # 站点用的静态 SVG（简/繁各一份）
 TEXT = "数学乐"
 TEXT_HANT = "數學樂"

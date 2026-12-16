@@ -46,10 +46,10 @@
 
 ## 5. 字体
 
-- 标准字「数学乐」：**霞鹜文楷 Bold（LXGW WenKai TC Bold 700，SIL Open Font License 1.1）**——手写楷体，带书卷气，与 ∞ 丝带的笔感一致。已从 Google Fonts 子集抽取「数学乐」三字**转曲**成路径，字形数据存在 `dev/logo/fonts/lxgw-wenkai-700.json`，成品文件已脱离字体；不随包分发字体文件。
-- 审计说明：横版 / 竖版 / 标准字在 `svg_audit.py` 里的 `complex`（节点多）、`near-miss-angle` / `tiny-detail`（笔画微倾、细笔）提示，是楷体书法字形的固有特性，属预期；符号与小尺寸版仍 99/100。
-- 站内正文继续用现有字体栈（系统字体 / 开源字体），不要用图片代替文字标题。
-- 需要重排标准字时，改 `dev/logo/fonts/lxgw-wenkai-700.json`（或换一份 OFL 授权的字形 JSON）后重跑 `build_kit.py`，不要用近似字体直接打字充数。
+- 标准字「数学乐」：**思源黑体 Noto Sans SC Bold（wght 700，SIL Open Font License 1.1）**——粗黑体，与站点首页 / 标题的苹方粗黑（PingFang SC Semibold）观感一致（2026-12-16 按用户要求从霞鹜文楷改为本字体）。已从 Google Fonts 子集抽取「数学乐」三字**转曲**成路径，字形数据存在 `dev/logo/fonts/noto-sans-sc-700.json`（繁体版 `noto-sans-sc-700-hant.json`），成品文件已脱离字体；不随包分发字体文件。
+- 审计说明：横版 / 竖版 / 标准字在 `svg_audit.py` 里的 `complex`（节点多）提示来自汉字轮廓本身，属预期；符号与小尺寸版仍 99/100。
+- 站内正文继续用现有字体栈（系统字体 / 开源字体），不要用图片代替文字标题：站点顶栏 / 页脚的品牌标识只放 ∞ 符号 SVG，站名「数学乐」用真实文字（页面标题同一字体栈），清晰且随简繁自动切换，不用图片字（2026-12-16 用户反馈图片字小字发糊后改定）。独立 logo 文件（含 `horizontal/stacked*.svg`、`og.png`）仍用转曲标准字。
+- 需要重排标准字时，改 `dev/logo/fonts/noto-sans-sc-700.json`（或换一份 OFL 授权的字形 JSON）后重跑 `build_kit.py`，不要用近似字体直接打字充数。
 
 ## 6. 不要做
 

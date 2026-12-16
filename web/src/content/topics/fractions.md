@@ -1,6 +1,7 @@
 ---
 id: fractions
 title: 分数
+faithful: true
 seo_title: "分数是什么意思？分子分母、读法、约分通分图文讲解 + 在线练习"
 section: numbers
 chapter: fractions
@@ -225,142 +226,246 @@ checks:
   - label: 1/5 与 1/8 之差
     value: "1/5 - 1/8"
     expect: "3/40"
-updated: "2026-12-14"
+updated: "2026-12-16"
 order: 2
 ---
 
-## 分数是什么：把 1 平均分
+<p class="mc-orig-center"><i>分数表示一个整体里我们有多少个等份</i></p>
 
-把一个东西看成一个整体（数学里常写「1」），**平均分成若干份，再取其中的几份**，得到的就是分数。
+### 切一个披萨，就得到分数：
 
-<figure class="mc-figure">
-  <svg viewBox="0 0 120 120" role="img" aria-label="一个披萨平均切成 8 块，其中 3 块涂色，表示八分之三">
-    <path d="M60 60 L60 12 A48 48 0 0 1 93.9 26.1 Z" class="mc-fig-on"></path>
-    <path d="M60 60 L93.9 26.1 A48 48 0 0 1 108 60 Z" class="mc-fig-on"></path>
-    <path d="M60 60 L108 60 A48 48 0 0 1 93.9 93.9 Z" class="mc-fig-on"></path>
-    <path d="M60 60 L93.9 93.9 A48 48 0 0 1 60 108 Z" class="mc-fig-base"></path>
-    <path d="M60 60 L60 108 A48 48 0 0 1 26.1 93.9 Z" class="mc-fig-base"></path>
-    <path d="M60 60 L26.1 93.9 A48 48 0 0 1 12 60 Z" class="mc-fig-base"></path>
-    <path d="M60 60 L12 60 A48 48 0 0 1 26.1 26.1 Z" class="mc-fig-base"></path>
-    <path d="M60 60 L26.1 26.1 A48 48 0 0 1 60 12 Z" class="mc-fig-base"></path>
-    <line x1="60" y1="60" x2="60" y2="12" class="mc-fig-line"></line>
-    <line x1="60" y1="60" x2="93.9" y2="26.1" class="mc-fig-line"></line>
-    <line x1="60" y1="60" x2="108" y2="60" class="mc-fig-line"></line>
-    <line x1="60" y1="60" x2="93.9" y2="93.9" class="mc-fig-line"></line>
-    <line x1="60" y1="60" x2="60" y2="108" class="mc-fig-line"></line>
-    <line x1="60" y1="60" x2="26.1" y2="93.9" class="mc-fig-line"></line>
-    <line x1="60" y1="60" x2="12" y2="60" class="mc-fig-line"></line>
-    <line x1="60" y1="60" x2="26.1" y2="26.1" class="mc-fig-line"></line>
-    <circle cx="60" cy="60" r="48" class="mc-fig-outline"></circle>
-  </svg>
-  <figcaption>平均切成 8 份，取其中 3 份，就是 <strong>3/8</strong>。</figcaption>
-</figure>
+<div class="mc-orig-box-row">
+<div class="mc-orig-box"><img src="/images/fractions/pizza-1-2.svg" alt="披萨切成两半，剩下一半" height="90" width="90"><br>
+<div class="mc-orig-f mc-orig-larger"><u>1</u><em>2</em></div><br>
+（二分之一）
+</div>
+<div class="mc-orig-box"><img src="/images/fractions/pizza-1-4.svg" alt="披萨切成四份，剩下一份" height="90" width="90"><br>
+<div class="mc-orig-f mc-orig-larger"><u>1</u><em>4</em></div><br>
+（四分之一）
+</div>
+<div class="mc-orig-box"><img src="/images/fractions/pizza-3-8.svg" alt="披萨切成八片，剩下三片" height="90" width="90"><br>
+<div class="mc-orig-f mc-orig-larger"><u>3</u><em>8</em></div><br>
+（八分之三）
+</div>
+</div>
 
-这页讲的是「普通分数」（分数的正式名字叫**有理数**，后面会专门讲）。关键在「**平均分**」：每份必须一样大，不然「3/8」就说不清到底是多少了。
+<p class="mc-orig-center">上面的数说我们<b>有</b>几片。<br>
+下面的数说整个披萨被<b>切成了</b>多少个等份。</p>
 
-## 分子、分母与读法
+### 自己试一试：
 
-写成分数线上下两行的样子：
+<div class="mc-mif-widget" data-mif-widget="fraction-picker"></div>
 
-- **分母**在下面，说「平均分成几份」，比如 8；
-- **分子**在上面，说「取了其中几份」，比如 3。
+## 等值分数
 
-读法是**先读分母，再读分子**：1/2 读「二分之一」，3/4 读「四分之三」，5/8 读「八分之五」。
+<p>有些分数看起来不一样，但其实是相同的，例如：<br></p>
 
-分母不能是 0——「平均分成 0 份」这件事做不到。
+<table class="mc-orig-table-plain">
+<tr>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>4</u><em>8</em></span></span></td>
+<td>=</td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>2</u><em>4</em></span></span></td>
+<td>=</td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>1</u><em>2</em></span></span></td>
+</tr>
+<tr>
+<td>（八分之四）</td>
+<td>&nbsp;</td>
+<td>（四分之二）</td>
+<td>&nbsp;</td>
+<td>（二分之一）</td>
+</tr>
+<tr>
+<td><img src="/images/fractions/pizza-4-8.svg" alt="披萨切成 8 个等份，剩下 4 份" height="90" width="90"></td>
+<td class="mc-orig-larger">&nbsp; = &nbsp;</td>
+<td><img src="/images/fractions/pizza-2-4.svg" alt="披萨切成 4 个等份，剩下 2 份" height="90" width="90"></td>
+<td class="mc-orig-larger">&nbsp; = &nbsp;</td>
+<td><img src="/images/fractions/pizza-1-2.svg" alt="披萨切成两半，剩下一半" height="90" width="90"></td>
+</tr>
+</table>
 
-## 真分数、假分数、带分数
+<p>通常最好用最简分数来表示答案（在这个例子里是 <span class="mc-orig-larger"><span class="mc-orig-f"><u>1</u><em>2</em></span></span>）。这叫做<a href="https://www.mathsisfun.com/simplifying-fractions.html" target="_blank" rel="noopener">化简</a>，或者叫<b>约分</b>。</p>
 
-| 名字 | 长相 | 举例 | 大小 |
-|---|---|---|---|
-| 真分数 | 分子 < 分母 | 1/2、3/4、5/8 | 小于 1 |
-| 假分数 | 分子 ≥ 分母 | 7/4、5/5、9/2 | 大于或等于 1 |
-| 带分数 | 整数 + 真分数 | 1 又 3/4、2 又 1/2 | 大于 1 |
+## 分子 / 分母
 
-假分数化带分数：分子除以分母，商当整数，余数当新分子，分母不变。7/4：7 ÷ 4 = 1 余 3，所以是 1 又 3/4。
+<p>我们把上面的数叫做<b>分子</b>，它是我们<b>有</b>的份数。<br>
+我们把下面的数叫做<b>分母</b>，它是整体被<b>分成</b>的份数。</p>
+<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-f"><u>Numerator</u><em>Denominator</em></span></p>
+<p>你只要记住这些名字就行了！（如果忘了，就想想「下面」的那个名字：分母在下面）</p>
 
-带分数化假分数：整数乘分母再加分子。1 又 3/4 = (1×4 + 3)/4 = 7/4。
+<div class="mc-orig-example">
+<div class="mc-orig-float-rt"><img src="/images/fractions/pizza-3-8.svg" alt="披萨切成八片，剩下三片" height="90" width="90"></div>
 
-## 等值分数：同一个数的不同写法
+<h3>例子：一个披萨分数</h3>
 
-<figure class="mc-figure">
-  <svg viewBox="0 0 330 130" role="img" aria-label="三条一样长的色条：二分之一、四分之二、八分之四涂色长度相同">
-    <rect x="20" y="10" width="240" height="26" class="mc-fig-base"></rect>
-    <rect x="20" y="10" width="120" height="26" class="mc-fig-on"></rect>
-    <line x1="140" y1="10" x2="140" y2="36" class="mc-fig-tick"></line>
-    <rect x="20" y="10" width="240" height="26" class="mc-fig-outline"></rect>
-    <text x="274" y="28" class="mc-fig-strong">1/2</text>
-    <rect x="20" y="52" width="240" height="26" class="mc-fig-base"></rect>
-    <rect x="20" y="52" width="120" height="26" class="mc-fig-on"></rect>
-    <line x1="80" y1="52" x2="80" y2="78" class="mc-fig-tick"></line>
-    <line x1="140" y1="52" x2="140" y2="78" class="mc-fig-tick"></line>
-    <line x1="200" y1="52" x2="200" y2="78" class="mc-fig-tick"></line>
-    <rect x="20" y="52" width="240" height="26" class="mc-fig-outline"></rect>
-    <text x="274" y="70" class="mc-fig-strong">2/4</text>
-    <rect x="20" y="94" width="240" height="26" class="mc-fig-base"></rect>
-    <rect x="20" y="94" width="120" height="26" class="mc-fig-on"></rect>
-    <line x1="50" y1="94" x2="50" y2="120" class="mc-fig-tick"></line>
-    <line x1="80" y1="94" x2="80" y2="120" class="mc-fig-tick"></line>
-    <line x1="110" y1="94" x2="110" y2="120" class="mc-fig-tick"></line>
-    <line x1="140" y1="94" x2="140" y2="120" class="mc-fig-tick"></line>
-    <line x1="170" y1="94" x2="170" y2="120" class="mc-fig-tick"></line>
-    <line x1="200" y1="94" x2="200" y2="120" class="mc-fig-tick"></line>
-    <line x1="230" y1="94" x2="230" y2="120" class="mc-fig-tick"></line>
-    <rect x="20" y="94" width="240" height="26" class="mc-fig-outline"></rect>
-    <text x="274" y="112" class="mc-fig-strong">4/8</text>
-  </svg>
-  <figcaption>同一根色条：1/2、2/4、4/8 涂到的长度一模一样，所以它们是等值分数。</figcaption>
-</figure>
+<p>想象我们有一个披萨，被切成了 8 个等份。但只剩下 3 片了。</p>
+<p class="mc-orig-center mc-orig-larger">剩下的披萨是这个分数 <span class="mc-orig-f"><u>3</u><em>8</em></span></p>
+<ul>
+<li><b>分子是 3</b>（剩下几片），并且</li>
+<li><b>分母是 8</b>（整个披萨被分成了几片）</li>
+</ul>
+</div>
 
-分子和分母**同时乘**或**同时除以**同一个不为 0 的数，分数的大小不变：
+## 分数相加
 
-- 变小叫**约分**：6/8 → 同时除以 2 → 3/4；
-- 变大叫**通分**：1/2 和 1/3 → 分母都变成 6 → 3/6 和 2/6。
+<p>分母<b>相同</b>（下面数字相同）的分数很容易相加：</p>
+<div class="mc-orig-center">
 
-约分要一直化到分子分母没有公因数，叫**最简分数**。更多练习看[等值分数](/topics/numbers/equivalent-fractions/)，约分专门练看[约分与最简分数](/topics/numbers/simplifying-fractions/)。
+<table class="mc-orig-table-plain">
+<tr>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>1</u><em>4</em></span></span></td>
+<td>+</td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>1</u><em>4</em></span></span></td>
+<td>=</td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>2</u><em>4</em></span></span></td>
+<td>=</td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>1</u><em>2</em></span></span></td>
+</tr>
+<tr>
+<td>（四分之一）</td>
+<td>&nbsp;</td>
+<td>（四分之一）</td>
+<td>&nbsp;</td>
+<td>（四分之二）</td>
+<td>&nbsp;</td>
+<td>（二分之一）</td>
+</tr>
+<tr>
+<td><img src="/images/fractions/pizza-1-4.svg" alt="披萨切成四份，剩下一份" style="max-width:100%" height="90" width="90"></td>
+<td class="mc-orig-larger">&nbsp; + &nbsp;</td>
+<td><img src="/images/fractions/pizza-1-4.svg" alt="披萨切成四份，剩下一份" style="max-width:100%" height="90" width="90"></td>
+<td class="mc-orig-larger">&nbsp; = &nbsp;</td>
+<td><img src="/images/fractions/pizza-2-4.svg" alt="披萨切成 4 个等份，剩下 2 份" style="max-width:100%" height="90" width="90"></td>
+<td class="mc-orig-larger">&nbsp; = &nbsp;</td>
+<td><img src="/images/fractions/pizza-1-2.svg" alt="披萨切成两半，剩下一半" style="max-width:100%" height="90" width="90"></td>
+</tr>
+</table> 四分之一加四分之一等于四分之二，等于二分之一
+</div>
 
-## 同分母与异分母加减
+<div class="mc-orig-headsup">
 
-**分母相同**：分母不动，分子直接加减。因为每份一样大，只是份数变了。
+<p>不要把分母加在一起。</p>
 
-- 3/8 + 2/8 = 5/8
-- 5/6 − 2/6 = 3/6，约分后是 1/2
+<p class="mc-orig-center mc-orig-larger">当我们把 <span class="mc-orig-f"><u>1</u><em>4</em></span> + <span class="mc-orig-f"><u>1</u><em>4</em></span> 相加，得到的是 <span class="mc-orig-f"><u>2</u><em>4</em></span>，不是 <span class="mc-orig-f"><u>2</u><em>8</em></span></p>
+<p>下面的数字只是在说明我们数的是哪一种每一份，比如四分之一，所以它保持不变。</p>
 
-**分母不同**：先通分，把两份变成同样大小再加。1/2 + 1/3：2 和 3 的最小公倍数是 6，所以 1/2 = 3/6、1/3 = 2/6，加起来 5/6。
+</div>
 
-最容易踩的坑：**分母不能直接相加**。1/2 + 1/3 不是 2/5（2/5 比 1/2 还小，怎么可能等于两个正数相加）。更多练习看[分数加减](/topics/numbers/adding-fractions/)。
+<p>另一个例子：</p>
+<div class="mc-orig-center">
 
-## 分数乘除
+<table class="mc-orig-table-plain">
+<tr>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>5</u><em>8</em></span></span></td>
+<td>+</td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>1</u><em>8</em></span></span></td>
+<td>=</td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>6</u><em>8</em></span></span></td>
+<td>=</td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>3</u><em>4</em></span></span></td>
+</tr>
+<tr>
+<td><img src="/images/fractions/pizza-5-8.svg" alt="披萨切成 8 个等份，剩下 5 份" style="max-width:100%" height="90" width="90"></td>
+<td class="mc-orig-larger">&nbsp; + &nbsp;</td>
+<td><img src="/images/fractions/pizza-1-8.svg" alt="披萨切成 8 个等份，剩下 1 份" style="max-width:100%" height="90" width="90"></td>
+<td class="mc-orig-larger">&nbsp; = &nbsp;</td>
+<td><img src="/images/fractions/pizza-6-8.svg" alt="披萨切成 8 个等份，剩下 6 份" style="max-width:100%" height="90" width="90"></td>
+<td class="mc-orig-larger">&nbsp; = &nbsp;</td>
+<td><img src="/images/fractions/pizza-3-4.svg" alt="披萨切成 4 个等份，剩下 3 份" style="max-width:100%" height="90" width="90"></td>
+</tr>
+</table> 八分之五加八分之一等于八分之六，等于四分之三
+</div><br>
 
-**乘法**：分子乘分子、分母乘分母，能约分就先约分再乘。
+## 分母不同的分数相加
 
-- 2/3 × 3/4 = 6/12 = 1/2
-- 2/5 × 5/6 = 10/30 = 1/3
+<p>但如果<b>分母</b>（下面的数字）不相同呢？</p>
+<div class="mc-orig-center">
+<p>就像把大小不一样的披萨片加在一起：</p>
 
-**除法**：除以一个分数，等于乘它的**倒数**（分子分母颠倒）。
+<table class="mc-orig-table-plain">
+<tr>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>3</u><em>8</em></span></span></td>
+<td><span class="mc-orig-larger">+</span></td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>1</u><em>4</em></span></span></td>
+<td><span class="mc-orig-larger">=</span></td>
+<td><span class="mc-orig-larger">?</span></td>
+</tr>
+<tr>
+<td><img src="/images/fractions/pizza-3-8.svg" alt="披萨切成八片，剩下三片" height="90" width="90"></td>
+<td>&nbsp; + &nbsp;</td>
+<td><img src="/images/fractions/pizza-1-4.svg" alt="披萨切成四份，剩下一份" height="90" width="90"></td>
+<td>&nbsp; = &nbsp;</td>
+<td><img src="/images/fractions/pizza-huh.svg" alt="带问号的披萨，表示总片数未知" height="90" width="90"></td>
+</tr>
+</table> <span class="mc-orig-center">八分之三加四分之一等于……多少？</span>
+</div>
 
-- 3/4 ÷ 2/5 = 3/4 × 5/2 = 15/8
-- 1/2 ÷ 1/4 = 1/2 × 4 = 2（半块里能装下 2 个四分之一块）
+<p>我们必须<i>想办法</i>让分母变得相同。</p>
+<p>在这个例子里很简单，因为我们知道 <span class="mc-orig-larger"><span class="mc-orig-f"><u>1</u><em>4</em></span></span> 和 <span class="mc-orig-larger"><span class="mc-orig-f"><u>2</u><em>8</em></span></span> 是一样的：<br></p>
+<div class="mc-orig-center">
 
-更多练习看[分数乘除](/topics/numbers/multiplying-fractions/)。
+<table class="mc-orig-table-plain">
+<tr>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>3</u><em>8</em></span></span></td>
+<td>+</td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>2</u><em>8</em></span></span></td>
+<td>=</td>
+<td><span class="mc-orig-larger"><span class="mc-orig-f"><u>5</u><em>8</em></span></span></td>
+</tr>
+<tr>
+<td><img src="/images/fractions/pizza-3-8.svg" alt="披萨切成八片，剩下三片" height="90" width="90"></td>
+<td class="mc-orig-larger">&nbsp; + &nbsp;</td>
+<td><img src="/images/fractions/pizza-2-8.svg" alt="披萨切成 8 个等份，剩下 2 份" height="90" width="90"></td>
+<td class="mc-orig-larger">&nbsp; = &nbsp;</td>
+<td><img src="/images/fractions/pizza-5-8.svg" alt="披萨切成 8 个等份，剩下 5 份" height="90" width="90"></td>
+</tr>
+</table> 八分之三加八分之二等于八分之五
+</div>
 
-## 分数、小数、百分数互化
+<div class="mc-orig-gap"></div>
+<p>有两种常用的方法可以<b>让分母变得相同</b>：</p>
+<ul>
+<li><a href="https://www.mathsisfun.com/least-common-denominator.html" target="_blank" rel="noopener">最小公分母</a>，或者</li>
+<li><a href="https://www.mathsisfun.com/numbers/common-denominator.html" target="_blank" rel="noopener">公分母</a></li>
+</ul>
+<p>（两种方法都很好用，选你喜欢的那种。）</p>
 
-分数本来就是除法：**分子 ÷ 分母**。
+## 分数还能做些什么
 
-- 3/8 → 3 ÷ 8 = 0.375 → 37.5%
-- 1/4 → 1 ÷ 4 = 0.25 → 25%
+<p>我们还可以：</p>
+<ul>
+<li><a href="https://www.mathsisfun.com/fractions_subtraction.html" target="_blank" rel="noopener">分数相减</a></li>
+<li><a href="https://www.mathsisfun.com/fractions_multiplication.html" target="_blank" rel="noopener">分数相乘</a></li>
+<li><a href="https://www.mathsisfun.com/fractions_division.html" target="_blank" rel="noopener">分数相除</a></li>
+</ul>
+<p>访问<a href="https://www.mathsisfun.com/fractions-menu.html" target="_blank" rel="noopener">分数索引</a>，发现更多内容。</p>
+<div class="mc-orig-gap"></div>
 
-常用对照：1/2 = 0.5 = 50%，3/4 = 0.75 = 75%，1/5 = 0.2 = 20%，1/10 = 0.1 = 10%，1/3 ≈ 0.333… ≈ 33.3%。
+<div class="mc-orig-questions">
+<span class="mc-orig-questions__badge">到你了：<small>（英语）</small></span>
+<a href="https://www.mathopolis.com/questions/q.php?id=904&amp;site=1&amp;qs=904_905_1367_1368_3524_3525_3526_906_1369_3527" target="_blank" rel="noopener">问题1&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=905&amp;site=1&amp;qs=904_905_1367_1368_3524_3525_3526_906_1369_3527" target="_blank" rel="noopener">问题2&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1367&amp;site=1&amp;qs=904_905_1367_1368_3524_3525_3526_906_1369_3527" target="_blank" rel="noopener">问题3&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1368&amp;site=1&amp;qs=904_905_1367_1368_3524_3525_3526_906_1369_3527" target="_blank" rel="noopener">问题4&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3524&amp;site=1&amp;qs=904_905_1367_1368_3524_3525_3526_906_1369_3527" target="_blank" rel="noopener">问题5&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3525&amp;site=1&amp;qs=904_905_1367_1368_3524_3525_3526_906_1369_3527" target="_blank" rel="noopener">问题6&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3526&amp;site=1&amp;qs=904_905_1367_1368_3524_3525_3526_906_1369_3527" target="_blank" rel="noopener">问题7&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=906&amp;site=1&amp;qs=904_905_1367_1368_3524_3525_3526_906_1369_3527" target="_blank" rel="noopener">问题8&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1369&amp;site=1&amp;qs=904_905_1367_1368_3524_3525_3526_906_1369_3527" target="_blank" rel="noopener">问题9&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3527&amp;site=1&amp;qs=904_905_1367_1368_3524_3525_3526_906_1369_3527" target="_blank" rel="noopener">问题10&nbsp;</a>
+</div>
 
-反过来，小数化分数看小数位数：0.75 是 75/100，约分得 3/4。更多看[分数与小数互化](/topics/numbers/fraction-decimal/)。
-
-## 比较分数大小
-
-1. 分母相同：分子大的大，3/8 > 1/8；
-2. 分子相同：分母大的反而小，因为分得越细每份越小，1/8 < 1/5；
-3. 都不一样：通分后比分子，或者化成小数比。2/3 和 3/5：10/15 > 9/15，所以 2/3 大。
-
-## 生活里的分数
-
-半小时是一小时的 1/2，一刻钟是 1/4；食谱里的「半勺」是 1/2 勺；一本书读了 2/5，还剩 3/5。分数的用处就是**把不足 1 的量说清楚**。
+<div class="mc-orig-related">
+<span class="mc-orig-related__badge">这里是更多：</span>
+<ul class="mc-orig-related__list">
+<li><a href="https://www.mathsisfun.com/fractions-menu.html" target="_blank" rel="noopener">分数索引</a></li>
+<li><a href="https://www.mathsisfun.com/equivalent_fractions.html" target="_blank" rel="noopener">等值分数</a></li>
+<li><a href="https://www.mathsisfun.com/fractions_addition.html" target="_blank" rel="noopener">分数相加</a></li>
+<li><a href="https://www.mathsisfun.com/fractions_subtraction.html" target="_blank" rel="noopener">分数相减</a></li>
+<li><a href="https://www.mathsisfun.com/fractions_multiplication.html" target="_blank" rel="noopener">分数相乘</a></li>
+<li><a href="https://www.mathsisfun.com/fractions_division.html" target="_blank" rel="noopener">分数相除</a></li>
+<li><a href="https://www.mathsisfun.com/greatest-common-factor.html" target="_blank" rel="noopener">最大公因数</a></li>
+<li><a href="https://www.mathsisfun.com/least-common-multiple.html" target="_blank" rel="noopener">最小公倍数</a></li>
+</ul>
+<p class="mc-orig-related__note">特别说明：本站按数学乐目录逐步补全。以上 8 项先打开数学乐原文；其中「等值分数」「分数相加」「分数相乘」本站已有对应主题页，可从课程目录进入。</p>
+</div>

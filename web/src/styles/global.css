@@ -109,31 +109,50 @@ h3 {
   color: var(--mc-ink);
 }
 
-/* 品牌标识（无穷丝带 ∞ + 霞鹜文楷标准字）：简/繁各一份字形，按 html[data-script] 切换 */
+/* 品牌标识：∞ 符号（SVG）+ 真实文字站名（与页面标题同一字体栈，清晰不糊） */
 .mc-logo {
   display: inline-flex;
   align-items: center;
+  gap: 0.32em;
   flex: none;
+  font-family: var(--mc-serif);
+  font-size: 23px;
+  font-weight: var(--head-weight);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: #1f4e86;
 }
 
-.mc-logo .mc-logo__img {
-  display: none;
-  height: 100%;
+.mc-logo__sym {
+  display: block;
+  height: 1.45em;
   width: auto;
 }
 
-html:not([data-script="hant"]) .mc-logo .mc-logo__img--s,
-html[data-script="hant"] .mc-logo .mc-logo__img--t {
-  display: block;
+.mc-logo__word {
+  white-space: nowrap;
+}
+
+.mc-logo--stacked {
+  flex-direction: column;
+  gap: 0.18em;
+}
+
+.mc-logo--stacked .mc-logo__sym {
+  height: 1.5em;
 }
 
 /* 深色主题（a）下标识反白 */
-html[data-style="a"] .mc-logo .mc-logo__img {
+html[data-style="a"] .mc-logo {
+  color: var(--fg);
+}
+
+html[data-style="a"] .mc-logo__sym {
   filter: brightness(0) invert(1);
 }
 
 .mc-brand__logo {
-  height: 34px;
+  font-size: 23px;
 }
 
 .mc-brand__latin {
@@ -1159,7 +1178,7 @@ html[data-style="a"] .mc-style__moon {
 }
 
 .mc-footer__logo {
-  height: clamp(84px, 9vw, 108px);
+  font-size: clamp(26px, 3.2vw, 38px);
   margin-left: var(--footer-big-pad);
 }
 
@@ -1416,11 +1435,11 @@ html[data-style="a"] .mc-style__moon {
   }
 
   .mc-brand__logo {
-    height: 28px;
+    font-size: 19px;
   }
 
   .mc-footer__logo {
-    height: 84px;
+    font-size: 26px;
   }
 
   .mc-nav {

@@ -799,6 +799,280 @@ function buildRationalSlider(box: Box) {
   update();
 }
 
+/* ---------------- 6. 分数选择器（ani-frac-pick.js） ---------------- */
+let fracPickerSeq = 0;
+
+function buildFractionPicker(box: Box) {
+  const CX = 92;
+  const CY = 92;
+  const RAD = 90;
+  let shape: 'pizza' | 'circle' | 'square' = 'pizza';
+  let denom = 8;
+  const sectors: boolean[] = [true];
+
+  const root = el('div', 'position:relative;margin:0 auto;max-width:380px;text-align:center;');
+
+  // 形状切换：披萨 / 圆 / 正方形
+  const radioBar = el('div', 'display:inline-block;border:1px solid #fff;border-radius:5px;padding:3px;margin:3px;background:rgba(255,255,255,.5);');
+  const group = `mc-frac-typ-${++fracPickerSeq}`;
+  const shapeList: ['pizza' | 'circle' | 'square', string][] = [
+    ['pizza', '披萨'],
+    ['circle', '圆'],
+    ['square', '正方形'],
+  ];
+  shapeList.forEach(([val, label], i) => {
+    const radio = el('input');
+    radio.type = 'radio';
+    radio.name = group;
+    radio.id = `${group}-${i}`;
+    radio.value = val;
+    radio.addEventListener('change', () => {
+      shape = val;
+      clickLbl.style.visibility = 'hidden';
+      update();
+    });
+    const lab = el('label', '', `${label} `);
+    lab.htmlFor = radio.id;
+    radioBar.appendChild(radio);
+    radioBar.appendChild(lab);
+  });
+  root.appendChild(radioBar);
+
+  // 图形区（披萨底图 + 可点击切片的画布）
+  const shapeWrap = el('div', 'position:relative;display:inline-block;vertical-align:top;width:182px;height:182px;');
+  const pizzaImg = el('img', `position:absolute;left:${CX - RAD}px;top:${CY - RAD}px;width:${RAD * 2}px;height:${RAD * 2}px;`);
+  pizzaImg.src = '/images/fractions/pizza.svg';
+  pizzaImg.alt = '披萨';
+  const clickLbl = el('div', 'font:italic 18px Arial;color:#000;position:absolute;left:0;top:0;text-align:right;background-color:#ffffaa;z-index:22;', '点击披萨 ↓');
+  const shapeCanvas = el('canvas', 'position:absolute;left:0;top:0;z-index:20;');
+  shapeWrap.appendChild(pizzaImg);
+  shapeWrap.appendChild(shapeCanvas);
+  shapeWrap.appendChild(clickLbl);
+  root.appendChild(shapeWrap);
+
+  // 结果分数画布
+  const resultWrap = el('div', 'position:relative;display:inline-block;vertical-align:top;width:180px;height:130px;');
+  const fracCanvas = el('canvas', 'position:absolute;left:0;top:0;');
+  resultWrap.appendChild(fracCanvas);
+  root.appendChild(resultWrap);
+
+  // 份数输入 + 上下按钮
+  const ctrl = el('div', 'position:relative;display:inline-block;vertical-align:top;height:55px;width:155px;text-align:left;');
+  const ctrlLabel = el('div', 'position:absolute;left:5px;top:18px;font:16px arial;color:#6600cc;', '份数：');
+  const denInput = el('input', 'position:absolute;left:60px;top:13px;width:45px;text-align:center;font-size:22px;');
+  denInput.type = 'text';
+  denInput.value = String(denom);
+  const upBtn = el('button', 'position:absolute;left:110px;top:0;font-size:14px;z-index:21;', '▲');
+  upBtn.type = 'button';
+  const dnBtn = el('button', 'position:absolute;left:110px;top:25px;font-size:14px;z-index:21;', '▼');
+  dnBtn.type = 'button';
+  ctrl.appendChild(ctrlLabel);
+  ctrl.appendChild(denInput);
+  ctrl.appendChild(upBtn);
+  ctrl.appendChild(dnBtn);
+  root.appendChild(ctrl);
+
+  const fracWords = el('div', 'font:bold italic 1.2rem Arial;z-index:22;');
+  const simpLabel = el('div', 'margin-top:5px;z-index:22;', '最简形式：');
+  const simpWords = el('div', 'font:italic 1.2rem Arial;z-index:22;');
+  const copy = el('div', 'font:0.7rem Arial;color:#6600cc;margin-top:0.8rem;', '© 2021 MathsIsFun.com v0.852');
+  root.appendChild(fracWords);
+  root.appendChild(simpLabel);
+  root.appendChild(simpWords);
+  root.appendChild(copy);
+  box.appendChild(root);
+
+  const setupCanvas = (c: HTMLCanvasElement, w: number, h: number) => {
+    c.width = w * 2;
+    c.height = h * 2;
+    c.style.width = `${w}px`;
+    c.style.height = `${h}px`;
+    const g = c.getContext('2d')!;
+    g.setTransform(2, 0, 0, 2, 0, 0);
+    return g;
+  };
+  const shapeCtx = setupCanvas(shapeCanvas, 184, 184);
+  const fracCtx = setupCanvas(fracCanvas, 180, 120);
+
+  const cnNum = (n: number): string => {
+    const d = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
+    if (n < 10) return d[n];
+    if (n === 10) return '十';
+    if (n < 20) return `十${d[n % 10]}`;
+    if (n < 100) {
+      const t = Math.floor(n / 10);
+      const u = n % 10;
+      return `${d[t]}十${u ? d[u] : ''}`;
+    }
+    return '一百';
+  };
+  const fracWordsCn = (n: number, d: number): string => {
+    if (n === 0) return '零';
+    if (d === 1) return `${cnNum(n)}个整块`;
+    return `${cnNum(d)}分之${cnNum(n)}`;
+  };
+  const gcd = (a: number, b: number): number => {
+    if (a === 0) return b;
+    while (b) {
+      const t = a % b;
+      a = b;
+      b = t;
+    }
+    return a;
+  };
+
+  const readDenom = (): number => {
+    const raw = denInput.value.replace(/,/g, '');
+    const parsed = parseInt(raw, 10);
+    const n = Math.max(1, Math.min(Number.isNaN(parsed) ? 1 : parsed, 100));
+    if (raw !== String(n)) denInput.value = String(n);
+    return n;
+  };
+
+  const drawSectors = (g: CanvasRenderingContext2D, onClr: string, offClr: string): number => {
+    let n = 0;
+    const dAngle = (2 * Math.PI) / denom;
+    let angleNum = 0;
+    g.lineWidth = 1;
+    g.strokeStyle = 'black';
+    for (let k = 0; k < denom; k++) {
+      g.beginPath();
+      g.moveTo(CX, CY);
+      g.arc(CX, CY, RAD, -angleNum, -angleNum - dAngle, true);
+      g.lineTo(CX, CY);
+      g.stroke();
+      if (sectors[k]) {
+        g.fillStyle = onClr;
+        g.fill();
+        n++;
+      } else {
+        g.fillStyle = offClr;
+        g.fill();
+      }
+      angleNum += dAngle;
+    }
+    return n;
+  };
+
+  const drawRects = (g: CanvasRenderingContext2D, onClr: string, offClr: string): number => {
+    let n = 0;
+    const lt = CX - RAD;
+    const tp = CY - RAD;
+    const wd = RAD * 2;
+    const dWd = wd / denom;
+    g.lineWidth = 1;
+    g.strokeStyle = 'black';
+    for (let k = 0; k < denom; k++) {
+      g.beginPath();
+      g.rect(lt + k * dWd, tp, dWd, wd);
+      g.stroke();
+      if (sectors[k]) {
+        g.fillStyle = onClr;
+        g.fill();
+        n++;
+      } else {
+        g.fillStyle = offClr;
+        g.fill();
+      }
+    }
+    return n;
+  };
+
+  const drawFrac = (numer: number, den: number) => {
+    const g = fracCtx;
+    g.clearRect(0, 0, 180, 120);
+    const xp = 105;
+    const yp = 60;
+    const sz = 50;
+    g.fillStyle = '#def';
+    g.fillRect(xp - 35, 0, 70, 120);
+    g.textAlign = 'center';
+    g.font = `bold ${sz}px Arial`;
+    g.fillStyle = 'orange';
+    g.fillText(String(numer), xp, yp - sz * 0.2);
+    g.fillStyle = 'blue';
+    g.fillText(String(den), xp, yp + sz * 0.95);
+    g.font = `bold ${sz / 4}px Arial`;
+    g.textAlign = 'right';
+    g.fillStyle = 'orange';
+    const ny = yp - sz * 0.2 - sz / 3;
+    g.fillText('已有的', xp - 40, ny - 7);
+    g.fillText('份数：', xp - 40, ny + 7);
+    g.fillStyle = 'blue';
+    const dy = yp + sz * 0.95 - sz / 3;
+    g.fillText('总共的', xp - 40, dy - 7);
+    g.fillText('份数：', xp - 40, dy + 7);
+    g.strokeStyle = 'black';
+    g.beginPath();
+    g.lineWidth = sz / 14;
+    g.moveTo(xp - sz * 0.6, yp);
+    g.lineTo(xp + sz * 0.6, yp);
+    g.stroke();
+  };
+
+  const update = () => {
+    denom = readDenom();
+    const g = shapeCtx;
+    g.clearRect(0, 0, 184, 184);
+    let numer = 0;
+    if (shape === 'pizza') {
+      pizzaImg.style.visibility = 'visible';
+      numer = drawSectors(g, 'rgba(255,255,255,0.0)', 'rgba(255,255,255,0.85)');
+    } else if (shape === 'circle') {
+      pizzaImg.style.visibility = 'hidden';
+      numer = drawSectors(g, '#8888ff', 'white');
+    } else {
+      pizzaImg.style.visibility = 'hidden';
+      numer = drawRects(g, 'orange', 'white');
+    }
+    fracWords.textContent = `"${fracWordsCn(numer, denom)}"`;
+    const gg = gcd(numer, denom);
+    simpWords.textContent = `"${fracWordsCn(numer / gg, denom / gg)}"`;
+    drawFrac(numer, denom);
+  };
+
+  shapeCanvas.addEventListener('pointerdown', (ev) => {
+    ev.preventDefault();
+    const rect = shapeCanvas.getBoundingClientRect();
+    const x = ((ev.clientX - rect.left) / rect.width) * 184 - CX;
+    const y = ((ev.clientY - rect.top) / rect.height) * 184 - CY;
+    if (shape === 'square') {
+      if (x < -RAD || x > RAD || y < -RAD || y > RAD) return;
+      const wd = (RAD * 2) / denom;
+      const index = Math.min(denom - 1, Math.max(0, Math.floor((x + RAD) / wd)));
+      sectors[index] = !sectors[index];
+    } else {
+      if (x * x + y * y >= RAD * RAD) return;
+      let angle = Math.atan2(-y, x);
+      if (angle < 0) angle += 2 * Math.PI;
+      const index = Math.min(denom - 1, Math.floor((denom * angle) / (2 * Math.PI)));
+      sectors[index] = !sectors[index];
+    }
+    clickLbl.style.visibility = 'hidden';
+    update();
+  });
+
+  denInput.addEventListener('keyup', update);
+  denInput.addEventListener('input', update);
+  upBtn.addEventListener('click', () => {
+    const n = readDenom();
+    if (n < 100) {
+      denInput.value = String(n + 1);
+      update();
+    }
+  });
+  dnBtn.addEventListener('click', () => {
+    const n = readDenom();
+    if (n > 2) {
+      denInput.value = String(n - 1);
+      update();
+    }
+  });
+
+  update();
+  clickLbl.style.visibility = 'visible';
+}
+
 /* ---------------- 入口 ---------------- */
 export function initMifWidgets(): void {
   document.querySelectorAll<HTMLElement>('[data-mif-widget]').forEach((box) => {
@@ -808,5 +1082,6 @@ export function initMifWidgets(): void {
     else if (kind === 'skip-drag') buildSkipDrag(box);
     else if (kind === 'number-blocks') buildNumberBlocks(box);
     else if (kind === 'rational-slider') buildRationalSlider(box);
+    else if (kind === 'fraction-picker') buildFractionPicker(box);
   });
 }
