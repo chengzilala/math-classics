@@ -1,0 +1,46 @@
+{
+  "name": "math-classics brand baseline",
+  "locked_at": "2026-12-17",
+  "note": "2026-12-17 用户确认后固定；改动需用户明确同意，并同步 guidelines.md / DESIGN.md / 代码",
+  "symbol": {
+    "viewBox": "0 0 256 256",
+    "fillRule": "evenodd",
+    "visibleBox": { "x": 10, "y": 50, "width": 236, "height": 156 },
+    "aspect": 1.513,
+    "path": "M128 90c-18-28-44-40-70-40C28 50 10 82 10 128s18 78 48 78c26 0 52-12 70-40 18 28 44 40 70 40 30 0 48-32 48-78s-18-78-48-78c-26 0-52 12-70 40zm-64 0c20 0 44 14 56 38-12 24-36 38-56 38-16 0-24-16-24-38s8-38 24-38zm128 0c16 0 24 16 24 38s-8 38-24 38c-20 0-44-14-56-38 12-24 36-38 56-38z"
+  },
+  "colors": {
+    "accent": "#0f82f2",
+    "ink": "#3a3645",
+    "white": "#ffffff",
+    "darkBg": "#171b26"
+  },
+  "fonts": {
+    "stack": "\"Avenir Next\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", system-ui, sans-serif",
+    "zh": { "text": "数学乐", "weight": 700, "size": "var(--brand-size) = 20px (<=640px 17px)", "letterSpacing": "0.01em", "color": "var(--mc-ink)" },
+    "en": { "text": "MATH FOR FUN", "weight": 400, "size": "12px", "letterSpacing": "0.08em", "color": "var(--mc-muted)" }
+  },
+  "lockups": {
+    "header": { "symbolWidth": "1.4em", "gap": "9px (symbol-word 0.45em)", "enMarginLeft": "4px" },
+    "footerStacked": { "direction": "column", "symbolWidth": "2em", "gap": "0.28em" },
+    "heroBadge": { "size": "64px", "radius": "14px", "bg": "var(--mc-accent)", "shadow": "0 6px 16px rgba(15,130,242,.25)", "symbolSize": "34px", "symbolColor": "#ffffff" }
+  },
+  "darkMode": { "logoWordColor": "var(--fg)", "symbolColor": "var(--mc-accent)", "noInvertFilter": true },
+  "icons": {
+    "shape": "blue rounded square + white infinity",
+    "radiusRatio": 0.22,
+    "symbolWidthRatio": { "16": 0.68, "32": 0.66, "48": 0.64, "180": 0.53, "192": 0.53, "512": 0.53, "maskable-512": 0.5 },
+    "manifest": { "theme_color": "#0f82f2", "background_color": "#ffffff" },
+    "themeColorMeta": "#ffffff"
+  },
+  "sourcesOfTruth": {
+    "component": "web/src/components/BrandLogo.astro",
+    "styles": "web/src/styles/global.css",
+    "heroBadge": "web/src/pages/index.astro",
+    "staticSymbol": "web/public/assets/logo/symbol.svg",
+    "icons": "web/public/",
+    "iconsMirror": "dev/logo/kit/web-icons/",
+    "guideline": "dev/logo/kit/guidelines.md",
+    "visualReference": "dev/polypad-style-demo.html"
+  }
+}

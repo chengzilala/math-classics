@@ -1489,3 +1489,9 @@
 ### 上线记录（v0.59.9 提交并部署）
 - 提交 `b17a124`（logo 换 demo 风格 + 并入并行批次：顶栏全站一致、首页入口合并、数系/几何内容复刻与配图、移除实验台；`.tmp-batch/` 未入库）；构建 186 页通过，rsync 同步到 `43.136.92.125:/srv/chesterlee/math/` 成功。
 - 线上核对：`/`、`/topics/algebra/`、`/topics/geometry/`、`/favicon.ico`、`/assets/logo/symbol.svg` 均 200；真 Chrome 截线上首页确认新 logo（蓝几何 ∞ + 数学乐 + MATH FOR FUN）与 64px 首页徽章正常。
+
+## 2026-12-17 会话条目：品牌标识规范固化（v2.0）
+
+- **用户指令**：把现有品牌信息保存下来、固定下来（确认新 logo 风格）。
+- **落盘**：`dev/logo/kit/guidelines.md` 重写为 v2.0（几何 ∞ 路径、品牌文字规格、组合比例、色彩、图标比例、真源清单、禁止项、改动须用户确认；v1 丝带版标为已退役存档）；新增 `dev/logo/brand-baseline.json` 机器可读速查；`DESIGN.md` 品牌标识行与决议记录同步；`.trae/rules/project_rules.md` 新增「品牌标识（固定）」硬规则；项目记忆追加一条。
+- **可复用素材**：品牌要「固定」不能只写进一条聊天记录，要三处同时锁：规范文档（人看）+ baseline JSON（机器核对）+ 项目规则/记忆（后续会话自动读到），并写明「改动须用户确认」。
