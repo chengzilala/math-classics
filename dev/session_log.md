@@ -1538,3 +1538,34 @@
 ### 上线记录（顶栏栏目靠左 + favicon 居中）
 - 提交 `a0120eb`（顶栏导航改为紧随品牌左对齐、favicon.svg ∞ 重新居中、含 v0.61.1 数据章复刻批次）；构建 186 页通过，rsync 同步到线上成功。
 - 线上核对：`/favicon.svg` 已是 `translate(54.41 54.41)` 居中版；`/topics/data/mean/` 200；真 Chrome 截线上首页确认导航紧跟「数学乐」靠左、右侧按钮仍贴右。
+
+## 2026-12-17 会话条目：首页右栏文字与页脚对齐版心右边线（v0.61.2）
+
+- **用户指令**：截图指出「关于本站」右栏正文要往右靠、靠边，靠到上方分隔线（版心 1040 的 border-top）的右边；并要求把整个首页都检查一遍。
+- **排查**：1440 实测 `.mc-about__body` 盒子右缘 1240 已等于版心右缘，但文字左对齐、行尾参差；全页核对又发现页脚内容 1064 宽（188–1252），比首页各分区的 1040 版心（200–1240）左右各多出 12px。
+- **改动**：`index.astro` `.mc-about__body { text-align: right }`；`Base.astro` 页脚加 `class:list` → `full` 页带 `mc-footer--full`；`global.css` 给 `.mc-footer--full .mc-footer__inner` 收窄到 `calc(1040px + var(--mc-gutter) * 2)`，`.mc-footer__info { text-align: right }`。版本 0.61.1 → 0.61.2（0.61.1 已被并行数据章批次占用），README / DESIGN 同步。
+- **验证**：`npm run build` 186 页通过；1440 / 900 / 390 实测：`#about`、`#modules`、`#more`、页脚主区左右缘全部 200–1240（窄屏 36–864 / 20–370），无横向溢出；关于正文 `text-align: right`，页脚右栏与关于右栏同以 1240 为右边线；CDP 截图核对「关于」与页脚右对齐正常。
+- **可复用素材**：文字「看着没靠边」先量盒子右缘——盒子贴边但左对齐时，中文断行天然留半字到一字空；要求每行贴齐右边线用 `text-align: right` 即可。检查「全页对齐」时把所有分区内容和页脚的 left/right 数值列出来，比肉眼更容易抓到 12px 这种细微偏差。
+
+## 2026-12-17 会话条目：数据与概率整章 13 篇 1:1 复刻完成（v0.62.0）
+
+- **目标**：推进阶段 4 第二批「数据与概率 13 篇」，按 `plan/复刻总计划.md` §5 七步流程做完、整批汇报。
+- **已做**：
+  - 13 篇 md 全部 `faithful: true`：统计量 5（`data-types`、`mean`、`median`、`mode`、`range`）+ 统计图 4（`bar-chart`、`line-graph`、`pie-chart`、`scatter-plot`）+ 概率 4（`probability-intro` 整篇重写、`frequency`、`permutations-combinations`、`independent-events`）；图片全部本地化 `/images/...`，缺图 0，正文无自写 h1。
+  - 新建 `web/src/scripts/mif-widgets-data.ts`，照原页脚本移植 4 个交互（`mean-practice` / `median-drag` / `mode-input` / `relative-frequency`，均支持鼠标与触屏）；`mif-widgets.ts` 接入 `initDataWidget`；占位分别在 `mean` / `median` / `mode` / `frequency`。
+  - `topics.css` 新增 `.mc-orig-binom` / `.mc-orig-binom__s`（原页二项式大括号记号，无现成类）；构建通过 `npm run build` 186 页，审核闸与来源台账通过；`web/package.json` `0.61.2 → 0.62.0`。
+  - 文档同步：`plan/复刻总计划.md` 数据 13/13、全站 129/157（82.2%）、剩余 28 篇、阶段 4 全部勾选；`README.md` 加 v0.62.0 条目。
+- **卡点/注意**：未做真 Chrome 逐页交互截图验收（按「验证从简」仅构建 / 静态核对）；未提交 Git、未部署（等用户确认）。工作区同时含上一轮未提交的 v0.61.2（首页右栏与页脚对齐）。
+- **可复用素材**：拖拽排序类交互不要在 `pointermove` 里重建 DOM——改成「按下记下标的与起点 → 移动只做 `translateX` 跟手 → 松手按最近中心重排后重绘」，否则被拖的节点一销毁，pointer capture 立刻失效、拖不动。
+
+## 2026-12-17 会话条目：微积分 · 极限 2 篇 1:1 复刻完成（v0.63.0）
+
+- **目标**：推进阶段 5 第一批「微积分 · 极限」2 篇（`limits-intro`、`continuity`），按 `plan/复刻总计划.md` §5 七步流程做完、整批汇报。
+- **已做**：
+  - 新增交互模块 `web/src/scripts/mif-widgets-calculus.ts`：`limit-runner`（极限跑步人动画，照原页 `limit-runner.js v0.761` 移植）、`continuity-examples`（连续函数绘图器，照原页 `continuity-examples.js v1.05` 移植：5 个函数切换 / 缩放滑块 / Reset / 拖拽平移 / 点击重居中，鼠标 + 触屏）；接入 `mif-widgets.ts` 的 `initCalculusWidget`。
+  - 2 篇 md 均 `faithful: true` 逐句照原页、正文无自写 h1、图片本地 `/images/...`（缺图 0）：`limits-intro`（双 beach 趋近表 + `limit-runner` + 无穷大 `.simple` 问答表 + Mathopolis 10 题块 + 这里更多）、`continuity`（三张不连续 box + `continuity-examples` + Domain 例子 + 正式定义 `.mc-orig-def` + 左右极限双图 + 4 个 How to Use 例子 + 这里更多，无 Mathopolis）。
+  - `topics.css` 新增 `.mc-orig-lim`（原页 `.lim` 极限记号：lim 下方 x→1）；`sources.ts` 已登记两篇原页映射。
+  - 构建通过：`npm run build` 186 页，`check-ledger` + `run-math-gate` 通过；`web/package.json` `0.62.0 → 0.63.0`。
+  - 文档同步：`plan/复刻总计划.md` 微积分 2/8、全站 131/157（83.4%）、剩余 26 篇、阶段 5 极限一行勾选；`README.md` 加 v0.63.0 条目。
+- **卡点/注意**：未做真 Chrome 逐页交互截图验收（按「验证从简」仅构建 / 静态核对）；未提交 Git、未部署（等用户确认）；下一批微积分需先重抓 `derivative-applications`、`motion` 两页（上次 SSL EOF 失败）。
+- **可复用素材**：把原页 2500 行的 2D 绘图脚本（解析器 + 坐标系 + 手势）收敛成 480 行 TS 时，表达式解析器可以直接换成「5 个 JS 闭包」，只保留本页真正用到的函数，行为与外观不变。

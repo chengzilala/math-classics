@@ -1188,6 +1188,11 @@ html[data-style="a"] .mc-style__moon {
   max-width: calc(1040px + var(--mc-gutter) * 2);
 }
 
+/* 首页页脚右栏与上方「关于」右栏一致：文字靠右贴齐版心右边线 */
+.mc-footer--full .mc-footer__info {
+  text-align: right;
+}
+
 html[data-style="a"] .mc-footer {
   background: #121621;
 }

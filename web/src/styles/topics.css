@@ -1968,6 +1968,29 @@
   content: "\2005";
 }
 
+/* 原页 .lim：极限记号（lim 下方 x→1） */
+.mc-orig-lim {
+  display: inline-table;
+  text-align: center;
+  vertical-align: middle;
+  margin: 0 4px 0 2px;
+  border-collapse: collapse;
+}
+
+.mc-orig-lim em {
+  display: table-row;
+  text-align: center;
+  font-style: inherit;
+}
+
+.mc-orig-lim strong {
+  display: table-row;
+  text-align: center;
+  font-weight: inherit;
+  font-size: 80%;
+  line-height: 9px;
+}
+
 /* 原页 .so：分步算式句 + 左侧蓝点图标 */
 .mc-orig-so {
   padding: 0 0 0.6rem 6.1rem;
@@ -2486,3 +2509,28 @@
 .mc-section-card__chapter.is-mine-done .mc-section-card__mine-chip {
   color: var(--mc-ok);
 }
+
+/* 复刻页：组合记号用的高括号（n 选 r） */
+.mc-orig-binom {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  line-height: 1.1;
+  margin: 0 .15em;
+}
+.mc-orig-binom > span:first-child,
+.mc-orig-binom > span:last-child {
+  font-size: 2.1em;
+  font-weight: 300;
+  line-height: .9;
+}
+.mc-orig-binom__s {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .25em;
+  margin: 0 .12em;
+  font-style: normal;
+}
+.mc-orig-binom__s em,
+.mc-orig-binom__s strong { font-style: normal; font-weight: 700; }
