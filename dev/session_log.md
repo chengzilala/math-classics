@@ -1659,3 +1659,38 @@
   - 文档同步：`plan/复刻总计划.md` 物理 6/6、全站 148/157（94.3%）、剩余 9 篇、波与电行勾选；`README.md` 加 v0.69.0 条目。
 - **卡点/注意**：三篇 `title` 按原页 h1 译名（波入门 / 电 / 光），与 `curriculum.ts` 短名（波 / 电 / 光）略有差异（沿用 `motion` 等先例）；未做真 Chrome 逐页验收（4 个交互仅静态核对已打包进脚本产物）；未提交 Git、未部署（等用户确认）。
 - **可复用素材**：① 原页「拖滑块 + 读数 + 图例高亮」类交互（如 `em-spectrum.js`）照搬时，先把原页的坐标常量（`ems` / `regns` / `fStt` / `fFin`）原样抄进 TS，再写命中判定与读数格式化，比重新设计稳得多；② 原页脚本里 `drawArrow` 不传 `sweep` 时 `ctx.arc(..., NaN)` 在 canvas 里被忽略——复刻时照传 `NaN` 才能得到原页同款箭头，别自作主张补角度。
+
+## 2026-12-17 会话条目：数学活动 · 动手玩 4 篇 1:1 复刻（v0.70.0）
+
+- **目标**：推进阶段 5「数学活动 · 动手玩」批次（七巧板、折纸与对称、镶嵌图案、幻方），钉子板按「原站无独立页」口径保持占位。
+- **已做**：
+  - 4 篇 md 均 `faithful: true` 逐句照原页、正文无自写 h1，图片核对全部命中（`/images/activities/` 38 张 + `/images/style/ponder.svg`）：`tangram`（七巧板，`games/tangram.html`：5 个七巧板合集链接 + 缩略图表 + 更多游戏索引）、`paper-folding`（活动：图形的对称，`activity/shapes-symmetry.html`：对折的方法 / 八边形 8 条对称轴 / 三角形 / 轮到你了 / 圆无限条对称轴）、`tessellation`（镶嵌图案，`geometry/tessellation.html`：正镶嵌 3 种 / 顶点记法 6.6.6 / 为什么只有 3 种（表格）/ 半正镶嵌 8 种 / 命名 + 2 个思考题 / 其他镶嵌 / 镶嵌画师 / 世界镶嵌日 + 10 题）、`magic-square`（幻方游戏，`games/magic-square-game.html`：Ruffle 播放原页 Flash 游戏）。
+  - 新增 `web/src/scripts/mif-widgets-activities.ts`（`initActivitiesWidget`）：`magic-square` 运行时从 unpkg 加载 Ruffle 0.8.0，播放本地 `/images/activities/magic-square.swf`；`mif-widgets.ts` 接入分发。
+  - `topics.css` 新增 `.mc-orig-ponder / .mc-orig-boxa / .mc-orig-catlinks / .mc-orig-catlink`。
+  - 构建通过：`npm run build` 186 页；审核闸 166 个内容文件 / 932 条断言全部通过；`web/package.json` `0.69.0 → 0.70.0`。
+  - 文档同步：`plan/复刻总计划.md` 数学活动 4/8、全站 152/157（96.8%）、剩余 5 篇、动手玩行勾选；`README.md` 加 v0.70.0 条目。
+- **卡点/注意**：`paper-folding` 的 `title` 按原页 h1 译名（活动：图形的对称），与 `curriculum.ts` 短名（折纸与对称）不同（沿用 `motion` 等先例）；`geoboard`（钉子板）原站无独立页，保持占位不建 md；未做真 Chrome 逐页验收（Ruffle/Flash 游戏仅静态核对已打包）；未提交 Git、未部署（等用户确认）。
+- **可复用素材**：① 原页用内嵌 Flash（.swf）的页面要 1:1 复刻，最省事的路线不是重做游戏，而是用 Ruffle（运行时加载 `ruffle.js` + 本地 `.swf`）照原样播；② 复刻原页 `.boxa` 卡片排时，把外层 `.centerfull` 映射成 `.mc-orig-center`（同为 `text-align:center`），内层 `inline-block` 卡片即可自动居中换行。
+
+## 2026-12-17 会话条目：数学活动 · 数学游戏 3 篇 1:1 复刻（v0.71.0）
+
+- **目标**：推进阶段 5「数学活动 · 数学游戏」3 篇（`puzzles`、`math-games`、`coordinate-game`），完成数学活动大类 7/8（钉子板保持占位）。
+- **已做**：
+  - 3 篇 md 均 `faithful: true` 逐句照原页、正文无自写 h1：`puzzles`（数学与逻辑谜题，`puzzles/`：导语 + 13 张谜题入口卡片，每张图链 + 文字链，无 related）、`math-games`（数学游戏，`games/`：热门游戏 6 + 按类别浏览 7 + 其他类别 4 + 相关链接「为什么要玩游戏？」「谜题索引」，后者落到 `/topics/activities/puzzles/` + 原文↗）、`coordinate-game`（击中坐标，`data/click-coordinate.html`：导语 + 小游戏 + 5 条相关链接）。
+  - 补抓图片 3 张（`telescope-puzzle.gif`、`thinking.svg`、`trick.jpg`）到 `/images/activities/`（该目录共 64 个文件）；`arrow-fletch.gif` 在 `/images/style/`。
+  - `web/src/scripts/mif-widgets-activities.ts` 新增 `coordinate-game`（照原页 `images/click-coord.js v0.73` 用原生 canvas 重写：7 档难度 / 象限范围下拉、下一题按钮、目标提示盒（1 秒高亮淡蓝）「目标：(x,y)」、得分、命中计分 5/3/1 分、点击处箭头图 + 分数飘字、1 秒后自动下一题、点击处红圈靶心；坐标等比例缩放 + 刻度算法照搬原页 Coords/Graph/ticks；鼠标 mousedown + 触屏 touchstart，画布 3 倍分辨率）；`mif-widgets.ts` 分发已有，无需改。
+  - `topics.css` 新增 `.mc-orig-boxa--puzzle`（原页 puzzles 的 `.boxa`：宽 170、右边距 25、下边距 35）；`math-games` 的 `.box` 复用已有 `.mc-orig-box-plain`（行内宽度 210 / 130）。
+  - 构建通过：`npm run build` 186 页；审核闸 169 个内容文件 / 941 条断言全部通过；`web/package.json` `0.70.0 → 0.71.0`。
+  - 文档同步：`plan/复刻总计划.md` 数学活动 7/8、全站 155/157（98.7%）、剩余 2 篇（均为占位）、数学游戏行勾选；`README.md` 加 v0.71.0 条目。
+- **卡点/注意**：`puzzles` 的 `title` 按原页 h1 译名（数学与逻辑谜题）、`coordinate-game` 按 h1 译名（击中坐标），与 `curriculum.ts` 短名（趣味谜题 / 坐标寻宝）不同（沿用先例）；未做真 Chrome 验收（坐标游戏仅静态核对已打包进脚本产物）；未提交 Git、未部署（等用户确认）。
+- **可复用素材**：① 原页「单个 JS 小游戏页」复刻法：把原页脚本里的坐标换算（`Coords`）+ 刻度（`getTicks/tickInterval`）+ 绘制（`Graph`）+ 命中判分四块原样搬成 TS 闭包即可，别重设计；② 原页 `.box` 与本站 `.mc-orig-box` 同名不同义时（原页 `.box` 是无边框纯排卡片，本站是蓝底小方块），先查 `/tmp/mif-style4.css` 里原类定义，再决定复用已有 `.mc-orig-box-plain` 还是加新类。
+
+## 2026-12-17 会话条目：1:1 复刻收尾盘点（文档收口，v0.71.0）
+
+- **目标**：确认全站复刻状态并把收尾文档对齐到当前实盘（不改代码、不提交、不部署）。
+- **已做**：
+  - 核对实盘：`web/src/content/topics/*.md` 共 155 篇且全部 `faithful: true`；`curriculum.ts` 157 主题中剩 `geoboard`（钉子板）、`area-under-curve`（曲线下面积）2 篇为原站无独立页占位（与口径一致，不建 md）。
+  - `plan/复刻总计划.md`：阶段 0「摸底交互与素材」勾选；§8 里程碑「阶段 5 完成」勾选并改为 155/157 + 2 篇占位（旧口径 163/163）；顶部状态改为「已按阶段执行完成；待提交与部署」。
+  - `README.md`：顶部「当前状态」更新为 v0.71.0（155/157、186 页、169 文件 / 941 断言）；「下一步」改为「1:1 复刻收尾」（提交 → 部署 → 逐篇验收）；底部红线里过时的「不搬运 / 原创重写」改为 1:1 照录口径。
+  - 未动版本号（仅文档，无代码 / 内容变更）；未 `git commit`、未部署（等用户确认）。
+- **可复用素材**：收尾盘点时把「旧口径残留」当检查项逐处 grep（如 `163/163`、`不搬运`、旧进度描述）——文档与代码不一致往往就藏在这几处。

@@ -2637,3 +2637,62 @@
 .mc-orig-fgb4 {
   color: hsl(214, 100%, 25%);
 }
+
+/* ---------- 原页数学活动篇样式（activities，v0.70.0） ---------- */
+/* 原页 .ponder：金边思考框 + 内发光 + 左侧图标 */
+.mc-orig-ponder {
+  border: 1px solid hsl(50, 100%, 28%);
+  border-left: 7px solid hsl(50, 100%, 28%);
+  border-right: 7px solid hsl(50, 100%, 28%);
+  padding: 0 2rem;
+  margin: 45px 0;
+  border-radius: 1.5rem;
+  box-shadow:
+    0 0 25px 5px hsl(50, 100%, 85%),
+    inset 0 0 40px hsl(50, 100%, 85%);
+}
+
+.mc-orig-ponder::before {
+  content: "";
+  float: left;
+  width: 160px;
+  height: 75px;
+  margin-top: 5px;
+  margin-left: -40px;
+  background: url(/images/style/ponder.svg) no-repeat center / contain;
+}
+
+.mc-orig-ponder p {
+  margin: 0.8rem 0;
+}
+
+/* 原页 .boxa：并排图形卡片（居中、底部对齐） */
+.mc-orig-boxa {
+  display: inline-block;
+  vertical-align: bottom;
+  margin: 0 20px 15px 0;
+  text-align: center;
+}
+
+/* 原页谜题入口页的 .boxa：定宽 170、右距 25、下距 35 */
+.mc-orig-boxa--puzzle {
+  width: 170px;
+  margin: 0 25px 35px 0;
+}
+
+/* 原页 .catLinks4 / .catLink：页头页尾的分类链接胶囊 */
+.mc-orig-catlinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0.4rem 0 1rem;
+}
+
+.mc-orig-catlink {
+  display: inline-block;
+  padding: 2px 10px;
+  border: 1px solid hsl(214, 100%, 84%);
+  border-radius: 12px;
+  background-color: hsl(214, 100%, 93%);
+  font-size: 0.9rem;
+}

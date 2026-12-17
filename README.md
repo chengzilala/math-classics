@@ -8,9 +8,11 @@
 - 旧的公版古算内容（九章算术 9 题 + 孙子算经 5 题）保留为「文化拓展」次级栏目。
 
 > **方向变更（2026-12-14，RPD v2.0）**：旧方向「公版古算 14 题」没有成熟课程体系、没经过市场验证，已改为 1:1 还原数学乐课程体系做免费中文版；需求见 [plan/RPD_需求文档.md](plan/RPD_需求文档.md)。
-> 当前状态（2026-12-15，v0.27.4）：**已部署上线** `https://math.chesterlee.cn`——站名暂定「数学乐」，课程目录按数学乐重排为 **9 大类 / 38 章 / 157 主题**（带学段），首页为「大字模式首屏（复刻声明 + 继续阅读 + 统计数字）+ 课程目录」；主题页支持两种模式：普通模板（一句话定义 → 例子 → 自己试试看 → 分步讲解 → 做练习）与 **复刻页 `faithful: true`**（只渲染标题 + 原文对照 + 原页正文，不套自创块）；**已上线 34 篇 / 待上线 126 篇**（列表统一虚线胶囊「待上线」标记），共 **26 个组合面板组件 / 32 个 interaction key**；整站构建 187 页通过。首页第一栏公开复刻声明、处处原文链接、声明页 `/about/`、合规立场文档 `plan/设计思想_定位与合规立场.md`、品牌「乐」方章。**「1:1 = 完全一样」新口径已写死进 `project_rules.md`，`integers` 页按 `whole-numbers.html` 逐句复刻交验收中**（两处蓝色例子框、两张自绘 SVG 数轴、粉紫「我的标准」表、可点击留下金色标记的数轴、原页全部链接）。
+> 当前状态（2026-12-17，v0.71.0）：**已部署上线** `https://math.chesterlee.cn`（v0.70.0–v0.71.0 两批尚未提交与部署）——课程目录按数学乐重排为 **9 大类 / 38 章 / 157 主题**（带学段）；主题页统一为 **复刻页 `faithful: true`**（只渲染标题 + 原文对照 + 原页正文，不套自创块）；**155 / 157 已完成 1:1 复刻（98.7%）**，剩 2 篇为原站无独立页占位（`geoboard` 钉子板、`area-under-curve` 曲线下面积，不建 md）；整站构建 186 页、审核闸 169 个内容文件 / 941 条断言通过。首页第一栏公开复刻声明、处处原文链接、声明页 `/about/`、合规立场文档 `plan/设计思想_定位与合规立场.md`。进度与下一批流程见 `plan/复刻总计划.md`。
 > v0.29.6（2026-12-15）：**修登录后首页不显示登录状态**——① 账户中心地址改为运行时按 hostname 选择（localhost/127.0.0.1 走本机 8942/18830，其余走线上），修 `astro preview` 生产构建误连线上账户中心导致本地回跳被拒签、登录后卡在账户页；② `Base.astro` 顶栏账户入口监听 `pageshow` / `visibilitychange` / `focus` / `storage(ps_token)` 重新同步登录态（从账户中心返回、切标签页、别的标签页写 Token 后按钮能自动变头像）；③ `web/public/ps-auth.js` 同步账户中心 11-29 新版 SDK（新增掉线自愈静默登录）。
 > v0.31.0（2026-12-15）：**首页改为大字模式首屏 + 继续阅读 + 统计数字**——首屏居中大字三行「数学乐。/ 中文复刻。/ 完全免费。」，下面一句复刻声明与两行补充；CTA 两个胶囊按钮 + 原文链接；新增「继续阅读」卡片（最近读过的主题 + 已读百分比 + 底部进度条，无记录回落到第一篇并显示「从这里开始」）；「查看全部阅读进度 →」可展开面板（本机已完成总进度 + 已读列表 + 清空）；首屏底部四格统计数字（9 大类 / 38 章 / 157 主题 / 34 篇已上线，按代码运行时计算）。数据层：`progress.ts` 增 `mc:reading:v1` 阅读百分比存储，主题页按滚动位置记录（只增不减，`pagehide` 兜底），首页 `pageshow`/`visibilitychange` 刷新；删除旧两栏英雄区与 `StageLoop` 引用。
+> v0.71.0（2026-12-17）：**「数学活动 · 数学游戏」3 篇按原页 1:1 复刻完成，数学活动大类 7/8**——`puzzles`（数学与逻辑谜题，`puzzles/`：导语 + 13 张谜题入口卡片，每张图链 + 文字链）、`math-games`（数学游戏，`games/`：热门游戏 6 + 按类别浏览 7 + 其他类别 4 + 相关链接「为什么要玩游戏？」「谜题索引」）、`coordinate-game`（击中坐标，`data/click-coordinate.html`：canvas 小游戏，7 档难度 / 象限范围下拉、下一题按钮、目标提示、得分、命中计分 5/3/1 分、点击处箭头与原页同款坐标轴 / 网格 / 刻度）；3 篇均 `faithful: true` 逐句照原页，正文无自写 h1；补抓图片 3 张（`telescope-puzzle.gif`、`thinking.svg`、`trick.jpg`）到 `/images/activities/`；`mif-widgets-activities.ts` 新增 `coordinate-game`（照原页 `images/click-coord.js v0.73` 用原生 canvas 重写，鼠标 + 触屏）；`topics.css` 新增 `.mc-orig-boxa--puzzle`；整站构建 186 页通过，审核闸 169 个内容文件 / 941 条断言全部通过；数学活动 7/8（钉子板原站无独立页保持占位），全站累计 **155 / 157（98.7%）**，剩余 2 篇（均为原站无独立页占位）。
+> v0.70.0（2026-12-17）：**「数学活动 · 动手玩」4 篇按原页 1:1 复刻完成**——`tangram`（七巧板，`games/tangram.html`：5 个七巧板合集链接与缩略图 + 更多游戏索引）、`paper-folding`（活动：图形的对称，`activity/shapes-symmetry.html`：对折的方法 / 八边形 8 条对称轴 / 三角形 / 轮到你了 / 圆无限条对称轴）、`tessellation`（镶嵌图案，`geometry/tessellation.html`：正镶嵌 3 种 / 顶点记法 6.6.6 / 为什么只有 3 种（表格）/ 半正镶嵌 8 种 / 命名 + 2 个思考题 / 其他镶嵌 / 镶嵌画师 / 世界镶嵌日 + 10 题）、`magic-square`（幻方游戏，`games/magic-square-game.html`：Ruffle 播放原页 Flash 游戏）；4 篇均 `faithful: true` 逐句照原页，正文无自写 h1；图片本地化 `/images/activities/`（38 张）与 `/images/style/ponder.svg`；新增 `web/src/scripts/mif-widgets-activities.ts`（`initActivitiesWidget`，`magic-square` 用 Ruffle 0.8.0 播放本地 `magic-square.swf`）；`topics.css` 新增 `.mc-orig-ponder / .mc-orig-boxa / .mc-orig-catlinks / .mc-orig-catlink`；整站构建 186 页通过，审核闸 166 个内容文件 / 932 条断言全部通过；活动 · 动手玩 4/5（钉子板原站无独立页保持占位），全站累计 **152 / 157（96.8%）**，剩余 5 篇。
 > v0.69.0（2026-12-17）：**「物理 · 波与电」3 篇按原页 1:1 复刻完成，物理大类 6/6 全部完成**——`waves`（波入门，`physics/waves-introduction.html`：纵波与横波 / 传递能量不传递物质 / 形状 / 机械波与电磁波 / 波长与振幅 / 频率 / 波速 + 10 题）、`electricity`（电，`physics/electricity.html`：电的作用力 / 原子 / 静电放电 / 电流 / 结论 + 8 题）、`light`（光，`physics/light.html`：可见光谱 / 波长 / 频率 / 能量 / 光速 / 光可以传播得更慢 / 波长与频率是相关的 / 光沿直线传播 / 波 / 光子 / 强度 / 平方反比 / 偏振 / 光纤 + 10 题）；3 篇均 `faithful: true` 逐句照原页；新增 `web/src/scripts/mif-widgets-physics-waves.ts`（`initPhysicsWavesWidget`，4 个原页交互：`waves-anim` 纵波/横波动画、`wave-sine` 波长—频率—振幅滑块、`magnet-wire` 磁铁—导线—电子箭头、`em-spectrum` 电磁波谱拖动 + 方向翻转），`mif-widgets-functions.ts` 新增 `waves-grapher`（`sin(x)+sin(2x)` 叠加波形图）；整站构建 186 页通过，审核闸 162 个内容文件 / 919 条断言全部通过；物理 6/6，全站累计 **148 / 157（94.3%）**，剩余 9 篇。
 > v0.68.0（2026-12-17）：**「物理 · 力学」3 篇按原页 1:1 复刻完成，物理大类 3/6**——`motion`（距离、速度与加速度，`physics/dist-vel-accel.html`：距离 / 速度 / 加速度 + 汇总表 + 公式三角形 + 距离—速度交互图 + 加速公式 + Jerk/趣味框 + 脚注 + 这里更多，无 Mathopolis 题块）、`force`（力，`physics/force.html`：平衡 / 不平衡 / F = ma 与惯性 / 牛顿 / 力是相互作用 / 向量 / 相对 / 总结 + 牛顿三大定律 + 10 题）、`energy`（势能与动能，`physics/energy-potential-kinetic.html`：能量 / 势能与动能 / 摆 / 重力势能 / 动能 / 从势能到动能 + 合并公式框 + 10 题）；3 篇均 `faithful: true` 逐句照原页；图片本地化 `/images/physics/`（新增 21 张，另 `/images/calculus/` 新增 `speed.svg`、`acceleration.svg`）；新增 `web/src/scripts/mif-widgets-physics.ts`（`initPhysicsWidget`，把原页 `deriv-integ.js v0.83 mode=1&topic=walking` 的画布交互照行为重写为 `data-mif-widget="deriv-integ"`：Delta 5 档 / Zoom + Fit / 上下双图 / 拖折线改距离 / 拖台阶改斜率 / 拖空白平移，支持鼠标与触屏）；`topics.css` 补 `.mc-orig-history`（羊皮纸卷轴引文框，照原页 `.history` 样式）；整站构建 186 页通过，审核闸 159 个内容文件 / 908 条断言全部通过；物理 3/6，全站累计 **145 / 157（92.4%）**，剩余 12 篇。
 > v0.67.0（2026-12-17）：**「钱 · 理财入门」3 篇按原页 1:1 复刻完成，钱大类 6/6 全部完成**——`loans`（贷款，`definitions/loan.html`，词典定义页：定义 + Alex 借 $1000 例 + 另见 4 词 + 这里更多 利息入门）、`investment`（投资，`money/investing-introduction.html`：投资 / 风险与回报 / 比较投资 / 分散投资 4 节 + 5 张插图 + 底部 5 条这里更多）、`inflation`（通货膨胀，`definitions/inflation.html`，词典定义页：定义 + 超市商品 $105.60 → $112.20 例 + 通货紧缩说明）；3 篇均 `faithful: true` 逐句照原页；图片本地化 `/images/money/`（新增 6 张：`coin-stack-add2.jpg`、`coin-stack-grow.svg`、`bakery.jpg`、`investments.svg`、`eggs-one-basket.jpg`、`inflation.svg`，另复用 `interest1.svg`）；整站构建 186 页通过，审核闸 156 个内容文件 / 897 条断言全部通过；钱 6/6，全站累计 **142 / 157（90.4%）**，剩余 15 篇。
@@ -196,10 +198,11 @@ npm run preview     # 预览构建结果
 - **首页 = 课程入口**：大类卡片 + 学段 + 搜索 + 继续学习 + 本机进度。
 - **旧内容**：九章算术 / 孙子算经 14 题保留为「文化拓展」次级栏目。
 
-## 下一步（阶段 D 收尾）
+## 下一步（1:1 复刻收尾）
 
-1. 验收两篇 1:1 对齐样张（`fractions` / `triangle-area`），通过后按同一标准批量补齐其余 126 篇主题。
-2. 找 20 位真人试用（学生 / 家长），记录看不懂的页面并改一轮。
+- 复刻内容：**155 / 157 已完成**（98.7%）；剩 2 篇为原站无独立页占位（`geoboard` 钉子板、`area-under-curve` 曲线下面积，按口径不建 md）。
+- 待办：① v0.70.0–v0.71.0 改动提交并推送到 GitHub / Gitee；② 部署 `web/dist/` 到腾讯云轻量 `/srv/chesterlee/math/`；③ 用户对照数学乐原页逐篇验收（模板见 `plan/复刻检查表模板.md`）。
+- 找 20 位真人试用（学生 / 家长），记录看不懂的页面并改一轮。
 - 查看访问量（无 Cookie）：`ssh -i ~/.ssh/chesterlee_web ubuntu@43.136.92.125 'sudo node /srv/chesterlee/math-tools/log-stats.mjs'`。
 - 阶段 A 已完成：目录骨架 9 大类 / 160 主题、首页课程入口、旧古算路由保留但不展示。
 - 阶段 B 已完成：主题页 5 段（含「分步讲解」标题）、4 个新组合面板、审核闸覆盖主题页。
@@ -218,7 +221,7 @@ npm run preview     # 预览构建结果
 
 ## 红线（摘自项目规则）
 
-- 对齐数学乐课程体系骨架与交互形态；**不搬运** mathsisfun.com 的文字、图片、代码与音频；内容原创重写。
+- 按数学乐原页 **1:1 照录**（标题 / 正文 / 例子 / 表格 / 图示 / 交互 / 链接），原页有的不缺、原页没有的不加；站点外壳（顶栏 / 面包屑 / 原文对照声明 / 页脚）保留。
 - 数学事实双源核验 + 审核闸 `checks` 复算；页面底部有参考来源与勘误入口；缺 `checks` 不能构建。
 - 旧公版古算栏目仍按 `plan/内容来源与核验台账.csv` 登记底本。
 - 未经确认不 `git commit`、不部署、不注册账户。
