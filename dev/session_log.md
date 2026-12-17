@@ -1485,3 +1485,7 @@
 - **改动**：`BrandLogo.astro` 改内联 SVG 几何 ∞（`currentColor`）；`global.css` 重写 `.mc-logo*` / `.mc-brand` / `.mc-brand__latin` / `.mc-footer__latin` 对齐 demo 比例（符号 1.4em、间距 9px、数学乐 20px/700/.01em、MATH FOR FUN 12px/400/.08em，深色不再 filter 反白）；`index.astro` 徽章改 64px / 圆角 14 / 蓝软阴影 / 34px 白色 ∞；`symbol.svg`、`favicon.svg` 与全部 PNG/ICO 图标按「蓝圆角底 + 白 ∞」重画并同步 `dev/logo/kit/web-icons/`，manifest 与 theme-color 更新。
 - **验证**：`npm run build` 186 页通过；真 Chrome 截首屏 / 页脚 / 深色核对通过（顶栏蓝 ∞ + 粗体数学乐 + 浅灰 MATH FOR FUN、页脚竖版、徽章与深色均正常）。
 - **可复用素材**：品牌标识用内联 SVG + `currentColor` 后，换主题色/反白只改 CSS `color`，不用再给 `<img>` 挂 `filter`，也不会在深色主题里把主色一起洗掉。
+
+### 上线记录（v0.59.9 提交并部署）
+- 提交 `b17a124`（logo 换 demo 风格 + 并入并行批次：顶栏全站一致、首页入口合并、数系/几何内容复刻与配图、移除实验台；`.tmp-batch/` 未入库）；构建 186 页通过，rsync 同步到 `43.136.92.125:/srv/chesterlee/math/` 成功。
+- 线上核对：`/`、`/topics/algebra/`、`/topics/geometry/`、`/favicon.ico`、`/assets/logo/symbol.svg` 均 200；真 Chrome 截线上首页确认新 logo（蓝几何 ∞ + 数学乐 + MATH FOR FUN）与 64px 首页徽章正常。
