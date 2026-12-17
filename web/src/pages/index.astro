@@ -212,11 +212,11 @@ const siteExtras = [
         </h1>
 
         <p class="mc-hero__statement">
-          本站是数学乐（<a href={ORIGIN.enHome} target="_blank" rel="noopener">MathsIsFun</a>）的中文学习站，完全免费。
+          本站是数学乐（<a href={ORIGIN.enHome} target="_blank" rel="noopener">MathsIsFun</a>）的中文学习站，完全免费<span class="mc-hero__dot">。</span>
         </p>
         <p class="mc-hero__lead">
-          课程目录与原站一一对应，内容逐步补全。<br />
-          零广告、不登录也能用，进度默认存本机，登录后可跨设备同步。
+          课程目录与原站一一对应，内容逐步补全<span class="mc-hero__dot">。</span><br />
+          零广告、不登录也能用，进度默认存本机，登录后可跨设备同步<span class="mc-hero__dot">。</span>
         </p>
 
         <div class="mc-hero__actions">
@@ -486,7 +486,7 @@ const siteExtras = [
 <style>
   .mc-home {
     /* 给固定顶栏让位 */
-    padding-top: 64px;
+    padding-top: var(--nav-h);
   }
 
   /* ---------- 首页第一屏：居中单栏、全站统一 1040 版心 ---------- */
@@ -499,8 +499,8 @@ const siteExtras = [
     /* 背景铺满整屏宽：抵消 .mc-main 的左右留白，再在内部补回内容边距 */
     margin-inline: calc(var(--mc-gutter) * -1);
     padding: 40px var(--mc-gutter) 36px;
-    min-height: calc(100vh - 64px);
-    min-height: calc(100dvh - 64px);
+    min-height: calc(100vh - var(--nav-h));
+    min-height: calc(100dvh - var(--nav-h));
     overflow: hidden;
     isolation: isolate;
   }
@@ -640,11 +640,26 @@ const siteExtras = [
     display: block;
   }
 
-  .mc-hero__title i {
+  /* 句末全角「。」右侧有大半格空白：用负的外边距把它扣掉，让每行按「看得见的字」居中 */
+  .mc-hero__title i,
+  .mc-hero__statement .mc-hero__dot,
+  .mc-hero__lead .mc-hero__dot {
     display: inline;
     width: auto;
     font-style: normal;
+  }
+
+  .mc-hero__title i {
     color: var(--mc-accent);
+    margin-right: -0.58em;
+  }
+
+  .mc-hero__statement .mc-hero__dot {
+    margin-right: -0.6em;
+  }
+
+  .mc-hero__lead .mc-hero__dot {
+    margin-right: -0.62em;
   }
 
   .mc-hero__statement {
@@ -1197,12 +1212,6 @@ const siteExtras = [
 
     .mc-extra {
       grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-
-  @media (max-width: 640px) {
-    .mc-home {
-      padding-top: 60px;
     }
   }
 

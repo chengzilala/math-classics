@@ -23,6 +23,9 @@ __debug_*
 备忘录.md
 inbox/
 
+# 原页抓取临时快照（不入库）
+.tmp-batch/
+
 # IDE
 .vscode/
 .idea/

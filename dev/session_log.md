@@ -1479,6 +1479,22 @@
 - **验证**：`npm run build` 186 页通过；`dist/index.html` 中 `mc-tile` 与「原站的 14 个入口」均为 0 次，「九大类」标题与 9 张 `.mc-section-card` 仍在，5 条原站外链入口出现在 `mc-more-links` 中。
 - **可复用素材**：两块内容疑似重复时，先把「重叠 / 独有」列成清单（这次 14 = 9 重叠 + 5 独有），再决定合并后独有项放哪儿——保证「删的是重复的，搬的是独有的」，所有入口仍然可达。
 
+## 2026-12-17 会话条目：首屏视觉居中修正（v0.59.10）
+
+- **用户指令**：先「部署」（已推 v0.59.8），再截图指出 logo 行与「非官方 · 中文数学学习档案」两行没跟主体居中、有点偏右，要求完全居中。
+- **排查**：Chrome 实测 `.mc-hero__inner / __brand / __kicker / __title / __statement` 盒子中心全部是 720（1440 宽）；用截图像素量墨迹发现根因是全角「。」右侧空白：标题墨迹中心 706（偏左 14px）、声明 713（偏左 7px）、说明 714（偏左 6px），所以正确居中的 logo 行（719）和 kicker 行（718.5）反而显得偏右。
+- **改动**：`index.astro` 标题行尾的 `<i>。</i>` 加 `margin-right: -0.58em`；声明与说明的句末「。」包 `<span class="mc-hero__dot">` 并分别设 `-0.6em` / `-0.62em`。版本 0.59.9 → 0.59.10（0.59.9 被并行任务「logo 换 demo 风格」占用），README / DESIGN 同步。
+- **验证**：`npm run build` 186 页通过；重建后 Chrome 截图像素实测：标题三行墨迹中心 720 / 721 / 720、声明 720、说明两行 720、logo 行 719、kicker 718.5（全部对齐同一轴线）；已 rsync 上线，线上首页含 `mc-hero__dot` 且返回 200。
+- **可复用素材**：中文居中「看着偏右」不一定是盒子偏了——先量盒子中心，再量墨迹中心；行尾全角标点自带的右半格空白会把整行视觉重心拉左，用负 margin 扣掉即可。
+
+## 2026-12-17 会话条目：窄屏顶栏栏目改两行居中（v0.59.11）
+
+- **用户指令**：顶栏「首页 / 代数 …」这些栏目文字自动靠左、完全靠左，要改回居中。
+- **排查**：线上 1440–761px 实测 `.mc-nav` 中心都等于视口一半、桌面端原本就是居中；靠左只出现在 ≤760px——上一轮窄屏为横向滚动写了 `.mc-nav { justify-self: stretch; justify-content: flex-start; overflow-x: auto }`，760 时 navC 366（应 380）、390 时只露出「首页 代数」两项。
+- **改动**：`global.css` ≤760px 顶栏改两行网格（`"brand end" / "nav nav"`），`.mc-nav` 整行居中 + `flex-wrap: wrap`，取消横向滚动；≤640px 栏目链接 `min-height: 34px`；`Base.astro` 用 `syncNavH()` 把 `topbar.offsetHeight` 写进 `--nav-h`（resize 时同步）；`index.astro` / `topics.css` / `lab.css` / `[line]/index.astro` 顶部留白改 `var(--nav-h)`，并删掉 `index.astro`（60px）、`topics.css`（84px）、`lab.css`（92px）、`global.css`（96px）的窄屏 / 固定硬编码。版本 0.59.10 → 0.59.11，README / DESIGN 同步。
+- **验证**：`npm run build` 186 页通过；本地 Chrome 实测 1440→navC 720、800→400、760→380（顶栏 97px）、640→320（101px）、390→195（141px，导航两行 7+3 居中）；390 首页首屏徽章 top 181 ≥ 顶栏 141 不再被遮，主题页 `/topics/numbers/fractions/` 顶部留白 173px = 141+32。
+- **可复用素材**：固定顶栏 + 响应式高度时，别把页面顶部留白写死成 px——用 CSS 变量 `--nav-h` 由 JS 按 `offsetHeight` 实时回写，顶栏变成两行也不会挡住正文。
+
 ## 2026-12-17 会话条目：logo 与品牌文字换成 demo 样式（v0.59.9）
 
 - **用户指令**：demo `dev/polypad-style-demo.html` 里的 logo 很符合审美，把现有 logo 与该 demo 的品牌文字（数学乐 + MATH FOR FUN）一起换掉。
@@ -1495,3 +1511,15 @@
 - **用户指令**：把现有品牌信息保存下来、固定下来（确认新 logo 风格）。
 - **落盘**：`dev/logo/kit/guidelines.md` 重写为 v2.0（几何 ∞ 路径、品牌文字规格、组合比例、色彩、图标比例、真源清单、禁止项、改动须用户确认；v1 丝带版标为已退役存档）；新增 `dev/logo/brand-baseline.json` 机器可读速查；`DESIGN.md` 品牌标识行与决议记录同步；`.trae/rules/project_rules.md` 新增「品牌标识（固定）」硬规则；项目记忆追加一条。
 - **可复用素材**：品牌要「固定」不能只写进一条聊天记录，要三处同时锁：规范文档（人看）+ baseline JSON（机器核对）+ 项目规则/记忆（后续会话自动读到），并写明「改动须用户确认」。
+
+## 2026-12-17 会话条目：几何整章 40 篇 1:1 复刻完成（v0.60.0）
+
+- **目标**：把阶段 3「几何」余下 19 篇补齐并验收，几何整章 40/40。
+- **已做**：
+  - 19 篇 md 写入并核查：立体图形 7（`cuboid` / `prism` / `volume` / `cylinder` / `cone` / `sphere` / `surface-area` 词典定义页）、坐标与变换 7（`coordinate-plane` / `distance-formula` / `midpoint` / `translation` / `rotation` / `reflection` / `dilation`）、圆进阶 2（`circle-theorems` / `arc-sector`）、圆锥曲线 3（`ellipse` / `parabola` / `hyperbola`）；均 `faithful: true`，缺图 0、正文无自写 h1。
+  - 补完交互模块：`mif-widgets-geometry-solids.ts`（补 `geom-solid-cylinder/cone/sphere` 可旋转 3D 网格 + 5 种配色/镂空、`geom-cone-sweep` 三角形扫出圆锥、`geom-balloon` 6 帧气球 + 白雾，加 `initGeometrySolidsWidget` 共 11 kind）；`mif-widgets-geometry-coords.ts`（补 `geom-reflect` 三种镜面单选/辅助线/拖动、`geom-resize` 相对大小 + 图钉拖动 + 缩放动画，加 `initGeometryCoordsWidget` 共 8 kind）；`mif-widgets-geometry-conics.ts`（15 kind）。
+  - `mif-widgets.ts` 接入 solids / coords / conics 三个分发；`sources.ts` 补 `surface-area → definitions/surface-area.html`；取回气球 6 帧 SVG 到 `web/public/images/geometry/`。
+  - 构建通过：`npm run build` 186 页（19 篇新页均已生成），`check-ledger` + `run-math-gate` 通过。
+  - 文档同步：`plan/复刻总计划.md` 统计 104/157（66.2%）、几何 40/40、阶段 3 勾选；`README.md` 加 v0.60.0 条目；`web/package.json` `0.59.11 → 0.60.0`。
+- **卡点/注意**：`mif-widgets-geometry-solids.ts` 的 `buildBalloon` 里 `incrFrame` 在按钮回调中引用（运行时在声明后触发，安全）；未做真 Chrome 逐页交互截图验收（按「验证从简」，仅构建/静态核对）。
+- **可复用素材**：原页交互移植时先抽「原脚本行为清单」（按钮 / 拖动 / 动画帧数 / 初始态），再按清单写 canvas 小部件，比照抄 1000 行老脚本快得多；「原文页 404」时先查词典定义页（definitions/）常能找到同主题的简版原页。

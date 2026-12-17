@@ -346,6 +346,14 @@ const navItems: NavItem[] = [
       window.addEventListener('scroll', onScroll, { passive: true });
       window.addEventListener('resize', onScroll);
 
+      // 顶栏实际高度同步给 --nav-h：窄屏两行顶栏时，页面留白跟着顶栏走，不被遮住
+      const syncNavH = () => {
+        if (!topbar) return;
+        document.documentElement.style.setProperty('--nav-h', `${topbar.offsetHeight}px`);
+      };
+      syncNavH();
+      window.addEventListener('resize', syncNavH);
+
       const revealItems = document.querySelectorAll<HTMLElement>('.mc-reveal');
 
       if (revealItems.length) {

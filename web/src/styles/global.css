@@ -642,7 +642,7 @@ html[data-style="a"] .mc-style__moon {
 .mc-article {
   max-width: 1040px;
   margin-inline: auto;
-  padding-top: 96px;
+  padding-top: calc(var(--nav-h) + 32px);
 }
 
 .mc-proposition__head {
@@ -691,7 +691,7 @@ html[data-style="a"] .mc-style__moon {
 }
 
 .mc-section {
-  scroll-margin-top: 6rem;
+  scroll-margin-top: calc(var(--nav-h) + 2rem);
   padding-top: clamp(32px, 5vh, 52px);
 }
 
@@ -1375,26 +1375,39 @@ html[data-style="a"] .mc-footer {
 }
 
 @media (max-width: 760px) {
-  /* 首页顶栏栏目变多：窄屏时中栏给导航横向滚动，不挤掉品牌与按钮 */
+  /* 窄屏两行顶栏：第一行品牌 + 右侧按钮，第二行栏目整行居中（放不下就居中换行，不再靠左） */
+  :root {
+    --nav-h: 112px;
+  }
+
   .mc-topbar {
-    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand end"
+      "nav nav";
+    height: auto;
+    row-gap: 2px;
+    padding-block: 6px;
+  }
+
+  .mc-brand {
+    grid-area: brand;
   }
 
   .mc-topbar__end {
+    grid-area: end;
     min-width: 0;
   }
 
   .mc-nav {
-    justify-self: stretch;
-    justify-content: flex-start;
-    min-width: 0;
-    overflow-x: auto;
+    grid-area: nav;
+    justify-self: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    row-gap: 2px;
+    column-gap: 14px;
+    max-width: 100%;
     white-space: nowrap;
-    scrollbar-width: none;
-  }
-
-  .mc-nav::-webkit-scrollbar {
-    display: none;
   }
 }
 
@@ -1412,16 +1425,20 @@ html[data-style="a"] .mc-footer {
   }
 
   .mc-nav {
-    gap: 14px;
+    column-gap: 14px;
   }
 
-  /* 触屏：顶栏与页脚链接都撑到 44px 可点高度 */
+  /* 触屏：顶栏与页脚链接都撑到 44px 可点高度（换行后的栏目行用 34px，避免顶栏占太多屏幕） */
   .mc-brand,
   .mc-nav a,
   .mc-account {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
+  }
+
+  .mc-nav a {
+    min-height: 34px;
   }
 
   .mc-footer a {

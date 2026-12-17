@@ -10,6 +10,11 @@ import { initPolynomialsWidget } from './mif-widgets-polynomials';
 import { initExponentsRootsWidget } from './mif-widgets-exponents-roots';
 import { initAdvancedAlgebraWidget } from './mif-widgets-advanced-algebra';
 import { initNumerationWidget } from './mif-widgets-numeration';
+import { initGeometryShapesWidget } from './mif-widgets-geometry-shapes';
+import { initGeometryTrianglesWidget } from './mif-widgets-geometry-triangles';
+import { initGeometrySolidsWidget } from './mif-widgets-geometry-solids';
+import { initGeometryCoordsWidget } from './mif-widgets-geometry-coords';
+import { initGeometryConicsWidget } from './mif-widgets-geometry-conics';
 
 type Box = HTMLElement;
 
@@ -3332,5 +3337,10 @@ export function initMifWidgets(): void {
     else if (kind && initExponentsRootsWidget(box, kind)) return;
     else if (kind && initAdvancedAlgebraWidget(box, kind)) return;
     else if (kind && initNumerationWidget(box, kind)) return;
+    else if (kind && initGeometryShapesWidget(box, kind)) return;
+    else if (kind && initGeometryTrianglesWidget(box, kind)) return;
+    else if (kind && initGeometrySolidsWidget(box, kind)) return;
+    else if (kind && initGeometryCoordsWidget(box, kind)) return;
+    else if (kind && initGeometryConicsWidget(box, kind)) return;
   });
 }

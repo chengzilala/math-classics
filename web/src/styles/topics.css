@@ -4,7 +4,7 @@
 .mc-topics {
   max-width: 72rem;
   margin: 0 auto;
-  padding: 96px 0 64px;
+  padding: calc(var(--nav-h) + 32px) 0 64px;
 }
 
 .mc-topics__head {
@@ -126,7 +126,7 @@
 .mc-topic {
   max-width: 1040px;
   margin: 0 auto;
-  padding: 96px var(--mc-gutter) 60px;
+  padding: calc(var(--nav-h) + 32px) var(--mc-gutter) 60px;
 }
 
 .mc-topic__crumbs {
@@ -421,11 +421,6 @@
 }
 
 @media (max-width: 640px) {
-  .mc-topic,
-  .mc-topics {
-    padding-top: 84px;
-  }
-
   .mc-topic__head h1 {
     font-size: 32px;
   }
@@ -605,7 +600,7 @@
 .mc-section-page {
   max-width: 1040px;
   margin: 0 auto;
-  padding: 96px 0;
+  padding: calc(var(--nav-h) + 32px) 0;
 }
 
 /* 分类页头部：与主题页同一套居中排版，简笔画封面居中置顶 */

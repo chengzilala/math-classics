@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="570.5"
+   height="528.5"
+   version="1.1"
+   id="svg84"
+   sodipodi:docname="balloon1.svg"
+   inkscape:version="1.0.1 (3bc2e813f5, 2020-09-07)">
+  <metadata
+     id="metadata88">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="640"
+     inkscape:window-height="480"
+     id="namedview86"
+     showgrid="false"
+     inkscape:current-layer="svg84"
+     inkscape:document-rotation="0" />
+  <defs
+     id="defs22">
+    <linearGradient
+       id="id01">
+      <stop
+         offset="0"
+         style="stop-color:white;stop-opacity:1"
+         id="stop7" />
+      <stop
+         offset="1"
+         style="stop-color:white;stop-opacity:0"
+         id="stop9" />
+    </linearGradient>
+    <radialGradient
+       id="id12"
+       r="178.232"
+       fx="331.178"
+       fy="530.001"
+       cx="331.2"
+       cy="530"
+       gradientTransform="matrix(1.1647,0,0,0.540204,-388.236,31.9426)"
+       xlink:href="#id01"
+       gradientUnits="userSpaceOnUse" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath944">
+      <path
+         style="color:#000000;overflow:visible;fill:#006eaa;stroke-width:2.84725;stroke-linejoin:round"
+         d="m 223.194,414.473 c -34.74,53.269 -211.4463,54.089 -254.5259,43.674 -102.7081,-24.8 -225.9841,-47.74 -165.2381,-111.492 109.0815,-114.393 177.1041,-30.7 298.298,-23.789 124.083,7.09 150.685,46.66 121.466,91.607 z"
+         id="path946" />
+    </clipPath>
+  </defs>
+  <rect
+     x="12.75"
+     y="243.75"
+     width="56.2"
+     height="42.7"
+     style="color:#000000;overflow:visible;fill:#006eaa;stroke-width:2.5;stroke-linejoin:round"
+     id="rect54" />
+  <path
+     style="color:#000000;overflow:visible;fill:#006eaa;stroke-width:2.5;stroke-linejoin:round"
+     d="m 519.95,262.85 c 3.8,40.9 -171.2,61.3 -221.5,58.9 -119.9,-5.7 -258.9,-7.8 -244.4,-58.9 26.1,-91.7 153.9,-41.2 279.3,-50 128.4,-9 183.3,15.5 186.6,50 z"
+     id="path56" />
+  <rect
+     x="1.25"
+     y="1.25"
+     width="568"
+     height="526"
+     style="color:#000000;overflow:visible;fill:none;fill-opacity:0;stroke:none;stroke-width:2.5;stroke-linejoin:round"
+     id="rect58" />
+  <ellipse
+     cx="-2.48545"
+     cy="318.203"
+     rx="207.6"
+     ry="96.2999"
+     transform="matrix(0.993683,-0.112223,0.719385,0.694611,0,0)"
+     style="color:#000000;overflow:visible;fill:url(#id12);stroke-width:2.5;stroke-linejoin:round"
+     id="ellipse80"
+     clip-path="url(#clipPath944)" />
+</svg>

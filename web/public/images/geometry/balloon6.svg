@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="570.5"
+   height="528.5"
+   version="1.1"
+   id="svg84"
+   sodipodi:docname="balloon6.svg"
+   inkscape:version="1.0.1 (3bc2e813f5, 2020-09-07)">
+  <metadata
+     id="metadata88">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="640"
+     inkscape:window-height="480"
+     id="namedview86"
+     showgrid="false"
+     inkscape:current-layer="svg84"
+     inkscape:document-rotation="0" />
+  <defs
+     id="defs22">
+    <linearGradient
+       id="id02">
+      <stop
+         offset="0"
+         style="stop-color:white;stop-opacity:1"
+         id="stop2" />
+      <stop
+         offset="1"
+         style="stop-color:#cecece;stop-opacity:0"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       id="id01">
+      <stop
+         offset="0"
+         style="stop-color:white;stop-opacity:1"
+         id="stop7" />
+      <stop
+         offset="1"
+         style="stop-color:white;stop-opacity:0"
+         id="stop9" />
+    </linearGradient>
+    <radialGradient
+       id="id03"
+       r="178.232"
+       fx="331.178"
+       fy="530.001"
+       cx="331.2"
+       cy="530"
+       gradientTransform="matrix(1.27668,0,0,1.0302,-317.699,-277.12)"
+       xlink:href="#id01"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       id="id04"
+       r="178.232"
+       fx="331.178"
+       fy="530.001"
+       cx="331.2"
+       cy="530"
+       gradientTransform="matrix(0.48779,0,0,0.389974,-57.8513,38.1447)"
+       xlink:href="#id02"
+       gradientUnits="userSpaceOnUse" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath3905">
+      <ellipse
+         cx="303.303"
+         cy="263.855"
+         style="color:#000000;overflow:visible;fill:#0084c8;stroke-width:2.50005;stroke-linejoin:round"
+         id="circle3907"
+         rx="251.287"
+         ry="253.202"
+         transform="matrix(0.830609,0.556855,-0.559419,0.828885,0,0)" />
+    </clipPath>
+  </defs>
+  <rect
+     x="10.85"
+     y="243.75"
+     width="56.2"
+     height="42.7"
+     style="color:#000000;overflow:visible;fill:#0084c8;stroke-width:2.5;stroke-linejoin:round"
+     id="rect24" />
+  <circle
+     cx="304.45"
+     cy="262.85"
+     r="252.238"
+     style="color:#000000;overflow:visible;fill:#0084c8;stroke-width:2.5;stroke-linejoin:round"
+     id="circle26" />
+  <ellipse
+     cx="105.084"
+     cy="268.868"
+     rx="227.5"
+     ry="183.6"
+     transform="matrix(0.832025,-0.554738,0.561538,0.827451,0,0)"
+     style="color:#000000;overflow:visible;fill:url(#id03);stroke-width:2.5;stroke-linejoin:round"
+     id="ellipse28"
+     clip-path="url(#clipPath3905)" />
+  <ellipse
+     cx="103.727"
+     cy="244.799"
+     rx="86.9"
+     ry="69.5"
+     transform="matrix(0.838257,-0.545276,0.571026,0.820932,0,0)"
+     style="color:#000000;overflow:visible;fill:url(#id04);stroke-width:2.5;stroke-linejoin:round"
+     id="ellipse30" />
+  <rect
+     x="1.25"
+     y="1.25"
+     width="568"
+     height="526"
+     style="color:#000000;overflow:visible;fill:none;fill-opacity:0;stroke:none;stroke-width:2.5;stroke-linejoin:round"
+     id="rect32" />
+</svg>

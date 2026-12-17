@@ -124,6 +124,7 @@ export const TOPIC_SOURCE: Record<string, string> = {
   'cylinder': `${ORIGIN_BASE}geometry/cylinder.html`,
   'cone': `${ORIGIN_BASE}geometry/cone.html`,
   'sphere': `${ORIGIN_BASE}geometry/sphere.html`,
+  'surface-area': `${ORIGIN_BASE}definitions/surface-area.html`,
   'coordinate-plane': `${ORIGIN_BASE}data/cartesian-coordinates.html`,
   'distance-formula': `${ORIGIN_BASE}algebra/distance-2-points.html`,
   'midpoint': `${ORIGIN_BASE}algebra/line-midpoint.html`,

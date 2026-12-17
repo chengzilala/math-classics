@@ -3,7 +3,7 @@
 .mc-lab {
   max-width: 1040px;
   margin-inline: auto;
-  padding: 96px 0;
+  padding: calc(var(--nav-h) + 32px) 0;
 }
 
 .mc-lab__head {
@@ -465,10 +465,6 @@
 }
 
 @media (max-width: 640px) {
-  .mc-lab {
-    padding-top: 92px;
-  }
-
   .mc-lab-card,
   .mc-lab-demo {
     padding: 16px;
