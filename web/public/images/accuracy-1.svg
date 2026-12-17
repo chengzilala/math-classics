@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="215"
+   height="107.8"
+   version="1.1"
+   id="svg29398"
+   sodipodi:docname="accuracy-1.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview29400"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="4.656689"
+     inkscape:cx="143.77168"
+     inkscape:cy="81.280927"
+     inkscape:window-width="1280"
+     inkscape:window-height="639"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg29398" />
+  <defs
+     id="defs29350">
+    <marker
+       id="id4"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#000000;stroke:#000000;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29338" />
+    </marker>
+    <marker
+       id="id3"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(0.4,0,0,0.4,4,0)"
+         style="fill:#000000;stroke:#000000;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29341" />
+    </marker>
+    <marker
+       id="id2"
+       style="overflow:visible;"
+       orient="auto">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#ff4141; stroke:#ff4141; stroke-width:1pt;"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29344" />
+    </marker>
+    <marker
+       id="id1"
+       style="overflow:visible;"
+       orient="auto">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="stroke:black; stroke-width:1pt;"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29347" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id34765"
+       inkscape:stockid="id34765">
+      <path
+         transform="matrix(0.4,0,0,0.4,4,0)"
+         style="fill:#4e9a06;fill-opacity:1;stroke:#4e9a06;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path31413" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id47282"
+       inkscape:stockid="id47282">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#4e9a06;fill-opacity:1;stroke:#4e9a06;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path31416" />
+    </marker>
+  </defs>
+  <g
+     style="fill:none; stroke:#0000ff; stroke-width:1.08;"
+     id="g29370">
+    <g
+       id="g29368">
+      <g
+         transform="translate(-1004.63,-2378.21)"
+         id="g29366">
+        <path
+           d="m 1017.4,2410.8 v 28.3"
+           id="path29354" />
+        <path
+           d="m 1055.3,2410.8 v 28.3"
+           id="path29356" />
+        <path
+           d="m 1093.2,2410.8 v 28.3"
+           id="path29358" />
+        <path
+           d="m 1131.1,2410.8 v 28.3"
+           id="path29360" />
+        <path
+           d="m 1169,2410.8 v 28.3"
+           id="path29362" />
+        <path
+           d="m 1206.9,2410.8 v 28.3"
+           id="path29364" />
+      </g>
+    </g>
+  </g>
+  <text
+     x="8.1"
+     y="78"
+     style="font-family:'Trebuchet MS';font-size:16px;color:black;overflow:visible;fill:#0000ff;stroke-width:0.5px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text29372">4</text>
+  <text
+     x="45.5"
+     y="77.8"
+     style="font-family:'Trebuchet MS';font-size:16px;color:black;overflow:visible;fill:#0000ff;stroke-width:0.5px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text29374">5</text>
+  <text
+     x="83.4"
+     y="78"
+     style="font-family:'Trebuchet MS';font-size:16px;color:black;overflow:visible;fill:#0000ff;stroke-width:0.5px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text29376">6</text>
+  <text
+     x="121.1"
+     y="78"
+     style="font-family:'Trebuchet MS';font-size:16px;color:black;overflow:visible;fill:#0000ff;stroke-width:0.5px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text29378">7</text>
+  <text
+     x="159"
+     y="78"
+     style="font-family:'Trebuchet MS';font-size:16px;color:black;overflow:visible;fill:#0000ff;stroke-width:0.5px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text29380">8</text>
+  <text
+     x="196.9"
+     y="78"
+     style="font-family:'Trebuchet MS';font-size:16px;color:black;overflow:visible;fill:#0000ff;stroke-width:0.5px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text29382">9</text>
+  <path
+     style="marker-end:url(#id1); fill:#0000ff; fill-opacity:0.75; stroke:#0000ff; stroke-width:1.89;"
+     d="m -139.9,46.8 h 429.4"
+     id="path29384" />
+  <path
+     style="marker-end:url(#id2); fill:none; fill-opacity:0.75; stroke:#ff4141; stroke-width:1.89;"
+     d="m 136.5,21 v 21.6"
+     id="path29386" />
+  <text
+     x="122.6"
+     y="18.1"
+     style="font-family:'Trebuchet MS';font-size:19.9px;color:black;overflow:visible;fill:#ff4141;stroke-width:0.5px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text29388">&quot;7&quot;</text>
+  <path
+     style="fill:none;stroke:#4e9a06;stroke-width:0.5"
+     d="m 107.6,51.2 v 56.4"
+     id="path29390" />
+  <path
+     style="fill:none;stroke:#4e9a06;stroke-width:0.5"
+     d="m 145.5,51.2 v 56.4"
+     id="path29392" />
+  <path
+     style="marker-start:url(#id34765);marker-end:url(#id47282);fill:none;stroke:#4e9a06;stroke-width:1px"
+     d="m 109.1,101.8 h 34.9"
+     id="path29394" />
+  <text
+     x="122.6"
+     y="99"
+     style="font-family:'Trebuchet MS';font-size:16px;color:black;overflow:visible;fill:#4e9a06;stroke-width:0.5px;-inkscape-font-specification:'Trebuchet MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+     id="text29396">1</text>
+</svg>

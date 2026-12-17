@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="374.4"
+   height="63.2"
+   version="1.1"
+   id="svg28"
+   sodipodi:docname="probability-independent-times.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <metadata
+     id="metadata32">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1422"
+     inkscape:window-height="719"
+     id="namedview30"
+     showgrid="false"
+     inkscape:current-layer="svg28"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.2542133"
+     inkscape:cx="187.205"
+     inkscape:cy="31.274769"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1" />
+  <defs
+     id="defs2" />
+  <path
+     d="M 0.6,20.6 V 45.1"
+     style="fill:none;stroke:#3071d8;stroke-width:1.21"
+     id="path4" />
+  <path
+     d="M 187.4,20.6 V 45.1"
+     style="fill:none;stroke:#3071d8;stroke-width:1.21"
+     id="path6" />
+  <path
+     d="M 373.8,20.6 V 45.1"
+     style="fill:none;stroke:#3071d8;stroke-width:1.21"
+     id="path8" />
+  <path
+     d="M 0.6,32.7 H 373.8"
+     style="fill:none;stroke:#3071d8;stroke-width:0.78px"
+     id="path10" />
+  <rect
+     x="124.9"
+     y="28.2"
+     width="62.2"
+     height="9.7"
+     style="color:black;overflow:visible;fill:#8f7700;stroke-width:0.78"
+     id="rect12" />
+  <rect
+     x="311.7"
+     y="28.2"
+     width="62.2"
+     height="9.7"
+     style="color:black;overflow:visible;fill:#8f7700;stroke-width:0.78"
+     id="rect14" />
+  <text
+     x="138.2"
+     y="26.1"
+     transform="scale(0.99963,1.00037)"
+     style="color:#000000;font-style:italic;font-size:14.8px;font-family:'Trebuchet MS';overflow:visible;fill:#8f7700;stroke-width:0.78px;-inkscape-font-specification:'Trebuchet MS Italic';font-weight:normal;font-stretch:normal;font-variant:normal"
+     id="text16">4-12</text>
+  <text
+     x="328.5"
+     y="26.1"
+     transform="scale(0.99963,1.00037)"
+     style="color:#000000;font-style:italic;font-size:14.8px;font-family:'Trebuchet MS';overflow:visible;fill:#8f7700;stroke-width:0.78px;-inkscape-font-specification:'Trebuchet MS Italic';font-weight:normal;font-stretch:normal;font-variant:normal"
+     id="text18">4-12</text>
+  <rect
+     x="124.9"
+     y="37.9"
+     width="15.7"
+     height="11.5"
+     style="color:#000000;overflow:visible;fill:#f5c211;stroke-width:0.78"
+     id="rect20" />
+  <text
+     x="111.89983"
+     y="61.929981"
+     transform="scale(0.99963055,1.0003696)"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.8px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#f5c211;stroke-width:0.78px"
+     id="text22">4 to 6</text>
+  <text
+     x="57.900002"
+     y="13.1"
+     transform="scale(0.999631,1.00037)"
+     style="color:#000000;font-style:italic;font-size:16.9px;font-family:'Trebuchet MS';overflow:visible;fill:#3071d8;stroke-width:0.78px;-inkscape-font-specification:'Trebuchet MS Italic';font-weight:normal;font-stretch:normal;font-variant:normal"
+     id="text24">Saturday</text>
+  <text
+     x="251"
+     y="14"
+     transform="scale(0.999631,1.00037)"
+     style="color:#000000;font-style:italic;font-size:16.9px;font-family:'Trebuchet MS';overflow:visible;fill:#3071d8;stroke-width:0.78px;-inkscape-font-specification:'Trebuchet MS Italic';font-weight:normal;font-stretch:normal;font-variant:normal"
+     id="text26">Sunday</text>
+</svg>

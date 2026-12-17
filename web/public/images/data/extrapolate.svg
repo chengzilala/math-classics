@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="597"
+   height="302.4"
+   version="1.1"
+   style="font-size:14px;stroke-width:0.03"
+   id="svg261"
+   sodipodi:docname="extrapolate.svg"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview263"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:current-layer="svg261" />
+  <defs
+     id="defs8">
+    <marker
+       id="aa2"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#c17d11;stroke:#c17d11;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path2" />
+    </marker>
+    <marker
+       id="aa3"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#c17d11;stroke:#c17d11;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="aa31549"
+       inkscape:stockid="aa31549">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#ff6600;stroke:#ff6600;stroke-width:1pt;stroke-opacity:1;fill-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path1284" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="aa21123"
+       inkscape:stockid="aa21123">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#ff6600;stroke:#ff6600;stroke-width:1pt;stroke-opacity:1;fill-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path1287" />
+    </marker>
+  </defs>
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="M 310.8,254.6 H 124.3 V 37.4 H 497.3 V 254.6 Z"
+     id="path10" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="M 124.3,37.4 V 254.6"
+     id="path12" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 170.9,6.7 V 254.6"
+     id="path14" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 217.5,6.7 V 254.6"
+     id="path16" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 264.1,6.7 V 254.6"
+     id="path18" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 310.8,6.7 V 254.6"
+     id="path20" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 357.4,6.7 V 254.6"
+     id="path22" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="M 404,37.4 V 254.6"
+     id="path24" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="M 450.6,37.4 V 254.6"
+     id="path26" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="M 497.2,37.4 V 254.6"
+     id="path28" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="M 497.2,254.6 H 124.3"
+     id="path30" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:1.04;stroke-linejoin:round;stroke-opacity:0.5"
+     d="M 590.4,223.5 H 124.3"
+     id="path32" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:1.04;stroke-linejoin:round;stroke-opacity:0.5"
+     d="M 590.4,192.5 H 124.3"
+     id="path34" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:1.04;stroke-linejoin:round;stroke-opacity:0.5"
+     d="M 590.4,161.5 H 124.3"
+     id="path36" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:1.04;stroke-linejoin:round;stroke-opacity:0.5"
+     d="M 590.4,130.5 H 124.3"
+     id="path38" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:1.04;stroke-linejoin:round;stroke-opacity:0.5"
+     d="M 590.4,99.4 H 124.3"
+     id="path40" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:1.04;stroke-linejoin:round;stroke-opacity:0.5"
+     d="M 590.4,68.4 H 124.3"
+     id="path42" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:1.04;stroke-linejoin:round;stroke-opacity:0.5"
+     d="M 590.4,37.4 H 124.3"
+     id="path44" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 124.3,259.5 v -5"
+     id="path46" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 124.3,259.5 v -5"
+     id="path48" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 170.9,259.5 v -5"
+     id="path50" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 170.9,259.5 v -5"
+     id="path52" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 217.5,259.5 v -5"
+     id="path54" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 217.5,259.5 v -5"
+     id="path56" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 264.1,259.5 v -5"
+     id="path58" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 264.1,259.5 v -5"
+     id="path60" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 310.8,259.5 v -5"
+     id="path62" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 310.8,259.5 v -5"
+     id="path64" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 170.9,259.5 v -5"
+     id="path66" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 170.9,259.5 v -5"
+     id="path68" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 217.5,259.5 v -5"
+     id="path70" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 217.5,259.5 v -5"
+     id="path72" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 264.1,259.5 v -5"
+     id="path74" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 264.1,259.5 v -5"
+     id="path76" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 497.2,259.5 v -5"
+     id="path78" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 497.2,259.5 v -5"
+     id="path80" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:1.04;stroke-linejoin:round;stroke-opacity:0.5"
+     d="M 124.3,254.6 H 590.4"
+     id="path82" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,254.6 h 5"
+     id="path84" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,254.6 h 5"
+     id="path86" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,223.5 h 5"
+     id="path88" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,223.5 h 5"
+     id="path90" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,192.5 h 5"
+     id="path92" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,192.5 h 5"
+     id="path94" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,161.5 h 5"
+     id="path96" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,161.5 h 5"
+     id="path98" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,130.5 h 5"
+     id="path100" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,130.5 h 5"
+     id="path102" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,99.4 h 5"
+     id="path104" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,99.4 h 5"
+     id="path106" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,68.4 h 5"
+     id="path108" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,68.4 h 5"
+     id="path110" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,37.4 h 5"
+     id="path112" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,37.4 h 5"
+     id="path114" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 124.3,254.6 V 6.7"
+     id="path116" />
+  <text
+     x="117.2"
+     y="271.6"
+     style="font-family:Arial;fill:#009100"
+     id="text118">10</text>
+  <text
+     x="163.7"
+     y="271.7"
+     style="font-family:Arial;fill:#009100"
+     id="text120">12</text>
+  <text
+     x="210.1"
+     y="271.7"
+     style="font-family:Arial;fill:#009100"
+     id="text122">14</text>
+  <text
+     x="256.5"
+     y="271.6"
+     style="font-family:Arial;fill:#009100"
+     id="text124">16</text>
+  <text
+     x="303"
+     y="271.6"
+     style="font-family:Arial;fill:#009100"
+     id="text126">18</text>
+  <text
+     x="350"
+     y="271.6"
+     style="font-family:Arial;fill:#009100"
+     id="text128">20</text>
+  <text
+     x="396.4"
+     y="271.7"
+     style="font-family:Arial;fill:#009100"
+     id="text130">22</text>
+  <text
+     x="442.8"
+     y="271.7"
+     style="font-family:Arial;fill:#009100"
+     id="text132">24</text>
+  <text
+     x="489.3"
+     y="271.6"
+     style="font-family:Arial;fill:#009100"
+     id="text134">26</text>
+  <text
+     x="98.9"
+     y="256.1"
+     style="font-family:Arial;fill:#009100"
+     id="text136">$0</text>
+  <text
+     x="83.3"
+     y="225.5"
+     style="font-family:Arial;fill:#009100"
+     id="text138">$100</text>
+  <text
+     x="83.3"
+     y="194.8"
+     style="font-family:Arial;fill:#009100"
+     id="text140">$200</text>
+  <text
+     x="83.3"
+     y="164.2"
+     style="font-family:Arial;fill:#009100"
+     id="text142">$300</text>
+  <text
+     x="83.3"
+     y="133.5"
+     style="font-family:Arial;fill:#009100"
+     id="text144">$400</text>
+  <text
+     x="83.3"
+     y="102.9"
+     style="font-family:Arial;fill:#009100"
+     id="text146">$500</text>
+  <text
+     x="83.3"
+     y="72.2"
+     style="font-family:Arial;fill:#009100"
+     id="text148">$600</text>
+  <text
+     x="83.3"
+     y="41.6"
+     style="font-family:Arial;fill:#009100"
+     id="text150">$700</text>
+  <text
+     x="247.6"
+     y="297.7"
+     style="font-family:Georgia;font-size:21px;fill:#009100"
+     id="text152">Temperature °C</text>
+  <text
+     x="-159.5"
+     y="68.1"
+     transform="rotate(-90)"
+     style="font-family:Georgia;font-size:21px;fill:#009100"
+     id="text154">Sales</text>
+  <path
+     style="fill:none;stroke:#ff9900;stroke-width:1.93"
+     d="M 143.8,212.2 488.6,58.1"
+     id="path156" />
+  <text
+     x="546.2"
+     y="302.1"
+     style="font-family:Arial;font-size:28px;fill:#c17d11"
+     id="text158">29°</text>
+  <text
+     x="-1"
+     y="32.8"
+     style="font-family:Arial;font-size:28px;fill:#c17d11"
+     id="text160">$740</text>
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 404,6.7 V 254.6"
+     id="path162" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 450.6,6.7 V 254.6"
+     id="path164" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 497.2,6.7 V 254.6"
+     id="path166" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 217.5,259.5 v -5"
+     id="path168" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 217.5,259.5 v -5"
+     id="path170" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 264.1,259.5 v -5"
+     id="path172" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 264.1,259.5 v -5"
+     id="path174" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 497.2,259.5 v -5"
+     id="path176" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 497.2,259.5 v -5"
+     id="path178" />
+  <g
+     transform="matrix(0.033073,0,0,0.033073,60.6508,32.1597)"
+     id="g203">
+    <circle
+       id="aa1"
+       cx="3247.8"
+       cy="5011.8"
+       r="96.4703"
+       style="color:black;overflow:visible;fill:#005c94;stroke:#005c94;stroke-width:79.37" />
+    <use
+       transform="translate(1646.42,-295.842)"
+       xlink:href="#aa1"
+       id="use181"
+       style="fill:#009100" />
+    <use
+       transform="translate(2379.6,-1350.58)"
+       xlink:href="#aa1"
+       id="use183"
+       style="fill:#009100" />
+    <use
+       transform="translate(3215.67,-1299.13)"
+       xlink:href="#aa1"
+       id="use185"
+       style="fill:#009100" />
+    <use
+       transform="translate(3768.77,-2096.62)"
+       xlink:href="#aa1"
+       id="use187"
+       style="fill:#009100" />
+    <use
+       transform="translate(4399.04,-2199.52)"
+       xlink:href="#aa1"
+       id="use189"
+       style="fill:#009100" />
+    <use
+       transform="translate(4694.88,-2070.89)"
+       xlink:href="#aa1"
+       id="use191"
+       style="fill:#009100" />
+    <use
+       transform="translate(5312.29,-2135.21)"
+       xlink:href="#aa1"
+       id="use193"
+       style="fill:#009100" />
+    <use
+       transform="translate(7601.85,-2405.32)"
+       xlink:href="#aa1"
+       id="use195"
+       style="fill:#009100" />
+    <use
+       transform="translate(7203.1,-3177.08)"
+       xlink:href="#aa1"
+       id="use197"
+       style="fill:#009100" />
+    <use
+       transform="translate(8154.94,-3357.16)"
+       xlink:href="#aa1"
+       id="use199"
+       style="fill:#009100" />
+    <use
+       transform="translate(9364.03,-4013.16)"
+       xlink:href="#aa1"
+       id="use201"
+       style="fill:#009100" />
+  </g>
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 497.2,6.7 V 254.6"
+     id="path205" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="M 543.8,37.4 V 254.6"
+     id="path207" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="M 590.4,37.4 V 254.6"
+     id="path209" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 497.2,259.5 v -5"
+     id="path211" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 497.2,259.5 v -5"
+     id="path213" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 543.8,259.5 v -5"
+     id="path215" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 543.8,259.5 v -5"
+     id="path217" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 590.4,259.5 v -5"
+     id="path219" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 590.4,259.5 v -5"
+     id="path221" />
+  <text
+     x="535.7"
+     y="271.6"
+     style="font-family:Arial;fill:#009100"
+     id="text223">28</text>
+  <text
+     x="582"
+     y="271.6"
+     style="font-family:Arial;fill:#009100"
+     id="text225">30</text>
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 543.8,6.7 V 254.6"
+     id="path227" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:0.93;stroke-linejoin:round;stroke-opacity:0.501961"
+     d="M 590.4,6.7 V 254.6"
+     id="path229" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 497.2,259.5 v -5"
+     id="path231" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 497.2,259.5 v -5"
+     id="path233" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 543.8,259.5 v -5"
+     id="path235" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 543.8,259.5 v -5"
+     id="path237" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 590.4,259.5 v -5"
+     id="path239" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 590.4,259.5 v -5"
+     id="path241" />
+  <path
+     style="fill:none;stroke:#ff9900;stroke-width:1.93;stroke-dasharray:7.7, 7.7"
+     d="M 493.9,56.3 590.5,13.5"
+     id="path243" />
+  <path
+     style="fill:none;stroke:#808080;stroke-width:1.04;stroke-linejoin:round;stroke-opacity:0.5"
+     d="M 590.4,6.4 H 124.3"
+     id="path245" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,37.4 h 5"
+     id="path247" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,37.4 h 5"
+     id="path249" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,6.4 h 5"
+     id="path251" />
+  <path
+     style="fill:none;stroke:#b3b3b3;stroke-linejoin:round"
+     d="m 119.3,6.4 h 5"
+     id="path253" />
+  <text
+     x="83.3"
+     y="10.9"
+     style="font-family:Arial;fill:#009100"
+     id="text255">$800</text>
+  <path
+     style="marker-end:url(#aa21123);fill:none;stroke:#ff6600;stroke-width:2.6"
+     d="M 565.7,23.1 H 69.8"
+     id="path257" />
+  <path
+     style="marker-end:url(#aa31549);fill:none;stroke:#ff6600;stroke-width:2.6"
+     d="M 566.6,274 V 27.3"
+     id="path259" />
+</svg>

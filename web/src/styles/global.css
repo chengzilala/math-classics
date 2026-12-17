@@ -77,11 +77,11 @@ h3 {
   position: fixed;
   inset: 0 0 auto 0;
   z-index: 50;
-  /* 三栏：品牌贴左 / 导航栏居中于整条顶栏正中 / 右侧搜索与按钮贴右 */
+  /* 三栏：品牌贴左 / 导航紧随品牌（整体靠左）/ 右侧搜索与按钮贴右 */
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  column-gap: 16px;
+  column-gap: clamp(20px, 2vw, 32px);
   height: 64px;
   padding: 0 var(--mc-gutter);
   background: var(--topbar-bg);
@@ -175,7 +175,7 @@ html[data-style="a"] .mc-logo {
 
 .mc-nav {
   display: flex;
-  justify-self: center;
+  justify-self: start;
   gap: 13px;
   font-size: 16px;
   font-weight: 400;
@@ -1181,6 +1181,11 @@ html[data-style="a"] .mc-style__moon {
   max-width: var(--mc-wide);
   margin-inline: auto;
   padding: 44px var(--mc-gutter) 34px;
+}
+
+/* 首页（full）：页脚内容与上方 1040 版心左右对齐，不各多出 12px */
+.mc-footer--full .mc-footer__inner {
+  max-width: calc(1040px + var(--mc-gutter) * 2);
 }
 
 html[data-style="a"] .mc-footer {

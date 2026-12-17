@@ -15,6 +15,7 @@ import { initGeometryTrianglesWidget } from './mif-widgets-geometry-triangles';
 import { initGeometrySolidsWidget } from './mif-widgets-geometry-solids';
 import { initGeometryCoordsWidget } from './mif-widgets-geometry-coords';
 import { initGeometryConicsWidget } from './mif-widgets-geometry-conics';
+import { initMeasurementWidget } from './mif-widgets-measurement';
 
 type Box = HTMLElement;
 
@@ -3342,5 +3343,6 @@ export function initMifWidgets(): void {
     else if (kind && initGeometrySolidsWidget(box, kind)) return;
     else if (kind && initGeometryCoordsWidget(box, kind)) return;
     else if (kind && initGeometryConicsWidget(box, kind)) return;
+    else if (kind && initMeasurementWidget(box, kind)) return;
   });
 }

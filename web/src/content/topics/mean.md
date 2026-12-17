@@ -1,103 +1,166 @@
 ---
 id: mean
-title: 平均数
-seo_title: "平均数怎么算？平均数、中位数、众数图文讲解 + 在线练习"
+title: 怎样求平均数
+faithful: true
+seo_title: "平均数怎么算？三个例子讲清平均数 + 负数平均数 + 在线练习"
 section: data
 chapter: statistics
 category: 数据
 level: 小学
-summary: 平均数把一组数「拉平」：把所有数加起来，再除以数的个数，代表这组数的一般水平。
+summary: "平均数把一组数“拉平”：把所有数加起来，再除以数的个数，也就是总和除以个数。"
 interaction: stats-chart
-interaction_note: 拖动三根柱子的滑块，看平均数、中位数、众数怎样跟着柱高一起变化。
+interaction_note: "拖动柱状图滑块，看平均数怎么跟着变化。"
 examples:
-  - question: 小明三次测验分别得 80、90、100 分，平均分是多少？
-    answer: 90 分
-    note: 先求和 80 + 90 + 100 = 270，再除以 3，得 270 ÷ 3 = 90。
-  - question: 三根柱子分别表示 6、8、4 小时，平均是多少小时？
-    answer: 6 小时
-    note: (6 + 8 + 4) ÷ 3 = 18 ÷ 3 = 6。
-  - question: 一组数 3、5、5、7、10 的中位数和众数各是多少？
-    answer: 中位数 5，众数 5
-    note: 中位数是排好序后正中间的那个数；众数是出现次数最多的数，这里 5 出现两次。
-  - question: 5 名同学身高 140、145、145、150、160 厘米，平均身高是多少？
-    answer: 148 厘米
-    note: 总和 140 + 145 + 145 + 150 + 160 = 740，740 ÷ 5 = 148。
+  - question: "6、11、7 的平均数是多少？"
+    answer: "8"
+    note: "6 + 11 + 7 = 24，24 ÷ 3 = 8。"
+  - question: "3、−7、5、13、−2 的平均数是多少？"
+    answer: "2.4"
+    note: "3 − 7 + 5 + 13 − 2 = 12，12 ÷ 5 = 2.4。"
+  - question: "15 个数的和是 330，平均数是多少？"
+    answer: "22"
+    note: "330 ÷ 15 = 22。"
 exercises:
   - kind: concept
-    question: 求 6、8、4 三个数的平均数，应该怎么列式？
+    question: "求 6、8、4 三个数的平均数，应该怎么列式？"
     options:
       - (6 + 8 + 4) ÷ 3
       - 6 + 8 + 4
       - (6 + 8 + 4) × 3
       - 8 - 4
     answer: 0
-    hint: 平均数 = 总和 ÷ 个数，这里有 3 个数。
-    note: 先全部加起来，再平均分成 3 份，所以是 (6 + 8 + 4) ÷ 3 = 6。
+    hint: "平均数 = 总和 ÷ 个数，这里有 3 个数。"
+    note: "先把所有数加起来，再除以个数，所以是 (6 + 8 + 4) ÷ 3 = 6。"
   - kind: calc
-    question: 五个数 4、7、7、9、13 的平均数是多少？
+    question: "五个数 4、7、7、9、13 的平均数是多少？"
     options:
-      - 8
-      - 7
-      - 40
-      - 10
+      - "8"
+      - "7"
+      - "9"
+      - "10"
     answer: 0
-    hint: 先算出总和，再除以 5。
-    note: 4 + 7 + 7 + 9 + 13 = 40，40 ÷ 5 = 8。
+    hint: "先求和，再除以 5。"
+    note: "4 + 7 + 7 + 9 + 13 = 40，40 ÷ 5 = 8。"
   - kind: transfer
-    question: 一组数据里突然加入一个特别大的数，平均数和中位数哪个受影响更大？
+    question: "3、−7、5、13、−2 的平均数是多少？"
     options:
-      - 平均数
-      - 中位数
-      - 两者完全一样
+      - "2.4"
+      - "2"
+      - "5"
+      - "−2.4"
     answer: 0
-    hint: 平均数要让每个数都参加计算，中位数只看排好队站在中间的那个。
-    note: 极端值会把平均数明显拉高或拉低，中位数相对稳一些。
+    hint: "加负数等于减去这个数。"
+    note: "3 − 7 + 5 + 13 − 2 = 12，12 ÷ 5 = 2.4。"
 checks:
-  - label: 三次测验平均分
-    value: "(80 + 90 + 100)/3"
-    expect: "90"
-  - label: 三根柱子平均
-    value: "(6 + 8 + 4)/3"
-    expect: "6"
-  - label: 五人身高平均
-    value: "(140 + 145 + 145 + 150 + 160)/5"
-    expect: "148"
-  - label: 五个数的平均
-    value: "(4 + 7 + 7 + 9 + 13)/5"
-    expect: "8"
-updated: "2026-12-14"
+  - label: "6、11、7 的平均数"
+    value: "(6+11+7)/3"
+    expect: 8
+  - label: "15 个数和为 330 的平均数"
+    value: "330/15"
+    expect: 22
+  - label: "3、−7、5、13、−2 的平均数"
+    value: "(3-7+5+13-2)/5"
+    expect: 2.4
+updated: "2026-12-17"
 ---
 
-## 它在说什么
+<p class="mc-orig-center">平均数是这些数的<b>平均值</b>。</p>
+<p>计算起来很容易：把所有数<b>加起来</b>，再<b>除以</b>一共有多少个数。</p>
+<div class="mc-orig-center80">
+<p class="mc-orig-center mc-orig-large">换句话说，它就是<b>总和</b>除以<b>个数</b>。</p>
+</div>
 
-几个朋友分糖，有人多有人少，怎么分才公平？把总数加起来，大家平分——这就是平均数。
+<div class="mc-orig-gap"></div>
 
-**平均数 = 总和 ÷ 个数**。
+<div class="mc-orig-example">
+	<h3>例 1：这些数的平均数是多少？</h3>
 
-比如三次测验得 80、90、100 分，总分 270 分，除以 3 次，平均 90 分。
+	<p class="mc-orig-center mc-orig-larger">6、11、7</p>
+	<ul>
+		<li>把数加起来：<b>6 + 11 + 7 = 24</b></li>
+		<li>除以<i>有多少个</i>数（这里有 3 个数）：<b>24 / 3 = 8</b></li>
+	</ul>
 
-## 平均数、中位数、众数
+	<h3 class="mc-orig-center"><b>平均数是 8</b></h3>
 
-这三个都叫「代表数」，都在替一组数据说一句概括的话：
+</div>
 
-| 名称 | 怎么找 | 例子：3、5、5、7、10 |
-|---|---|---|
-| 平均数 | 总和 ÷ 个数 | 30 ÷ 5 = 6 |
-| 中位数 | 从小到大排好，取正中间 | 5 |
-| 众数 | 出现次数最多的数 | 5 |
+<h2>为什么这样做是对的？</h2>
 
-三个数不一定相同，各自擅长说的也不一样：平均数用上每个数据，中位数看中间位置，众数看谁最常见。
+<p>这是因为 6、11 和 7 加起来，和 3 个 8 加起来是一样的：</p>
+<p class="mc-orig-center"><img src="/images/numbers/average-pencils.svg" alt="三摞铅笔的高度分别是 6、11、7，被摊平成三摞一样高、每摞 8 支" style="max-width:100%" height="127" width="545"></p>
+<p class="mc-orig-center">就好像你在把数“摊平”</p>
 
-## 怎么算平均数
+<div class="mc-orig-example">
+	<h3>例 2：看看这些数：<br></h3>
 
-1. 把所有数加起来，得到总和；
-2. 数一数一共有几个数；
-3. 用总和除以个数。
+	<p class="mc-orig-larger mc-orig-center">3、7、5、13、20、23、39、23、40、23、14、12、56、23、29</p>
+	<p>这些数的和是 330</p>
+	<p>一共有十五个数。</p>
+	<p>平均数等于 330 / 15 = 22</p>
 
-顺序别弄反：是先加再除，不是先除再加。个数要数全，别漏掉重复出现的数。
+	<h3 class="mc-orig-center"><b>上面这些数的平均数是 22</b></h3>
 
-## 小心极端值
+</div>
 
-如果班里 5 个人的身高是 140、145、145、150、160 厘米，平均 148 厘米，挺有代表性。
+<h2>负数</h2>
 
-但如果换成 140、145、145、150、200 厘米，平均数会被拉到 156 厘米，比其中 4 个人都高。遇到特别大或特别小的数，平均数就不太「典型」了，这时看看中位数会更靠谱。
+<p>遇到负数怎么办？加上一个负数，就等于减去这个数（去掉负号）。例如 3 + (−2) = 3 − 2 = 1。</p>
+<p>知道了这一点，我们来看一个例子：</p>
+
+<div class="mc-orig-example">
+	<h3>例 3：求这些数的平均数：</h3>
+
+	<p class="mc-orig-center mc-orig-larger">3、−7、5、13、−2</p>
+	<ul>
+		<li>这些数的和是 <b>3 − 7 + 5 + 13 − 2 = 12</b></li>
+		<li>一共有 <b>5</b> 个数</li>
+		<li>平均数等于 <b>12 ÷ 5 = 2.4</b></li>
+	</ul>
+
+	<h3 class="mc-orig-center"><b>上面这些数的平均数是 2.4</b></h3>
+
+	<p>写成一行就是这样：</p>
+	<p class="mc-orig-center mc-orig-larger">平均数 = <span class="mc-orig-f"><u>3 − 7 + 5 + 13 − 2</u><em>5</em></span> = <span class="mc-orig-f"><u>12</u><em>5</em></span> = <b>2.4</b></p>
+</div>
+
+<h2>自己试试看！</h2>
+
+<div class="mc-mif-widget" data-mif-widget="mean-practice"></div>
+<div class="mc-orig-gap"></div>
+<div class="mc-orig-activity">
+<p>现在去试试<a href="https://www.mathsisfun.com/data/mean-machine.html" target="_blank" rel="noopener">平均数机器</a>……</p>
+</div>
+
+<div class="mc-orig-gap"></div>
+<div class="mc-orig-center80">
+<p><i>进阶话题：我们刚才看的平均数也叫<b>算术平均数</b>，因为还有别的平均数，比如<a href="https://www.mathsisfun.com/numbers/geometric-mean.html" target="_blank" rel="noopener">几何平均数</a>和<a href="https://www.mathsisfun.com/numbers/harmonic-mean.html" target="_blank" rel="noopener">调和平均数</a>。</i></p>
+</div>
+
+<div class="mc-orig-gap"></div>
+<div class="mc-orig-questions">
+<span class="mc-orig-questions__badge">到你了：<small>（英语）</small></span>
+<a href="https://www.mathopolis.com/questions/q.php?id=691&amp;site=1&amp;qs=691_1453_1454_692_1455_1456_2179_2180_3053_3054" target="_blank" rel="noopener">问题1&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1453&amp;site=1&amp;qs=691_1453_1454_692_1455_1456_2179_2180_3053_3054" target="_blank" rel="noopener">问题2&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1454&amp;site=1&amp;qs=691_1453_1454_692_1455_1456_2179_2180_3053_3054" target="_blank" rel="noopener">问题3&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=692&amp;site=1&amp;qs=691_1453_1454_692_1455_1456_2179_2180_3053_3054" target="_blank" rel="noopener">问题4&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1455&amp;site=1&amp;qs=691_1453_1454_692_1455_1456_2179_2180_3053_3054" target="_blank" rel="noopener">问题5&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1456&amp;site=1&amp;qs=691_1453_1454_692_1455_1456_2179_2180_3053_3054" target="_blank" rel="noopener">问题6&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2179&amp;site=1&amp;qs=691_1453_1454_692_1455_1456_2179_2180_3053_3054" target="_blank" rel="noopener">问题7&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=2180&amp;site=1&amp;qs=691_1453_1454_692_1455_1456_2179_2180_3053_3054" target="_blank" rel="noopener">问题8&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3053&amp;site=1&amp;qs=691_1453_1454_692_1455_1456_2179_2180_3053_3054" target="_blank" rel="noopener">问题9&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3054&amp;site=1&amp;qs=691_1453_1454_692_1455_1456_2179_2180_3053_3054" target="_blank" rel="noopener">问题10&nbsp;</a>
+</div>
+
+<div class="mc-orig-related">
+<span class="mc-orig-related__badge">这里是更多：</span>
+<ul class="mc-orig-related__list">
+<li><a href="https://www.mathsisfun.com/data/mean-machine.html" target="_blank" rel="noopener">平均数机器</a></li>
+<li><a href="https://www.mathsisfun.com/median.html" target="_blank" rel="noopener">中位数</a></li>
+<li><a href="https://www.mathsisfun.com/mode.html" target="_blank" rel="noopener">众数</a></li>
+<li><a href="https://www.mathsisfun.com/data/central-measures.html" target="_blank" rel="noopener">集中趋势的度量</a></li>
+<li><a href="https://www.mathsisfun.com/data/data-transform.html" target="_blank" rel="noopener">数据的变换</a></li>
+<li><a href="https://www.mathsisfun.com/data/index.html" target="_blank" rel="noopener">数据索引</a></li>
+</ul>
+<p class="mc-orig-related__note">特别说明：以上链接均打开数学乐原页。</p>
+</div>

@@ -1523,3 +1523,14 @@
   - 文档同步：`plan/复刻总计划.md` 统计 104/157（66.2%）、几何 40/40、阶段 3 勾选；`README.md` 加 v0.60.0 条目；`web/package.json` `0.59.11 → 0.60.0`。
 - **卡点/注意**：`mif-widgets-geometry-solids.ts` 的 `buildBalloon` 里 `incrFrame` 在按钮回调中引用（运行时在声明后触发，安全）；未做真 Chrome 逐页交互截图验收（按「验证从简」，仅构建/静态核对）。
 - **可复用素材**：原页交互移植时先抽「原脚本行为清单」（按钮 / 拖动 / 动画帧数 / 初始态），再按清单写 canvas 小部件，比照抄 1000 行老脚本快得多；「原文页 404」时先查词典定义页（definitions/）常能找到同主题的简版原页。
+
+## 2026-12-17 会话条目：测量整章 12 篇 1:1 复刻完成（v0.61.0）
+
+- **目标**：按推荐顺序开工阶段 4 第一批「测量 12 篇」，按 `plan/复刻总计划.md` §5 七步流程推进，整批完成后汇报。
+- **已做**：
+  - 12 篇 md 写入并自检：返工 2 篇（`length`、`conversion-method`），新建 10 篇（`mass`、`time`、`temperature`、`area-units`、`volume-units`、`metric-units`、`us-units`、`speed`、`unit-price`、`accuracy-error`）；均 `faithful: true`，正文逐句译自原页，图片路径全部落在 `web/public/images/`（缺图 0）。
+  - 新增 `web/src/scripts/mif-widgets-measurement.ts`（`clock-digital` / `time-am-pm` / `thermometer-convert` / `clock-drag` 4 个交互，修 `buildTimeAmPm` 的 TS 联合类型比较问题）；`mif-widgets.ts` 接入 `initMeasurementWidget`；`topics.css` 新增 `.mc-orig-h4`。`time` 页 3 个交互占位（含复用 numeration 的 `clock-write`）、`temperature` 1 个、`metric-units` 1 个。
+  - 构建通过：`npm run build` 186 页，`check-ledger` + `run-math-gate` 通过；12 个页面输出各 1 个 `<h1>`、widget 占位正确。`web/package.json` `0.60.0 → 0.61.0`。
+  - 文档同步：`plan/复刻总计划.md` 测量 12/12、全站 116/157（73.9%）、剩余 41 篇、阶段 4 测量四行勾选；`README.md` 加 v0.61.0 条目。
+- **卡点/注意**：未做真 Chrome 逐页交互截图验收（按「验证从简」仅构建 / 静态核对）；未提交 Git、未部署（等用户确认）。
+- **可复用素材**：1:1 复刻一批新章节时，先把 12 个原页的交互脚本 grep 一遍列成「kind 清单」，只给有交互的页写占位、其余页 `interaction` 填一个合法键即可——faithful 页不渲染 Panel，但 schema 仍校验键名；另：中文翻译里遇到英文双关（quart / quarter）保留英文词 + 高亮即可，别硬造一个不存在的双关。

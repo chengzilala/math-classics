@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   height="71.510712pt"
+   id="svg1"
+   inkscape:export-filename="/root/img/joined-sixteenth-notes.png"
+   inkscape:export-xdpi="237.25999"
+   inkscape:export-ydpi="237.25999"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="music-notes.svg"
+   sodipodi:version="0.32"
+   width="48.888306pt"
+   version="1.1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <metadata
+     id="metadata2">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Sixteenth Notes, Joined in a Pair</dc:title>
+        <dc:description>HASH(0x89f8058)</dc:description>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>hash(0x8a095fc)</rdf:li>
+            <rdf:li />
+            <rdf:li>hash(0x8a09650)</rdf:li>
+            <rdf:li>hash(0x8a09680)</rdf:li>
+            <rdf:li>music</rdf:li>
+            <rdf:li>recreation</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:publisher>
+          <cc:Agent
+             rdf:about="http://www.openclipart.org">
+            <dc:title>HASH(0x8a09be8)</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Nathan Eady</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:rights>
+          <cc:Agent>
+            <dc:title>HASH(0x8a09be8)</dc:title>
+          </cc:Agent>
+        </dc:rights>
+        <dc:date />
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <cc:license
+           rdf:resource="http://web.resource.org/cc/PublicDomain" />
+        <dc:language>en</dc:language>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://web.resource.org/cc/PublicDomain">
+        <cc:permits
+           rdf:resource="http://web.resource.org/cc/Reproduction" />
+        <cc:permits
+           rdf:resource="http://web.resource.org/cc/Distribution" />
+        <cc:permits
+           rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs3">
+    <linearGradient
+       id="linearGradient830">
+      <stop
+         id="stop831"
+         offset="0"
+         style="stop-color:#000;stop-opacity:1;" />
+      <stop
+         id="stop832"
+         offset="1"
+         style="stop-color:#fff;stop-opacity:1;" />
+    </linearGradient>
+    <radialGradient
+       id="radialGradient833"
+       xlink:href="#linearGradient830" />
+    <linearGradient
+       id="linearGradient834"
+       x1="-1.0164395e-18"
+       x2="1"
+       xlink:href="#linearGradient830"
+       y1="0.5"
+       y2="0.5" />
+  </defs>
+  <sodipodi:namedview
+     bordercolor="#666666"
+     borderopacity="1.0"
+     id="base"
+     inkscape:current-layer="svg1"
+     inkscape:cx="8.1502054"
+     inkscape:cy="37.319361"
+     inkscape:pageopacity="0.0000000"
+     inkscape:pageshadow="2"
+     inkscape:window-height="719"
+     inkscape:window-width="1422"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:zoom="3.4968444"
+     pagecolor="#a2a2a2"
+     showgrid="false"
+     snaptogrid="false"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#a2a2a2"
+     inkscape:document-units="pt"
+     inkscape:window-maximized="1" />
+  <ellipse
+     id="path54110"
+     style="fill:#ffa348;fill-opacity:1;fill-rule:nonzero;stroke:#f5c211;stroke-width:0.774198;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:0"
+     cx="13.770011"
+     cy="68.281227"
+     rx="13.382912"
+     ry="11.954514" />
+  <ellipse
+     id="path54114"
+     style="fill:#ffa348;fill-opacity:1;fill-rule:nonzero;stroke:#f5c211;stroke-width:0.774198;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:0"
+     cx="47.856926"
+     cy="83.006004"
+     rx="13.382912"
+     ry="11.954514" />
+  <g
+     id="g54116"
+     style="stroke:#ffa348"
+     transform="matrix(1.3421683,0,0,1.3421683,-299.16551,-3.6548028)">
+    <path
+       d="m 242.06356,54.360322 c 1.52689,-15.268913 0.50897,-31.555753 -3.05378,-50.3874122 8.31308,5.6834288 16.48504,11.2679442 27.92939,13.9328822 3.03258,8.800832 5.23809,38.151076 0.57258,47.142768"
+       id="path54111"
+       sodipodi:nodetypes="cccc"
+       style="fill:none;fill-opacity:0.75;fill-rule:evenodd;stroke:#ffa348;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1" />
+    <path
+       d="m 240.41256,11.126575 c 8.31308,5.683429 16.48504,11.267944 27.92939,13.932882"
+       id="path54115"
+       sodipodi:nodetypes="cc"
+       style="fill:none;fill-opacity:0.75;fill-rule:evenodd;stroke:#ffa348;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1" />
+  </g>
+</svg>

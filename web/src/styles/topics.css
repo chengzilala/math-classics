@@ -2121,6 +2121,14 @@
   line-height: 1.4;
 }
 
+/* 原页 h4 小标题 */
+.mc-orig-h4 {
+  margin: 1.2rem 0 0.6rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
 /* 原页 .script 交互区（简便计算器 / 手写动画） */
 .mc-orig-widget-note {
   margin: 6px 0;
