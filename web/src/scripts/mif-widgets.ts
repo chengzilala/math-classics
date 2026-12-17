@@ -9,6 +9,7 @@ import { initInequalitiesWidget } from './mif-widgets-inequalities';
 import { initPolynomialsWidget } from './mif-widgets-polynomials';
 import { initExponentsRootsWidget } from './mif-widgets-exponents-roots';
 import { initAdvancedAlgebraWidget } from './mif-widgets-advanced-algebra';
+import { initNumerationWidget } from './mif-widgets-numeration';
 
 type Box = HTMLElement;
 
@@ -3330,5 +3331,6 @@ export function initMifWidgets(): void {
     else if (kind && initPolynomialsWidget(box, kind)) return;
     else if (kind && initExponentsRootsWidget(box, kind)) return;
     else if (kind && initAdvancedAlgebraWidget(box, kind)) return;
+    else if (kind && initNumerationWidget(box, kind)) return;
   });
 }

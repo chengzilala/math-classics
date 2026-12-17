@@ -16,7 +16,7 @@
 | 4 | [design-inspiration/index.html](design-inspiration/index.html) | 2026-12-16 | 数学优质网站设计与色彩素材库（15 站截图 + 点评，Polypad、Seeing Theory 置顶） | 直接双击（截图在 `design-inspiration/shots/`） | 用户从中指定 **Polypad** 为最终风格基准 |
 | 5 | [polypad-style-demo.html](polypad-style-demo.html) | 2026-12-17 | 按 Polypad 实测值做的**单页**风格 demo（首页首屏 + 内容页 + 卡片/按钮/色板） | 直接双击 | 用户认可后推进到站点级 demo；取值蓝图 |
 | 6 | [polypad-site-demo/](polypad-site-demo/) | 2026-12-17 | **站点级覆盖层 demo**：把 `polypad-override.css`（514 行）注入真实站点构建产物，整站套新样式看效果 | `bash dev/polypad-site-demo/preview.sh` 后开 `http://127.0.0.1:4525/` | 用户验收通过 →「可以那就 上线」→ 落回真源 **v0.53.0 已上线** |
-| 7 | [mathigon-bg-demo.html](mathigon-bg-demo.html) | 2026-12-17 | Mathigon 风格首屏背景五方案对比：**E 结合版（推荐，默认）** = C 晕染 + B 几何符号 + 数据元素 / A 深色分形 / B 明亮几何拼贴 / C 克制彩色晕染 / D 当前纯白基准；顶部切换，下方附课程目录与内容页预览 | 直接双击（`?v=e/a/b/c/d` 可直链） | 待用户看效果拍板 |
+| 7 | [mathigon-bg-demo.html](mathigon-bg-demo.html) | 2026-12-17 | Mathigon 风格首屏背景五方案对比：**E 结合版（推荐，默认）** = C 晕染 + B 几何符号 + 数据元素 / A 深色分形 / B 明亮几何拼贴 / C 克制彩色晕染 / D 当前纯白基准；顶部切换，下方附课程目录与内容页预览 | 直接双击（`?v=e/a/b/c/d` 可直链） | 用户选 E → **已落进首页首屏（v0.56.0）** |
 
 ---
 

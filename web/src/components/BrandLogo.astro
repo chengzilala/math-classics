@@ -1,6 +1,6 @@
 ---
-// 品牌标识：数学乐 ∞ 无穷丝带（符号 SVG，母版与导出见 dev/logo/）+ 真实文字站名
-// 文字用站点字体栈直接渲染（清晰、随简繁切换自动转字），不用图片字。
+// 品牌标识：几何 ∞ 符号（同 dev/polypad-style-demo.html）+ 真实文字站名
+// 符号用 currentColor 内联 SVG，颜色由 CSS 控制（主蓝 / 徽章反白）；文字用站点字体栈直接渲染。
 import { site } from '../site';
 
 interface Props {
@@ -9,28 +9,20 @@ interface Props {
 }
 
 const { variant = 'horizontal', class: className = '' } = Astro.props;
+const INF_PATH =
+  'M128 90c-18-28-44-40-70-40C28 50 10 82 10 128s18 78 48 78c26 0 52-12 70-40 18 28 44 40 70 40 30 0 48-32 48-78s-18-78-48-78c-26 0-52 12-70 40zm-64 0c20 0 44 14 56 38-12 24-36 38-56 38-16 0-24-16-24-38s8-38 24-38zm128 0c16 0 24 16 24 38s-8 38-24 38c-20 0-44-14-56-38 12-24 36-38 56-38z';
 ---
 
 {
   variant === 'symbol' ? (
-    <img
-      class:list={['mc-logo-symbol', className]}
-      src="/assets/logo/symbol.svg"
-      alt=""
-      width="256"
-      height="256"
-      decoding="async"
-    />
+    <svg class:list={['mc-logo-symbol', className]} viewBox="0 0 256 256" aria-hidden="true">
+      <path fill="currentColor" fill-rule="evenodd" d={INF_PATH} />
+    </svg>
   ) : (
     <span class:list={['mc-logo', `mc-logo--${variant}`, className]}>
-      <img
-        class="mc-logo__sym"
-        src="/assets/logo/symbol.svg"
-        alt=""
-        width="256"
-        height="256"
-        decoding="async"
-      />
+      <svg class="mc-logo__sym" viewBox="0 0 256 256" aria-hidden="true">
+        <path fill="currentColor" fill-rule="evenodd" d={INF_PATH} />
+      </svg>
       <span class="mc-logo__word">{site.name}</span>
     </span>
   )

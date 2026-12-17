@@ -43,8 +43,8 @@
 
 - 风格切换顺序：`<head>` 内联脚本在首屏前读 `?style=a|c`（兼容旧 `?theme=light|dark`）→ `localStorage('mc-design-style')` → 默认 `c`，写入 `html[data-style]` 并同步 `meta[name="theme-color"]`（C `#ffffff` / A `#171b26`），防闪烁。 `[事实]`
 - 顶栏右侧 `.mc-style` 单图标按钮（36px、1px 细边、6px 圆角、无阴影；C 显示月亮、A 显示太阳，`aria-pressed` 标当前是否 A），点一下切换并写 `localStorage('mc-design-style')`；按钮上**不写 A/C 文字**。 `[事实]`
-- 顶栏「栏目」：非首页为 课程 / 关于；首页把原站快捷导航并入同一排（`Base.astro` `homeSubjectItems`），正文不另起快捷导航行；≤1100px 收紧间距，≤760px 导航横向滚动不折行。 `[事实]`
-- 首页搜索框 `.mc-topbar-search`：固定顶栏右侧，仅首页显示；≤1100px 收起（课程目录内仍有搜索框）。 `[事实]`
+- 顶栏「栏目」：所有页面统一为 首页 / 代数 / 数据 / 几何 / 物理 / 字典 / 游戏 / 谜题 / 课程 / 关于（`Base.astro` `subjectItems`）；子页面「首页」链回 `/`，所在大类与「课程」按路径高亮；≤1100px 收紧间距，≤760px 导航横向滚动不折行。 `[事实]`
+- 2026-12-17 起全站无搜索框（v0.59.5 按用户要求移除：课程目录搜索框、图例说明与首页顶栏搜索框全部去掉）。 `[事实]`
 - 内容页原页 1:1 复刻元素（`.mc-orig-example` / `.mc-orig-table` / `.mc-orig-questions` / `.mc-orig-related` 等）保留数学乐原页配色与版式，不走上面这套外壳色。 `[事实-用户要求]`
 
 ## 3. Typography（排版）
@@ -57,7 +57,7 @@
   - 区块标题 h2 `--h2-size: clamp(26px, 2.4vw, 34px)` / 500；`em` 用 `--mark` 下划荧光笔底 `[事实]`
   - 首页栏目卡标题 `--card-title-size: clamp(19px, 1.7vw, 22px)`；卡片说明 `16px` / 1.65 `[事实]`
   - 主题页 h1 `clamp(32px, 3vw, 40px)` / 500 / 1.2 居中；正文 18px / 1.78；h2 26px / 500（玫红 `--coral`） `[事实]`
-  - 课程目录页 / 命题页 / 关于 / 实验台 h1 `clamp(32px, 3.4vw, 46px)` / 500 / 1.2 `[事实]`
+  - 课程目录页 / 命题页 / 关于 h1 `clamp(32px, 3.4vw, 46px)` / 500 / 1.2 `[事实]`
   - 品牌标识：`BrandLogo.astro` 三种变体——顶栏横版（∞ SVG + 真实文字站名，字号 20px / 字重 700，≤640px 17px）、页脚竖版、首页符号（44px 蓝底圆角 10px，符号反白 26px）；独立 logo 静态 SVG 在 `web/public/assets/logo/`（思源黑体转曲，母版 `dev/logo/`）`[事实]`
   - 眉题 `.mc-eyebrow` 为纯文字蓝（14px / 700 / 字距 .12em，无边框无底色） `[事实]`
   - 正文 `18px`（手机 `17px`）/ 行高 1.65 `[事实]`
@@ -107,6 +107,19 @@
 - 2026-12-16：**logo 标准字改用思源黑体 Noto Sans SC Bold**（用户认为首页黑体更合适）——替换霞鹜文楷，`dev/logo/fonts/noto-sans-sc-700{,-hant}.json` 转曲，重跑 `build_kit.py` 更新母版、站点 SVG 与 `og.png`。
 - 2026-12-17：**全站视觉改为 Polypad 风格并上线（v0.53.0）**——以 `polypad.amplify.com/cn/` 为准：纯白底、墨色 `#3a3645`、主蓝 `#0f82f2`、1px 细边无硬阴影、10px 圆角、系统黑体、大留白、首屏左对齐；深色模式改深靛底 `#171b26`；真源落回 `tokens.css` / `global.css` / `topics.css` / `index.astro` / `[line]/index.astro`；`dev/polypad-site-demo/polypad-override.css` 留作取值蓝本。
 - 2026-12-17：**全站居中与布局统一（v0.54.0）**——修上一版「首页首屏左对齐、多页排版错乱」：全站统一 1040px 版心居中；首页首屏 / 按钮 / 继续阅读 / 统计 / 区块头居中；分类页封面图置顶全居中；主题页 1040；命题页 1040 两列；关于 / 实验台 / 进度页居中；清掉 `lab.css` / `progress.astro` / `about.astro` / 6 个交互组件残留的 2px 描边、位移 hover、硬阴影、`--mc-serif` 标题与 `--sun` 黄底；继续阅读进度条底色改 `var(--mc-line)` 适配深色。
+- 2026-12-17：**首页首屏采用「方案 E」彩色数学背景（v0.56.0，用户选定）**——借鉴 Mathigon 的鲜明背景，但只铺首页首屏：柔彩晕染打底（蓝 / 紫 / 橙 / 绿）+ 左右两侧内联 SVG 拼贴（几何色块、π ∞ √ ÷ × %、柱状图 / 折线图 / 圆环图 / 散点 / 数轴）+ 白色径向遮罩与底部淡出；正文、课程目录与所有内容页保持纯白。不采用整块深色分形（与浅色站和 1:1 复刻页冲突）；≤1200px 与深色模式隐藏 SVG 拼贴。对比 demo 见 `dev/mathigon-bg-demo.html`。
+- 2026-12-17：**首屏背景全屏铺满（v0.56.1）**——用户反馈背景左右有白缝、没撑满窗口：`.mc-hero` 负外边距抵消 `.mc-main` gutter，并设 `min-height: calc(100vh - 64px)`（`100dvh` 回退）+ `justify-content: space-between`，背景铺满整屏宽高，统计行落底。
+- 2026-12-17：**首屏大标题恢复三行（v0.56.2）**——用户反馈三行变一行：`.mc-hero__title span` 改回 `display: block`，删除 `span + span::before { content: " " }`，恢复「数学乐。/ 中文版。/ 完全免费。」逐行排列。
+- 2026-12-17：**「数制与数系」余下 3 篇 1:1 复刻（v0.59.0）**——`roman-numerals`（`roman-converter` 转换工具）、`binary-numbers`（`number-odometer` 里程表 + 16 行 `mc-binary-pattern` 图案表）、`number-bases`（`number-odometer` + `clock-write` 钟表书写），3 篇 `faithful: true`，数大类 38/38 完成。
+- 2026-12-17：**「数制与数系」批次 3 篇 1:1 复刻（v0.58.0）**——`fibonacci` / `golden-ratio` / `complex-numbers` 三篇 `faithful: true`；新增专门交互模块 `mif-widgets-numeration.ts`（`roman-converter` / `number-odometer` / `clock-write` / `fibonacci-blocks` / `golden-ratio`，照原页 `*.js` 移植）并接入 `initMifWidgets()`；`fibonacci-blocks` 为 490×420 比值表（a、b、b/a 共 11 行，6 位小数），`golden-ratio` 为 444×582 面板（总长输入 + 滑块 + 两个分数控制盒 + φ 一键对齐 + 横向/纵向切换 + 双 canvas，比值相同即转金色提示）；`complex-numbers` 无原页交互，按原页用 `.mc-orig-*` 全套版式（定义框 `.mc-orig-def`、词气泡 `.mc-orig-words`、例子盒 `.mc-orig-example`、`.mc-orig-simple-table`、`.mc-orig-f` 分数、`.mc-orig-two` 逐步算式、`.mc-orig-disc` 列表、`.mc-orig-overline` 共轭上划线、`.mc-orig-headsup` 警告框、Mandelbrot 三图表格）。
+- 2026-12-17：**全站字号统一放大一档（v0.57.0）**——用户反馈「很多地方字体都小」：`tokens.css` 字号 token 上调（`--text` 46rem、`--hero-size` clamp(38,3.8vw,50)、`--h2-size` clamp(28,2.6vw,36)、`--lead-size` 22、`--facts-size` 32、`--card-title-size` clamp(21,1.8vw,24)、`--no-size` 14、`--footer-big-size` clamp(32,3.6vw,46)）；全站小字底线抬到 **≥12px**（正文 `body` 19px / 行高 1.7，移动端 18.5px），15 个 CSS / Astro 文件批量映射：9–12px → 12–14px、13–14.5px → 15–16px、17–18px → 19–20px；复刻页内嵌原站交互控件内部字号保持原样；首页分类入口的「英文名 + 原文↗」改 flex 元信息，`原文↗` 用 `white-space: nowrap` + 蓝色，避免从词中断行。
+- 2026-12-17：**首页 14 个分类入口小框统一尺寸（v0.59.1）**——用户截图反馈小框大小比例不一致：`.mc-tiles` 加 `grid-auto-rows: 1fr`，`li { display: flex }` + `.mc-tile { flex: 1 }` 拉齐行高；图标 40px、`padding: 14px 12px`、meta `gap: 0 4px` 收紧到单行，实测 14 个框全部 196.8×78px。
+- 2026-12-17：**首页合并重复入口区（v0.59.8，方案 A）**——删 `#tiles`「原站的 14 个入口，一个不少」与 `.mc-tiles` / `.mc-tile*` 样式（9 个内链与九大类重复）；原站独有 5 个外链入口（索引 / 谜题 / 游戏 / 字典 / 练习纸）改为 `#more` 顶部一行 `.mc-more-links` 小字链接。
+- 2026-12-17：**顶栏栏目全站一致（v0.59.7）**——`Base.astro` 原 `homeSubjectItems`（仅首页）改为全站 `subjectItems`，10 项栏目每页一致；子页面「首页」→ `/`，`/topics/<大类>/` 高亮对应大类，`课程` 在 `isModule && !subjectActive` 时高亮。
+- 2026-12-17：**首页去掉原站更多栏目标题（v0.59.6）**——删除 `.mc-more-head`（「原站更多栏目 / MORE FROM MATH IS FUN」）及其样式，六列 `siteExtras` 卡片保留，`section` 用 `aria-label` 保留语义。
+- 2026-12-17：**课程目录去掉搜索框与图例说明，首页顶栏搜索一并移除（v0.59.5）**——`TopicsHub.astro` 删 `.mc-topics__search` 搜索块、`.mc-topics__legend` 图例说明、`searchIndex`、`topic-index` JSON 与搜索 JS；`topics.css` 删搜索下拉样式；`Base.astro` 删首页 `.mc-topbar-search` 表单、`index.astro` 删提交脚本、`global.css` 删顶栏搜索样式与 ≤1300px 隐藏规则；章节进度数字与「待上线」胶囊保留。
+- 2026-12-17：**顶部导航栏居中（v0.59.4）**——用户截图指出导航栏「默认在左边」：`.mc-topbar` 由 flex `space-between` 改三栏网格 `minmax(0,1fr) auto minmax(0,1fr)`，`<nav class="mc-nav">` 移至中列并 `justify-self: center`（左右两栏等宽，导航栏中心 = 顶栏正中）；右侧 `.mc-topbar__end` 间距收到 `clamp(12px,1.4vw,20px)`，顶栏搜索输入宽 `clamp(90px,9vw,140px)`，搜索框在 ≤1300px 收起；≤960px 隐藏英文副标；≤760px 改 `auto minmax(0,1fr) auto`，中栏留给导航横向滚动。
+- 2026-12-17：**首页首屏整体上下左右居中（v0.59.2）**——用户要求「完全要居中」（澄清为整体上下左右居中）：`.mc-hero` 由 `justify-content: space-between` 改 `center`，`padding: 40px var(--mc-gutter) 36px`，首屏内容 + 四格统计作为一整块在视口内垂直居中；水平仍 1040 版心居中（左右各 200px，中心 720）。
 
 ## 内容页版式（2026-12-15 暂定）
 

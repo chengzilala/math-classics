@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import TopicsHub from '../components/TopicsHub.astro';
-import SectionArt from '../components/SectionArt.astro';
 import BrandLogo from '../components/BrandLogo.astro';
 import { site } from '../site';
 import { curriculum, allTopics } from '../data/curriculum';
@@ -35,23 +34,13 @@ const shareLinks = {
   email: `mailto:?subject=${encodeURIComponent(shareText)}&body=${encodeURIComponent(shareUrl)}`,
 };
 
-// 原站首页（mathsisfun.com）14 个分类入口，顺序与原名照原页；本站已建的大类链站内，其余链原站。
-// 入口配图统一用 Dan Koe 风简笔画 SVG（SectionArt，颜色走主题 token，浅/深色自动适配）。
-const homeTiles = [
-  { zh: '索引', en: 'Index', href: `${ORIGIN.enHome}links/index.html`, external: true, art: 'index' },
-  { zh: '数据', en: 'Data', href: '/topics/data/', art: 'data' },
-  { zh: '几何', en: 'Geometry', href: '/topics/geometry/', art: 'geometry' },
-  { zh: '数', en: 'Numbers', href: '/topics/numbers/', art: 'numbers' },
-  { zh: '谜题', en: 'Puzzles', href: `${ORIGIN.enHome}puzzles/index.html`, external: true, art: 'puzzles' },
-  { zh: '钱', en: 'Money', href: '/topics/money/', art: 'money' },
-  { zh: '代数', en: 'Algebra', href: '/topics/algebra/', art: 'algebra' },
-  { zh: '微积分', en: 'Calculus', href: '/topics/calculus/', art: 'calculus' },
-  { zh: '物理', en: 'Physics', href: '/topics/physics/', art: 'physics' },
-  { zh: '游戏', en: 'Games', href: `${ORIGIN.enHome}games/index.html`, external: true, art: 'games' },
-  { zh: '字典', en: 'Dictionary', href: `${ORIGIN.enHome}definitions/index.html`, external: true, art: 'dictionary' },
-  { zh: '练习纸', en: 'Worksheets', href: `${ORIGIN.enHome}worksheets/index.html`, external: true, art: 'worksheets' },
-  { zh: '测量', en: 'Measurement', href: '/topics/measurement/', art: 'measurement' },
-  { zh: '活动', en: 'Activities', href: '/topics/activities/', art: 'activities' },
+// 原站首页 14 个分类入口里，本站九大类没有对应的 5 个外链入口（其余 9 个由下方「九大类」课程目录承接）。
+const homeEntryLinks = [
+  { zh: '索引', en: 'Index', href: `${ORIGIN.enHome}links/index.html` },
+  { zh: '谜题', en: 'Puzzles', href: `${ORIGIN.enHome}puzzles/index.html` },
+  { zh: '游戏', en: 'Games', href: `${ORIGIN.enHome}games/index.html` },
+  { zh: '字典', en: 'Dictionary', href: `${ORIGIN.enHome}definitions/index.html` },
+  { zh: '练习纸', en: 'Worksheets', href: `${ORIGIN.enHome}worksheets/index.html` },
 ];
 
 // 原站首页底部小栏目（教师页 / 可涂色数字表 / 4 In A Line 与 Tilers / 站点信息 / 乘法表 / 论坛 / 工具与链接）
@@ -300,42 +289,6 @@ const siteExtras = [
       </ul>
     </section>
 
-    <!-- 原站首页模块：14 个分类入口（顺序与原名照原页） -->
-    <section id="tiles" class="mc-home-section" aria-labelledby="tiles-title">
-      <header class="mc-home-head">
-        <p class="mc-eyebrow">HOME · 首页入口</p>
-        <h2 id="tiles-title">原站的 <em>14 个入口</em>，一个不少</h2>
-        <p>数学乐首页这一屏的分类入口全部保留：本站已建的大类直接进课程页，其余入口先链到原站对应页面。</p>
-      </header>
-
-      <ul class="mc-tiles">
-        {
-          homeTiles.map((tile) => (
-            <li>
-              <a
-                class:list={['mc-tile', { 'mc-tile--plain': !tile.art }]}
-                href={tile.href}
-                {...(tile.external ? { target: '_blank', rel: 'noopener' } : {})}
-              >
-                {tile.art && (
-                  <span class="mc-tile__icon" aria-hidden="true">
-                    <SectionArt slug={tile.art} />
-                  </span>
-                )}
-                <span class="mc-tile__text">
-                  <strong>{tile.zh}</strong>
-                  <span class="mc-tile__en">
-                    {tile.en}
-                    {tile.external ? ' · 原文↗' : ''}
-                  </span>
-                </span>
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-    </section>
-
     <section id="modules" class="mc-home-section" aria-labelledby="modules-title">
       <header class="mc-home-head">
         <p class="mc-eyebrow">CURRICULUM · 课程目录</p>
@@ -348,11 +301,17 @@ const siteExtras = [
     </section>
 
     <!-- 原站首页模块：底部小栏目（教师页 / 数字表 / 游戏 / 更新信息 / 乘法表 / 论坛） -->
-    <section id="more" class="mc-home-section mc-more" aria-labelledby="more-title">
-      <div class="mc-more-head">
-        <h2 id="more-title">原站更多栏目</h2>
-        <span>MORE FROM MATH IS FUN</span>
-      </div>
+    <section id="more" class="mc-home-section mc-more" aria-label="原站更多栏目">
+      <p class="mc-more-links">
+        <span>原站首页入口</span>
+        {
+          homeEntryLinks.map((link) => (
+            <a href={link.href} target="_blank" rel="noopener">
+              {link.zh} <i>{link.en}</i> ↗
+            </a>
+          ))
+        }
+      </p>
 
       <ul class="mc-extra">
         {
@@ -409,8 +368,6 @@ const siteExtras = [
         </p>
         <p class="mc-about__links">
           <a href="/about/">完整声明与合规立场 →</a>
-          <span aria-hidden="true">　</span>
-          <a href="/lab/">进实验台，自己拖一拖 →</a>
         </p>
       </div>
     </section>
@@ -491,24 +448,6 @@ const siteExtras = [
     if (document.visibilityState === 'visible') render();
   });
 
-  // 顶栏搜索框（在原站首页头部的位置）：把关键词交给课程目录的搜索框，滚过去并直接出结果
-  const homeSearch = document.querySelector<HTMLFormElement>('[data-home-search]');
-  const homeSearchInput = document.querySelector<HTMLInputElement>('[data-home-search-input]');
-  homeSearch?.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const keyword = homeSearchInput?.value.trim() ?? '';
-    const target = document.querySelector<HTMLInputElement>('#topic-search');
-    if (!target) return;
-    if (!keyword) {
-      target.focus();
-      return;
-    }
-    target.value = keyword;
-    target.dispatchEvent(new Event('input', { bubbles: true }));
-    document.getElementById('modules')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    window.setTimeout(() => target.focus({ preventScroll: true }), 380);
-  });
-
   // 社交分享行的「Link Here」：复制当前页链接
   const copyBtn = document.querySelector<HTMLButtonElement>('[data-copy-link]');
   copyBtn?.addEventListener('click', async () => {
@@ -556,7 +495,12 @@ const siteExtras = [
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 46px 0 0;
+    justify-content: center;
+    /* 背景铺满整屏宽：抵消 .mc-main 的左右留白，再在内部补回内容边距 */
+    margin-inline: calc(var(--mc-gutter) * -1);
+    padding: 40px var(--mc-gutter) 36px;
+    min-height: calc(100vh - 64px);
+    min-height: calc(100dvh - 64px);
     overflow: hidden;
     isolation: isolate;
   }
@@ -636,7 +580,7 @@ const siteExtras = [
     gap: 9px;
     margin: 0;
     font-family: var(--font);
-    font-size: 18px;
+    font-size: 19px;
     font-weight: var(--head-weight);
     letter-spacing: 0;
     color: var(--mc-ink);
@@ -649,26 +593,25 @@ const siteExtras = [
   .mc-hero__logo {
     display: inline-grid;
     place-items: center;
-    width: 44px;
-    height: 44px;
+    width: 64px;
+    height: 64px;
     border: 0;
-    border-radius: 10px;
+    border-radius: 14px;
     background: var(--mc-accent);
-    box-shadow: none;
+    box-shadow: 0 6px 16px rgba(15, 130, 242, 0.25);
     color: #fff;
   }
 
   .mc-hero__logo :global(.mc-logo-symbol) {
-    width: 26px;
-    height: 26px;
-    filter: brightness(0) invert(1);
+    width: 34px;
+    height: 34px;
   }
 
   .mc-hero__lang {
     padding-left: 10px;
     border-left: 1px solid var(--line-strong);
     font-family: var(--font);
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 400;
     letter-spacing: 0;
     color: var(--mc-muted);
@@ -677,7 +620,7 @@ const siteExtras = [
   .mc-hero__kicker {
     margin: 20px 0 0;
     font-family: var(--font);
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 600;
     letter-spacing: 0.12em;
     color: var(--mc-accent);
@@ -694,11 +637,7 @@ const siteExtras = [
   }
 
   .mc-hero__title span {
-    display: inline;
-  }
-
-  .mc-hero__title span + span::before {
-    content: " ";
+    display: block;
   }
 
   .mc-hero__title i {
@@ -711,7 +650,7 @@ const siteExtras = [
   .mc-hero__statement {
     margin: 22px 0 0;
     font-family: var(--font);
-    font-size: 22px;
+    font-size: 24px;
     font-weight: 500;
     line-height: 1.5;
     color: var(--mc-ink);
@@ -732,7 +671,7 @@ const siteExtras = [
   .mc-hero__lead {
     margin: 10px auto 0;
     max-width: 39rem;
-    font-size: 18px;
+    font-size: 19px;
     line-height: 1.7;
     color: var(--mc-muted);
   }
@@ -750,7 +689,7 @@ const siteExtras = [
     min-height: 44px;
     padding: 0 22px;
     border-radius: var(--r-pill);
-    font-size: 17px;
+    font-size: 18.5px;
   }
 
   .mc-hero__cta--ghost {
@@ -797,7 +736,7 @@ const siteExtras = [
     background: var(--mc-panel);
     color: var(--mc-ink);
     font: inherit;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 500;
     line-height: 1;
     text-decoration: none;
@@ -840,7 +779,7 @@ const siteExtras = [
 
   .mc-continue-card__label {
     flex: none;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 0;
     color: var(--ok);
@@ -853,13 +792,13 @@ const siteExtras = [
     text-overflow: ellipsis;
     white-space: nowrap;
     font-family: var(--mc-serif);
-    font-size: 16px;
+    font-size: 17.5px;
     font-weight: 600;
   }
 
   .mc-continue-card__pct {
     flex: none;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 400;
     color: var(--mc-muted);
   }
@@ -912,7 +851,7 @@ const siteExtras = [
   .mc-stats b {
     display: block;
     font-family: var(--mc-serif);
-    font-size: clamp(26px, 2.4vw, 32px);
+    font-size: clamp(28px, 2.6vw, 34px);
     font-weight: 500;
     line-height: 1.15;
     letter-spacing: 0;
@@ -922,7 +861,7 @@ const siteExtras = [
   .mc-stats span {
     display: block;
     margin-top: 2px;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 400;
     letter-spacing: 0;
     color: var(--mc-muted);
@@ -967,7 +906,7 @@ const siteExtras = [
   .mc-home-head p:last-child {
     margin: 10px auto 0;
     max-width: 38rem;
-    font-size: 18px;
+    font-size: 19px;
     line-height: 1.65;
     color: var(--mc-muted);
   }
@@ -1056,7 +995,7 @@ const siteExtras = [
 
   .mc-modcard__latin {
     font-family: var(--font-label);
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 0.32em;
     color: var(--mc-muted);
   }
@@ -1071,7 +1010,7 @@ const siteExtras = [
 
   .mc-modcard p {
     margin: 12px 0 26px;
-    font-size: 16px;
+    font-size: 17.5px;
     line-height: 1.65;
     color: var(--mc-muted);
   }
@@ -1084,7 +1023,7 @@ const siteExtras = [
     margin-top: auto;
     padding-top: 14px;
     border-top: 1px solid var(--mc-line);
-    font-size: 11.5px;
+    font-size: 13px;
     letter-spacing: 0.14em;
     color: var(--mc-muted);
   }
@@ -1097,109 +1036,35 @@ const siteExtras = [
     color: var(--mc-muted);
   }
 
-  /* ---------- 原站首页：14 个分类入口 ---------- */
-  .mc-tiles {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-    gap: 14px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .mc-tile {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 12px;
-    min-height: 74px;
-    padding: 16px;
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    background: var(--mc-panel);
-    color: var(--mc-ink);
-    text-align: left;
-    transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease),
-      border-color var(--dur) var(--ease);
-  }
-
-  .mc-tile:hover {
-    border-color: var(--mc-accent);
-    color: var(--mc-ink);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(15, 130, 242, 0.1);
-  }
-
-  .mc-tile__icon {
-    display: block;
-    flex: none;
-    width: 42px;
-    height: 42px;
-  }
-
-  .mc-tile__text {
-    display: flex;
-    flex: 1;
-    min-width: 0;
-    flex-direction: column;
-    gap: 2px;
-    align-items: flex-start;
-  }
-
-  .mc-tile--plain {
-    justify-content: center;
-  }
-
-  .mc-tile--plain .mc-tile__text {
-    flex: none;
-    align-items: center;
-    text-align: center;
-  }
-
-  .mc-tile strong {
-    font-family: var(--mc-serif);
-    font-size: 17px;
-    font-weight: 600;
-    line-height: 1.3;
-  }
-
-  .mc-tile__en {
-    font-family: var(--font-label);
-    font-size: 12px;
-    font-weight: 400;
-    letter-spacing: 0.04em;
-    color: var(--mc-muted);
-  }
-
   /* ---------- 原站页脚链接：小字页脚，不做大卡片 ---------- */
   .mc-more {
     padding-block: clamp(28px, 4vw, 44px);
   }
 
-  .mc-more-head {
+  .mc-more-links {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
     justify-content: center;
-    gap: 10px;
-    margin-bottom: 16px;
+    gap: 6px 18px;
+    margin: 0 0 22px;
+    font-size: 15px;
+    color: var(--mc-muted);
   }
 
-  .mc-more-head h2 {
-    margin: 0;
-    font-family: var(--font-label);
-    font-size: 12px;
+  .mc-more-links span {
     font-weight: 700;
-    letter-spacing: 0.14em;
-    color: var(--mc-muted);
+    letter-spacing: 0.04em;
   }
 
-  .mc-more-head span {
-    font-family: var(--font-label);
-    font-size: 10px;
-    letter-spacing: 0.16em;
+  .mc-more-links a {
+    color: var(--mc-accent);
+  }
+
+  .mc-more-links i {
+    font-style: normal;
+    font-size: 13px;
     color: var(--mc-muted);
-    opacity: 0.75;
   }
 
   .mc-extra {
@@ -1236,13 +1101,13 @@ const siteExtras = [
 
   .mc-extra__title strong {
     font-family: var(--mc-sans);
-    font-size: 13.5px;
+    font-size: 16px;
     font-weight: 700;
   }
 
   .mc-extra__title span {
     font-family: var(--font-label);
-    font-size: 9.5px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.08em;
     color: var(--mc-muted);
@@ -1250,7 +1115,7 @@ const siteExtras = [
 
   .mc-extra__card p {
     margin: 0;
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.75;
     color: var(--mc-muted);
   }
@@ -1261,7 +1126,7 @@ const siteExtras = [
     gap: 2px 10px;
     margin-top: 4px !important;
     padding-top: 0;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
   }
 
@@ -1272,7 +1137,7 @@ const siteExtras = [
   .mc-more-foot {
     margin: 22px 0 0;
     text-align: center;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 700;
     color: var(--mc-muted);
   }
@@ -1284,7 +1149,7 @@ const siteExtras = [
   .mc-more-note {
     margin: 8px 0 0;
     text-align: center;
-    font-size: 11.5px;
+    font-size: 14px;
     color: var(--mc-muted);
   }
 
@@ -1307,7 +1172,7 @@ const siteExtras = [
   .mc-about__body p {
     margin: 0 0 14px;
     max-width: 44rem;
-    font-size: 18px;
+    font-size: 19px;
     line-height: 1.65;
     color: var(--mc-ink-soft);
   }
@@ -1352,22 +1217,7 @@ const siteExtras = [
     }
 
     .mc-continue-card__title {
-      font-size: 14.5px;
-    }
-
-    .mc-tiles {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-    }
-
-    .mc-tile {
-      gap: 8px;
-      padding: 8px 10px;
-    }
-
-    .mc-tile__icon {
-      width: 34px;
-      height: 34px;
+      font-size: 16px;
     }
 
     .mc-modcard {

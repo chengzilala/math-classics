@@ -40,47 +40,62 @@ type NavItem = {
   external?: boolean;
 };
 
-// 原站首页快捷导航（Home / Algebra / Data / Geometry / Physics / Dictionary / Games / Puzzles）：
-// 只在首页并入顶栏「栏目」里，不在页面正文另起一行。
-const homeSubjectItems: NavItem[] = isHome
-  ? [
-      { key: 'home', label: '首页', href: '#start', active: true },
-      { key: 'algebra', label: '代数', href: '/topics/algebra/', active: false },
-      { key: 'data', label: '数据', href: '/topics/data/', active: false },
-      { key: 'geometry', label: '几何', href: '/topics/geometry/', active: false },
-      { key: 'physics', label: '物理', href: '/topics/physics/', active: false },
-      {
-        key: 'dictionary',
-        label: '字典',
-        href: `${ORIGIN.enHome}definitions/index.html`,
-        active: false,
-        external: true,
-      },
-      {
-        key: 'games',
-        label: '游戏',
-        href: `${ORIGIN.enHome}games/index.html`,
-        active: false,
-        external: true,
-      },
-      {
-        key: 'puzzles',
-        label: '谜题',
-        href: `${ORIGIN.enHome}puzzles/index.html`,
-        active: false,
-        external: true,
-      },
-    ]
-  : [];
+// 原站快捷导航（Home / Algebra / Data / Geometry / Physics / Dictionary / Games / Puzzles）：
+// 每个页面顶栏都保持同一组栏目，不再只在首页显示。
+const subjectItems: NavItem[] = [
+  { key: 'home', label: '首页', href: isHome ? '#start' : '/', active: isHome },
+  {
+    key: 'algebra',
+    label: '代数',
+    href: '/topics/algebra/',
+    active: path.startsWith('/topics/algebra/'),
+  },
+  { key: 'data', label: '数据', href: '/topics/data/', active: path.startsWith('/topics/data/') },
+  {
+    key: 'geometry',
+    label: '几何',
+    href: '/topics/geometry/',
+    active: path.startsWith('/topics/geometry/'),
+  },
+  {
+    key: 'physics',
+    label: '物理',
+    href: '/topics/physics/',
+    active: path.startsWith('/topics/physics/'),
+  },
+  {
+    key: 'dictionary',
+    label: '字典',
+    href: `${ORIGIN.enHome}definitions/index.html`,
+    active: false,
+    external: true,
+  },
+  {
+    key: 'games',
+    label: '游戏',
+    href: `${ORIGIN.enHome}games/index.html`,
+    active: false,
+    external: true,
+  },
+  {
+    key: 'puzzles',
+    label: '谜题',
+    href: `${ORIGIN.enHome}puzzles/index.html`,
+    active: false,
+    external: true,
+  },
+];
+
+const subjectActive = subjectItems.some((item) => item.active);
 
 const navItems: NavItem[] = [
-  ...homeSubjectItems,
+  ...subjectItems,
   {
     key: 'modules',
     label: '课程',
     href: isHome ? '#modules' : '/#modules',
-    // 首页已有「首页」高亮，不再让「课程」同时高亮
-    active: isModule,
+    // 首页已有「首页」高亮、某类页面已有该大类高亮时，不再让「课程」同时高亮
+    active: isModule && !subjectActive,
   },
   { key: 'about', label: '关于', href: isHome ? '#about' : '/#about', active: false },
 ];
@@ -101,7 +116,7 @@ const navItems: NavItem[] = [
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#fffdf5" />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -155,49 +170,24 @@ const navItems: NavItem[] = [
         <BrandLogo variant="horizontal" class="mc-brand__logo" />
         <span class="mc-brand__latin">{site.latin}</span>
       </a>
-      <div class="mc-topbar__end">
-        <nav class="mc-nav" aria-label="站点导航">
-          {
-            navItems.map((item) => (
-              <a
-                href={item.href}
-                data-nav={item.key}
-                class:list={[{ active: item.active }]}
-                aria-current={item.active ? 'page' : undefined}
-                {...('external' in item && item.external
-                  ? { target: '_blank', rel: 'noopener' }
-                  : {})}
-              >
-                {item.label}
-              </a>
-            ))
-          }
-        </nav>
+      <nav class="mc-nav" aria-label="站点导航">
         {
-          isHome && (
-            <form class="mc-topbar-search" data-home-search role="search">
-              <svg class="mc-topbar-search__icon" viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4" />
-                <path
-                  d="M16.5 16.5 L21 21"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.4"
-                  stroke-linecap="round"
-                />
-              </svg>
-              <input
-                type="search"
-                name="q"
-                placeholder="搜索主题…"
-                aria-label="搜索课程主题"
-                autocomplete="off"
-                data-home-search-input
-              />
-              <button type="submit" class="mc-topbar-search__btn">搜索</button>
-            </form>
-          )
+          navItems.map((item) => (
+            <a
+              href={item.href}
+              data-nav={item.key}
+              class:list={[{ active: item.active }]}
+              aria-current={item.active ? 'page' : undefined}
+              {...('external' in item && item.external
+                ? { target: '_blank', rel: 'noopener' }
+                : {})}
+            >
+              {item.label}
+            </a>
+          ))
         }
+      </nav>
+      <div class="mc-topbar__end">
         <button
           type="button"
           class="mc-script"

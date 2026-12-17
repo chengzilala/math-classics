@@ -15,7 +15,7 @@
 .mc-topics__head h1 {
   margin: 8px 0 12px;
   font-family: var(--font);
-  font-size: clamp(32px, 3vw, 42px);
+  font-size: clamp(34px, 3.2vw, 44px);
   font-weight: 500;
   line-height: 1.18;
   letter-spacing: -0.01em;
@@ -24,7 +24,7 @@
 .mc-topics__head p {
   margin: 0;
   color: var(--mc-ink-soft);
-  font-size: 18px;
+  font-size: 19px;
   line-height: 1.65;
 }
 
@@ -38,14 +38,14 @@
   gap: 12px;
   margin: 0 0 18px;
   font-family: var(--font);
-  font-size: 22px;
+  font-size: 24px;
   font-weight: 500;
   letter-spacing: 0;
 }
 
 .mc-topics__group h2 span {
   font-family: var(--mc-sans);
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.12em;
   color: var(--mc-accent);
 }
@@ -83,7 +83,7 @@
 
 .mc-topic-card__meta {
   margin: 0;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.28em;
   color: var(--mc-accent);
 }
@@ -91,7 +91,7 @@
 .mc-topic-card h3 {
   margin: 0;
   font-family: var(--mc-serif);
-  font-size: 22px;
+  font-size: 24px;
   font-weight: var(--head-weight);
   letter-spacing: var(--head-track);
   color: var(--mc-ink);
@@ -100,21 +100,21 @@
 .mc-topic-card p {
   margin: 0;
   color: var(--mc-ink-soft);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.8;
 }
 
 .mc-topic-card__more {
   margin-top: auto;
   padding-top: 10px;
-  font-size: 13px;
+  font-size: 15px;
   color: var(--mc-blue);
 }
 
 .mc-topics__foot {
   margin: clamp(32px, 5vh, 48px) 0 0;
   color: var(--mc-ink-soft);
-  font-size: 14px;
+  font-size: 16px;
   text-align: center;
 }
 
@@ -134,7 +134,7 @@
   flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 14px;
-  font-size: 14px;
+  font-size: 16px;
   letter-spacing: 0;
   color: var(--mc-muted);
 }
@@ -154,7 +154,7 @@
 .mc-topic__head h1 {
   margin: 0 0 10px;
   font-family: var(--font);
-  font-size: clamp(32px, 3vw, 40px);
+  font-size: clamp(34px, 3.2vw, 44px);
   font-weight: 500;
   line-height: 1.2;
   letter-spacing: -0.01em;
@@ -163,7 +163,7 @@
 .mc-topic__head .mc-lead {
   margin: 0;
   color: var(--mc-ink);
-  font-size: 18px;
+  font-size: 19px;
   line-height: 1.65;
 }
 
@@ -179,7 +179,7 @@
 .mc-topic__block h2 {
   margin: 0 0 10px;
   font-family: var(--font);
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 500;
   letter-spacing: 0;
 }
@@ -188,7 +188,7 @@
   margin: 0 0 16px;
   max-width: 46rem;
   color: var(--mc-ink-soft);
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .mc-topic-panel {
@@ -245,7 +245,7 @@
 }
 
 .mc-stepper__label {
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.08em;
   color: var(--mc-ink-soft);
 }
@@ -253,7 +253,7 @@
 .mc-stepper__value {
   min-width: 3em;
   text-align: center;
-  font-size: 14px;
+  font-size: 16px;
   color: var(--mc-accent);
 }
 
@@ -270,7 +270,7 @@
   border: 0;
   background: transparent;
   color: var(--mc-ink);
-  font-size: 18px;
+  font-size: 19px;
   line-height: 1.78;
 }
 
@@ -282,7 +282,7 @@
 .mc-topic__prose h2 {
   margin: 32px 0 12px;
   font-family: var(--font);
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 500;
   line-height: 1.3;
   letter-spacing: 0;
@@ -295,7 +295,7 @@
 .mc-topic__prose p {
   margin: 0 0 16px;
   color: var(--mc-ink);
-  font-size: 18px;
+  font-size: 19px;
   line-height: 1.78;
 }
 
@@ -324,7 +324,7 @@
   width: 100%;
   margin: 0 0 18px;
   border-collapse: collapse;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .mc-topic__prose th,
@@ -370,7 +370,7 @@
   gap: 8px;
   margin: 0;
   color: var(--mc-ink);
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.7;
 }
 
@@ -380,7 +380,7 @@
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--panel-2);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--fg);
@@ -389,14 +389,14 @@
 .mc-topic__answer {
   margin: 6px 0 0;
   color: var(--mc-accent);
-  font-size: 16px;
+  font-size: 17.5px;
   letter-spacing: 0.04em;
 }
 
 .mc-topic__example-note {
   margin: 6px 0 0;
   color: var(--mc-ink-soft);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.8;
 }
 
@@ -405,7 +405,7 @@
   padding-top: 20px;
   border-top: 1px solid var(--mc-line);
   color: var(--mc-ink-soft);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.9;
 }
 
@@ -415,7 +415,7 @@
 
 .mc-topic__updated {
   margin: 6px 0 0;
-  font-size: 13px;
+  font-size: 15px;
   letter-spacing: 0;
   color: var(--mc-muted);
 }
@@ -427,7 +427,7 @@
   }
 
   .mc-topic__head h1 {
-    font-size: 30px;
+    font-size: 32px;
   }
 
   .mc-topic__block {
@@ -436,17 +436,17 @@
 
   .mc-topic__prose,
   .mc-topic__prose p {
-    font-size: 17px;
+    font-size: 18.5px;
   }
 }
 
-/* ---------- 体系总览：统计与搜索 ---------- */
+/* ---------- 体系总览：统计 ---------- */
 .mc-topics__stats {
   display: flex;
   flex-wrap: wrap;
   gap: 10px 22px;
   margin-top: 18px !important;
-  font-size: 13px;
+  font-size: 15px;
   letter-spacing: 0.06em;
   color: var(--mc-ink-soft);
 }
@@ -454,88 +454,8 @@
 .mc-topics__stats strong {
   margin-right: 4px;
   font-family: var(--mc-serif);
-  font-size: 22px;
+  font-size: 24px;
   color: var(--mc-accent);
-}
-
-.mc-topics__search {
-  position: relative;
-  max-width: 32rem;
-  margin-bottom: clamp(28px, 4vh, 44px);
-}
-
-.mc-topics__search label {
-  display: block;
-  margin-bottom: 8px;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: var(--mc-accent);
-}
-
-.mc-topics__search input {
-  width: 100%;
-  height: 40px;
-  min-height: 40px;
-  padding: 8px 14px;
-  border: 1px solid var(--line-strong);
-  border-radius: 6px;
-  background: var(--mc-panel);
-  box-shadow: none;
-  color: var(--mc-ink);
-  font-size: 15px;
-}
-
-.mc-topics__search input:focus-visible {
-  outline: 0;
-  border-color: var(--mc-accent);
-  box-shadow: 0 0 0 3px rgba(15, 130, 242, 0.12);
-}
-
-.mc-topics__results {
-  position: absolute;
-  z-index: 20;
-  left: 0;
-  right: 0;
-  margin: 8px 0 0;
-  padding: 6px;
-  list-style: none;
-  border: 1px solid var(--line);
-  border-radius: var(--r-control);
-  background: var(--mc-panel);
-  box-shadow: var(--mc-shadow-pop);
-}
-
-.mc-topics__results a {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding: 9px 10px;
-  border-radius: 8px;
-  text-decoration: none;
-}
-
-.mc-topics__results a:hover,
-.mc-topics__results a:focus-visible {
-  background: var(--bg-2);
-}
-
-.mc-topics__results span {
-  color: var(--mc-ink);
-  font-size: 14px;
-}
-
-.mc-topics__results em {
-  font-style: normal;
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  color: var(--mc-ink-soft);
-}
-
-.mc-topics__empty {
-  padding: 10px;
-  font-size: 13px;
-  color: var(--mc-ink-soft);
 }
 
 /* ---------- 分类卡片（紧凑目录：章节做成小标签，九大类一屏内扫完） ---------- */
@@ -583,7 +503,7 @@
 .mc-section-card__head h2 {
   margin: 0 0 4px;
   font-family: var(--mc-serif);
-  font-size: 18px;
+  font-size: 19px;
   font-weight: var(--head-weight);
   letter-spacing: var(--head-track);
   line-height: 1.3;
@@ -600,14 +520,14 @@
 
 .mc-section-card__head p {
   margin: 0;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.65;
   color: var(--mc-ink-soft);
 }
 
 .mc-section-card__progress {
   text-align: right;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.08em;
   color: var(--mc-accent);
 }
@@ -641,7 +561,7 @@
 .mc-section-card__chapters li {
   display: block;
   padding: 0;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .mc-section-card__chapter {
@@ -653,7 +573,7 @@
   border-radius: var(--r-pill);
   background: var(--bg-2);
   color: var(--mc-ink-soft);
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
   text-decoration: none;
   transition: color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease),
@@ -668,14 +588,14 @@
 }
 
 .mc-section-card__meta {
-  font-size: 10.5px;
+  font-size: 12px;
   letter-spacing: 0.04em;
   color: var(--mc-muted);
 }
 
 .mc-section-card__more {
   margin-top: 0;
-  font-size: 12.5px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--mc-blue);
   text-decoration: none;
@@ -736,13 +656,13 @@
 .mc-chapter__head h2 {
   margin: 0;
   font-family: var(--mc-serif);
-  font-size: 19px;
+  font-size: 20px;
   font-weight: var(--head-weight);
   letter-spacing: var(--head-track);
 }
 
 .mc-chapter__count {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.1em;
   color: var(--mc-accent);
 }
@@ -765,7 +685,7 @@
   padding: 4px 8px;
   border-radius: 8px;
   color: var(--mc-ink-soft);
-  font-size: 14px;
+  font-size: 16px;
   text-decoration: none;
 }
 
@@ -794,7 +714,7 @@
 
 .mc-chapter__level {
   margin-left: auto;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.08em;
   color: var(--mc-muted);
 }
@@ -805,7 +725,7 @@
   padding: 1px 8px;
   border: 1px dashed var(--line-strong);
   border-radius: 999px;
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.04em;
   line-height: 1.6;
   color: var(--mc-muted);
@@ -835,14 +755,14 @@
 .mc-topic__stub-title {
   margin: 0 0 10px !important;
   font-family: var(--mc-serif);
-  font-size: 20px;
+  font-size: 21px;
   color: var(--mc-accent);
 }
 
 .mc-topic__stub p {
   margin: 0 0 10px;
   color: var(--mc-ink-soft);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.9;
 }
 
@@ -858,7 +778,7 @@
   margin-top: clamp(36px, 6vh, 56px);
   padding-top: 18px;
   border-top: 1px solid var(--mc-line);
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .mc-topic__pager a {
@@ -907,7 +827,7 @@
 .mc-figure figcaption {
   margin-top: 10px;
   text-align: center;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.8;
   color: var(--mc-ink-soft);
 }
@@ -920,8 +840,8 @@
 .mc-fig-line { stroke: var(--mc-bg); stroke-width: 1.5; }
 .mc-fig-tick { stroke: var(--mc-line-strong); stroke-width: 1; }
 .mc-fig-dash { fill: none; stroke: var(--mc-accent); stroke-width: 1.5; stroke-dasharray: 5 4; }
-.mc-fig-label { fill: var(--mc-ink-soft); font-size: 12px; }
-.mc-fig-strong { fill: var(--mc-ink); font-size: 12px; }
+.mc-fig-label { fill: var(--mc-ink-soft); font-size: 14px; }
+.mc-fig-strong { fill: var(--mc-ink); font-size: 14px; }
 
 /* ---------- 分数交互盘 ---------- */
 .mc-fp-stage {
@@ -949,12 +869,12 @@
 
 .mc-fp-read {
   margin: 0 0 6px;
-  font-size: 15px;
+  font-size: 17px;
   color: var(--mc-ink-soft);
 }
 
 .mc-fp-read strong {
-  font-size: 20px;
+  font-size: 21px;
   color: var(--mc-accent);
 }
 
@@ -1011,7 +931,7 @@
 
 .mc-ta-label {
   fill: var(--mc-ink-soft);
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .mc-ta-actions {
@@ -1025,7 +945,7 @@
   background: var(--mc-panel);
   box-shadow: none;
   color: var(--mc-accent);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   cursor: pointer;
 }
@@ -1038,7 +958,7 @@
 /* ---------- 原站链接 ---------- */
 .mc-topic__source {
   margin: 14px 0 0;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.8;
   color: var(--mc-muted);
 }
@@ -1062,7 +982,7 @@
 .mc-chapter__source {
   flex: none;
   padding: 2px 4px;
-  font-size: 11px;
+  font-size: 13px;
   color: var(--mc-muted);
   text-decoration: none;
   white-space: nowrap;
@@ -1088,7 +1008,7 @@
 .mc-topic__prose--faithful h2 {
   margin: 32px 0 12px;
   font-family: var(--font);
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 500;
   line-height: 1.3;
   letter-spacing: 0;
@@ -1097,7 +1017,7 @@
 
 .mc-topic__prose--faithful h3 {
   margin: 0;
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 500;
   color: var(--coral);
 }
@@ -1137,7 +1057,7 @@
 }
 
 .mc-orig-larger {
-  font-size: 17px;
+  font-size: 18.5px;
   color: hsl(214, 65%, 46%);
 }
 
@@ -1170,7 +1090,7 @@
   border-collapse: separate;
   border-spacing: 2px;
   background: transparent;
-  font-size: 16px;
+  font-size: 17.5px;
 }
 
 .mc-orig-table tr:first-child td {
@@ -1197,7 +1117,7 @@
 .mc-orig-list li {
   margin: 6px 0;
   padding-left: 2px;
-  font-size: 17px;
+  font-size: 18.5px;
   line-height: 1.5;
   color: hsl(214, 65%, 46%);
 }
@@ -1215,7 +1135,7 @@
   border: 1px solid hsl(45, 100%, 77%);
   border-radius: 10px;
   background: hsl(50, 100%, 96%);
-  font-size: 17px;
+  font-size: 18.5px;
   line-height: 1.9;
 }
 
@@ -1232,13 +1152,13 @@
   border-radius: 10px 0 0 10px;
   background: linear-gradient(180deg, #f4d63e, #e5c214);
   color: #b3261e;
-  font-size: 21px;
+  font-size: 22px;
   font-weight: 700;
   line-height: 1.15;
 }
 
 .mc-orig-questions__badge small {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 400;
   color: #fbf2bf;
 }
@@ -1254,7 +1174,7 @@
 }
 
 .mc-orig-questions a {
-  font-size: 17px;
+  font-size: 18.5px;
 }
 
 /* 原页「这里是更多：」相关链接框：浅蓝渐变底 + 上下蓝线 + 左侧淡蓝大字 + 圆圈列表（照 style4.css .related） */
@@ -1266,7 +1186,7 @@
   border-top: 3px solid hsl(214, 100%, 84%);
   border-bottom: 3px solid hsl(214, 100%, 84%);
   background: linear-gradient(120deg, hsl(213, 100%, 96%) 0%, hsl(214, 100%, 93%) 100%);
-  font-size: 17px;
+  font-size: 18.5px;
   font-weight: 700;
 }
 
@@ -1276,7 +1196,7 @@
   top: 15px;
   color: #19aeff;
   opacity: 0.45;
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 700;
   line-height: 1.1;
   white-space: nowrap;
@@ -1294,7 +1214,7 @@
   display: list-item;
   margin: 3px 0 0;
   padding: 0;
-  font-size: 17px;
+  font-size: 18.5px;
   font-weight: 400;
   line-height: 1.5;
   list-style-type: circle;
@@ -1303,7 +1223,7 @@
 
 .mc-orig-related a.mc-orig-related__src {
   margin-left: 6px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 400;
   white-space: nowrap;
   opacity: 0.75;
@@ -1315,7 +1235,7 @@
   border-left: 3px solid hsl(45, 100%, 77%);
   background: hsl(50, 100%, 96%);
   color: #555;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 400;
   line-height: 1.7;
 }
@@ -1328,7 +1248,7 @@
 
   .mc-orig-questions__badge {
     width: 104px;
-    font-size: 18px;
+    font-size: 19px;
   }
 
   .mc-topic__prose .mc-orig-related__list {
@@ -1336,7 +1256,7 @@
   }
 
   .mc-orig-related__badge {
-    font-size: 19px;
+    font-size: 20px;
   }
 
   .mc-orig-related__note {
@@ -1373,7 +1293,7 @@
   border: 1px solid #888;
   border-radius: 3px;
   background: #f0f0f0;
-  font-size: 12px;
+  font-size: 14px;
   cursor: pointer;
 }
 
@@ -1385,7 +1305,7 @@
 .mc-mif-index {
   margin-top: 0;
   color: #222;
-  font-size: 16px;
+  font-size: 17.5px;
   line-height: 1.55;
 }
 
@@ -1572,12 +1492,12 @@
 
 /* ---------- 复刻页（计数系列）：原页其余版式元素 ---------- */
 .mc-orig-largest {
-  font-size: 32px;
+  font-size: 34px;
   line-height: 1.35;
 }
 
 .mc-orig-huge {
-  font-size: 30px;
+  font-size: 32px;
   line-height: 1.2;
   text-align: center;
 }
@@ -1653,7 +1573,7 @@
   max-width: 560px;
   margin: -8px auto 22px;
   text-align: center;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.7;
   color: var(--mc-ink-soft);
 }
@@ -1837,7 +1757,7 @@
 }
 
 .mc-orig-bigul {
-  font-size: 17px;
+  font-size: 18.5px;
 }
 
 .mc-orig-simple-table th {
@@ -2004,7 +1924,7 @@
 .mc-mif-widget .mc-widget-copy {
   margin-top: 4px;
   color: #555;
-  font-size: 10px;
+  font-size: 12px;
   text-align: center;
 }
 
@@ -2210,7 +2130,7 @@
 .mc-orig-widget-note {
   margin: 6px 0;
   color: #555;
-  font-size: 12px;
+  font-size: 14px;
   text-align: center;
 }
 
@@ -2241,12 +2161,12 @@
   border-radius: 10px;
   background: var(--bg-2);
   box-shadow: none;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.6;
 }
 
 .mc-readbar__stat {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
   color: var(--mc-ink);
 }
@@ -2258,7 +2178,7 @@
   background: var(--mc-accent);
   color: var(--on-accent);
   font: inherit;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 500;
   cursor: pointer;
 }
@@ -2278,7 +2198,7 @@
 
 .mc-readbar__link {
   margin-left: auto;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 400;
   color: var(--mc-accent);
 }
@@ -2296,7 +2216,7 @@
 
 .mc-orig-defpage__defof {
   margin: 0 0 -12px 15px;
-  font-size: 12px;
+  font-size: 14px;
   font-style: italic;
   color: #00c;
 }
@@ -2305,7 +2225,7 @@
   float: left;
   margin: 0;
   padding: 8px 8px 8px 15px;
-  font-size: 33px;
+  font-size: 36px;
   font-weight: 700;
   line-height: 1.2;
 }
@@ -2313,7 +2233,7 @@
 .mc-orig-defpage__more {
   float: right;
   margin: 8px 28px 5px 8px;
-  font-size: 20px;
+  font-size: 21px;
 }
 
 .mc-orig-defpage__mid {
@@ -2332,7 +2252,7 @@
 .mc-orig-defpage__see {
   padding: 15px 5px 5px 0;
   text-align: center;
-  font-size: 16px;
+  font-size: 17.5px;
   font-style: italic;
 }
 
@@ -2378,21 +2298,21 @@
 }
 
 .mc-mine__label {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 0.12em;
   color: var(--mc-accent);
 }
 
 .mc-mine__stat {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   color: var(--mc-ink);
 }
 
 .mc-mine__link {
   margin-left: auto;
-  font-size: 12.5px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--mc-blue);
   white-space: nowrap;
@@ -2429,7 +2349,7 @@
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: 2px 8px;
-  font-size: 12px;
+  font-size: 14px;
   color: var(--mc-ink-soft);
 }
 
@@ -2441,7 +2361,7 @@
 }
 
 .mc-mine__chapter-num {
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   color: var(--mc-muted);
 }
@@ -2477,7 +2397,7 @@
   align-items: center;
   gap: 10px;
   margin: -2px 0 8px;
-  font-size: 11.5px;
+  font-size: 13px;
   font-weight: 700;
   color: var(--mc-muted);
 }
@@ -2517,7 +2437,7 @@
   padding: 0 7px;
   border: 1.5px solid var(--mc-line-strong);
   border-radius: 999px;
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   line-height: 1.6;
   color: var(--mc-muted);
@@ -2540,7 +2460,7 @@
 
 .mc-section-card__mine {
   margin: 4px 0 0;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--mc-ok);
 }
@@ -2551,7 +2471,7 @@
 }
 
 .mc-section-card__mine-chip {
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 800;
   color: var(--mc-accent);
 }

@@ -1,9 +1,9 @@
 ---
-// 课程目录总览：搜索 + 九大类（章节 → 主题数）+ 进度（首页与 /fun/ 共用）。
+// 课程目录总览：九大类（章节 → 主题数）+ 进度（首页与 /fun/ 共用）。
 // 原来单独在 /topics/ 有一份同样的页面，和 /fun/ 撞车；现在只留这一处，/topics/ 跳到这里。
 import { getCollection } from 'astro:content';
 import { curriculum } from '../data/curriculum';
-import { sectionSource, topicSource } from '../data/sources';
+import { sectionSource } from '../data/sources';
 import SectionArt from './SectionArt.astro';
 import '../styles/topics.css';
 
@@ -17,38 +17,9 @@ const sections = curriculum.map((section) => {
     done: topics.filter((topic) => written.has(topic.slug)).length,
   };
 });
-
-const searchIndex = curriculum.flatMap((section) =>
-  section.chapters.flatMap((chapter) =>
-    chapter.topics.map((topic) => ({
-      t: topic.title,
-      h: `/topics/${section.slug}/${topic.slug}/`,
-      s: `${section.title} · ${chapter.title}`,
-      d: written.has(topic.slug) ? 1 : 0,
-      o: topicSource(topic.slug, section.slug),
-    })),
-  ),
-);
 ---
 
 <div class="mc-topics mc-topics--embed">
-  <div class="mc-topics__search">
-    <label for="topic-search">搜一个主题</label>
-    <input
-      id="topic-search"
-      type="search"
-      placeholder="例如：分数、面积、一次函数"
-      autocomplete="off"
-      data-topic-search
-    />
-    <ul class="mc-topics__results" data-topic-results hidden></ul>
-  </div>
-
-  <p class="mc-topics__legend">
-    <span class="mc-chapter__badge">待上线</span>
-    还没写完的主题，点开是占位页；没标的是已上线。章节标签后的数字是「已上线 / 总数」。
-  </p>
-
   <div class="mc-topics__sections">
     {
       sections.map((section) => (
@@ -132,66 +103,15 @@ const searchIndex = curriculum.flatMap((section) =>
   </div>
 
   <p class="mc-topics__foot">
-    交互统一由 <a href="/lab/">六个基础原语</a> 拼装；每个主题的数字都过一遍
+    交互统一由六个基础原语拼装；每个主题的数字都过一遍
     <code>sympy</code> 审核闸，算不对就构建失败。
   </p>
 </div>
-
-<script type="application/json" id="topic-index" set:html={JSON.stringify(searchIndex)} />
 
 <script>
   // 课程目录里的「我的进度」：读本机 mc:reading:v2 填到卡片与章节标签上。
   import { initHubMine } from '../scripts/section-progress';
   initHubMine();
-</script>
-
-<script>
-  const input = document.querySelector<HTMLInputElement>('[data-topic-search]');
-  const list = document.querySelector<HTMLUListElement>('[data-topic-results]');
-  const dataEl = document.getElementById('topic-index');
-
-  if (input && list && dataEl) {
-    const topics = JSON.parse(dataEl.textContent || '[]') as {
-      t: string;
-      h: string;
-      s: string;
-      d: number;
-      o: string;
-    }[];
-
-    const render = () => {
-      const keyword = input.value.trim();
-      list.innerHTML = '';
-
-      if (!keyword) {
-        list.hidden = true;
-        return;
-      }
-
-      const hits = topics.filter((topic) => topic.t.includes(keyword)).slice(0, 8);
-
-      if (hits.length === 0) {
-        list.hidden = false;
-        list.innerHTML = '<li class="mc-topics__empty">没找到，换个说法试试（如「面积」「分数」）。</li>';
-        return;
-      }
-
-      list.hidden = false;
-      list.innerHTML = hits
-        .map(
-          (topic) =>
-            `<li class="mc-topics__row"><a href="${topic.h}"><span>${topic.t}</span><em>${topic.s} · ${topic.d ? '已上线' : '待上线'}</em></a><a class="mc-topics__src" href="${topic.o}" target="_blank" rel="noopener">原文↗</a></li>`,
-        )
-        .join('');
-    };
-
-    input.addEventListener('input', render);
-    input.addEventListener('keydown', (event) => {
-      if (event.key !== 'Enter') return;
-      const first = list.querySelector('a');
-      if (first) window.location.href = first.getAttribute('href') || '/fun/';
-    });
-  }
 </script>
 
 <style>
@@ -212,42 +132,13 @@ const searchIndex = curriculum.flatMap((section) =>
     padding-top: 10px;
   }
 
-  .mc-section-card__src,
-  .mc-topics__src {
-    font-size: 12px;
+  .mc-section-card__src {
+    font-size: 14px;
     color: var(--mc-muted);
     white-space: nowrap;
   }
 
-  .mc-section-card__src:hover,
-  .mc-topics__src:hover {
+  .mc-section-card__src:hover {
     color: var(--mc-accent);
-  }
-
-  .mc-topics__row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-  }
-
-  .mc-topics__legend {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    margin: 14px 0 0;
-    font-size: 12px;
-    color: var(--mc-muted);
-    text-align: center;
-  }
-
-  .mc-topics__search {
-    margin-inline: auto;
-  }
-
-  .mc-topics__search label {
-    text-align: center;
   }
 </style>

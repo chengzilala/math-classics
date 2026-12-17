@@ -1,12 +1,13 @@
 ---
 id: triangle-area
 title: 三角形面积
-seo_title: "三角形面积怎么算？底乘高除以 2 图文讲解 + 在线练习"
+faithful: true
+seo_title: "平面图形的面积：三角形、长方形、圆等面积公式图文讲解"
 section: geometry
 chapter: perimeter-area
 category: 几何
 level: 小学
-summary: 面积 = 底 × 高 ÷ 2；两个完全一样的三角形正好拼成一个平行四边形，所以是一半。
+summary: "面积是表面的大小；常见平面图形面积公式：三角形 ½ × b × h，长方形 w × h，圆 πr²。"
 interaction: triangle-area-lab
 interaction_note: 拖一拖底和高，切换「两块拼成平行四边形」，下面实时显示「底 × 高 ÷ 2」的计算过程。
 examples:
@@ -61,26 +62,6 @@ exercises:
     answer: 0
     hint: 关键词是「垂直」。
     note: 高必须垂直于底，不一定是三角形里的某条边；钝角三角形的高还在底边延长线上。
-  - kind: concept
-    question: 底都是 8、高都是 5 的两个三角形，面积关系怎样？
-    options:
-      - 一定相等
-      - 一定不相等
-      - 形状瘦长的那个面积大
-      - 只能比较周长才能判断
-    answer: 0
-    hint: 面积公式里只有底和高。
-    note: 形状可以不一样（歪的、正的），只要底和高相同，8 × 5 ÷ 2 = 20 就相同。
-  - kind: calc
-    question: 底 9、高 6 的三角形，面积是多少？
-    options:
-      - "27"
-      - "54"
-      - "15"
-      - "13.5"
-    answer: 0
-    hint: 先 9 × 6 = 54，再除以 2。
-    note: 54 是拼成的平行四边形面积；三角形是它的一半。
   - kind: calc
     question: 底 5、高 12 的三角形，面积是多少？
     options:
@@ -91,36 +72,6 @@ exercises:
     answer: 0
     hint: 5 × 12 = 60，再除以 2。
     note: 60 ÷ 2 = 30。
-  - kind: calc
-    question: 两条直角边分别是 6 和 8 的直角三角形，面积是多少？
-    options:
-      - "24"
-      - "48"
-      - "14"
-      - "28"
-    answer: 0
-    hint: 两条直角边互相垂直，可以直接当底和高。
-    note: 6 × 8 ÷ 2 = 24。
-  - kind: calc
-    question: 一个钝角三角形底 7、高 4，面积是多少？
-    options:
-      - "14"
-      - "28"
-      - "11"
-      - "22"
-    answer: 0
-    hint: 高落在底边延长线上，公式照样用。
-    note: 7 × 4 ÷ 2 = 14，高在图形外面不影响面积。
-  - kind: transfer
-    question: 一个三角形面积 20、高 5，底是多少？
-    options:
-      - "8"
-      - "4"
-      - "100"
-      - "10"
-    answer: 0
-    hint: 底 = 面积 × 2 ÷ 高。
-    note: 20 × 2 = 40，40 ÷ 5 = 8。别忘了先乘 2 再除。
   - kind: transfer
     question: 一个三角形面积 36、底 9，高是多少？
     options:
@@ -131,36 +82,6 @@ exercises:
     answer: 0
     hint: 高 = 面积 × 2 ÷ 底。
     note: 36 × 2 = 72，72 ÷ 9 = 8。
-  - kind: transfer
-    question: 一块三角形菜地，底 12 米、高 5 米，面积是多少？
-    options:
-      - 30 平方米
-      - 60 平方米
-      - 17 平方米
-      - 120 平方米
-    answer: 0
-    hint: 12 × 5 ÷ 2。
-    note: 12 × 5 = 60，60 ÷ 2 = 30（平方米）。
-  - kind: transfer
-    question: 一个长方形面积 40，和它同底同高的三角形面积是多少？
-    options:
-      - "20"
-      - "40"
-      - "80"
-      - "10"
-    answer: 0
-    hint: 三角形是同底同高长方形的一半。
-    note: 40 ÷ 2 = 20。
-  - kind: transfer
-    question: 三角形的底是 4、面积是 6，高是多少？
-    options:
-      - "3"
-      - "1.5"
-      - "12"
-      - "24"
-    answer: 0
-    hint: 高 = 面积 × 2 ÷ 底。
-    note: 6 × 2 = 12，12 ÷ 4 = 3。
 checks:
   - label: 底 6 高 4 的面积
     value: "6*4/2"
@@ -192,117 +113,195 @@ checks:
   - label: 面积 30 高 6 求底
     value: "30*2/6"
     expect: "10"
-  - label: 底 12 米 高 5 米的面积
-    value: "12*5/2"
-    expect: "30"
-  - label: 长方形 40 的一半
-    value: "40/2"
-    expect: "20"
-  - label: 底 4 面积 6 求高
-    value: "6*2/4"
-    expect: "3"
-updated: "2026-12-14"
+  - label: 长 5 宽 3 的长方形面积
+    value: "5*3"
+    expect: "15"
+  - label: 半径 3 的圆面积（保留两位小数）
+    value: "3.141592653589793*3**2"
+    expect: "28.274333882308138"
+  - label: 底 20 高 12 的三角形面积
+    value: "20*12/2"
+    expect: "120"
+  - label: 草地 A 正方形面积
+    value: "20*20"
+    expect: "400"
+  - label: 草地 B 三角形面积
+    value: "20*14/2"
+    expect: "140"
+  - label: 草地总面积
+    value: "20*20 + 20*14/2"
+    expect: "540"
+  - label: 剪草收入（每平方米 0.10 美元）
+    value: "0.10*540"
+    expect: "54"
+updated: "2026-12-17"
 order: 32
 ---
 
-## 它在说什么
+<p class="mc-orig-center"><i>面积是表面的大小！<br>
+想了解更多，看<a href="https://www.mathsisfun.com/geometry/area.html" target="_blank" rel="noopener">面积</a>，或者试试<a href="https://www.mathsisfun.com/area-calculation-tool.html" target="_blank" rel="noopener">面积计算工具</a>。</i></p>
+<div class="mc-orig-box-row">
+<div class="mc-orig-box">
+<div><a href="https://www.mathsisfun.com/triangle.html" target="_blank" rel="noopener"><img src="/images/area/triangle-area.svg" alt="底为 b、垂直高为 h 的三角形" height="87" width="99"></a></div> <a href="https://www.mathsisfun.com/triangle.html" target="_blank" rel="noopener">三角形</a><br>
+<span class="mc-orig-large">面积 = ½ × b × h</span><br>
+b = 底<br>
+h = 垂直高
+</div>
 
-三角形的面积 = **底 × 高 ÷ 2**。
+<div class="mc-orig-box">
+<div><a href="https://www.mathsisfun.com/geometry/square.html" target="_blank" rel="noopener"><img src="/images/area/square-area.svg" alt="边长为 a 的正方形" height="66" width="97"></a></div> <a href="https://www.mathsisfun.com/geometry/square.html" target="_blank" rel="noopener">正方形</a><br>
+<span class="mc-orig-large">面积 = a<sup>2</sup></span><br>
+a = 边长
+</div>
 
-- **底**：随便选一条边当底；
-- **高**：从底所对的那个顶点，**垂直**画到底（或底的延长线）的距离。
+<div class="mc-orig-box">
+<div><a href="https://www.mathsisfun.com/geometry/rectangle.html" target="_blank" rel="noopener"><img src="/images/area/rect-area.svg" alt="宽为 w、高为 h 的长方形" height="65" width="100"></a></div> <a href="https://www.mathsisfun.com/geometry/rectangle.html" target="_blank" rel="noopener">长方形</a><br>
+<span class="mc-orig-large">面积 = w × h</span><br>
+w = 宽<br>
+h = 高
+</div>
 
-<figure class="mc-figure">
-  <svg viewBox="0 0 220 190" role="img" aria-label="一个三角形，底是 8，对应的高是 5，高与底垂直">
-    <polygon points="30,150 190,150 100,50" class="mc-fig-shape"></polygon>
-    <line x1="100" y1="50" x2="100" y2="150" class="mc-fig-dash"></line>
-    <path d="M 100 140 h 10 v 10" class="mc-fig-outline"></path>
-    <text x="110" y="172" text-anchor="middle" class="mc-fig-label">底 b = 8</text>
-    <text x="108" y="100" class="mc-fig-label">高 h = 5</text>
-  </svg>
-  <figcaption>高是从顶点到底（或底边延长线）的垂直距离，用直角小方框标出。</figcaption>
-</figure>
+<div class="mc-orig-box">
+<div><a href="https://www.mathsisfun.com/geometry/parallelogram.html" target="_blank" rel="noopener"><img src="/images/area/para-area.svg" alt="底为 b、垂直高为 h 的平行四边形" height="65" width="104"></a></div> <a href="https://www.mathsisfun.com/geometry/parallelogram.html" target="_blank" rel="noopener">平行四边形</a><br>
+<span class="mc-orig-large">面积 = b × h</span><br>
+b = 底<br>
+h = 垂直高
+</div>
 
-把数字代进去：8 × 5 = 40，40 ÷ 2 = 20。所以面积是 20 平方单位。
+<div class="mc-orig-box">
+<div><a href="https://www.mathsisfun.com/geometry/trapezoid.html" target="_blank" rel="noopener"><img src="/images/area/trap-area.svg" alt="平行边为 a 和 b、垂直高为 h 的梯形" height="90" width="104"></a></div> <a href="https://www.mathsisfun.com/geometry/trapezoid.html" target="_blank" rel="noopener">梯形（美国叫法）</a><br>
+<a href="https://www.mathsisfun.com/geometry/trapezoid.html" target="_blank" rel="noopener">梯形（英国叫法）</a><br>
+<span class="mc-orig-large">面积 = ½(a+b) × h</span><br>
+h = 垂直高
+</div>
 
-## 为什么除以 2
+<div class="mc-orig-box">
+<div><a href="https://www.mathsisfun.com/geometry/circle-area.html" target="_blank" rel="noopener"><img src="/images/area/circle-area.svg" alt="半径为 r 的圆" height="68" width="68"></a></div> <a href="https://www.mathsisfun.com/geometry/circle-area.html" target="_blank" rel="noopener">圆</a><br>
+<span class="mc-orig-large">面积 = <span class="mc-orig-times">π</span>r<sup>2</sup></span><br>
+r = 半径
+</div>
 
-拿**两个完全一样**的三角形，把其中一个转半圈，沿着一条边拼上去，正好得到一个平行四边形。
+<div class="mc-orig-box">
+<div><a href="https://www.mathsisfun.com/geometry/ellipse.html" target="_blank" rel="noopener"><img src="/images/area/ellipse-area.svg" alt="半长轴为 a、半短轴为 b 的椭圆" height="57" width="99"></a></div> <a href="https://www.mathsisfun.com/geometry/ellipse.html" target="_blank" rel="noopener">椭圆</a><br>
+<span class="mc-orig-large">面积 = <span class="mc-orig-times">π</span>ab</span><br>
+</div>
 
-<figure class="mc-figure">
-  <svg viewBox="0 0 270 190" role="img" aria-label="两个一样的三角形拼成一个平行四边形，底 8 高 5">
-    <polygon points="30,150 190,150 230,50 70,50" class="mc-fig-base"></polygon>
-    <polygon points="30,150 190,150 230,50" class="mc-fig-shape"></polygon>
-    <line x1="230" y1="50" x2="230" y2="150" class="mc-fig-dash"></line>
-    <path d="M 230 140 h -10 v 10" class="mc-fig-outline"></path>
-    <polygon points="30,150 190,150 230,50 70,50" class="mc-fig-outline"></polygon>
-    <text x="110" y="172" text-anchor="middle" class="mc-fig-label">底 = 8</text>
-    <text x="160" y="132" text-anchor="middle" class="mc-fig-label">三角形①</text>
-    <text x="100" y="82" text-anchor="middle" class="mc-fig-label">三角形②</text>
-    <text x="218" y="100" text-anchor="end" class="mc-fig-label">高 = 5</text>
-  </svg>
-  <figcaption>两个全等三角形拼成一个平行四边形：底和高都没变，面积是「底 × 高」。</figcaption>
-</figure>
+<div class="mc-orig-box">
+<div><a href="https://www.mathsisfun.com/geometry/circle-sector-segment.html" target="_blank" rel="noopener"><img src="/images/area/sector-area.svg" alt="半径为 r、角度为 theta 的扇形" height="68" width="89"></a></div> <a href="https://www.mathsisfun.com/geometry/circle-sector-segment.html" target="_blank" rel="noopener">扇形</a><br>
+<span class="mc-orig-large">面积 = ½ × r<sup>2</sup> × θ </span><br>
+r = 半径<br>
+θ = 以<b>弧度</b>表示的角度
+</div>
 
-平行四边形的面积是**底 × 高**（它和长方形一样，底乘高）。这个平行四边形由两个一样的三角形组成，所以一个三角形只占它的一半，也就是**底 × 高 ÷ 2**。
+</div>
 
-## 高在哪里
+<div class="mc-orig-tip">
 
-高一定要**垂直于底**，它不一定是三角形里的哪条边：
+<div class="mc-orig-center"> <img src="/images/altitude.svg" alt="直角显示高 h 垂直于底 b" height="73" width="112"><br>
+注：<b>h</b> 与 <b>b</b> 成<a href="https://www.mathsisfun.com/rightangle.html" target="_blank" rel="noopener">直角</a>
+</div>
 
-- **直角三角形**：两条直角边互相垂直，可以直接当底和高用。两条直角边是 3 和 4，面积就是 3 × 4 ÷ 2 = 6。
-- **普通三角形**：从顶点向底边作垂线，垂足落在底边上。
-- **钝角三角形**：垂足可能落在**底边的延长线**上，也就是高在图形外面，公式照样用。
+</div>
 
-<figure class="mc-figure">
-  <svg viewBox="0 0 240 190" role="img" aria-label="钝角三角形，高落在底边左侧的延长线上">
-    <line x1="40" y1="150" x2="80" y2="150" class="mc-fig-tick"></line>
-    <polygon points="80,150 220,150 40,60" class="mc-fig-shape"></polygon>
-    <line x1="40" y1="60" x2="40" y2="150" class="mc-fig-dash"></line>
-    <path d="M 40 140 h 10 v 10" class="mc-fig-outline"></path>
-    <text x="150" y="172" text-anchor="middle" class="mc-fig-label">底 = 7</text>
-    <text x="48" y="105" class="mc-fig-label">高 = 4</text>
-  </svg>
-  <figcaption>钝角三角形的高在底边延长线上：高落在图形外面，也要算进去。</figcaption>
-</figure>
+<div class="mc-orig-example">
+<h3>例子：这个长方形的面积是多少？</h3>
 
-**底和高要配对**：选哪条边当底，就从它对面的顶点量高。换一条边当底，对应的高也会变，但面积算出来一样。
+<p class="mc-orig-center"><img src="/images/area-rectangle.svg" alt="宽 5、高 3 的长方形" height="111" width="163"></p>
+<p>公式是：</p>
+<p class="mc-orig-center"><span class="mc-orig-larger">面积 = w × h</span><br>
+w = 宽<br>
+h = 高</p>
+<p>我们知道 <b>w = 5</b> 和 <b>h = 3</b>，所以：</p>
+<p class="mc-orig-center mc-orig-larger">面积 = 5 × 3 = <b>15</b></p>
+</div>
 
-## 反过来求底或高
+<div class="mc-orig-example">
+<h3>例子：这个圆的面积是多少？</h3>
 
-已知面积，把公式倒过来用：
+<p class="mc-orig-center"><img src="/images/circle-area-ex.svg" alt="半径 3 的圆" height="119" width="119"></p>
+<p class="mc-orig-center">半径 = r = 3</p>
 
-- 求高：**高 = 面积 × 2 ÷ 底**。面积 24、底 8 → 24 × 2 = 48，48 ÷ 8 = 6。
-- 求底：**底 = 面积 × 2 ÷ 高**。面积 30、高 6 → 30 × 2 = 60，60 ÷ 6 = 10。
+<table style="border: 0; margin:auto;">
+<tr>
+<td style="text-align:right;"><span class="mc-orig-larger">面积</span></td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">= <span class="mc-orig-times">π</span> × r<sup>2</sup></span></td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">= <span class="mc-orig-times">π</span> × 3<sup>2</sup></span></td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">= <span class="mc-orig-times">π</span> × (3 × 3)</span></td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">= 3.14159... × 9</span></td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">= <b>28.27</b>（保留两位小数）</span></td>
+</tr>
+</table>
+</div>
 
-可以这样理解：先把面积**乘 2**，还原成那个拼出来的平行四边形，再除以已知的那条边。
+<div class="mc-orig-example">
+<h3>例子：这个三角形的面积是多少？</h3>
 
-## 和长方形对比
+<p class="mc-orig-center"><img src="/images/triangle-area-example.svg" alt="底 20、高 12 的三角形" height="135" width="217"></p>
+<p class="mc-orig-center">高 = h = 12</p>
+<p class="mc-orig-center">底 = b = 20</p>
+<p class="mc-orig-center mc-orig-larger">面积 = ½ × b × h = ½ × 20 × 12 = <b>120</b></p>
+</div>
 
-同样底 10、高 5：
+<div class="mc-orig-gap"></div>
+<p>再看一个难一点的例子：</p>
 
-<figure class="mc-figure">
-  <svg viewBox="0 0 260 190" role="img" aria-label="同底同高的长方形和三角形，长方形面积 50，三角形面积 25">
-    <rect x="30" y="50" width="200" height="100" class="mc-fig-base"></rect>
-    <polygon points="30,150 230,150 130,50" class="mc-fig-shape"></polygon>
-    <rect x="30" y="50" width="200" height="100" class="mc-fig-outline"></rect>
-    <line x1="130" y1="50" x2="130" y2="150" class="mc-fig-dash"></line>
-    <text x="130" y="172" text-anchor="middle" class="mc-fig-label">底 = 10</text>
-    <text x="238" y="105" class="mc-fig-label">高 = 5</text>
-  </svg>
-  <figcaption>长方形 = 10 × 5 = 50；三角形 = 10 × 5 ÷ 2 = 25，正好一半。</figcaption>
-</figure>
+<div class="mc-orig-example">
+<h3>例子：山姆剪草，每平方米收 0.10 美元</h3>
 
-| 图形 | 公式 | 底 10、高 5 时 |
-|---|---|---|
-| 长方形 | 底 × 高 | 50 |
-| 三角形 | 底 × 高 ÷ 2 | 25 |
+<h3>山姆剪这块草地能挣多少钱：</h3>
 
-只要底和高一样，三角形的面积永远是同底同高长方形的一半。更多看[长方形面积](/topics/geometry/rectangle-area/)和[平行四边形面积](/topics/geometry/parallelogram-area/)。
+<p class="mc-orig-center"><img src="/images/area-grass.svg" alt="标有尺寸的 L 形草地" height="118" width="205"></p>
+<p>我们把这块面积分成两部分：</p>
+<p class="mc-orig-center"><img src="/images/area-grass2.svg" alt="L 形草地分成正方形 A 和三角形 B" height="118" width="205"></p>
+<p>部分 A 是一个正方形：</p>
+<div class="mc-orig-so">A 的面积 = a<sup>2</sup> = 20m × 20m = 400m<sup>2</sup></div>
+<p>部分 B 是一个三角形。侧过来看，它的底是 20m，高是 14m。</p>
+<div class="mc-orig-so">B 的面积 = ½b × h = ½ × 20m × 14m = 140m<sup>2</sup></div>
+<p>所以总面积是：</p>
+<div class="mc-orig-so">面积 = A 的面积 + B 的面积 = 400m<sup>2</sup> + 140m<sup>2</sup> = 540m<sup>2</sup></div>
+<div class="mc-orig-gap"></div>
+<p>山姆每平方米收 0.10 美元</p>
+<div class="mc-orig-so">山姆的收入 = 0.10 美元 × 540m<sup>2</sup> = 54 美元</div>
+</div>
 
-## 常见错误
+<div class="mc-orig-gap"></div>
+<div class="mc-orig-questions">
+<span class="mc-orig-questions__badge">到你了：<small>（英语）</small></span>
+<a href="https://www.mathopolis.com/questions/q.php?id=1754&amp;site=1&amp;qs=1754_1755_1756_1757_1758_1759_1760_1761_3250_3251" target="_blank" rel="noopener">问题1&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1755&amp;site=1&amp;qs=1754_1755_1756_1757_1758_1759_1760_1761_3250_3251" target="_blank" rel="noopener">问题2&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1756&amp;site=1&amp;qs=1754_1755_1756_1757_1758_1759_1760_1761_3250_3251" target="_blank" rel="noopener">问题3&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1757&amp;site=1&amp;qs=1754_1755_1756_1757_1758_1759_1760_1761_3250_3251" target="_blank" rel="noopener">问题4&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1758&amp;site=1&amp;qs=1754_1755_1756_1757_1758_1759_1760_1761_3250_3251" target="_blank" rel="noopener">问题5&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1759&amp;site=1&amp;qs=1754_1755_1756_1757_1758_1759_1760_1761_3250_3251" target="_blank" rel="noopener">问题6&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1760&amp;site=1&amp;qs=1754_1755_1756_1757_1758_1759_1760_1761_3250_3251" target="_blank" rel="noopener">问题7&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=1761&amp;site=1&amp;qs=1754_1755_1756_1757_1758_1759_1760_1761_3250_3251" target="_blank" rel="noopener">问题8&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3250&amp;site=1&amp;qs=1754_1755_1756_1757_1758_1759_1760_1761_3250_3251" target="_blank" rel="noopener">问题9&nbsp;</a>
+<a href="https://www.mathopolis.com/questions/q.php?id=3251&amp;site=1&amp;qs=1754_1755_1756_1757_1758_1759_1760_1761_3250_3251" target="_blank" rel="noopener">问题10&nbsp;</a>
+</div>
 
-- **把斜边当高**：高必须垂直于底，用直角小方框确认。
-- **底和高没配对**：底选了这条边，高就要从对面顶点量。
-- **忘记除以 2**：算出来的是拼成的平行四边形面积，记得取一半。
-- **倒过来算忘乘 2**：由面积求底或高时，先乘 2 再除。
+<div class="mc-orig-related">
+<span class="mc-orig-related__badge">这里是更多：</span>
+<ul class="mc-orig-related__list">
+<li><a href="https://www.mathsisfun.com/area-calculation-tool.html" target="_blank" rel="noopener">面积计算工具</a></li>
+<li><a href="https://www.mathsisfun.com/geometry/area.html" target="_blank" rel="noopener">面积</a></li>
+<li><a href="https://www.mathsisfun.com/geometry/area-irregular-polygons.html" target="_blank" rel="noopener">不规则多边形的面积</a></li>
+<li><a href="https://www.mathsisfun.com/geometry/index.html" target="_blank" rel="noopener">几何目录</a></li>
+</ul>
+</div>

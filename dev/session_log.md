@@ -1387,3 +1387,101 @@
 - 提交 `e8a87d1`（35 个文件：布局居中 v0.54.0、代数整章 26 篇 v0.55.0、文档与 demo 归档；`.tmp-batch/` 未入库）。
 - 构建 188 页通过；首次 rsync 因并行会话重建 `dist/` 中途删目录报 `open (2)`，重试成功。
 - 线上验证：`/` 200（居中首屏 + 72 篇已上线）、`/topics/algebra/vectors/` 200、`/topics/algebra/polynomials/` 200、`/progress/` 200、`/api/health` 200；真 Chrome 截线上首页确认居中与新版背景装饰正常。
+
+## 2026-12-17 会话条目：首页首屏采用「方案 E」彩色数学背景（v0.56.0）
+
+- **用户指令**：喜欢 mathigon.org 的鲜明背景，先评估 → 四方案 demo → 追加数据元素建议 → 结合成 E → 回复「E」确认采用。
+- **改动**：仅改 `web/src/pages/index.astro`：`.mc-hero` 内加三层背景（柔彩晕染 `.mc-hero__bg--mesh`、内联 SVG 几何/符号/数据拼贴 `.mc-hero__bg--art`、白色径向遮罩 + 底部淡出 `.mc-hero__bg--veil`）；`.mc-hero` 加 `position: relative; overflow: hidden; isolation: isolate`；内容与统计 `z-index: 3`；≤1200px 与深色模式隐藏 SVG 拼贴（深色保留晕染 + 深色遮罩）。零图片 / 零 Canvas / 零 JS，`aria-hidden` 纯装饰。版本 `0.55.0 → 0.56.0`；README / DESIGN / 设计Demo说明同步。
+- **验证**：`npm run build` 188 页通过；本机预览 `http://127.0.0.1:4620/?ps_sso=none` 真 Chrome 1440×900 截图核对：浅色首屏晕染 + 左右几何/数据元素正常、中心文字区干净、统计正常；深色模式（`?style=a`）只剩柔和晕染，无浅色白卡片。
+- **可复用素材**：① 本地预览生产构建若跳到账户中心 `localhost:8942/sso.html`，是 `ps-auth.js` 的静默登录触发（127.0.0.1 无 Token），地址加 `?ps_sso=none` 即可绕过做视觉验收；② 居中单栏首屏拼贴元素要放两侧留白（≥1200px 才显示），中间用径向白遮罩保住文字对比度，窄屏只留晕染。
+- **部署**：用户确认后 `rsync -az --delete dist/` 到 `ubuntu@43.136.92.125:/srv/chesterlee/math/`；线上首页含 `mc-hero__bg--art/mesh/veil`，首页与 fractions 均 200，`health.sh math.chesterlee.cn` 全绿（证书剩 39 天）。
+
+## 2026-12-17 会话条目：首屏背景改为全屏铺满（v0.56.1）
+
+- **用户反馈**：线上首页背景左右有白缝、没撑满整个屏幕窗口。
+- **改动**：`web/src/pages/index.astro` `.mc-hero` 增加 `margin-inline: calc(var(--mc-gutter) * -1)` 抵消 `.mc-main` 的左右 gutter，`padding` 改 `46px var(--mc-gutter) 0`；`min-height: calc(100vh - 64px)` / `calc(100dvh - 64px)` + `justify-content: space-between`，背景铺满整屏宽高、统计行贴底。版本 `0.56.0 → 0.56.1`；README / DESIGN 同步。
+- **验证**：`npm run build` 188 页通过；本机 1440×900 真 Chrome 截图确认左右无白缝、背景顶到屏幕底；已 rsync 上线，线上 CSS 含 `margin-inline:calc(var(--mc-gutter) * -1)` 与 `min-height:calc(100dvh - 64px)`，`health.sh math.chesterlee.cn` 全绿。
+- **可复用素材**：页面主体在 `.mc-main` 带左右 gutter（`clamp(20px,4vw,48px)`）时，想让某一块背景全屏出血，用 `margin-inline: calc(var(--mc-gutter) * -1)` + 自身 `padding-inline: var(--mc-gutter)` 即可，不改全局布局；高度用 `min-height: calc(100dvh - 顶栏高度)` 撑满一屏。
+
+## 2026-12-17 会话条目：首屏大标题恢复三行（v0.56.2）
+
+- **用户反馈**：首页「数学乐。中文版。完全免费。」之前是三行，现在变成一行了。
+- **改动**：`web/src/pages/index.astro` `.mc-hero__title span` 由 `display: inline` 改为 `display: block`，删掉 `span + span::before { content: " " }`。版本 `0.56.1 → 0.56.2`；README / DESIGN 同步。
+- **验证**：`npm run build` 188 页通过，产物 CSS 含 `.mc-hero__title span{display:block}`；已 rsync 上线，线上 CSS 已确认该规则。
+- **可复用素材**：要让同一 `<h1>` 里多个 `<span>` 强制一行一句，别只靠 `display:inline` + 空格伪元素，直接 `display:block` 最稳；改完记得删掉旧的间距伪元素，否则首行前会多一个空格。
+
+## 2026-12-17 会话条目：「数制与数系」批次 3 篇按原页 1:1 复刻（v0.58.0）
+
+- **用户指令**：把「数 → 数制与数系（number-systems）」章的 `fibonacci`（斐波那契数列，`numbers/fibonacci-sequence.html`）、`golden-ratio`（黄金比例，`numbers/golden-ratio.html`）、`complex-numbers`（复数，`numbers/complex-numbers.html`）按原页 1:1 复刻成 `faithful` 主题页；快照与脚本在 `.tmp-batch/batch6/`。
+- **改动**：① `web/src/scripts/mif-widgets-numeration.ts` 新增 `buildFibonacciBlocks`（照原页 `fibo.js v0.5`：两起始数输入 → a / b / b÷a 共 11 行比值表，6 位小数，490×420）与 `buildGoldenRatio`（照原页 `golden-ratio.js v0.91`：总长输入 + 滑块 + 两个分数控制盒 + 「=」φ 一键对齐 + 横向/纵向切换 + 黄金矩形 / 箭头尺双 canvas，比值相同转金色提示，444×582），并在 `initNumerationWidget` 注册 `fibonacci-blocks` / `golden-ratio`；`web/src/scripts/mif-widgets.ts` 引入 `initNumerationWidget` 并接到 `initMifWidgets()` 分发链末尾，使 `roman-converter` / `number-odometer` / `clock-write` / `fibonacci-blocks` / `golden-ratio` 五个 kind 全部生效。② 新建 `web/src/content/topics/complex-numbers.md`（`faithful: true`、`level: 高中`、`interaction: counting-line`、9 条 sympy 复数 checks、`updated: 2026-12-17`），按原页逐段复刻：定义框 → 实数 / 虚数词气泡与例子盒 → i = √−1 与 headsup 警告 → 复平面 → 性质 Re/Im/共轭/模/Arg → 加法 → 乘法 FOIL 与速算规则 + 推导 + i² → 共轭（上划线）→ 除法 → 乘以共轭 → 记号 → 曼德博集合三图 → `mc-orig-questions`（原页 10 题 id 序 440,1070,273,1071,1072,443,3991,271,3992,3993）→ `mc-orig-related`（4 条 + 说明条）；17 张图片本地化引用，11 个内链改数学乐绝对地址。③ 核对 `fibonacci.md`、`golden-ratio.md` 的 widget 挂载与图片。④ `web/package.json` 0.57.0 → 0.58.0；README / DESIGN 同步。
+- **验证**：`node scripts/check-ledger.mjs` 14 条通过；`node scripts/run-math-gate.mjs` 92 个内容文件 · 574 条断言全部通过（复数 9/9）；`rm -rf dist && npm run build` 188 页通过；三篇产物均存在，`fibonacci` 含 `fibonacci-blocks`、`golden-ratio` 含 `golden-ratio`、`complex-numbers` 无交互（h1 仅 1 个），图片引用 0 缺失，各含 10 条 questions 链接。
+- **可复用素材**：① 原页 `ul.dart`（➤ 箭头列表）在项目里没有对应 `.mc-orig-dart` 类，直接退回普通 `<ul>` 更稳，不要为单个列表新增全站类；② 复数「FOIL 推导」里夹的「（因为 i² = −1）」原页是 grid 里的整行段落，用 `.mc-orig-two` 的子项加 `grid-column:1 / -1; justify-self:center` 即可整行居中、不破坏左右两列算式对齐；③ 复刻页正文不要再写 `<h1>`——faithful 模板统一渲染 `t?.title`，多写一个就出现两个标题。
+
+## 2026-12-17 会话条目：全站字号统一放大一档（v0.57.0）
+
+- **用户反馈**：感觉整个页面字体比较小，不是一个地方、是很多地方都小；要求全面检查后给建议 → 回复「按照建议搞」。
+- **排查**：正文 18px 本身不算小，问题是全站大量 10–14px 小字（13px 出现 49 次、12px 37 次、11px 20 次、10px 级 15 次）。
+- **改动**：✅ `tokens.css` 8 个字号 token 上调（`--text` 46rem、`--hero-size` clamp(38,3.8vw,50)、`--h2-size` clamp(28,2.6vw,36)、`--lead-size` 22、`--facts-size` 32、`--card-title-size` clamp(21,1.8vw,24)、`--no-size` 14、`--footer-big-size` clamp(32,3.6vw,46)）；✅ 用 Python 批量脚本对 15 个 CSS / Astro 文件做 px / clamp 映射（9–12→12–14、13–14.5→15–16、17–18→19–20、20→21、22→24、26→28、30→32、32→34…），正文 `body` 19px / 行高 1.7（移动端 18.5px）；✅ `.mc-logo` 保持 14px 不跟随；✅ 首页「原站更多栏目」局部加码（标题 16 / 说明 15 / 链接 15 / 备注 14）；✅ 首页 14 个入口的「英文名 + 原文↗」改 `.mc-tile__meta` flex 元信息（`原文↗` `.mc-tile__src` 蓝色 `white-space: nowrap`，避免在「原文↗」中间断行）；复刻页内嵌原站交互（`mif-widgets*.ts` 的 10–11px 控件内字号）保持原样。版本 `0.56.2 → 0.57.0`；README / DESIGN 同步。
+- **验证**：`npm run build` 188 页通过；本机 `http://127.0.0.1:4620/?ps_sso=none` 真 Chrome 1440×900 截图核对首页（首屏 / 14 入口 / 课程目录 / 原站更多栏目 / 关于 / 页脚）、二进制主题页、数的世界分类页、关于、学习进度、实验台，无挤行 / 溢出。
+- **可复用素材**：① 调字号别只看正文——用 `grep -c 'font-size: 1[0-4]'` 这类统计找「小字聚集区」，往往 10–14px 的辅助文字才是显小主因；② 小卡片里「英文名 + 原文↗」放不下时，把两项包进 `display:flex; flex-wrap:wrap` 的容器、给「原文↗」加 `white-space:nowrap`，比缩小字号更稳，断行也从词中变成整块换行。
+- **追加（v0.59.1）**：用户反馈首页 14 个入口小框大小不一致（第三行「字典 / 练习纸」的「原文↗」换行把框撑高）。修法：`.mc-tiles` 加 `grid-auto-rows: 1fr`、`li { display:flex }`、`.mc-tile { flex:1; min-height:78px; padding:14px 12px; gap:10px }`、图标 40px；`.mc-tile__meta` 改 13px / `letter-spacing:.02em` / `gap:0 4px`，让「Worksheets 原文↗」一行放下。JS 实测 14 个框全部 196.8×78px、元信息行高 22px（单行）。
+- **追加（v0.59.2）**：用户发首屏截图说「完全要居中」（确认指整体上下左右都居中）：`.mc-hero` 改 `justify-content: center`、`padding: 40px var(--mc-gutter) 36px`，`.mc-stats` 保留 `margin-top: 34px`，首屏内容 + 统计数字作为一整块在首屏垂直居中；水平居中不变。
+- **验证（v0.59.2）**：`npm run build` 188 页通过（构建前顺手修了并发新建 `similarity.md` 的审核闸断言：`expect: "81.9"` 改精确值 `"10400/127"`，因 `80×130/127 = 81.8897…` 超出 1e-9 容差）；真 Chrome 1440 宽测得 `.mc-hero__inner` 左 200 / 右 1240（中心 720）、上内边距 40 / 下 36，`justify-content: center` 生效。
+- **部署**：用户回复「部署上线」后执行 `rsync -az --delete -e "ssh -i ~/.ssh/chesterlee_web" dist/ ubuntu@43.136.92.125:/srv/chesterlee/math/`；线上首页 / 二进制主题页 / 关于 / 进度页均 200，线上 CSS 含 `font-size:19px;line-height:1.7`，`health.sh math.chesterlee.cn` 全绿（证书剩 39 天）。
+
+## 2026-12-17 会话条目：「数制与数系」余下 3 篇复刻上线，数大类 38/38 完成（v0.59.0）
+
+- **用户指令**：「继续」（上一轮「代数」收尾后继续下一批；本批为 `roman-numerals` / `binary-numbers` / `number-bases`，与并行会话已完成并记录的 v0.58.0 `fibonacci` / `golden-ratio` / `complex-numbers` 合成 6 篇）。
+- **改动**：3 篇 `faithful: true`（`section: numbers`、`chapter: number-systems`）——`roman-numerals.md`（交互 `roman-converter`）、`binary-numbers.md`（`number-odometer` + 16 行 `mc-binary-pattern` 表）、`number-bases.md`（`number-odometer` + `clock-write`）；交互在 `mif-widgets-numeration.ts`，`initMifWidgets()` 已接 `initNumerationWidget`；图片 0 缺失（新增 3 张 + 复用 4 张）；版本 `0.58.0 → 0.59.0`；README / DESIGN / `plan/复刻总计划.md`（64/157、40.8%，阶段 1「数」38/38 与阶段 2「代数」26/26 里程碑打勾）同步。
+- **验证**：`node scripts/check-ledger.mjs` 14 条通过；`node scripts/run-math-gate.mjs` 92 个内容文件 · 574 条断言全部通过；`rm -rf dist && npm run build` 188 页通过；6 篇线上均 200 且 `data-mif-widget` 挂载正确（roman-converter / number-odometer / clock-write+number-odometer / fibonacci-blocks / golden-ratio / 无）；抽查图片 200；`health.sh` 全部通过。
+- **可复用素材**：① 复刻 MathsIsFun 新版的交互页，正文里是 `<div class="script">images/xxx.js</div>` 占位、由 `main4.js` 加载脚本，抓原页时顺手 grep `class="script"` 就能一次列出该页所有交互与脚本路径；② 同一批里并行会话各写一半页面时，后收尾的一方要核对「版本号 / README changelog / 计划进度」三处别被覆盖，缺的那半批补一条新版本记录并统一构建上线。
+
+## 2026-12-17 会话条目：移除旧公版古算时期的「实验台」（v0.59.3）
+
+- **用户指令**：截图指出底部「进实验台，自己拖一拖 →」链接与 `/lab/` 页面是历史版本尝试，确认后直接去掉。
+- **判断**：`/lab/` 是 v0.10.0（公版古算时期）的「sympy 审核闸 + 6 个交互原语实验台」，样张是盈不足命题，与现在数学乐 1:1 复刻主线无关；`components/lab/` 里 6 个原语组件仍被主题页大量复用，**只删页面与入口，不删组件**。
+- **改动**：删除 `web/src/pages/lab/index.astro`、`proposition.astro`；首页关于栏去掉「进实验台」链接，`TopicsHub.astro` 底部去掉 `/lab/` 链接（文案保留）；`Design.md` / `usage/Running.md` / `README.md` 相关说明同步清理。版本 0.59.2 → 0.59.3，README 增加 v0.59.3 条目。
+- **上线**：因并行会话正在写几何批次（`web/src` 持续变动，不宜整站重建覆盖），本次对线上做**定向清理**：取线上 `index.html` / `fun/index.html` 去掉 `/lab/` 链接片段后回传，并 `rm -rf /srv/chesterlee/math/lab`。核验：线上 `/lab/` 与 `/lab/proposition/` 均 404，首页与 `/fun/` 的 `/lab/` 链接数为 0；源码已改好，下一次整站构建会和几何批次一起带上该删除。
+- **可复用素材**：并行会话正在改同一工作区时，不要整站 `build` + `rsync` 把别人半成品一起推上线；小范围删入口可以先在线上做定向清理，源码修好等下一次整站构建自然生效。
+
+## 2026-12-17 会话条目：顶部导航栏改为居中（v0.59.4）
+
+- **用户指令**：发顶部导航截图（首页 / 代数 / 数据 / 几何 / 物理 / 字典 / 游戏 / 谜题 / 课程 / 关于）说「这个 栏目 默认在左边」——让导航栏在顶栏正中居中。
+- **改动**：`Base.astro` 把 `<nav class="mc-nav">` 从 `.mc-topbar__end` 移到顶栏中列；`global.css` 把 `.mc-topbar` 从 flex `space-between` 改为三栏网格 `minmax(0,1fr) auto minmax(0,1fr)`，品牌 `justify-self: start`、导航栏 `justify-self: center`、右侧组 `justify-self: end`；右侧间距收到 `clamp(12px,1.4vw,20px)`，搜索输入宽 `clamp(90px,9vw,140px)`；搜索框隐藏断点 1100 → 1300；≤960 隐藏英文副标；≤760 中栏改 `auto minmax(0,1fr) auto` 给导航横向滚动。版本 0.59.3 → 0.59.4，README / DESIGN 同步。
+- **验证**：`npm run build` 186 页通过；真 Chrome 实测导航栏中心：1440→720（正中）、1280→640、1100→550、900→450 全部等于视口一半，且与品牌/右侧组无重叠。
+- **可复用素材**：想让顶栏中间那组链接真正在「整页正中」而不是「剩余空间正中」，用三栏 grid `1fr auto 1fr` + 中间 `justify-self: center`，两侧等宽自动把中间列钉在整条顶栏的中心；别忘了给两侧做防溢出（缩间距 / 提前收搜索框 / 隐藏副标）。
+
+## 2026-12-17 会话条目：课程目录去掉搜索框与图例说明（v0.59.5）
+
+- **用户指令**：截图课程目录的「搜一个主题」搜索框与「待上线 还没写完的主题，点开是占位页；没标的是已上线。章节标签后的数字是「已上线 / 总数」。」图例，要求图例「去掉」，并说「这里的搜索，有什么意义，就这九个主题」——即搜索框也去掉。
+- **改动**：① `web/src/components/TopicsHub.astro` 删 `.mc-topics__search` 搜索块、`.mc-topics__legend` 图例、`searchIndex`、`<script id="topic-index">`、搜索下拉 JS、未用的 `topicSource` 引用与 scoped 搜索/图例样式；保留章节进度数字 `已上线/总数`、小节进度与「待上线」胶囊；② `web/src/styles/topics.css` 删 `.mc-topics__search*` / `.mc-topics__results*` / `.mc-topics__empty`；③ 首页顶栏 `.mc-topbar-search` 原本只是把关键词转交课程目录搜索框，随之移除：`Base.astro` 删该表单、`index.astro` 删提交脚本、`global.css` 删 `.mc-topbar-search*` 与 ≤1300px 隐藏规则；`progress.astro` 自有的 `topic-index`（进度页）不动。版本 0.59.4 → 0.59.5，README / DESIGN 同步。
+- **验证**：`npm run build` 186 页通过；产物 `dist/index.html`、`dist/fun/index.html` 中 `topic-search` / `mc-topbar-search` / `mc-topics__legend` / 「搜一个主题」/「还没写完的主题」命中 0 次，`mc-section-card__meta` 各 38 处（章节进度数字仍在）；源码 grep 无残留引用。
+- **可复用素材**：删一个前端功能要顺着「入口 → 数据 → 脚本 → 样式 → 别的页面是否引用它」五步清，比如这次删课程目录搜索框，顺藤摸到首页顶栏搜索是它的转发入口，一起清才不留死控件；`progress.astro` 同名的 `topic-index` 是另一处独立数据，别误删。
+
+## 2026-12-17 会话条目：首页去掉「原站更多栏目」标题行（v0.59.6）
+
+- **用户指令**：截图首页底部「原站更多栏目 MORE FROM MATH IS FUN」标题，说「去掉」。
+- **改动**：`web/src/pages/index.astro` 删除 `#more` 里的 `.mc-more-head`（h2「原站更多栏目」+ span「MORE FROM MATH IS FUN」）与对应 scoped 样式；`section` 的 `aria-labelledby="more-title"` 改 `aria-label="原站更多栏目"`；六列 `siteExtras` 内容与链接不动。版本 0.59.5 → 0.59.6，README / DESIGN 同步。
+- **验证**：`npm run build` 186 页通过；`dist/index.html` 中「原站更多栏目」仅剩 aria-label、「MORE FROM MATH IS FUN」0 次，六列 `mc-extra__card` 仍在。
+- **可复用素材**：删带 `id` 的标题时顺手把同节 `aria-labelledby` 换成 `aria-label`，视觉上没了标题、读屏器仍有名字，不会留下指向空 id 的可访问性警告。
+
+## 2026-12-17 会话条目：顶栏栏目全站一致（v0.59.7）
+
+- **用户指令**：「栏目每个子页面保持一致」（截图首页 10 项栏目：首页 / 代数 / 数据 / 几何 / 物理 / 字典 / 游戏 / 谜题 / 课程 / 关于）——子页面目前只有 课程 / 关于。
+- **改动**：`Base.astro` 将仅首页生成的 `homeSubjectItems` 改为全站 `subjectItems`，每页都渲染同一组 10 项；子页面「首页」链回 `/`；`代数 / 数据 / 几何 / 物理` 按 `/topics/<slug>/` 前缀高亮；`课程` 仅在 `isModule && !subjectActive` 时高亮，避免与大类重复高亮。版本 0.59.6 → 0.59.7，README / DESIGN 同步。
+- **验证**：`npm run build` 186 页通过；`dist/index.html`、`dist/fun/index.html`、几何大类页、某主题页均输出 10 个 `mc-nav` 链接，首页只高亮「首页」，主题页无重复高亮。
+- **可复用素材**：顶栏选项按「页型条件生成」改「全站同一份 + 按路径算 active」以后，新增/调整栏目只改一处，也不会再出现首页与子页两套导航。
+
+## 2026-12-17 会话条目：首页合并重复入口区（v0.59.8，方案 A）
+
+- **用户指令**：问「原站的 14 个入口，一个不少」与「九大类，像爬楼梯一样往上走」是否重复，要求给优化方向 → 选 A（合并）。
+- **改动**：`index.astro` 删除 `#tiles` 整块（标题「原站的 14 个入口，一个不少」+ 14 张 `.mc-tile` 卡）与 `homeTiles`、`SectionArt` 引用、`.mc-tiles` / `.mc-tile*` 样式；原站独有的 5 个外链入口（索引 / 谜题 / 游戏 / 字典 / 练习纸）改成 `homeEntryLinks`，在 `#more` 顶部渲染为一行 `.mc-more-links` 小字链接（中英名 + ↗）；九大类目录保持唯一主入口区。版本 0.59.7 → 0.59.8，README / DESIGN 同步。
+- **验证**：`npm run build` 186 页通过；`dist/index.html` 中 `mc-tile` 与「原站的 14 个入口」均为 0 次，「九大类」标题与 9 张 `.mc-section-card` 仍在，5 条原站外链入口出现在 `mc-more-links` 中。
+- **可复用素材**：两块内容疑似重复时，先把「重叠 / 独有」列成清单（这次 14 = 9 重叠 + 5 独有），再决定合并后独有项放哪儿——保证「删的是重复的，搬的是独有的」，所有入口仍然可达。
+
+## 2026-12-17 会话条目：logo 与品牌文字换成 demo 样式（v0.59.9）
+
+- **用户指令**：demo `dev/polypad-style-demo.html` 里的 logo 很符合审美，把现有 logo 与该 demo 的品牌文字（数学乐 + MATH FOR FUN）一起换掉。
+- **改动**：`BrandLogo.astro` 改内联 SVG 几何 ∞（`currentColor`）；`global.css` 重写 `.mc-logo*` / `.mc-brand` / `.mc-brand__latin` / `.mc-footer__latin` 对齐 demo 比例（符号 1.4em、间距 9px、数学乐 20px/700/.01em、MATH FOR FUN 12px/400/.08em，深色不再 filter 反白）；`index.astro` 徽章改 64px / 圆角 14 / 蓝软阴影 / 34px 白色 ∞；`symbol.svg`、`favicon.svg` 与全部 PNG/ICO 图标按「蓝圆角底 + 白 ∞」重画并同步 `dev/logo/kit/web-icons/`，manifest 与 theme-color 更新。
+- **验证**：`npm run build` 186 页通过；真 Chrome 截首屏 / 页脚 / 深色核对通过（顶栏蓝 ∞ + 粗体数学乐 + 浅灰 MATH FOR FUN、页脚竖版、徽章与深色均正常）。
+- **可复用素材**：品牌标识用内联 SVG + `currentColor` 后，换主题色/反白只改 CSS `color`，不用再给 `<img>` 挂 `filter`，也不会在深色主题里把主色一起洗掉。
