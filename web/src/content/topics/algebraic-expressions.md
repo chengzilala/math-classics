@@ -111,8 +111,8 @@ updated: "2026-12-16"
 
 <p>因为：</p>
 <ul class="mc-orig-list">
-	<li>写「x」比画空方框更容易（说「x」也比说「空方框」更容易）</li>
-	<li>如果有好几个空方框（好几个「未知数」），我们可以每个用一个不同的字母</li>
+<li>写「x」比画空方框更容易（说「x」也比说「空方框」更容易）</li>
+<li>如果有好几个空方框（好几个「未知数」），我们可以每个用一个不同的字母</li>
 </ul>
 <p>所以 <b><span class="mc-orig-larger">x</span></b> 就是比一个空方框更好。我们可不是想用它拼单词！</p>
 <p>而且它不一定得是 <b><span class="mc-orig-larger">x</span></b>，也可以是 <b><span class="mc-orig-larger">y</span></b> 或 <b><span class="mc-orig-larger">w</span></b>……或者我们喜欢的任何字母或符号。</p>
@@ -122,9 +122,9 @@ updated: "2026-12-16"
 <p>代数就像一个谜题：我们从像「x − 2 <em>=</em> 4」这样的式子开始，想得到像「x <em>=</em> 6」这样的结果。</p>
 <p>但不要只说「<i>显然</i> x = 6」，用这套简洁的分步方法：</p>
 <ul>
-	<li>想清楚<b>要去掉什么</b>才能得到「x <em>=</em> ……」</li>
-	<li>用<b>做相反运算</b>的办法去掉它（加法是减法的相反运算）</li>
-	<li><b>两边</b>都要做同样的运算</li>
+<li>想清楚<b>要去掉什么</b>才能得到「x <em>=</em> ……」</li>
+<li>用<b>做相反运算</b>的办法去掉它（加法是减法的相反运算）</li>
+<li><b>两边</b>都要做同样的运算</li>
 </ul>
 <p>这里有个例子：</p>
 <div class="mc-orig-box-row" style="align-items:flex-start;">
@@ -200,18 +200,18 @@ updated: "2026-12-16"
 <h2>另一个谜题</h2>
 
 <div class="mc-orig-example">
-	<h3>例：解 x + 5 <em>=</em> 12</h3>
+<h3>例：解 x + 5 <em>=</em> 12</h3>
 
-	<p>我们想让 <b>x</b> 单独待着，可是 <b>+5</b> 挡在那里。让我们做相反的运算把它去掉：两边都减去 5。</p>
-	<div class="mc-orig-two">
-		<div class="mc-orig-lt">从下式开始：</div><div class="mc-orig-rt">x + 5 <em>=</em> 12</div>
-		<div class="mc-orig-lt">从<b>两边</b>都减去 5：</div><div class="mc-orig-rt">x + 5 <b>−5</b> <em>=</em> 12 <b>−5</b></div>
-		<div class="mc-orig-lt">算一算 <b>5 − 5 <em>=</em> 0</b> 和 <b>12 − 5 <em>=</em> 7</b>：</div><div class="mc-orig-rt">x + 0 <em>=</em> 7</div>
-		<div class="mc-orig-lt">也就是：</div><div class="mc-orig-rt"><b>x <em>=</em> 7</b></div>
-		<div class="mc-orig-lt">&nbsp;</div><div class="mc-orig-rt"><b><i>解出来了！</i></b></div>
-	</div>
+<p>我们想让 <b>x</b> 单独待着，可是 <b>+5</b> 挡在那里。让我们做相反的运算把它去掉：两边都减去 5。</p>
+<div class="mc-orig-two">
+<div class="mc-orig-lt">从下式开始：</div><div class="mc-orig-rt">x + 5 <em>=</em> 12</div>
+<div class="mc-orig-lt">从<b>两边</b>都减去 5：</div><div class="mc-orig-rt">x + 5 <b>−5</b> <em>=</em> 12 <b>−5</b></div>
+<div class="mc-orig-lt">算一算 <b>5 − 5 <em>=</em> 0</b> 和 <b>12 − 5 <em>=</em> 7</b>：</div><div class="mc-orig-rt">x + 0 <em>=</em> 7</div>
+<div class="mc-orig-lt">也就是：</div><div class="mc-orig-rt"><b>x <em>=</em> 7</b></div>
+<div class="mc-orig-lt">&nbsp;</div><div class="mc-orig-rt"><b><i>解出来了！</i></b></div>
+</div>
 
-	<p>（检查一下：<b>7 + 5 <em>=</em> 12</b> 吗？是的！）</p>
+<p>（检查一下：<b>7 + 5 <em>=</em> 12</b> 吗？是的！）</p>
 </div>
 
 <h2>自己试一下</h2>

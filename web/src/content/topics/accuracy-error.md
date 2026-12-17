@@ -99,18 +99,18 @@ updated: "2026-12-17"
 </div>
 
 <div class="mc-orig-example">
-	<h3>例子：踢中门柱</h3>
+<h3>例子：踢中门柱</h3>
 
-	<p class="mc-orig-float-rt"><img src="/images/soccer-teams.jpg" alt="足球球门" height="86" width="209"></p>
-	<p>如果你在踢足球，总是踢中右边的门柱而不是进球，那么你<b>不</b>准确，但<b>确实</b>很精确！</p>
+<p class="mc-orig-float-rt"><img src="/images/soccer-teams.jpg" alt="足球球门" height="86" width="209"></p>
+<p>如果你在踢足球，总是踢中右边的门柱而不是进球，那么你<b>不</b>准确，但<b>确实</b>很精确！</p>
 </div>
 
 
 <h2>怎么记？</h2>
 
 <ul class="disc">
-	<li>准（a<b>C</b>curate）就是“对”（<b>C</b>orrect，正中靶心）</li>
-	<li>精（p<b>R</b>ecise）就是“重复”（<b>R</b>epeating，打中同一个地方，但也许不是正确的地方）</li>
+<li>准（a<b>C</b>curate）就是“对”（<b>C</b>orrect，正中靶心）</li>
+<li>精（p<b>R</b>ecise）就是“重复”（<b>R</b>epeating，打中同一个地方，但也许不是正确的地方）</li>
 </ul>
 
 
@@ -123,9 +123,9 @@ updated: "2026-12-17"
 <h3>偏差的例子</h3>
 
 <ul>
-	<li>秤上什么都没放，却读作“1 kg”</li>
-	<li>你量身高时总是穿着厚底鞋</li>
-	<li>一只秒表在按下后要过半秒才停</li>
+<li>秤上什么都没放，却读作“1 kg”</li>
+<li>你量身高时总是穿着厚底鞋</li>
+<li>一只秒表在按下后要过半秒才停</li>
 </ul>
 <p>在每一种情况里，<b>所有</b>测量值都错了相同的量。这就是偏差。</p>
 
@@ -135,9 +135,9 @@ updated: "2026-12-17"
 <p>测量工具的准确度取决于它能测到多小。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：尺子</h3>
+<h3>例子：尺子</h3>
 
-	<div class="mc-orig-center"><img src="/images/measure/ruler-cm-only.svg" alt="尺子" height="46" width="394"></div>
+<div class="mc-orig-center"><img src="/images/measure/ruler-cm-only.svg" alt="尺子" height="46" width="394"></div>
 <p>一把只标到 cm（厘米）的尺子，只能量到最接近的 1 cm，所以它的准确度等级是半厘米。</p>
 </div>
 
@@ -150,18 +150,18 @@ updated: "2026-12-17"
 
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin:auto;">
-		<tr style="text-align:center;">
-			<td>当仪器以“1”为单位测量时<br>
+<table style="border: 0; margin:auto;">
+<tr style="text-align:center;">
+<td>当仪器以“1”为单位测量时<br>
 任何在 <b>6½</b> 和 <b>7½</b> 之间的值都会被记作 <b>“7”</b></td>
-			<td><img src="/images/accuracy-1.svg" alt="7 加减 0.5" height="108" width="215"></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>当仪器以“2”为单位测量时<br>
+<td><img src="/images/accuracy-1.svg" alt="7 加减 0.5" height="108" width="215"></td>
+</tr>
+<tr style="text-align:center;">
+<td>当仪器以“2”为单位测量时<br>
 任何在 <b>7</b> 和 <b>9</b> 之间的值都会被记作 <b>“8”</b></td>
-			<td><img src="/images/accuracy-2.svg" alt="8 加减 1" height="108" width="215"></td>
-		</tr>
-	</table>
+<td><img src="/images/accuracy-2.svg" alt="8 加减 1" height="108" width="215"></td>
+</tr>
+</table>
 </div>
 
 <p class="mc-orig-center"><i>（这里箭头指向同一个位置，但测量值却不同。更多内容见<a href="https://www.mathsisfun.com/measure/error-measurement.html" target="_blank" rel="noopener">测量中的误差</a>）</i></p>
@@ -171,12 +171,12 @@ updated: "2026-12-17"
 <p>我们的<b>最终答案</b>应该与<b>最不精确</b>的那次测量的精确度相匹配。</p>
 
 <div class="mc-orig-example">
-	<p class="mc-orig-float-rt"><img src="/images/art/sage-looks.svg" alt="狗" height="212" width="122"></p>
+<p class="mc-orig-float-rt"><img src="/images/art/sage-looks.svg" alt="狗" height="212" width="122"></p>
 
-	<h3>例子：我们被告知这只狗大约有 2 英尺高。</h3>
+<h3>例子：我们被告知这只狗大约有 2 英尺高。</h3>
 
-	<p>我们可以把它换算成 609.6 mm，但这暗示我们知道狗的高度非常精确，精确到十分之一毫米。</p>
-	<p>为了与“大约 2 英尺”的精确度相匹配，我们应该用 <b>600 mm</b>。</p>
+<p>我们可以把它换算成 609.6 mm，但这暗示我们知道狗的高度非常精确，精确到十分之一毫米。</p>
+<p>为了与“大约 2 英尺”的精确度相匹配，我们应该用 <b>600 mm</b>。</p>
 </div>
 
 <div class="mc-orig-gap"></div>

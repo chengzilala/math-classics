@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="407"
+   height="224.8"
+   version="1.1"
+   id="svg17549"
+   sodipodi:docname="compound-graph-10.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview17551"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="3.1329108"
+     inkscape:cx="321.42633"
+     inkscape:cy="249.44853"
+     inkscape:window-width="1280"
+     inkscape:window-height="639"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg17549" />
+  <defs
+     id="defs17439">
+    <marker
+       id="id1"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="stroke:#000000;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path17436" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id14922"
+       inkscape:stockid="id14922">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#1c71d8;fill-opacity:1;stroke:#1c71d8;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path17928" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id13145"
+       inkscape:stockid="id13145">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#1c71d8;fill-opacity:1;stroke:#1c71d8;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path17931" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id13145-2"
+       inkscape:stockid="id13145">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#1c71d8;fill-opacity:1;stroke:#1c71d8;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path17931-0" />
+    </marker>
+  </defs>
+  <linearGradient
+     gradientTransform="scale(4.5607,0.219265)"
+     x1="0"
+     y1="114"
+     x2="228"
+     y2="114"
+     gradientUnits="userSpaceOnUse"
+     id="linearGradient17447">
+    <stop
+       offset="0"
+       style="stop-color:indigo;"
+       id="stop17441" />
+    <stop
+       offset="25%"
+       style="stop-color:blue;"
+       id="stop17443" />
+    <stop
+       offset="100%"
+       style="stop-color:white;"
+       id="stop17445" />
+  </linearGradient>
+  <filter
+     id="filter17451">
+    <feGaussianBlur
+       stdDeviation="5"
+       id="feGaussianBlur17449" />
+  </filter>
+  <g
+     id="g20458">
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 71.01012,95.298275 H 404.39331"
+       id="path17453" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 71.01012,74.292885 H 404.39331"
+       id="path17455" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 71.01012,53.255715 H 404.39331"
+       id="path17457" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 71.01012,32.250325 H 404.39331"
+       id="path17459" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 71.01012,200.42057 H 404.39331"
+       id="path17461" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 71.01012,158.37801 H 404.39331"
+       id="path17463" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 71.01012,137.34084 H 404.39331"
+       id="path17465" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 71.01012,116.33545 H 404.39331"
+       id="path17467" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 72.52924,179.3834 H 405.91243"
+       id="path17469" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 196.58045,200.4 V 33.024215"
+       id="path17473" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 154.7414,200.4 V 33.024215"
+       id="path17475" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 112.83905,200.4 V 33.024215"
+       id="path17477" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 71,200.4 V 33.024215"
+       id="path17479" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 405.96561,200.4 V 33.024215"
+       id="path17481" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 322.2242,200.4 V 33.024215"
+       id="path17483" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 280.32186,200.4 V 33.024215"
+       id="path17485" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 238.4828,200.4 V 33.024215"
+       id="path17487" />
+    <path
+       style="fill:none;stroke:#4484c3;stroke-width:1.26475;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.311688"
+       d="M 364.06326,199.63733 V 32.261545"
+       id="path17489" />
+  </g>
+  <path
+     style="marker-end:url(#id13145);fill:none;fill-opacity:0.75;stroke:#1c71d8;stroke-width:1.9"
+     d="M 70.1,200.8 H 403.3"
+     id="path17495" />
+  <path
+     style="marker-end:url(#id13145);fill:none;fill-opacity:0.75;stroke:#1c71d8;stroke-width:1.9;font-variation-settings:normal;opacity:1;vector-effect:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+     d="M 71,200.4 V 3.7"
+     id="path17497" />
+  <text
+     x="352.6"
+     y="187.6"
+     style="font-family:'Trebuchet MS';font-size:22.2px;font-style:italic;overflow:visible;fill:#eed70f;stroke-width:0.7px;-inkscape-font-specification:'Trebuchet MS Italic';font-weight:normal;font-stretch:normal;font-variant:normal"
+     id="text17499">Year</text>
+  <text
+     x="78.8"
+     y="20.2"
+     style="font-family:'Trebuchet MS';font-size:22.2px;font-style:italic;overflow:visible;fill:#005c94;stroke-width:0.7px;-inkscape-font-specification:'Trebuchet MS Italic';font-weight:normal;font-stretch:normal;font-variant:normal"
+     id="text17501">Loan</text>
+  <text
+     x="10.750543"
+     y="121.35259"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#005c94;stroke-width:0.632966px"
+     id="text17503">$1000</text>
+  <text
+     x="20.189995"
+     y="163.87207"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#005c94;stroke-width:0.632966px"
+     id="text17505">$500</text>
+  <text
+     x="39.068901"
+     y="206.39156"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#005c94;stroke-width:0.632966px"
+     id="text17507">$0</text>
+  <text
+     x="10.750543"
+     y="78.833115"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#005c94;stroke-width:0.632966px"
+     id="text17509">$1500</text>
+  <text
+     x="10.750543"
+     y="36.313618"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#005c94;stroke-width:0.632966px"
+     id="text17511">$2000</text>
+  <circle
+     cx="69.8"
+     cy="115.2"
+     r="5.56888"
+     style="color:black; overflow:visible; fill:#007ad2; stroke-width:2.1;"
+     id="circle17515" />
+  <circle
+     cx="112.3"
+     cy="107.3"
+     r="5.56888"
+     style="color:black; overflow:visible; fill:#007ad2; stroke-width:2.1;"
+     id="circle17517" />
+  <circle
+     cx="153.9"
+     cy="98.5"
+     r="5.56888"
+     style="color:black; overflow:visible; fill:#007ad2; stroke-width:2.1;"
+     id="circle17519" />
+  <circle
+     cx="195.8"
+     cy="88.6"
+     r="5.56888"
+     style="color:black; overflow:visible; fill:#007ad2; stroke-width:2.1;"
+     id="circle17521" />
+  <circle
+     cx="237.8"
+     cy="77"
+     r="5.56888"
+     style="color:black; overflow:visible; fill:#007ad2; stroke-width:2.1;"
+     id="circle17523" />
+  <circle
+     cx="279.5"
+     cy="65.3"
+     r="5.56888"
+     style="color:black; overflow:visible; fill:#007ad2; stroke-width:2.1;"
+     id="circle17525" />
+  <circle
+     cx="321.4"
+     cy="51.3"
+     r="5.56888"
+     style="color:black; overflow:visible; fill:#007ad2; stroke-width:2.1;"
+     id="circle17527" />
+  <circle
+     cx="363.9"
+     cy="35.1"
+     r="5.56888"
+     style="color:black; overflow:visible; fill:#007ad2; stroke-width:2.1;"
+     id="circle17529" />
+  <text
+     x="149.89192"
+     y="221.54646"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#eed70f;stroke-width:1.74"
+     id="text17531">2</text>
+  <text
+     x="109.59192"
+     y="221.64645"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#eed70f;stroke-width:1.74"
+     id="text17533">1</text>
+  <text
+     x="65.591919"
+     y="221.44646"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#eed70f;stroke-width:1.74"
+     id="text17535">0</text>
+  <text
+     x="275.99191"
+     y="221.54646"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#eed70f;stroke-width:1.74"
+     id="text17537">5</text>
+  <text
+     x="192.39192"
+     y="221.24646"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#eed70f;stroke-width:1.74"
+     id="text17539">3</text>
+  <text
+     x="233.89192"
+     y="221.24646"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#eed70f;stroke-width:1.74"
+     id="text17541">4</text>
+  <text
+     x="359.59192"
+     y="221.54646"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#eed70f;stroke-width:1.74"
+     id="text17543">7</text>
+  <text
+     x="317.39194"
+     y="221.24646"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS';overflow:visible;fill:#eed70f;stroke-width:1.74"
+     id="text17545">6</text>
+  <path
+     style="fill:none; stroke:#007ad2; stroke-width:1.58;"
+     d="m 68.7,115.3 42.9,-7.7 42.2,-9.1 42.5,-10 41.3,-11.2 42,-12 42,-14.3 42.2,-16.5"
+     id="path17547" />
+</svg>

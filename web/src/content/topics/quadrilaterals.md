@@ -95,9 +95,9 @@ updated: "2026-12-17"
 
 <p>一个四边形有：</p>
 <ul>
-	<li>四条边</li>
-	<li>四个顶点（角）</li>
-	<li>内角加起来是 <b>360 度</b>：</li>
+<li>四条边</li>
+<li>四个顶点（角）</li>
+<li>内角加起来是 <b>360 度</b>：</li>
 </ul>
 <p class="mc-orig-center"><img src="/images/geometry/quadrilateral-angles.svg" alt="四边形的角" height="205" width="468"></p>
 <p class="mc-orig-center">试着画一个四边形，再量一量它的角。它们加起来应该是 <b>360°</b></p>
@@ -141,62 +141,62 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-larger">注意：正方形、长方形和菱形都是平行四边形！</p>
 
 <div class="mc-orig-example">
-	<h3>例子：</h3>
+<h3>例子：</h3>
 
-	<p class="mc-orig-float-rt"><span class="mc-orig-center"><img src="/images/geometry/square-angles.svg" alt="正方形" height="144" width="140"></span></p>
-	<p>一个<b>平行四边形</b>，如果：</p>
-	<ul>
-		<li>所有边都相等，并且</li>
-		<li>“A” 角和 “B” 角都是直角</li>
-	</ul>
-	<p>它就是<b>正方形</b>！</p>
+<p class="mc-orig-float-rt"><span class="mc-orig-center"><img src="/images/geometry/square-angles.svg" alt="正方形" height="144" width="140"></span></p>
+<p>一个<b>平行四边形</b>，如果：</p>
+<ul>
+<li>所有边都相等，并且</li>
+<li>“A” 角和 “B” 角都是直角</li>
+</ul>
+<p>它就是<b>正方形</b>！</p>
 </div>
 
 <div class="mc-orig-gap"></div>
 
 <h2>梯形（英国叫 Trapezium）</h2>
 
-	<table style="border: 0; margin: auto;">
-		<tr style="text-align: center;">
-			<td><img src="/images/geometry/trapez.svg" alt="梯形（Trapezoid）" height="122" width="204"></td>
-			<td style="width: 20px;">&nbsp;</td>
-			<td><img src="/images/geometry/trapez-isosceles.svg" alt="等腰梯形" height="122" width="204"></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>
+<table style="border: 0; margin: auto;">
+<tr style="text-align: center;">
+<td><img src="/images/geometry/trapez.svg" alt="梯形（Trapezoid）" height="122" width="204"></td>
+<td style="width: 20px;">&nbsp;</td>
+<td><img src="/images/geometry/trapez-isosceles.svg" alt="等腰梯形" height="122" width="204"></td>
+</tr>
+<tr style="text-align: center;">
+<td>
 
 <div class="mc-orig-center">梯形</div></td>
-			<td>&nbsp;</td>
-			<td>
+<td>&nbsp;</td>
+<td>
 <div class="mc-orig-center">等腰梯形</div></td>
-		</tr>
-	</table>
+</tr>
+</table>
 <p><a href="https://www.mathsisfun.com/geometry/trapezoid.html" target="_blank" rel="noopener">梯形</a>（<i>英国叫 trapezium</i>）有一组对边平行。</p>
 <p>而 <b>trapezium</b>（<i>英国叫 trapezoid</i>）是一个没有平行边的四边形：</p>
 
-	<table class="mc-orig-center" style="border-spacing: 5px;">
-		<tr>
-			<td style="text-align: center;">&nbsp;</td>
-			<td style="text-align: center;">Trapezoid</td>
-			<td style="text-align: center;">Trapezium</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;">在美国：</td>
-			<td class="mc-orig-center" style="background-color: #fff6d6;">一组对边平行</td>
-			<td class="mc-orig-center" style="background-color: #dff0ff;">没有平行边</td>
-		</tr>
-		<tr>
-			<td colspan="3" class="mc-orig-center">&nbsp;</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;">在英国：</td>
-			<td class="mc-orig-center" style="background-color: #dff0ff;">没有平行边</td>
-			<td class="mc-orig-center" style="background-color: #fff6d6;">一组对边平行</td>
-		</tr>
-		<tr>
-			<td colspan="3" class="mc-orig-center"><i>（美国和英国的定义正好对调了！）</i></td>
-		</tr>
-	</table>
+<table class="mc-orig-center" style="border-spacing: 5px;">
+<tr>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">Trapezoid</td>
+<td style="text-align: center;">Trapezium</td>
+</tr>
+<tr>
+<td style="text-align: center;">在美国：</td>
+<td class="mc-orig-center" style="background-color: #fff6d6;">一组对边平行</td>
+<td class="mc-orig-center" style="background-color: #dff0ff;">没有平行边</td>
+</tr>
+<tr>
+<td colspan="3" class="mc-orig-center">&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: center;">在英国：</td>
+<td class="mc-orig-center" style="background-color: #dff0ff;">没有平行边</td>
+<td class="mc-orig-center" style="background-color: #fff6d6;">一组对边平行</td>
+</tr>
+<tr>
+<td colspan="3" class="mc-orig-center"><i>（美国和英国的定义正好对调了！）</i></td>
+</tr>
+</table>
 <p><b>等腰</b>梯形，如上图所示，左右两条边长度相等，它们与底边相交的角也相等。</p>
 
 <h2>风筝形</h2>
@@ -207,9 +207,9 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-larger">每组都由两条首尾相连、长度相等的边组成。</p>
 <p>另外：</p>
 <ul>
-	<li>两组边相交处的角相等</li>
-	<li>对角线（上面画成虚线）相交成直角</li>
-	<li>其中一条对角线<i>平分</i>（正好切成两半）另一条</li>
+<li>两组边相交处的角相等</li>
+<li>对角线（上面画成虚线）相交成直角</li>
+<li>其中一条对角线<i>平分</i>（正好切成两半）另一条</li>
 </ul>
 <div class="mc-orig-gap"></div>
 <div class="mc-orig-gap"></div>
@@ -226,17 +226,17 @@ updated: "2026-12-17"
 <p id="tree">四边形的定义是<b>包含式</b>的。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：正方形也是长方形。</h3>
+<h3>例子：正方形也是长方形。</h3>
 
-	<p>所以我们在长方形的定义里<b>包含</b>了正方形。</p>
-	<p><i>（我们<b>不会</b>说“所有角都是 90° 就是长方形，除非所有边都相等，那就变成正方形”。）</i></p>
-	</div>
+<p>所以我们在长方形的定义里<b>包含</b>了正方形。</p>
+<p><i>（我们<b>不会</b>说“所有角都是 90° 就是长方形，除非所有边都相等，那就变成正方形”。）</i></p>
+</div>
 
 <p>这看起来可能有点奇怪，因为在日常生活中我们觉得正方形<b>不是</b>长方形……但在数学里它<b>就是</b>。</p>
 <p>用下面的图，我们可以回答这样的问题：</p>
 <ul>
-	<li>正方形是一种长方形吗？（是）</li>
-	<li>长方形是一种风筝形吗？（不是）</li>
+<li>正方形是一种长方形吗？（是）</li>
+<li>长方形是一种风筝形吗？（不是）</li>
 </ul>
 <p class="mc-orig-center"><img src="/images/geometry/quadrilateral-class.svg" alt="四边形分类" height="571" width="531"></p>
 
@@ -259,8 +259,8 @@ updated: "2026-12-17"
 <p>四边形有时也叫：</p>
 <div>
 <ul>
-	<li><b>四角形（Quadrangle）</b>（“<i>四个角</i>”），听起来像 “triangle”</li>
-	<li><b>四边多边形（Tetragon）</b>（“<i>四条边的多边形</i>”），听起来像 “pentagon”、“hexagon” 等等</li>
+<li><b>四角形（Quadrangle）</b>（“<i>四个角</i>”），听起来像 “triangle”</li>
+<li><b>四边多边形（Tetragon）</b>（“<i>四条边的多边形</i>”），听起来像 “pentagon”、“hexagon” 等等</li>
 </ul>
 </div>
 <div class="mc-orig-gap"></div>

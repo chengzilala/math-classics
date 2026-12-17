@@ -97,9 +97,9 @@ updated: "2026-12-16"
 
 <p>每个「方程」都会有一个像「x=2」（或者也许是「x=3」，等等）这样的解。试着看看这个答案能被藏成多少种不同的样子。</p>
 <ul class="mc-orig-list-large">
-	<li>首先，试着通过加和减来<b>解</b>这个方程，直到得到像 <b class="mc-orig-large">x =（数）</b> 这样的答案</li>
-	<li>然后再加一加、减一减，直到得到 <span class="mc-orig-large">x − <b class="mc-orig-large">（数）</b> = 0</span></li>
-	<li>然后只要加减不同的数量，看看所有可能的情况</li>
+<li>首先，试着通过加和减来<b>解</b>这个方程，直到得到像 <b class="mc-orig-large">x =（数）</b> 这样的答案</li>
+<li>然后再加一加、减一减，直到得到 <span class="mc-orig-large">x − <b class="mc-orig-large">（数）</b> = 0</span></li>
+<li>然后只要加减不同的数量，看看所有可能的情况</li>
 </ul>
 <p><i>现在按「新方程」，再试几个……！</i></p>
 <div class="mc-orig-gap"></div>

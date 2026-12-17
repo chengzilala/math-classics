@@ -1573,3 +1573,89 @@
 ### 上线记录（v0.62.0 数据与概率 13 篇 + v0.63.0 微积分极限 2 篇）
 - 提交 `7846030`（数据 13 篇 + 微积分极限 2 篇，含 v0.61.2 首页页脚对齐），已双推 GitHub + Gitee；构建 186 页 → rsync 上线。
 - 线上核对：数据 13 页 + 微积分 2 页共 15 个 URL 全部 200；`health.sh math.chesterlee.cn` 全绿（HTTP 200 / 备案号 / 版权公安 / 证书剩 39 天）。
+
+### 首页「原站更多栏目」最后一列右对齐 + 删说明行（v0.63.1）
+- **用户指令**：截图指出原站更多栏目最后一列「Math is Fun 论坛」文字也没靠到最右边；并要求删掉「数学（Mathematics）在美国通常叫 Math，在英国叫 Maths。」那行。
+- **改动**：`index.astro` 删掉该 `<p class="mc-more-note">`；`.mc-extra__card:last-child` 加 `align-items: flex-end; text-align: right`，标题与链接行 `justify-content: flex-end`。版本 0.63.0 → 0.63.1。
+- **验证**：构建 186 页通过；1440 实测第 6 列块 1090–1240、文字右端 1240 与分隔线右端一致，`在美国通常叫` 已不在页面中；截图核对正常。
+- **可复用素材**：卡片是 flex column 时，`text-align: right` 管不到 title 行（flex 子项），要让内容靠右得同时 `align-items: flex-end` + 对内部 flex 行加 `justify-content: flex-end`。
+
+## 2026-12-17 会话条目：微积分 · 导数 3 篇 1:1 复刻完成（v0.64.0）
+
+- **目标**：推进阶段 5「微积分 · 导数」3 篇（`derivative-intro`、`differentiation-rules`、`derivative-applications`），按 `plan/复刻总计划.md` §5 七步流程做完、整批汇报。
+- **已做**：
+  - 3 篇 md 均 `faithful: true` 逐句照原页、正文无自写 h1、图片本地 `/images/calculus/`（缺图 0）：`derivative-intro`（斜率表 + 三步推导 + x²/x³ 例 + 记号 + Mathopolis 6790–6799 10 题 + 这里更多）、`differentiation-rules`（beach 大表 + 幂/常数/和/差例 + 乘积/商/倒数/链式法则例 + Mathopolis 6800–6812 13 题 + 这里更多）、`derivative-applications`（抛球最大高度 + 二阶导数检验 + 两个多项式例 + 必须可导 + Mathopolis 10 题按原页顺序 + 这里更多）。
+  - 补下载 14 张原站图（slope-*、power-rule*、function-min-max、quadratic-1b*、function-max、两个 gif）；复用 `algebra/slope.svg`、`sets/function-absolute.svg`。
+  - 构建通过：`npm run build` 186 页，审核闸 148 个内容文件 / 867 条断言全部通过；`web/package.json` `0.63.1 → 0.64.0`。
+  - 文档同步：`plan/复刻总计划.md` 微积分 5/8、全站 134/157（85.4%）、剩余 23 篇、阶段 5 导数一行勾选；`README.md` 加 v0.64.0 条目。
+- **卡点/注意**：未做真 Chrome 逐页验收（按「验证从简」仅构建 / 静态核对）；未提交 Git、未部署（等用户确认）。`differentiation-rules` 原页题块实际是 6800–6812 共 13 题（此前摘要误记为 14 题），已按原 HTML 为准。
+- **可复用素材**：照原页做题块时以原 HTML 的 `<div class="questions">` 列表为准（含顺序），Mathopolis 链接的 `qs=` 参数要和题号顺序一一对应、`&amp;` 别漏。
+
+### 修复复刻页 HTML 被当成代码块（v0.64.1）
+- **问题**：用户截图指出线上 `continuity` 例子框里显示原始 HTML 代码（`<p class="mc-orig-float-rt">...` 被当作代码块）。
+- **原因**：复刻 md 正文里的 HTML 行用 Tab 缩进，且块内夹有空行；Markdown 在空行处结束 HTML 块，下一行 Tab 缩进的 HTML 被解析为「缩进代码块」。全站排查发现 51 个复刻页有同样问题。
+- **修复**：批量去掉 62 篇 md 正文里以 `<` 开头的行的行首空白（4780 行，跳过代码围栏）；重建后全站 `&lt;div/p/ul/...` 转义 HTML 为 0，`composite-area` 原页自带的 2 个 `<pre>` 保留。版本 0.64.0 → 0.64.1。
+- **可复用素材**：Markdown 文件里写原始 HTML，空行之后的缩进行会被当成代码块——要么整段不缩进，要么块内不留空行。
+
+## 2026-12-17 会话条目：微积分 · 积分 2 篇 1:1 复刻（v0.65.0）
+
+- **目标**：推进阶段 5「微积分 · 积分」3 篇（`integral-intro`、`definite-integral`、`area-under-curve`）。
+- **已做**：
+  - `integral-intro`（积分入门，`calculus/integration-introduction.html`）、`definite-integral`（定积分，`calculus/integration-definite.html`）2 篇 `faithful: true` 逐句照原页，正文无自写 h1，图片缺 0（新增 29 张 `/images/calculus/`）；题块 10 题（6824–6833）与 11 题（6864–6874）。
+  - `topics.css` 新增 `.mc-orig-intwrap / .mc-orig-intto / .mc-orig-intsymb / .mc-orig-intfrom / .mc-orig-inttext`（照原页内联样式）与 `.mc-orig-two .mc-orig-rtlt`。
+  - 构建通过：`npm run build` 186 页；审核闸 150 个内容文件 / 877 条断言全部通过；`web/package.json` `0.64.1 → 0.65.0`。
+  - 文档同步：`plan/复刻总计划.md` 微积分 7/8、全站 136/157（86.6%）、剩余 21 篇、积分行标记 2/3；`README.md` 加 v0.65.0 条目。
+- **卡点/注意**：`area-under-curve`（曲线下面积）在数学乐原站无独立页（3 个候选 URL 均 404、搜索无结果）——待用户定口径（映射词典页 `definitions/area.html` / 近似积分页 `calculus/integral-approximations.html` / 跳过）；未做真 Chrome 逐页验收；未提交 Git、未部署（等用户确认）。
+- **可复用素材**：用 SearchReplace 往长 md 追加内容后，要核对「文件行数 + 构建产物里关键块计数」——长替换可能整段没写全，锚点太短也可能命中前面的同名片段；这次 `definite-integral.md` 追加被截断、又误插进前文例子，靠查 dist 里 `mathopolis` 计数才发现并修复。
+
+- **口径确认（2026-12-17）**：`area-under-curve`（曲线下面积）原站无独立页 → 按推荐处理：不映射到不相关的词典页 / 近似积分页、不编造内容，保持占位；微积分 · 积分章按「2 篇完成 + 1 篇原站无独立页」收口。
+
+## 2026-12-17 会话条目：钱 · 钱与利息 3 篇 1:1 复刻（v0.66.0）
+
+- **目标**：推进阶段 5「钱 · 钱与利息」3 篇（`money-basics`、`simple-interest`、`compound-interest`）。
+- **已做**：
+  - 3 篇 md 均 `faithful: true` 逐句照原页、正文无自写 h1、图片缺 0（新增 91 张：`/images/money/currency/` 69 张币种 GIF + `/images/money/` 20 张插图 + `/images/style/lightbulb.png`）：`money-basics`（钱与货币，`money/currency.html`：9 个国家币值表 + 沙色注记 + 这里更多；原页无题块）、`simple-interest`（单利，`money/interest.html`：借钱成本 / 百分数化小数 / 还钱表 / 单利与复利 / 五年表 / 单利 vs 复利交互图 / 为什么要借 / 投资 / 10 题 1702–1708·3749–3751 / 这里更多）、`compound-interest`（复利，`money/compound-interest.html`：复利流程与公式 FV/PV / 复利周期 / APR / 算利率与期数 / 小结与年金 / 10 题 2294–2303 / 这里更多）。
+  - `topics.css` 新增钱篇 5 类：`.mc-orig-note / .mc-orig-sep / .mc-orig-where / .mc-orig-dotpoint / .mc-orig-fgb4`（照原页 `_style4.css` 的数值）。
+  - `mif-widgets-functions.ts`：`compileFn(src, alias)` + `buildFunctionGrapher(box, opts)` 泛化，`buildLineGrapher` 行为不变；新增 `buildInterestGrapher`（`interest-grapher`，照原页 `function-graph.js v1.196`：`fn0=P*(1+r*x)` / `fn1=P*((1+r)^x)`、P/r 滑块、`varP=1|0|5`、`varr=0.1|0|1`、`xmin=-1.9/xmax=21/ymin=-1.5/ymax=12`）。
+  - 构建通过：`npm run build` 186 页；审核闸 153 个内容文件 / 888 条断言全部通过；`web/package.json` `0.65.0 → 0.66.0`。
+  - 文档同步：`plan/复刻总计划.md` 钱 3/6、全站 139/157（88.5%）、剩余 18 篇、钱与利息行勾选；`README.md` 加 v0.66.0 条目。
+- **卡点/注意**：原页引用的 `money/images/bank.svg` 在原站已 404（返回 404 HTML 页），改用同目录 `bank.jpg`（100×77），md 尺寸/alt 照原页写并注明替代；`compound-interest` 3 条 checks 的 `expect` 原是页面四舍五入值过不了 1e-9 闸，改成精确分数写法（页面正文显示不变）；未做真 Chrome 逐页验收；未提交 Git、未部署（等用户确认）。
+- **可复用素材**：① 素材批量抓取用 `xargs -P 8` + `curl --retry 3` 一次拉齐，比后台 job 逐步写日志稳；② 审核闸 `expect` 与 sympy 实算须在 1e-9 内相等，涉及幂运算 / 四舍五入时把 `value` 写成精确分数（如 `(11/10)**15`）、`expect` 也写精确分数，页面正文仍显示原页的两位小数；③ 复刻 `function-graph.js` 这类多组参数（`varP=1|0|5`）的小部件时，用 `compileFn(alias)` 把 P/r 映射到内部 m/b，即可复用已有绘图内核。
+
+## 2026-12-17 会话条目：钱 · 理财入门 3 篇 1:1 复刻（v0.67.0）
+
+- **目标**：推进阶段 5「钱 · 理财入门」3 篇（`loans`、`investment`、`inflation`），收口钱大类 6/6。
+- **已做**：
+  - 3 篇 md 均 `faithful: true` 逐句照原页、正文无自写 h1、图片缺 0（新增 6 张：`coin-stack-add2.jpg`、`coin-stack-grow.svg`、`bakery.jpg`、`investments.svg`、`eggs-one-basket.jpg`、`inflation.svg`，复用 `interest1.svg`）：`loans`（贷款，`definitions/loan.html` 词典定义页：定义 + Alex 借 $1000 例 + 另见 4 词 + 这里更多 利息入门）、`investment`（投资，`money/investing-introduction.html`：投资 / 风险与回报 / 比较投资 / 分散投资 4 节 + 5 图 + 5 条这里更多）、`inflation`（通货膨胀，`definitions/inflation.html` 词典定义页：定义 + 超市商品 $105.60 → $112.20 例 + 通货紧缩说明；原页无另见 / 这里更多，不额外加）。
+  - 词典定义页沿用既有 `.mc-orig-defpage__top/mid/text/see` 组件结构；`investment` 复用 `.mc-orig-example / .mc-orig-center / .mc-orig-center80 / .mc-orig-larger / .mc-orig-gap / .mc-orig-dotpoint / .mc-orig-float-rt`。
+  - 构建通过：`npm run build` 186 页；审核闸 156 个内容文件 / 897 条断言全部通过；`web/package.json` `0.66.0 → 0.67.0`。
+  - 文档同步：`plan/复刻总计划.md` 钱 6/6、全站 142/157（90.4%）、剩余 15 篇、理财入门行勾选；`README.md` 加 v0.67.0 条目。
+- **卡点/注意**：`loans` 与 `inflation` 的原文映射是词典定义页（`definitions/loan.html`、`definitions/inflation.html`）而非 `money/` 文章页，按原页原样复刻词典版式；`investment` 内链的 现值 / 净现值 / 内部收益率 / 投资贷款图象 本站未收录，走原站外链并在相关链接注明；未做真 Chrome 逐页验收；未提交 Git、未部署（等用户确认）。
+- **可复用素材**：① 词典定义页（`/definitions/*.html`）复刻先找同类已有页（`surface-area` / `scale`）照 `.mc-orig-defpage__*` 结构写，比自创版式快且一致；② 「另见 / 这里更多」拆成「本站已收录 → 站内链 + 原文↗」「未收录 → 原站外链 + note 说明」两类，写进 `mc-orig-related__note` 一目了然。
+
+### 栏目页头部横向一行尝试已回退（v0.66.1 取消）
+- 用户先要求「重新布局，最好放到一行」，做完桌面单行后用户看完表示「还是回到前面那个版本，不改了」；`topics.css` 分类页头部样式已完整恢复为原居中竖排（图标 96px / ≤560px 72px），版本回到 `0.66.0`，README / DESIGN 对应条目同步撤回。
+
+## 2026-12-17 会话条目：物理 · 力学 3 篇 1:1 复刻（v0.68.0）
+
+- **目标**：推进阶段 5「物理 · 力学」3 篇（`motion`、`force`、`energy`），开物理大类。
+- **已做**：
+  - 3 篇 md 均 `faithful: true` 逐句照原页、正文无自写 h1、图片缺 0（新增 23 张：`/images/physics/` 21 张 + `/images/calculus/speed.svg`、`acceleration.svg`）：`motion`（距离、速度与加速度，`physics/dist-vel-accel.html`：距离 / 速度 / 加速度 + 汇总表 + 公式三角形 + 距离—速度交互图 + 加速公式 + 趣味框 + 脚注 + 这里更多；原页无 Mathopolis 题块）、`force`（力，`physics/force.html`：平衡 / 不平衡 / F = ma 与惯性 / 牛顿 / 力是相互作用 / 向量 / 相对 / 总结 + 牛顿三大定律 + 10 题 11923–11932 + 这里更多）、`energy`（势能与动能，`physics/energy-potential-kinetic.html`：能量 / 势能与动能 / 摆 / 重力势能 / 动能 / 从势能到动能 + 合并公式框 + 10 题 11975·17599·11977·11983·17606·11979·11982·17601·17605·17608 + 这里更多）。
+  - 新增 `web/src/scripts/mif-widgets-physics.ts`（`initPhysicsWidget`）：把原页 `calculus/images/deriv-integ.js v0.83`（`mode=1&topic=walking`）的画布交互照行为重写为 `data-mif-widget="deriv-integ"`——Delta 5 档（Δx=1/0.5/0.2/0.1/dx）、Zoom 滑块 + Fit 按钮、上下双图（500×240，Walking 数据 `{0,0}…{5,11}`）、拖折线改距离、拖台阶改斜率、拖空白平移（Pointer Events，鼠标 + 触屏）；`mif-widgets.ts` 接入分发。
+  - `topics.css` 补 `.mc-orig-history`（照原页 `.history`：`hsl(50,100%,95%)` 边框/底色 + `hsl(50,100%,85%)` 内阴影 + `scroll.svg` 背景）。
+  - 构建通过：`npm run build` 186 页；审核闸 159 个内容文件 / 908 条断言全部通过；`web/package.json` `0.67.0 → 0.68.0`。
+  - 文档同步：`plan/复刻总计划.md` 物理 3/6、全站 145/157（92.4%）、剩余 12 篇、力学行勾选；`README.md` 加 v0.68.0 条目。
+- **卡点/注意**：原页 `motion` 的交互是 `deriv-integ.js`（原站 81 KB 脚本）且模式 1 隐藏了 Topic / 函数输入两栏，本站只复刻可见行为，函数输入自然编辑不在范围内；三篇 `title` 按原页 h1 译名（距离、速度与加速度 / 力 / 势能与动能），与 `curriculum.ts` 的短名（运动 / 力 / 能量）不同（沿用 speed 等 24 篇先例）；未做真 Chrome 逐页验收（画布交互仅静态核对已打包进脚本产物）；未提交 Git、未部署（等用户确认）。
+- **可复用素材**：① 原页「内联脚本 + 原生 JS 可视化」类交互（如 `deriv-integ.js`）改写成 TypeScript 小部件时，先整段理清「数据 / 取景 / 命中判定 / 拖拽改值」四件事，再用 Pointer Events 重写即可同时支持鼠标和触屏；② 原页某个视觉组件在本站 CSS 里找不到对应 `.mc-orig-*` 时，先 grep 原页 `_style4.css` 同名类照搬数值（这次 `.history` → `.mc-orig-history`），比凭感觉写更还原。
+
+## 2026-12-17 会话条目：物理 · 波与电 3 篇 1:1 复刻（v0.69.0）
+
+- **目标**：推进阶段 5「物理 · 波与电」3 篇（`waves`、`electricity`、`light`），完成物理大类 6/6。
+- **已做**：
+  - 3 篇 md 均 `faithful: true` 逐句照原页、正文无自写 h1、图片核对全部命中：`waves`（波入门，`physics/waves-introduction.html`，title 照原页 h1「波入门」：纵波与横波 / 传递能量不传递物质 / 形状 / 机械波与电磁波 / 波长与振幅 / 频率 / 波速 + 10 题）、`electricity`（电，`physics/electricity.html`：电的作用力 / 原子 / 静电放电 / 电流 / 结论 + 8 题）、`light`（光，`physics/light.html`：可见光谱 / 波长 / 频率 / 能量 / 光速 / 光可以传播得更慢 / 波长与频率是相关的 / 光沿直线传播 / 波 / 光子 / 强度 / 平方反比 / 偏振 / 光纤 + 10 题）。
+  - 新增 `web/src/scripts/mif-widgets-physics-waves.ts`（`initPhysicsWavesWidget`）：照原页脚本重写 4 个交互——`waves-anim`（`waves.js v0.61` 纵波/横波 14 色动画 + Play/Stop）、`wave-sine`（`wave-sine.js v0.84` 波长—频率—振幅滑块）、`magnet-wire`（`magnet-wire.js v0.78` 磁铁经过导线驱动电子箭头、Move 按钮）、`em-spectrum`（`em-spectrum.js v0.65` 电磁波谱拖动读数 + 方向翻转，命中 Light 时画彩虹与连线）；`mif-widgets.ts` 接入分发。
+  - `mif-widgets-functions.ts` 的 `initFunctionsWidget` 新增 `waves-grapher`（`sin(x)+sin(2x)` 叠加波形图，对应原页 `function-graph.js` 参数）。
+  - 构建通过：`npm run build` 186 页；审核闸 162 个内容文件 / 919 条断言全部通过；`web/package.json` `0.68.0 → 0.69.0`。
+  - 文档同步：`plan/复刻总计划.md` 物理 6/6、全站 148/157（94.3%）、剩余 9 篇、波与电行勾选；`README.md` 加 v0.69.0 条目。
+- **卡点/注意**：三篇 `title` 按原页 h1 译名（波入门 / 电 / 光），与 `curriculum.ts` 短名（波 / 电 / 光）略有差异（沿用 `motion` 等先例）；未做真 Chrome 逐页验收（4 个交互仅静态核对已打包进脚本产物）；未提交 Git、未部署（等用户确认）。
+- **可复用素材**：① 原页「拖滑块 + 读数 + 图例高亮」类交互（如 `em-spectrum.js`）照搬时，先把原页的坐标常量（`ems` / `regns` / `fStt` / `fFin`）原样抄进 TS，再写命中判定与读数格式化，比重新设计稳得多；② 原页脚本里 `drawArrow` 不传 `sweep` 时 `ctx.arc(..., NaN)` 在 canvas 里被忽略——复刻时照传 `NaN` 才能得到原页同款箭头，别自作主张补角度。

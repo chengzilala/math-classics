@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="86.33947"
+   height="262.14514"
+   version="1.1"
+   id="svg2980"
+   sodipodi:docname="charge-repel-attract.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview2982"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.9311728"
+     inkscape:cx="151.46236"
+     inkscape:cy="126.607"
+     inkscape:window-width="1422"
+     inkscape:window-height="719"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2980" />
+  <defs
+     id="defs2920">
+    <linearGradient
+       id="id1">
+      <stop
+         offset="0"
+         style="stop-color:white; stop-opacity:0.62;"
+         id="stop2911" />
+      <stop
+         offset="0.484"
+         style="stop-color:#dbdbdb; stop-opacity:0.49;"
+         id="stop2913" />
+      <stop
+         offset="1"
+         style="stop-color:black; stop-opacity:0.34;"
+         id="stop2915" />
+    </linearGradient>
+    <radialGradient
+       id="id2"
+       r="41"
+       fx="259"
+       fy="484.37"
+       cx="259"
+       cy="484.39999"
+       gradientTransform="matrix(3.0375,0.14542,-0.14947,3.1216,-1394.5,-1442.6)"
+       xlink:href="#id1"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       id="id3"
+       r="41"
+       fx="259"
+       fy="484.37"
+       cx="259"
+       cy="484.39999"
+       gradientTransform="matrix(3.0375,0.14542,-0.14947,3.1216,-1547.3,-1700.7)"
+       xlink:href="#id1"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <path
+     style="color:#000000;overflow:visible;fill:none;fill-opacity:0.29;stroke:#009100;stroke-width:1.95100007;stroke-dasharray:none"
+     d="M 0,96.43571 H 86.33947"
+     id="path2924" />
+  <path
+     style="color:#000000;overflow:visible;fill:#473bcb;fill-opacity:0.29;stroke:#8f7700;stroke-width:1.003;stroke-dasharray:none"
+     d="M 17.797584,139.55248 23.941988,96.54165"
+     id="path2926" />
+  <path
+     style="color:#000000;overflow:visible;fill:#473bcb;fill-opacity:0.29;stroke:#8f7700;stroke-width:1.003;stroke-dasharray:none"
+     d="M 69.495328,139.55248 63.350924,96.54165"
+     id="path2928" />
+  <path
+     style="color:#000000;overflow:visible;fill:none;fill-opacity:0.29;stroke:#009100;stroke-width:1.95100007;stroke-dasharray:none"
+     d="M 0,0.72567499 H 86.33947"
+     id="path2930" />
+  <path
+     style="color:#000000;overflow:visible;fill:#473bcb;fill-opacity:0.29;stroke:#8f7700;stroke-width:1.003;stroke-dasharray:none"
+     d="M 57.73621,43.842435 63.880614,0.83161499"
+     id="path2932" />
+  <path
+     style="color:#000000;overflow:visible;fill:#473bcb;fill-opacity:0.29;stroke:#8f7700;stroke-width:1.003;stroke-dasharray:none"
+     d="M 31.463586,43.842435 25.319182,0.83161499"
+     id="path2934" />
+  <path
+     style="color:#000000;overflow:visible;fill:none;fill-opacity:0.29;stroke:#009100;stroke-width:1.95100007;stroke-dasharray:none"
+     d="M 0,191.22904 H 86.33947"
+     id="path2936" />
+  <path
+     style="color:#000000;overflow:visible;fill:#473bcb;fill-opacity:0.29;stroke:#8f7700;stroke-width:1.003;stroke-dasharray:none"
+     d="m 17.797584,234.3458 6.144404,-43.01083"
+     id="path2938" />
+  <path
+     style="color:#000000;overflow:visible;fill:#473bcb;fill-opacity:0.29;stroke:#8f7700;stroke-width:1.003;stroke-dasharray:none"
+     d="M 69.495328,234.3458 63.350924,191.33497"
+     id="path2940" />
+  <g
+     id="id4"
+     transform="matrix(1.05938,0,0,1.05938,-382.43618,-427.89947)">
+    <g
+       transform="matrix(0.12001,0,0,0.12001,426.27,377.63)"
+       id="g2946">
+      <circle
+         cx="-691.29999"
+         cy="143.39999"
+         r="92.299004"
+         transform="matrix(0.5871,-0.80951,0.80951,0.5871,0,0)"
+         style="fill:#ff4141"
+         id="circle2942" />
+      <circle
+         cx="-691.29999"
+         cy="143.39999"
+         r="92.297997"
+         transform="matrix(0.5871,-0.80951,0.80951,0.5871,0,0)"
+         style="fill:url(#id2)"
+         id="circle2944" />
+    </g>
+    <g
+       transform="matrix(0.11274,0,0,0.11274,381.69,350.29)"
+       id="g2952">
+      <rect
+         x="33.799999"
+         y="919"
+         width="106.2"
+         height="17.700001"
+         style="color:#000000;overflow:visible;fill:#ffffff;stroke-width:2.84;stroke-linejoin:round"
+         id="rect2948" />
+      <rect
+         x="874.79999"
+         y="-95.800003"
+         width="106.2"
+         height="17.700001"
+         transform="rotate(90)"
+         style="color:#000000;overflow:visible;fill:#ffffff;stroke-width:2.84;stroke-linejoin:round"
+         id="rect2950" />
+    </g>
+  </g>
+  <g
+     id="id6"
+     transform="matrix(1.05938,0,0,1.05938,-382.43618,-427.89947)">
+    <g
+       transform="matrix(0.12069,0,0,0.12069,486.51,380.62)"
+       id="g2959">
+      <circle
+         cx="-844.20001"
+         cy="-114.6"
+         r="92.299004"
+         transform="matrix(0.5871,-0.80951,0.80951,0.5871,0,0)"
+         style="fill:#0200ff"
+         id="circle2955" />
+      <circle
+         cx="-844.20001"
+         cy="-114.6"
+         r="92.297997"
+         transform="matrix(0.5871,-0.80951,0.80951,0.5871,0,0)"
+         style="fill:url(#id3)"
+         id="circle2957" />
+    </g>
+    <rect
+       x="409.5"
+       y="454"
+       width="12"
+       height="2"
+       style="color:#000000;overflow:visible;fill:#ffffff;stroke-width:2.84;stroke-linejoin:round"
+       id="rect2961" />
+  </g>
+  <g
+     transform="matrix(0.1194345,0,0,0.1194345,6.6635002,38.794844)"
+     id="g2968">
+    <rect
+       x="33.799999"
+       y="919"
+       width="106.2"
+       height="17.700001"
+       style="color:#000000;overflow:visible;fill:#ffffff;stroke-width:2.84;stroke-linejoin:round"
+       id="rect2964" />
+    <rect
+       x="874.79999"
+       y="-95.800003"
+       width="106.2"
+       height="17.700001"
+       transform="rotate(90)"
+       style="color:#000000;overflow:visible;fill:#ffffff;stroke-width:2.84;stroke-linejoin:round"
+       id="rect2966" />
+  </g>
+  <rect
+     x="63.668747"
+     y="243.45647"
+     width="12.71256"
+     height="2.1187601"
+     style="color:#000000;overflow:visible;fill:#ffffff;stroke-width:3.00864;stroke-linejoin:round"
+     id="rect2970" />
+  <use
+     id="id5"
+     transform="translate(-14.901239,95.84776)"
+     xlink:href="#id4"
+     x="0"
+     y="0" />
+  <use
+     transform="translate(52.973237)"
+     xlink:href="#id5"
+     x="0"
+     y="0"
+     id="use2973" />
+  <use
+     id="id7"
+     transform="translate(-39.944982,190.24911)"
+     xlink:href="#id6"
+     x="0"
+     y="0" />
+  <use
+     transform="translate(52.296294)"
+     xlink:href="#id7"
+     x="0"
+     y="0"
+     id="use2976" />
+  <path
+     style="color:#000000;overflow:visible;fill:#009100;fill-opacity:0.29;stroke:#009100;stroke-width:1.45135"
+     d="M -96,95.977357 H -9.66053"
+     id="path6002" />
+  <path
+     style="color:#000000;overflow:visible;fill:#009100;fill-opacity:0.29;stroke:#009100;stroke-width:1.45135"
+     d="M -96,0.72567499 H -9.66053"
+     id="path6004" />
+  <path
+     style="color:#000000;overflow:visible;fill:#009100;fill-opacity:0.29;stroke:#009100;stroke-width:1.45135"
+     d="M -96,191.22904 H -9.66053"
+     id="path6006" />
+</svg>

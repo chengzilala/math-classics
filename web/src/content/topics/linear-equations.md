@@ -90,21 +90,21 @@ updated: "2026-12-16"
 <h3>这些都是线性方程：</h3>
 
 <table style="border: 0; margin: auto;">
-	<tr>
-		<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td>y = 2x + 1</td>
-	</tr>
-	<tr>
-		<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td>5x = 6 + 3y</td>
-	</tr>
-	<tr>
-		<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td>y/2 = 3 − x</td>
-	</tr>
+<tr>
+<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td>y = 2x + 1</td>
+</tr>
+<tr>
+<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td>5x = 6 + 3y</td>
+</tr>
+<tr>
+<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td>y/2 = 3 − x</td>
+</tr>
 </table>
 </div>
 
@@ -123,33 +123,33 @@ updated: "2026-12-16"
 <p class="mc-orig-center"><img src="/images/algebra/graph-line.svg" alt="直线 y = 2x + 1 的图像，它在 y 轴的 1 处穿过 y 轴" style="background-color: white;" height="247" width="216"></p>
 <p class="mc-orig-center"><b>y = 2x+1</b> 的图像是一条直线</p>
 <ul class="mc-orig-list">
-	<li>x 增大时，y 以<b>两倍的速度</b>增大，所以我们需要 <span class="mc-orig-large">2x</span></li>
-	<li>当 x 是 0 时，y 已经是 1 了。所以还需要 <span class="mc-orig-large">+1</span></li>
-	<li>因此：<span class="mc-orig-large">y = 2x + 1</span></li>
+<li>x 增大时，y 以<b>两倍的速度</b>增大，所以我们需要 <span class="mc-orig-large">2x</span></li>
+<li>当 x 是 0 时，y 已经是 1 了。所以还需要 <span class="mc-orig-large">+1</span></li>
+<li>因此：<span class="mc-orig-large">y = 2x + 1</span></li>
 </ul>
 <p>下面是一些示例值：</p>
 <div class="mc-orig-beach">
 <table style="border: 0; margin: auto;">
-	<tr style="text-align: center;">
-		<th scope="col" style="width: 50px;">x</th>
-		<th scope="col" style="width: 200px;">y = 2x + 1</th>
-	</tr>
-	<tr style="text-align: center;">
-		<td style="width: 50px;"><b>-1</b></td>
-		<td style="width: 200px;">y = 2 × (-1) + 1 = <b>-1</b></td>
-	</tr>
-	<tr style="text-align: center;">
-		<td style="width: 50px;"><b>0</b></td>
-		<td style="width: 200px;">y = 2 × 0 + 1 = <b>1</b></td>
-	</tr>
-	<tr style="text-align: center;">
-		<td style="width: 50px;"><b>1</b></td>
-		<td style="width: 200px;">y = 2 × 1 + 1 = <b>3</b></td>
-	</tr>
-	<tr style="text-align: center;">
-		<td style="width: 50px;"><b>2</b></td>
-		<td style="width: 200px;">y = 2 × 2 + 1 = <b>5</b></td>
-	</tr>
+<tr style="text-align: center;">
+<th scope="col" style="width: 50px;">x</th>
+<th scope="col" style="width: 200px;">y = 2x + 1</th>
+</tr>
+<tr style="text-align: center;">
+<td style="width: 50px;"><b>-1</b></td>
+<td style="width: 200px;">y = 2 × (-1) + 1 = <b>-1</b></td>
+</tr>
+<tr style="text-align: center;">
+<td style="width: 50px;"><b>0</b></td>
+<td style="width: 200px;">y = 2 × 0 + 1 = <b>1</b></td>
+</tr>
+<tr style="text-align: center;">
+<td style="width: 50px;"><b>1</b></td>
+<td style="width: 200px;">y = 2 × 1 + 1 = <b>3</b></td>
+</tr>
+<tr style="text-align: center;">
+<td style="width: 50px;"><b>2</b></td>
+<td style="width: 200px;">y = 2 × 2 + 1 = <b>5</b></td>
+</tr>
 </table>
 </div>
 
@@ -160,40 +160,40 @@ updated: "2026-12-16"
 
 <p>线性方程的写法有很多种，但关键的想法是：</p>
 <ul class="mc-orig-list">
-	<li>变量都只有<b>一次方</b>（x、y 等等），</li>
-	<li>变量<b>不相乘</b>（没有 xy），</li>
-	<li>分母里没有变量（没有 <b><span class="mc-orig-f"><u>1</u><em>x</em></span></b> 等等）</li>
+<li>变量都只有<b>一次方</b>（x、y 等等），</li>
+<li>变量<b>不相乘</b>（没有 xy），</li>
+<li>分母里没有变量（没有 <b><span class="mc-orig-f"><u>1</u><em>x</em></span></b> 等等）</li>
 </ul>
 
 <div class="mc-orig-example">
 <h3>例子：这些都是线性方程：</h3>
 
 <table style="border: 0; margin: auto;">
-	<tr>
-		<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td><span class="mc-orig-larger">y = 3x − 6</span></td>
-	</tr>
-	<tr>
-		<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td><span class="mc-orig-larger">y − 2 = 3(x + 1)</span></td>
-	</tr>
-	<tr>
-		<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td><span class="mc-orig-larger">y + 2x − 2 = 0</span></td>
-	</tr>
-	<tr>
-		<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td><span class="mc-orig-larger">5x = 6</span></td>
-	</tr>
-	<tr>
-		<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td><span class="mc-orig-larger">y/2 = 3</span></td>
-	</tr>
+<tr>
+<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">y = 3x − 6</span></td>
+</tr>
+<tr>
+<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">y − 2 = 3(x + 1)</span></td>
+</tr>
+<tr>
+<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">y + 2x − 2 = 0</span></td>
+</tr>
+<tr>
+<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">5x = 6</span></td>
+</tr>
+<tr>
+<td><img src="/images/style/yes.svg" alt="是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">y/2 = 3</span></td>
+</tr>
 </table>
 </div>
 
@@ -203,34 +203,34 @@ updated: "2026-12-16"
 
 <p><b>但是</b>线性方程里的变量（比如「x」或「y」）<b>不能</b>有：</p>
 <ul class="mc-orig-list">
-	<li><a href="https://www.mathsisfun.com/exponent.html" target="_blank" rel="noopener">指数</a>（比如 x<sup>2</sup> 里的 2）</li>
-	<li><a href="https://www.mathsisfun.com/square-root.html" target="_blank" rel="noopener">平方根</a>、<a href="https://www.mathsisfun.com/numbers/cube-root.html" target="_blank" rel="noopener">立方根</a>，等等</li>
+<li><a href="https://www.mathsisfun.com/exponent.html" target="_blank" rel="noopener">指数</a>（比如 x<sup>2</sup> 里的 2）</li>
+<li><a href="https://www.mathsisfun.com/square-root.html" target="_blank" rel="noopener">平方根</a>、<a href="https://www.mathsisfun.com/numbers/cube-root.html" target="_blank" rel="noopener">立方根</a>，等等</li>
 </ul>
 
 <div class="mc-orig-example">
 <h3>例子：这些<b>不是</b>线性方程：</h3>
 
 <table style="border: 0; margin: auto;">
-	<tr>
-		<td><img src="/images/style/no.svg" alt="不是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td><span class="mc-orig-larger">y<sup>2</sup> − 2 = 0</span></td>
-	</tr>
-	<tr>
-		<td><img src="/images/style/no.svg" alt="不是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td class="mc-orig-larger">3√x − y = 6</td>
-	</tr>
-	<tr>
-		<td><img src="/images/style/no.svg" alt="不是" height="30" width="30"></td>
-		<td>&nbsp;</td>
-		<td class="mc-orig-larger">x<sup>3</sup>/2 = 16</td>
-	</tr>
-	<tr>
-		<td><img src="/images/style/no.svg" alt="不是" height="30" width="30"></td>
-		<td></td>
-		<td class="mc-orig-larger">xy = 1</td>
-	</tr>
+<tr>
+<td><img src="/images/style/no.svg" alt="不是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td><span class="mc-orig-larger">y<sup>2</sup> − 2 = 0</span></td>
+</tr>
+<tr>
+<td><img src="/images/style/no.svg" alt="不是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td class="mc-orig-larger">3√x − y = 6</td>
+</tr>
+<tr>
+<td><img src="/images/style/no.svg" alt="不是" height="30" width="30"></td>
+<td>&nbsp;</td>
+<td class="mc-orig-larger">x<sup>3</sup>/2 = 16</td>
+</tr>
+<tr>
+<td><img src="/images/style/no.svg" alt="不是" height="30" width="30"></td>
+<td></td>
+<td class="mc-orig-larger">xy = 1</td>
+</tr>
 </table>
 </div>
 
@@ -240,13 +240,13 @@ updated: "2026-12-16"
 <p class="mc-orig-float-lt"><img src="/images/algebra/y-mxpb-graph.svg" alt="直线图像：斜率 m 表示上升量比水平量，b 是 y 截距" height="241" width="183"></p>
 
 <table class="mc-orig-larger mc-orig-center">
-	<tr>
-		<td colspan="2" style="text-align: center;"><img src="/images/algebra/y-mxpb.svg" alt="方程 y = mx + b，标注了 m 是斜率、b 是 y 截距" height="74" width="247"></td>
-	</tr>
-	<tr>
-		<td style="text-align: center;"><a href="https://www.mathsisfun.com/geometry/slope.html" target="_blank" rel="noopener" class="mc-orig-larger">斜率</a>（或<a href="https://www.mathsisfun.com/gradient.html" target="_blank" rel="noopener" class="mc-orig-larger">梯度</a>）</td>
-		<td style="text-align: center;"><a href="https://www.mathsisfun.com/y_intercept.html" target="_blank" rel="noopener" class="mc-orig-larger">y 截距</a></td>
-	</tr>
+<tr>
+<td colspan="2" style="text-align: center;"><img src="/images/algebra/y-mxpb.svg" alt="方程 y = mx + b，标注了 m 是斜率、b 是 y 截距" height="74" width="247"></td>
+</tr>
+<tr>
+<td style="text-align: center;"><a href="https://www.mathsisfun.com/geometry/slope.html" target="_blank" rel="noopener" class="mc-orig-larger">斜率</a>（或<a href="https://www.mathsisfun.com/gradient.html" target="_blank" rel="noopener" class="mc-orig-larger">梯度</a>）</td>
+<td style="text-align: center;"><a href="https://www.mathsisfun.com/y_intercept.html" target="_blank" rel="noopener" class="mc-orig-larger">y 截距</a></td>
+</tr>
 </table>
 <div style="clear: both"></div>
 
@@ -254,21 +254,21 @@ updated: "2026-12-16"
 <h3>例子：y = 2x + 1</h3>
 
 <ul class="mc-orig-list">
-	<li>斜率：<b>m = 2</b></li>
-	<li>截距：<b>b = 1</b></li>
+<li>斜率：<b>m = 2</b></li>
+<li>截距：<b>b = 1</b></li>
 </ul>
 </div>
 
 <table class="mc-orig-center">
-	<tr>
-		<td><a href="https://www.mathsisfun.com/data/straight_line_graph.html" target="_blank" rel="noopener"><img src="/images/data/equn-line-anim.gif" alt="动画" height="88" width="150"></a></td>
-		<td>&nbsp;</td>
-		<td>
+<tr>
+<td><a href="https://www.mathsisfun.com/data/straight_line_graph.html" target="_blank" rel="noopener"><img src="/images/data/equn-line-anim.gif" alt="动画" height="88" width="150"></a></td>
+<td>&nbsp;</td>
+<td>
 
 <h3>玩一玩！</h3>
 
 <p>你可以在<a href="https://www.mathsisfun.com/data/straight_line_graph.html" target="_blank" rel="noopener">探索直线图像</a>里看看 <b>m</b> 和 <b>b</b> 取不同值时的效果</p></td>
-	</tr>
+</tr>
 </table>
 
 <h2>点斜式</h2>
@@ -283,9 +283,9 @@ updated: "2026-12-16"
 
 <p>它形如 <b>y − y<sub>1</sub> = m(x − x<sub>1</sub>)</b>，其中：</p>
 <ul class="mc-orig-list">
-	<li>y<sub>1</sub> = 3</li>
-	<li>m = ¼</li>
-	<li>x<sub>1</sub> = 2</li>
+<li>y<sub>1</sub> = 3</li>
+<li>m = ¼</li>
+<li>x<sub>1</sub> = 2</li>
 </ul>
 </div>
 
@@ -294,13 +294,13 @@ updated: "2026-12-16"
 <p>还有直线方程的<a href="https://www.mathsisfun.com/algebra/line-equation-general-form.html" target="_blank" rel="noopener">一般式</a>：</p>
 
 <table style="border: 0; margin: auto;">
-	<tr>
-		<td>
+<tr>
+<td>
 <p class="mc-orig-largest mc-orig-center">Ax + By + C = 0</p></td>
-	</tr>
-	<tr>
-		<td>（A 和 B 不能同时为 0）</td>
-	</tr>
+</tr>
+<tr>
+<td>（A 和 B 不能同时为 0）</td>
+</tr>
 </table>
 
 <div class="mc-orig-example">
@@ -308,9 +308,9 @@ updated: "2026-12-16"
 
 <p>它形如 <b>Ax + By + C = 0</b>，其中：</p>
 <ul class="mc-orig-list">
-	<li>A = 3</li>
-	<li>B = 2</li>
-	<li>C = −4</li>
+<li>A = 3</li>
+<li>B = 2</li>
+<li>C = −4</li>
 </ul>
 </div>
 
@@ -322,15 +322,15 @@ updated: "2026-12-16"
 <div class="simple">
 
 <table class="mc-orig-simple-table">
-	<tr>
-		<td class="mc-orig-larger mc-orig-center"><span class="mc-orig-large">y = 2x − 3</span></td>
-	</tr>
-	<tr>
-		<td class="mc-orig-larger mc-orig-center"><span class="mc-orig-large">f(x) = 2x − 3</span></td>
-	</tr>
-	<tr>
-		<td class="mc-orig-larger mc-orig-center">这两个是一样的！</td>
-	</tr>
+<tr>
+<td class="mc-orig-larger mc-orig-center"><span class="mc-orig-large">y = 2x − 3</span></td>
+</tr>
+<tr>
+<td class="mc-orig-larger mc-orig-center"><span class="mc-orig-large">f(x) = 2x − 3</span></td>
+</tr>
+<tr>
+<td class="mc-orig-larger mc-orig-center">这两个是一样的！</td>
+</tr>
 </table>
 </div>
 
@@ -338,18 +338,18 @@ updated: "2026-12-16"
 <div class="simple">
 
 <table class="mc-orig-simple-table">
-	<tr>
-		<td class="mc-orig-larger mc-orig-center"><span class="mc-orig-large">y = 2x − 3</span></td>
-	</tr>
-	<tr>
-		<td class="mc-orig-larger mc-orig-center"><span class="mc-orig-large">w(u) = 2u − 3</span></td>
-	</tr>
-	<tr>
-		<td class="mc-orig-larger mc-orig-center"><span class="mc-orig-large">h(z) = 2z − 3</span></td>
-	</tr>
-	<tr>
-		<td class="mc-orig-larger mc-orig-center">这些也都是一样的！</td>
-	</tr>
+<tr>
+<td class="mc-orig-larger mc-orig-center"><span class="mc-orig-large">y = 2x − 3</span></td>
+</tr>
+<tr>
+<td class="mc-orig-larger mc-orig-center"><span class="mc-orig-large">w(u) = 2u − 3</span></td>
+</tr>
+<tr>
+<td class="mc-orig-larger mc-orig-center"><span class="mc-orig-large">h(z) = 2z − 3</span></td>
+</tr>
+<tr>
+<td class="mc-orig-larger mc-orig-center">这些也都是一样的！</td>
+</tr>
 </table>
 </div>
 
@@ -364,26 +364,26 @@ updated: "2026-12-16"
 <div class="simple">
 
 <table class="mc-orig-simple-table">
-	<tr>
-		<th scope="col" class="mc-orig-center">输入</th>
-		<th scope="col" class="mc-orig-center">输出</th>
-	</tr>
-	<tr>
-		<td class="mc-orig-center">0</td>
-		<td class="mc-orig-center">0</td>
-	</tr>
-	<tr>
-		<td class="mc-orig-center">5</td>
-		<td class="mc-orig-center">5</td>
-	</tr>
-	<tr>
-		<td class="mc-orig-center">−2</td>
-		<td class="mc-orig-center">−2</td>
-	</tr>
-	<tr>
-		<td class="mc-orig-center">……以此类推</td>
-		<td class="mc-orig-center">……以此类推</td>
-	</tr>
+<tr>
+<th scope="col" class="mc-orig-center">输入</th>
+<th scope="col" class="mc-orig-center">输出</th>
+</tr>
+<tr>
+<td class="mc-orig-center">0</td>
+<td class="mc-orig-center">0</td>
+</tr>
+<tr>
+<td class="mc-orig-center">5</td>
+<td class="mc-orig-center">5</td>
+</tr>
+<tr>
+<td class="mc-orig-center">−2</td>
+<td class="mc-orig-center">−2</td>
+</tr>
+<tr>
+<td class="mc-orig-center">……以此类推</td>
+<td class="mc-orig-center">……以此类推</td>
+</tr>
 </table>
 </div>
 
@@ -399,9 +399,9 @@ updated: "2026-12-16"
 <p>你可能想读读用直线能做些什么：</p>
 <div class="mc-orig-bigul">
 <ul class="mc-orig-list">
-	<li><a href="https://www.mathsisfun.com/algebra/line-midpoint.html" target="_blank" rel="noopener">求线段的中点</a></li>
-	<li><a href="https://www.mathsisfun.com/algebra/line-parallel-perpendicular.html" target="_blank" rel="noopener">找平行线和垂直线</a></li>
-	<li><a href="https://www.mathsisfun.com/algebra/line-equation-2points.html" target="_blank" rel="noopener">由两点求直线的方程</a></li>
+<li><a href="https://www.mathsisfun.com/algebra/line-midpoint.html" target="_blank" rel="noopener">求线段的中点</a></li>
+<li><a href="https://www.mathsisfun.com/algebra/line-parallel-perpendicular.html" target="_blank" rel="noopener">找平行线和垂直线</a></li>
+<li><a href="https://www.mathsisfun.com/algebra/line-equation-2points.html" target="_blank" rel="noopener">由两点求直线的方程</a></li>
 </ul>
 </div>
 

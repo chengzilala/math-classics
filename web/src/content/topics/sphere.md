@@ -84,12 +84,12 @@ updated: "2026-12-17"
 <p><b>注意这些有趣的事情：</b></p>
 <p class="mc-orig-center"><img src="/images/geometry/sphere-radius.svg" alt="球的半径" height="180" width="180"></p>
 <ul class="mc-orig-large">
-	<li>它完全对称</li>
-	<li>表面上所有点到中心的距离都相同，都是 <b>r</b></li>
-	<li>它<b>没有</b>棱，也没有顶点（角）</li>
-	<li>它有一个<b>曲面</b>
+<li>它完全对称</li>
+<li>表面上所有点到中心的距离都相同，都是 <b>r</b></li>
+<li>它<b>没有</b>棱，也没有顶点（角）</li>
+<li>它有一个<b>曲面</b>
 （不是「面」，因为它不是平的）</li>
-	<li>它<b>不是</b>一个<a href="https://www.mathsisfun.com/geometry/polyhedron.html" target="_blank" rel="noopener">多面体</a></li>
+<li>它<b>不是</b>一个<a href="https://www.mathsisfun.com/geometry/polyhedron.html" target="_blank" rel="noopener">多面体</a></li>
 </ul>
 </div>
 
@@ -128,9 +128,9 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-larger">表面积 <em>=</em> 4 × <span class="mc-orig-times">π</span> × r<sup>2</sup></p>
 
 <div class="mc-orig-example">
-	<h3>例子：r <em>=</em> 5</h3>
+<h3>例子：r <em>=</em> 5</h3>
 
-	<div class="mc-orig-two"> <span class="mc-orig-lt"><span class="mc-orig-center">表面积 </span></span><span class="mc-orig-rt">= 4 × <span class="mc-orig-times">π</span> × r<sup>2</sup></span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 4 × <span class="mc-orig-times">π</span> × 5<sup>2</sup></span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 4 × <span class="mc-orig-times">π</span> × 25</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 100 <span class="mc-orig-times">π</span></span><span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ 314</span></div>
+<div class="mc-orig-two"> <span class="mc-orig-lt"><span class="mc-orig-center">表面积 </span></span><span class="mc-orig-rt">= 4 × <span class="mc-orig-times">π</span> × r<sup>2</sup></span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 4 × <span class="mc-orig-times">π</span> × 5<sup>2</sup></span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 4 × <span class="mc-orig-times">π</span> × 25</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 100 <span class="mc-orig-times">π</span></span><span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ 314</span></div>
 </div> <a id="Volume"></a>
 
 <div class="mc-orig-gap"></div>
@@ -138,9 +138,9 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-larger">体积 <em>=</em> (4/3) × <span class="mc-orig-times">π</span> × r<sup>3</sup></p>
 
 <div class="mc-orig-example">
-	<h3>例子：r <em>=</em> 5</h3>
+<h3>例子：r <em>=</em> 5</h3>
 
-	<div class="mc-orig-two"> <span class="mc-orig-lt">体积</span><span class="mc-orig-rt"> <em>=</em> (4/3) × <span class="mc-orig-times">π</span> × r<sup>3</sup></span><span class="mc-orig-lt"></span><span class="mc-orig-rt"> <em>=</em> (4/3) × <span class="mc-orig-times">π</span> × 5<sup>3</sup></span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= (4/3) × <span class="mc-orig-times">π</span> × 125</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ 524</span></div>
+<div class="mc-orig-two"> <span class="mc-orig-lt">体积</span><span class="mc-orig-rt"> <em>=</em> (4/3) × <span class="mc-orig-times">π</span> × r<sup>3</sup></span><span class="mc-orig-lt"></span><span class="mc-orig-rt"> <em>=</em> (4/3) × <span class="mc-orig-times">π</span> × 5<sup>3</sup></span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= (4/3) × <span class="mc-orig-times">π</span> × 125</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ 524</span></div>
 
 </div>
 
@@ -185,16 +185,16 @@ updated: "2026-12-17"
 <p class="mc-orig-center"><img src="/images/geometry/sphere-crystal.jpg" alt="水晶球" height="250" width="301"></p>
 <p class="mc-orig-center"><img src="/images/geometry/marble.jpg" alt="弹珠" height="192" width="190"></p>
 
-	<table class="mc-orig-center" style="border-spacing: 5px;">
-		<tr>
-			<td><img src="/images/geometry/sphere-jade.jpg" alt="翡翠球" height="178" width="173"></td>
-			<td><img src="/images/geometry/sphere-check.jpg" alt="浅色球" height="178" width="171"></td>
-		</tr>
-		<tr>
-			<td><img src="/images/geometry/sphere-dark.jpg" alt="深色球" height="178" width="166"></td>
-			<td><img src="/images/geometry/sphere-brass.jpg" alt="黄铜球" height="178" width="171"></td>
-		</tr>
-	</table>
+<table class="mc-orig-center" style="border-spacing: 5px;">
+<tr>
+<td><img src="/images/geometry/sphere-jade.jpg" alt="翡翠球" height="178" width="173"></td>
+<td><img src="/images/geometry/sphere-check.jpg" alt="浅色球" height="178" width="171"></td>
+</tr>
+<tr>
+<td><img src="/images/geometry/sphere-dark.jpg" alt="深色球" height="178" width="166"></td>
+<td><img src="/images/geometry/sphere-brass.jpg" alt="黄铜球" height="178" width="171"></td>
+</tr>
+</table>
 <div class="mc-orig-gap"></div>
 
 <div class="mc-orig-questions">

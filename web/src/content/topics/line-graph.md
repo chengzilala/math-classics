@@ -68,24 +68,24 @@ updated: "2026-12-17"
 <p>你记录下你家外面的气温，得到这些结果：</p>
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr style="text-align:center;">
-			<td colspan="4"><b><em>表：</em> <em>2 月 22 日的气温<br>
+<table class="mc-orig-center">
+<tr style="text-align:center;">
+<td colspan="4"><b><em>表：</em> <em>2 月 22 日的气温<br>
 </em></b></td>
-		</tr>
-		<tr style="text-align:center;">
-			<th scope="col" style="width:70px;">8:00</th>
-			<th scope="col" style="width:70px;">10:00</th>
-			<th scope="col" style="width:70px;">12:00</th>
-			<th scope="col" style="width:70px;">14:00</th>
-		</tr>
-		<tr style="text-align:center;">
-			<td>24°</td>
-			<td>32°</td>
-			<td>36°</td>
-			<td>29°</td>
-		</tr>
-	</table>
+</tr>
+<tr style="text-align:center;">
+<th scope="col" style="width:70px;">8:00</th>
+<th scope="col" style="width:70px;">10:00</th>
+<th scope="col" style="width:70px;">12:00</th>
+<th scope="col" style="width:70px;">14:00</th>
+</tr>
+<tr style="text-align:center;">
+<td>24°</td>
+<td>32°</td>
+<td>36°</td>
+<td>29°</td>
+</tr>
+</table>
 </div>
 
 <p>你想看看它是怎么上升和下降的，于是决定画一张折线图：</p>
@@ -104,33 +104,33 @@ updated: "2026-12-17"
 <p>或者你也可以自己动手画！</p>
 
 <div class="mc-orig-example">
-	<h3>例子：冰淇淋销售</h3>
+<h3>例子：冰淇淋销售</h3>
 
-	<div class="mc-orig-simple-table">
+<div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr style="text-align:center;">
-			<td colspan="7"><b> <em>表：</em> <em>冰淇淋销售</em></b></td>
-		</tr>
-		<tr style="text-align:center;">
-			<th scope="col" style="width:60px;">周一</th>
-			<th scope="col" style="width:60px;">周二</th>
-			<th scope="col" style="width:60px;">周三</th>
-			<th scope="col" style="width:60px;">周四</th>
-			<th scope="col" style="width:60px;">周五</th>
-			<th scope="col" style="width:60px;">周六</th>
-			<th scope="col" style="width:60px;">周日</th>
-		</tr>
-		<tr style="text-align:center;">
-			<td>$410</td>
-			<td>$440</td>
-			<td>$550</td>
-			<td>$420</td>
-			<td>$610</td>
-			<td>$790</td>
-			<td>$770</td>
-		</tr>
-	</table>
+<table class="mc-orig-center">
+<tr style="text-align:center;">
+<td colspan="7"><b> <em>表：</em> <em>冰淇淋销售</em></b></td>
+</tr>
+<tr style="text-align:center;">
+<th scope="col" style="width:60px;">周一</th>
+<th scope="col" style="width:60px;">周二</th>
+<th scope="col" style="width:60px;">周三</th>
+<th scope="col" style="width:60px;">周四</th>
+<th scope="col" style="width:60px;">周五</th>
+<th scope="col" style="width:60px;">周六</th>
+<th scope="col" style="width:60px;">周日</th>
+</tr>
+<tr style="text-align:center;">
+<td>$410</td>
+<td>$440</td>
+<td>$550</td>
+<td>$420</td>
+<td>$610</td>
+<td>$790</td>
+<td>$770</td>
+</tr>
+</table>
 </div>
 
 <p>我们让垂直刻度从 $0 到 $800，每隔 $200 画一个刻度标记</p>
@@ -148,10 +148,10 @@ updated: "2026-12-17"
 
 <p><b>重要！</b> 一定要有：</p>
 <ul>
-	<li>一个标题</li>
-	<li>带刻度标记和标签的垂直刻度</li>
-	<li>带刻度标记和标签的水平刻度</li>
-	<li>用线连起来的数据点</li>
+<li>一个标题</li>
+<li>带刻度标记和标签的垂直刻度</li>
+<li>带刻度标记和标签的水平刻度</li>
+<li>用线连起来的数据点</li>
 </ul>
 <div class="mc-orig-gap"></div>
 

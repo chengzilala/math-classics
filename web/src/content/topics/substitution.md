@@ -91,56 +91,56 @@ updated: "2026-12-16"
 
 <p>在代数里，「代入」的意思是：把数字放到字母的位置上：</p>
 <div class="mc-orig-simple-table" style="display:table; margin-left:auto; margin-right:auto;">
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td><img src="/images/style/right-arrow.gif" alt="右箭头" height="46" width="46"></td>
-			<td>当我们有：</td>
-			<td class="mc-orig-huge">x − 2</td>
-		</tr>
-		<tr>
-			<td><img src="/images/style/right-arrow.gif" alt="右箭头" height="46" width="46"></td>
-			<td>而且我们知道 <b>x=6</b>……</td>
-			<td><br>
+<table style="border: 0; margin:auto;">
+<tr>
+<td><img src="/images/style/right-arrow.gif" alt="右箭头" height="46" width="46"></td>
+<td>当我们有：</td>
+<td class="mc-orig-huge">x − 2</td>
+</tr>
+<tr>
+<td><img src="/images/style/right-arrow.gif" alt="右箭头" height="46" width="46"></td>
+<td>而且我们知道 <b>x=6</b>……</td>
+<td><br>
 </td>
-		</tr>
-		<tr>
-			<td><img src="/images/style/right-arrow.gif" alt="右箭头" height="46" width="46"></td>
-			<td>……那么我们可以把 6 <b>代入</b> <b>x</b> 的位置：&nbsp;</td>
-			<td class="mc-orig-huge">6 − 2 = 4</td>
-		</tr>
-	</table>
+</tr>
+<tr>
+<td><img src="/images/style/right-arrow.gif" alt="右箭头" height="46" width="46"></td>
+<td>……那么我们可以把 6 <b>代入</b> <b>x</b> 的位置：&nbsp;</td>
+<td class="mc-orig-huge">6 − 2 = 4</td>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-gap"></div>
 
 <div class="mc-orig-example">
-	<h3>例：当 x=2 时，<b><span class="mc-orig-f"><u>10</u><em>x</em></span> + 4</b> 是多少？</h3>
+<h3>例：当 x=2 时，<b><span class="mc-orig-f"><u>10</u><em>x</em></span> + 4</b> 是多少？</h3>
 
-	<p>把「2」放到「x」的位置上：</p>
-	<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>10</u><em><span class="mc-orig-hilite">2</span></em></span> + 4 = 5 + 4 = <b>9</b></p>
+<p>把「2」放到「x」的位置上：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>10</u><em><span class="mc-orig-hilite">2</span></em></span> + 4 = 5 + 4 = <b>9</b></p>
 </div>
 
 <div class="mc-orig-example">
-	<h3 class="mc-orig-larger">例：当 x=5 时，<b>x + <span class="mc-orig-f"><u>x</u><em>2</em></span></b> 是多少？</h3>
+<h3 class="mc-orig-larger">例：当 x=5 时，<b>x + <span class="mc-orig-f"><u>x</u><em>2</em></span></b> 是多少？</h3>
 
-	<p class="mc-orig-float-rt"><img src="/images/algebra/substitution.svg" alt="表达式 x + x/2，把 x 换成 5 后变成 5 + 5/2" height="130" width="167"><br></p>
-	<p>把「5」放到「x」的位置上：</p>
-	<p class="mc-orig-center mc-orig-large"><span class="mc-orig-hilite">5</span> + <span class="mc-orig-f"><u><span class="mc-orig-hilite">5</span></u><em>2</em></span> = 5 + 2.5 = <b>7.5</b></p>
+<p class="mc-orig-float-rt"><img src="/images/algebra/substitution.svg" alt="表达式 x + x/2，把 x 换成 5 后变成 5 + 5/2" height="130" width="167"><br></p>
+<p>把「5」放到「x」的位置上：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-hilite">5</span> + <span class="mc-orig-f"><u><span class="mc-orig-hilite">5</span></u><em>2</em></span> = 5 + 2.5 = <b>7.5</b></p>
 </div>
 
 <div class="mc-orig-example">
-	<h3>例：如果 x=3 且 y=4，那么 <b>x<sup>2</sup> + xy</b> 是多少？</h3>
+<h3>例：如果 x=3 且 y=4，那么 <b>x<sup>2</sup> + xy</b> 是多少？</h3>
 
-	<p>把「3」放到「x」的位置上，把「4」放到「y」的位置上：</p>
-	<p class="mc-orig-center mc-orig-large"><span class="mc-orig-hilite">3</span><sup>2</sup> + <span class="mc-orig-hilite">3</span>×<span class="mc-orig-hilite">4</span> = 3×3 + 12 = <b>21</b></p>
+<p>把「3」放到「x」的位置上，把「4」放到「y」的位置上：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-hilite">3</span><sup>2</sup> + <span class="mc-orig-hilite">3</span>×<span class="mc-orig-hilite">4</span> = 3×3 + 12 = <b>21</b></p>
 </div>
 
 <div class="mc-orig-example">
-	<h3>例：如果 x=3（但我们不知道「y」），那么 <b>x<sup>2</sup> + xy</b> 是多少？</h3>
+<h3>例：如果 x=3（但我们不知道「y」），那么 <b>x<sup>2</sup> + xy</b> 是多少？</h3>
 
-	<p>把「3」放到「x」的位置上：</p>
-	<p class="mc-orig-center mc-orig-large"><span class="mc-orig-hilite">3</span><sup>2</sup> + <span class="mc-orig-hilite">3</span>y = <b>9 + 3y</b></p>
-	<p class="mc-orig-center">（最多只能算到这里）</p>
+<p>把「3」放到「x」的位置上：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-hilite">3</span><sup>2</sup> + <span class="mc-orig-hilite">3</span>y = <b>9 + 3y</b></p>
+<p class="mc-orig-center">（最多只能算到这里）</p>
 </div>
 
 <div class="mc-orig-indent50px"></div>
@@ -155,62 +155,62 @@ updated: "2026-12-16"
 </div>
 
 <div class="mc-orig-example">
-	<h3>例：如果 x = <b>−2</b>，那么 <b>1 − x + x<sup>2</sup></b> 是多少？</h3>
+<h3>例：如果 x = <b>−2</b>，那么 <b>1 − x + x<sup>2</sup></b> 是多少？</h3>
 
-	<p>把「(−2)」放到「x」的位置上：</p>
-	<p class="mc-orig-center mc-orig-large"><span class="mc-orig-larger"><b>1 −</b> </span><span class="mc-orig-hilite"><b>(−2)</b></span><span class="mc-orig-larger"><b> +</b> </span><span class="mc-orig-hilite"><b>(−2)</b></span><span class="mc-orig-larger"><b><sup>2</sup></b></span> <span class="mc-orig-large">= 1 + 2 + 4 = 7</span></p>
+<p>把「(−2)」放到「x」的位置上：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-larger"><b>1 −</b> </span><span class="mc-orig-hilite"><b>(−2)</b></span><span class="mc-orig-larger"><b> +</b> </span><span class="mc-orig-hilite"><b>(−2)</b></span><span class="mc-orig-larger"><b><sup>2</sup></b></span> <span class="mc-orig-large">= 1 + 2 + 4 = 7</span></p>
 </div>
 
 <p>在上一个例子里：</p>
 <ul>
-	<li><b>− (−2)</b> 变成了 <b>+2</b></li>
-	<li><b>(−2)<sup>2</sup></b> 变成了 <b>+4</b></li>
+<li><b>− (−2)</b> 变成了 <b>+2</b></li>
+<li><b>(−2)<sup>2</sup></b> 变成了 <b>+4</b></li>
 </ul>
 <p>这是因为这些特殊规则：</p>
 
 <div class="mc-orig-simple-table" style="display:table; margin-left:auto; margin-right:auto;">
-	<table style="border-spacing: 3px;">
-		<tr>
-			<td>&nbsp;</td>
-			<th scope="col">规则</th>
-			<th scope="col" class="mc-orig-center"><a href="https://www.mathsisfun.com/positive-negative-integers.html" target="_blank" rel="noopener">加或<br>
+<table style="border-spacing: 3px;">
+<tr>
+<td>&nbsp;</td>
+<th scope="col">规则</th>
+<th scope="col" class="mc-orig-center"><a href="https://www.mathsisfun.com/positive-negative-integers.html" target="_blank" rel="noopener">加或<br>
 减</a></th>
-			<th scope="col" class="mc-orig-center">&nbsp;</th>
-			<th scope="col" class="mc-orig-center"><a href="https://www.mathsisfun.com/multiplying-negatives.html" target="_blank" rel="noopener">乘或<br>
+<th scope="col" class="mc-orig-center">&nbsp;</th>
+<th scope="col" class="mc-orig-center"><a href="https://www.mathsisfun.com/multiplying-negatives.html" target="_blank" rel="noopener">乘或<br>
 除</a></th>
-		</tr>
-		<tr>
-			<td rowspan="2"><img src="/images/style/plus.gif" alt="加号" height="44" width="43"></td>
-			<td rowspan="2">两个相同的符号变成<b>正号</b></td>
-			<td class="mc-orig-center">3+(+2) = 3<b> +</b> 2 = 5</td>
-			<td class="mc-orig-center">&nbsp;</td>
-			<td class="mc-orig-center">3 × 2 = 6</td>
-		</tr>
-		<tr>
-			<td class="mc-orig-center">6−(−3) = 6<b> +</b> 3 = 9</td>
-			<td class="mc-orig-center">&nbsp;</td>
-			<td class="mc-orig-center">(−3) × (−2) = 6</td>
-		</tr>
-		<tr>
-			<td>&nbsp;</td>
-			<td>&nbsp;</td>
-			<td class="mc-orig-center">&nbsp;</td>
-			<td class="mc-orig-center">&nbsp;</td>
-			<td class="mc-orig-center">&nbsp;</td>
-		</tr>
-		<tr>
-			<td rowspan="2"><img src="/images/style/minus.gif" alt="减号" height="44" width="44"></td>
-			<td rowspan="2">两个不同的符号变成<b>负号</b> &nbsp;</td>
-			<td class="mc-orig-center">7+(−2) = 7 <b>−</b> 2 = 5</td>
-			<td class="mc-orig-center">&nbsp;</td>
-			<td class="mc-orig-center">3 × (−2) = −6</td>
-		</tr>
-		<tr>
-			<td class="mc-orig-center">8−(+2) = 8 <b>−</b> 2 = 6</td>
-			<td class="mc-orig-center">&nbsp;</td>
-			<td class="mc-orig-center">(−3) × 2 = −6</td>
-		</tr>
-	</table>
+</tr>
+<tr>
+<td rowspan="2"><img src="/images/style/plus.gif" alt="加号" height="44" width="43"></td>
+<td rowspan="2">两个相同的符号变成<b>正号</b></td>
+<td class="mc-orig-center">3+(+2) = 3<b> +</b> 2 = 5</td>
+<td class="mc-orig-center">&nbsp;</td>
+<td class="mc-orig-center">3 × 2 = 6</td>
+</tr>
+<tr>
+<td class="mc-orig-center">6−(−3) = 6<b> +</b> 3 = 9</td>
+<td class="mc-orig-center">&nbsp;</td>
+<td class="mc-orig-center">(−3) × (−2) = 6</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td class="mc-orig-center">&nbsp;</td>
+<td class="mc-orig-center">&nbsp;</td>
+<td class="mc-orig-center">&nbsp;</td>
+</tr>
+<tr>
+<td rowspan="2"><img src="/images/style/minus.gif" alt="减号" height="44" width="44"></td>
+<td rowspan="2">两个不同的符号变成<b>负号</b> &nbsp;</td>
+<td class="mc-orig-center">7+(−2) = 7 <b>−</b> 2 = 5</td>
+<td class="mc-orig-center">&nbsp;</td>
+<td class="mc-orig-center">3 × (−2) = −6</td>
+</tr>
+<tr>
+<td class="mc-orig-center">8−(+2) = 8 <b>−</b> 2 = 6</td>
+<td class="mc-orig-center">&nbsp;</td>
+<td class="mc-orig-center">(−3) × 2 = −6</td>
+</tr>
+</table>
 </div>
 <div class="mc-orig-gap"></div>
 <div class="mc-orig-gap"></div>

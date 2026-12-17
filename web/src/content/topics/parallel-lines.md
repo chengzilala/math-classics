@@ -124,55 +124,55 @@ updated: "2026-12-17"
 <div class="mc-orig-box-row">
 <div class="mc-orig-box" style="min-width: 200px;">
 
-	<table style="border: 0; margin: auto; min-width: 300px;">
-		<tr>
-			<td>
+<table style="border: 0; margin: auto; min-width: 300px;">
+<tr>
+<td>
 
-	<table style="border: 0;">
-		<tr style="text-align: center;">
-			<td class="mc-orig-larger">只要有一组……</td>
-			<td><i>例子：<br>
+<table style="border: 0;">
+<tr style="text-align: center;">
+<td class="mc-orig-larger">只要有一组……</td>
+<td><i>例子：<br>
 （见右图）</i></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td><a href="https://www.mathsisfun.com/geometry/corresponding-angles.html" target="_blank" rel="noopener">同位角</a>相等</td>
-			<td><i>a = e</i></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>或</td>
-			<td>&nbsp;</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td><a href="https://www.mathsisfun.com/geometry/alternate-interior-angles.html" target="_blank" rel="noopener">内错角</a>相等</td>
-			<td><i>c = f</i></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>或</td>
-			<td>&nbsp;</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td><a href="https://www.mathsisfun.com/geometry/alternate-exterior-angles.html" target="_blank" rel="noopener">外错角</a>相等</td>
-			<td><i>b = g</i></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>或</td>
-			<td>&nbsp;</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td><a href="https://www.mathsisfun.com/geometry/consecutive-interior-angles.html" target="_blank" rel="noopener">同旁内角</a>相加等于 180&deg;</td>
-			<td><i>d + f = 180&deg;</i></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td class="mc-orig-larger">&nbsp;</td>
-			<td>&nbsp;</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td colspan="2" class="mc-orig-larger">……那么这两条直线就<b>平行</b></td>
-		</tr>
-	</table></td>
-			<td></td>
-		</tr>
-	</table>
+</tr>
+<tr style="text-align: center;">
+<td><a href="https://www.mathsisfun.com/geometry/corresponding-angles.html" target="_blank" rel="noopener">同位角</a>相等</td>
+<td><i>a = e</i></td>
+</tr>
+<tr style="text-align: center;">
+<td>或</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td><a href="https://www.mathsisfun.com/geometry/alternate-interior-angles.html" target="_blank" rel="noopener">内错角</a>相等</td>
+<td><i>c = f</i></td>
+</tr>
+<tr style="text-align: center;">
+<td>或</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td><a href="https://www.mathsisfun.com/geometry/alternate-exterior-angles.html" target="_blank" rel="noopener">外错角</a>相等</td>
+<td><i>b = g</i></td>
+</tr>
+<tr style="text-align: center;">
+<td>或</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td><a href="https://www.mathsisfun.com/geometry/consecutive-interior-angles.html" target="_blank" rel="noopener">同旁内角</a>相加等于 180&deg;</td>
+<td><i>d + f = 180&deg;</i></td>
+</tr>
+<tr style="text-align: center;">
+<td class="mc-orig-larger">&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td colspan="2" class="mc-orig-larger">……那么这两条直线就<b>平行</b></td>
+</tr>
+</table></td>
+<td></td>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-box" style="align-self: flex-start;"><img src="/images/geometry/parallel-lines-pair.svg" alt="平行线被截线所截，各角标为 a 到 h，方便对比" height="208" width="169"></div>
@@ -182,20 +182,20 @@ updated: "2026-12-17"
 
 <div class="mc-orig-beach">
 
-	<table style="border: 0; margin: auto;">
-		<tr>
-			<td style="text-align: right;">这两条直线<b>是</b>平行的，因为有一对<a href="https://www.mathsisfun.com/geometry/corresponding-angles.html" target="_blank" rel="noopener">同位角</a>相等。</td>
-			<td style="width: 220px;"><img src="/images/geometry/parallel-angle-example3.gif" alt="两条平行线被截线所截，相等的同位角都是 110 度" style="border: 3px solid aqua; border-radius: 3px; background-color: aqua;" height="200" width="219"></td>
-		</tr>
-		<tr>
-			<td style="text-align: right;"><img src="/images/geometry/parallel-angle-example2.gif" alt="两条不平行的直线，同旁内角为 81 度和 101 度" style="border: 3px solid aqua; border-radius: 3px; background-color: aqua;" height="199" width="200"></td>
-			<td style="width: 220px;">这两条直线<b>不是</b>平行的，因为一对<a href="https://www.mathsisfun.com/geometry/consecutive-interior-angles.html" target="_blank" rel="noopener">同旁内角</a>相加不等于 180&deg;（81&deg; + 101&deg; = 182&deg;）</td>
-		</tr>
-		<tr>
-			<td style="text-align: right;">这两条直线<b>是</b>平行的，因为一对<a href="https://www.mathsisfun.com/geometry/alternate-interior-angles.html" target="_blank" rel="noopener">内错角</a>相等</td>
-			<td style="width: 220px;"><img src="/images/geometry/parallel-angle-example1.gif" alt="两条平行线，相等的内错角都是 70 度" style="border: 3px solid aqua; border-radius: 3px; background-color: aqua;" height="200" width="220"></td>
-		</tr>
-	</table>
+<table style="border: 0; margin: auto;">
+<tr>
+<td style="text-align: right;">这两条直线<b>是</b>平行的，因为有一对<a href="https://www.mathsisfun.com/geometry/corresponding-angles.html" target="_blank" rel="noopener">同位角</a>相等。</td>
+<td style="width: 220px;"><img src="/images/geometry/parallel-angle-example3.gif" alt="两条平行线被截线所截，相等的同位角都是 110 度" style="border: 3px solid aqua; border-radius: 3px; background-color: aqua;" height="200" width="219"></td>
+</tr>
+<tr>
+<td style="text-align: right;"><img src="/images/geometry/parallel-angle-example2.gif" alt="两条不平行的直线，同旁内角为 81 度和 101 度" style="border: 3px solid aqua; border-radius: 3px; background-color: aqua;" height="199" width="200"></td>
+<td style="width: 220px;">这两条直线<b>不是</b>平行的，因为一对<a href="https://www.mathsisfun.com/geometry/consecutive-interior-angles.html" target="_blank" rel="noopener">同旁内角</a>相加不等于 180&deg;（81&deg; + 101&deg; = 182&deg;）</td>
+</tr>
+<tr>
+<td style="text-align: right;">这两条直线<b>是</b>平行的，因为一对<a href="https://www.mathsisfun.com/geometry/alternate-interior-angles.html" target="_blank" rel="noopener">内错角</a>相等</td>
+<td style="width: 220px;"><img src="/images/geometry/parallel-angle-example1.gif" alt="两条平行线，相等的内错角都是 70 度" style="border: 3px solid aqua; border-radius: 3px; background-color: aqua;" height="200" width="220"></td>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-gap"></div>

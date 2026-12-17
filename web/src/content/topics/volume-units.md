@@ -75,8 +75,8 @@ updated: "2026-12-17"
 <p>体积是物体占据的三维空间的大小。</p>
 <p>最常用的两种体积单位是：</p>
 <ul>
-	<li><b>毫升</b></li>
-	<li><b>升</b></li>
+<li><b>毫升</b></li>
+<li><b>升</b></li>
 </ul>
 <div class="mc-orig-gap"></div><img src="/images/measure/1milliliter.jpg" alt="一茶匙里的 1 毫升牛奶" class="mc-orig-float-lt" height="133" width="200">
 <p>1 <b>毫升</b>是很少的一点液体。</p>
@@ -87,22 +87,22 @@ updated: "2026-12-17"
 <div class="mc-orig-gap"></div>
 <p>收集 20 滴水，大约就是 1 毫升：</p>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td style="text-align:center;"><span class="mc-orig-large">20 滴水 </span></td>
-			<td style="text-align:center;"><span class="mc-orig-large"><img src="/images/measure/droplet.jpg" alt="水滴" height="112" width="100"></span></td>
-			<td style="text-align:center;"><span class="mc-orig-large">大约是 1 毫升</span></td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr>
+<td style="text-align:center;"><span class="mc-orig-large">20 滴水 </span></td>
+<td style="text-align:center;"><span class="mc-orig-large"><img src="/images/measure/droplet.jpg" alt="水滴" height="112" width="100"></span></td>
+<td style="text-align:center;"><span class="mc-orig-large">大约是 1 毫升</span></td>
+</tr>
+</table>
 <p>而一茶匙大约能装 <b>五</b>毫升：</p>
 
-	<table style="border: 0; margin:auto;">
-		<tr style="text-align:center;">
-			<td><span class="mc-orig-large">1 茶匙液体 </span></td>
-			<td><span class="mc-orig-large"><img src="/images/measure/teaspoonful.jpg" alt="一茶匙" height="80" width="151"></span></td>
-			<td><span class="mc-orig-large">大约是 5 毫升</span></td>
-		</tr>
-	</table><br>
+<table style="border: 0; margin:auto;">
+<tr style="text-align:center;">
+<td><span class="mc-orig-large">1 茶匙液体 </span></td>
+<td><span class="mc-orig-large"><img src="/images/measure/teaspoonful.jpg" alt="一茶匙" height="80" width="151"></span></td>
+<td><span class="mc-orig-large">大约是 5 毫升</span></td>
+</tr>
+</table><br>
 
 <h3><img src="/images/measure/150ml.jpg" alt="量杯里牛奶在 150 mL 刻度处" class="mc-orig-float-lt" height="216" width="138"></h3>
 
@@ -138,23 +138,23 @@ updated: "2026-12-17"
 <p>升通常简写成 <span class="mc-orig-large">L</span>，所以“3 L”就是“3 升”（有些人用小写 <b>l</b>，但那样太像 <b>1</b> 了）。</p>
 <p>牛奶、汽水和其他饮料常按升来卖。</p>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td><img src="/images/measure/1ltr-cube.jpg" alt="边长 10 cm 的正方体等于 1 升" height="200" width="185"></td>
-			<td>
+<table style="border: 0; margin:auto;">
+<tr>
+<td><img src="/images/measure/1ltr-cube.jpg" alt="边长 10 cm 的正方体等于 1 升" height="200" width="185"></td>
+<td>
 <p>每条边都是 0.1 米（10 cm 或 100 mm）的正方体<br>
 能装 1 升，</p></td>
-			<td>&nbsp;</td>
-		</tr>
-	</table>
+<td>&nbsp;</td>
+</tr>
+</table>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td>
+<table style="border: 0; margin:auto;">
+<tr>
+<td>
 <p>而 1 毫米厚的 1 平方米薄层也正好装 1 升。</p></td>
-			<td style="min-width: 200px;"><img src="/images/measure/1ltr-m2.svg" alt="1 升 = 1m × 1m × 1mm" height="78" width="222"></td>
-		</tr>
-	</table>
+<td style="min-width: 200px;"><img src="/images/measure/1ltr-m2.svg" alt="1 升 = 1m × 1m × 1mm" height="78" width="222"></td>
+</tr>
+</table>
 <p>下次去商店时，花一分钟<b>看看标签</b>，看看每个容器里有多少升（或毫升）！</p>
 
 <h2>其他体积单位</h2>
@@ -222,15 +222,15 @@ updated: "2026-12-17"
 
 <p>1 <b>升</b>（L）是：</p>
 <ul>
-	<li>比 1 夸脱（美制单位）多一点</li>
-	<li>大约是一瓶运动饮料的量</li>
-	<li>非常接近 1 千克水的体积</li>
+<li>比 1 夸脱（美制单位）多一点</li>
+<li>大约是一瓶运动饮料的量</li>
+<li>非常接近 1 千克水的体积</li>
 </ul>
 <p>1 <b>毫升</b>（mL）是</p>
 <ul>
-	<li>大约一颗葡萄那么大</li>
-	<li>五分之一茶匙</li>
-	<li>正好 1 立方厘米（1 cc）</li>
+<li>大约一颗葡萄那么大</li>
+<li>五分之一茶匙</li>
+<li>正好 1 立方厘米（1 cc）</li>
 </ul>
 <p class="mc-orig-center"><img src="/images/measure/rice.jpg" alt="一把米" height="135" width="180"><br>
 <i>“一把”（不是精确的度量！）大约是 40 mL</i></p>
@@ -242,40 +242,40 @@ updated: "2026-12-17"
 
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr>
-			<th scope="col">单位</th>
-			<th scope="col">缩写</th>
-			<th scope="col">比较</th>
-		</tr>
-		<tr>
-			<td>立方毫米</td>
-			<td>mm<sup>3</sup></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>毫升，或<br>
+<table class="mc-orig-center">
+<tr>
+<th scope="col">单位</th>
+<th scope="col">缩写</th>
+<th scope="col">比较</th>
+</tr>
+<tr>
+<td>立方毫米</td>
+<td>mm<sup>3</sup></td>
+<td></td>
+</tr>
+<tr>
+<td>毫升，或<br>
 立方厘米</td>
-			<td>mL<br>
+<td>mL<br>
 cm<sup>3</sup>（cc）</td>
-			<td>1 mL = 1,000 mm<sup>3</sup></td>
-		</tr>
-		<tr>
-			<td>升</td>
-			<td>L</td>
-			<td>1 L = 1,000 mL</td>
-		</tr>
-		<tr>
-			<td>立方米</td>
-			<td>m<sup>3</sup></td>
-			<td>1 m<sup>3</sup> = 1,000 L</td>
-		</tr>
-		<tr>
-			<td>兆升</td>
-			<td>ML</td>
-			<td>1 ML = 1,000 m<sup>3</sup></td>
-		</tr>
-	</table>
+<td>1 mL = 1,000 mm<sup>3</sup></td>
+</tr>
+<tr>
+<td>升</td>
+<td>L</td>
+<td>1 L = 1,000 mL</td>
+</tr>
+<tr>
+<td>立方米</td>
+<td>m<sup>3</sup></td>
+<td>1 m<sup>3</sup> = 1,000 L</td>
+</tr>
+<tr>
+<td>兆升</td>
+<td>ML</td>
+<td>1 ML = 1,000 m<sup>3</sup></td>
+</tr>
+</table>
 
 </div>
 

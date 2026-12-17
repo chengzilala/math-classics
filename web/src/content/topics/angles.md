@@ -89,37 +89,37 @@ updated: "2026-12-17"
 <p class="mc-orig-center"><img src="/images/geometry/angle-types.svg" alt="角的类型" height="83" width="527"></p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin: auto;">
-		<tr>
-			<th scope="col">角的类型</th>
-			<th scope="col">说明</th>
-		</tr>
-		<tr>
-			<td><a href="https://www.mathsisfun.com/acute.html" target="_blank" rel="noopener">锐角</a></td>
-			<td>小于 90°</td>
-		</tr>
-		<tr>
-			<td><a href="https://www.mathsisfun.com/rightangle.html" target="_blank" rel="noopener">直角</a></td>
-			<td>正好 90°</td>
-		</tr>
-		<tr>
-			<td><a href="https://www.mathsisfun.com/obtuse.html" target="_blank" rel="noopener">钝角</a></td>
-			<td>大于 90° 但<br>
+<table style="border: 0; margin: auto;">
+<tr>
+<th scope="col">角的类型</th>
+<th scope="col">说明</th>
+</tr>
+<tr>
+<td><a href="https://www.mathsisfun.com/acute.html" target="_blank" rel="noopener">锐角</a></td>
+<td>小于 90°</td>
+</tr>
+<tr>
+<td><a href="https://www.mathsisfun.com/rightangle.html" target="_blank" rel="noopener">直角</a></td>
+<td>正好 90°</td>
+</tr>
+<tr>
+<td><a href="https://www.mathsisfun.com/obtuse.html" target="_blank" rel="noopener">钝角</a></td>
+<td>大于 90° 但<br>
 小于 180°</td>
-		</tr>
-		<tr>
-			<td><a href="https://www.mathsisfun.com/geometry/straight-angle.html" target="_blank" rel="noopener">平角</a></td>
-			<td>正好 180°</td>
-		</tr>
-		<tr>
-			<td><a href="https://www.mathsisfun.com/reflex.html" target="_blank" rel="noopener">优角</a></td>
-			<td>大于 180°</td>
-		</tr>
-		<tr>
-			<td><a href="https://www.mathsisfun.com/geometry/full-rotation.html" target="_blank" rel="noopener">周角</a></td>
-			<td>正好 360°</td>
-		</tr>
-	</table>
+</tr>
+<tr>
+<td><a href="https://www.mathsisfun.com/geometry/straight-angle.html" target="_blank" rel="noopener">平角</a></td>
+<td>正好 180°</td>
+</tr>
+<tr>
+<td><a href="https://www.mathsisfun.com/reflex.html" target="_blank" rel="noopener">优角</a></td>
+<td>大于 180°</td>
+</tr>
+<tr>
+<td><a href="https://www.mathsisfun.com/geometry/full-rotation.html" target="_blank" rel="noopener">周角</a></td>
+<td>正好 360°</td>
+</tr>
+</table>
 </div>
 
 <p>动手试一试：</p>
@@ -131,17 +131,17 @@ updated: "2026-12-17"
 
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin: auto;">
-		<tr>
-			<td>
+<table style="border: 0; margin: auto;">
+<tr>
+<td>
 
 <h3>一张图看懂</h3>
 
 <p>这张图可能更容易记住：</p>
 <p>另外：<b>锐角（Acute）、钝角（Obtuse）</b>和<b>优角（Reflex）</b>是按字母顺序排列的。</p></td>
-			<td><img src="/images/geometry/angle-types-together.svg" alt="各种角放在一张图里" height="174" width="193"></td>
-		</tr>
-	</table>
+<td><img src="/images/geometry/angle-types-together.svg" alt="各种角放在一张图里" height="174" width="193"></td>
+</tr>
+</table>
 </div>
 
 <p class="mc-orig-center"><img src="/images/geometry/acute-text.svg" alt="acute" height="83" width="204"><br>
@@ -149,15 +149,15 @@ updated: "2026-12-17"
 
 <h2>注意你量的是哪个角</h2>
 
-	<table style="border: 0; margin: auto;">
-		<tr style="text-align: center;">
-			<td><img src="/images/geometry/angle-obtuse-vs-reflex.svg" alt="钝角和优角的对比" height="141" width="167"></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>较小的那个角是<b>钝角</b>，<br>
+<table style="border: 0; margin: auto;">
+<tr style="text-align: center;">
+<td><img src="/images/geometry/angle-obtuse-vs-reflex.svg" alt="钝角和优角的对比" height="141" width="167"></td>
+</tr>
+<tr style="text-align: center;">
+<td>较小的那个角是<b>钝角</b>，<br>
 但较大的那个角是<b>优角</b></td>
-		</tr>
-	</table>
+</tr>
+</table>
 
 <p>所以给角命名时，一定要弄清楚<b>问的是哪一个角</b>！</p>
 
@@ -165,15 +165,15 @@ updated: "2026-12-17"
 
 <p>从一条线开始量角时：</p>
 <ul>
-	<li><b>正</b>角沿<a href="https://www.mathsisfun.com/geometry/clockwise-counterclockwise.html" target="_blank" rel="noopener">逆时针</a>方向转（和钟表指针转动的方向相反）</li>
-	<li><b>负</b>角沿顺时针方向转</li>
+<li><b>正</b>角沿<a href="https://www.mathsisfun.com/geometry/clockwise-counterclockwise.html" target="_blank" rel="noopener">逆时针</a>方向转（和钟表指针转动的方向相反）</li>
+<li><b>负</b>角沿顺时针方向转</li>
 </ul>
 <p class="mc-orig-center"><img src="/images/geometry/positive-negative-angle.svg" alt="正角和负角" height="126" width="285"></p>
 
 <div class="mc-orig-example">
-	<h3>例子：−67°</h3>
+<h3>例子：−67°</h3>
 
-	<p class="mc-orig-center"><img src="/images/geometry/negative-67-angle.svg" alt="负 67 度" height="84" width="111"></p>
+<p class="mc-orig-center"><img src="/images/geometry/negative-67-angle.svg" alt="负 67 度" height="84" width="111"></p>
 </div>
 
 <div class="mc-orig-gap"></div>

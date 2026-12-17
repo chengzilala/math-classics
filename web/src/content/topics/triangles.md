@@ -102,43 +102,43 @@ updated: "2026-12-17"
 可以有 <b>3</b> 条、<b>2</b> 条或<b>没有</b>相等的边／角：</p>
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center" style="border-spacing: 5px;" border="1">
-		<tr>
-			<td style="text-align: center;"><img src="/images/geometry/triangle-equilateral.svg" alt="等边三角形" height="96" width="111"></td>
-			<td>
+<table class="mc-orig-center" style="border-spacing: 5px;" border="1">
+<tr>
+<td style="text-align: center;"><img src="/images/geometry/triangle-equilateral.svg" alt="等边三角形" height="96" width="111"></td>
+<td>
 
 <h3>等边三角形</h3>
 
 <p><b>三条</b>边相等<br>
 <b>三个</b>角相等，总是 60°</p></td>
-		</tr>
-		<tr>
-			<td style="text-align: center;"><img src="/images/geometry/triangle-isosceles.svg" alt="等腰三角形" height="111" width="98"></td>
-			<td>
+</tr>
+<tr>
+<td style="text-align: center;"><img src="/images/geometry/triangle-isosceles.svg" alt="等腰三角形" height="111" width="98"></td>
+<td>
 
 <h3>等腰三角形</h3>
 
 <p><b>两条</b>边相等<br>
 <b>两个</b>角相等</p></td>
-		</tr>
-		<tr>
-			<td style="text-align: center;"><img src="/images/geometry/triangle-scalene.svg" alt="不等边三角形" height="61" width="106"></td>
-			<td>
+</tr>
+<tr>
+<td style="text-align: center;"><img src="/images/geometry/triangle-scalene.svg" alt="不等边三角形" height="61" width="106"></td>
+<td>
 
 <h3>不等边三角形</h3>
 
 <p><b>没有</b>相等的边<br>
 <b>没有</b>相等的角</p></td>
-		</tr>
-	</table><br>
+</tr>
+</table><br>
 
 </div>
 
 <p><b>怎么记？</b>按字母顺序，它们分别对应 3、2、0：</p>
 <ul class="mc-orig-disc">
-	<li><b>等边（Equilateral）</b>：<b>“equal”</b>-lateral（lateral 的意思是边），所以三条边都<b>相等</b></li>
-	<li><b>等腰（Isosceles）</b>：意思是“两条腿相等”，我们有<b>两条腿</b>，对吧？另外 i<b>SOS</b>celes 有两条相等的<b>“S</b> 边”，中间连着一条<b>“O</b> 边”（odd，单独的边）</li>
-	<li><b>不等边（Scalene）</b>：意思是“不均匀”或“奇怪”，所以没有相等的边</li>
+<li><b>等边（Equilateral）</b>：<b>“equal”</b>-lateral（lateral 的意思是边），所以三条边都<b>相等</b></li>
+<li><b>等腰（Isosceles）</b>：意思是“两条腿相等”，我们有<b>两条腿</b>，对吧？另外 i<b>SOS</b>celes 有两条相等的<b>“S</b> 边”，中间连着一条<b>“O</b> 边”（odd，单独的边）</li>
+<li><b>不等边（Scalene）</b>：意思是“不均匀”或“奇怪”，所以没有相等的边</li>
 </ul>
 
 <h2>是什么类型的角？</h2>
@@ -146,32 +146,32 @@ updated: "2026-12-17"
 <p>三角形也可以按里面<b>角的类型</b>来命名<i>：</i></p>
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center" style="border-spacing: 5px;" border="1">
-		<tr>
-			<td><img src="/images/geometry/triangle-acute.svg" alt="锐角三角形" height="66" width="108"></td>
-			<td>
+<table class="mc-orig-center" style="border-spacing: 5px;" border="1">
+<tr>
+<td><img src="/images/geometry/triangle-acute.svg" alt="锐角三角形" height="66" width="108"></td>
+<td>
 
 <h3>锐角三角形</h3>
 
 <p>所有角都小于 90°</p></td>
-		</tr>
-		<tr>
-			<td><img src="/images/geometry/triangle-right.svg" alt="直角三角形" height="66" width="108"></td>
-			<td>
+</tr>
+<tr>
+<td><img src="/images/geometry/triangle-right.svg" alt="直角三角形" height="66" width="108"></td>
+<td>
 
 <h3>直角三角形</h3>
 
 <p>有一个直角（90°）</p></td>
-		</tr>
-		<tr>
-			<td><img src="/images/geometry/triangle-obtuse.svg" alt="钝角三角形" height="67" width="116"></td>
-			<td>
+</tr>
+<tr>
+<td><img src="/images/geometry/triangle-obtuse.svg" alt="钝角三角形" height="67" width="116"></td>
+<td>
 
 <h3>钝角三角形</h3>
 
 <p>有一个角大于 90°</p></td>
-		</tr>
-	</table><br>
+</tr>
+</table><br>
 
 </div>
 
@@ -179,18 +179,18 @@ updated: "2026-12-17"
 
 <div class="mc-orig-beach">
 
-	<table class="mc-orig-center" style="border-spacing: 5px;" border="1">
-		<tr>
-			<td><img src="/images/geometry/triangle-right-isosceles.svg" alt="直角等腰三角形" height="95" width="95"></td>
-			<td>
+<table class="mc-orig-center" style="border-spacing: 5px;" border="1">
+<tr>
+<td><img src="/images/geometry/triangle-right-isosceles.svg" alt="直角等腰三角形" height="95" width="95"></td>
+<td>
 
 <h3>直角等腰三角形</h3>
 
 <p>有一个直角（90°），还有两个相等的角<br>
 <br>
 你能猜到这两个相等的角是多少度吗？</p></td>
-		</tr>
-	</table>
+</tr>
+</table>
 </div>
 
 <h2>动手玩一玩……</h2>
@@ -217,19 +217,19 @@ updated: "2026-12-17"
 <div class="mc-orig-gap"></div><span class="mc-orig-float-rt"><img src="/images/geometry/triangle-b-h.svg" alt="底为 b、高为 h 的三角形" height="137" width="177"></span>
 <p>面积是<b>底乘以高的一半</b>。</p>
 <ul>
-	<li>“b” 是沿着底边的长度</li>
-	<li>“h” 是高（与底边成直角量出来的高度）</li>
+<li>“b” 是沿着底边的长度</li>
+<li>“h” 是高（与底边成直角量出来的高度）</li>
 </ul>
 <p class="mc-orig-center mc-orig-large">面积 <em>=</em> ½ × b × h</p>
 <p>这个公式对所有三角形都适用。</p>
 <p>注意：这个公式还有一种更简单的写法 <b class="mc-orig-large">bh/2</b></p>
 
 <div class="mc-orig-example">
-	<h3>例子：这个三角形的面积是多少？</h3>
+<h3>例子：这个三角形的面积是多少？</h3>
 
-	<p class="mc-orig-center"><img src="/images/geometry/triangle-area-example.svg" alt="高为 12、底为 20 的三角形" height="135" width="217"></p>
-	<p class="mc-orig-center"><i>（注意：12 是<b>高</b>，不是左边的长度）</i></p>
-	<div class="mc-orig-gap"></div>
+<p class="mc-orig-center"><img src="/images/geometry/triangle-area-example.svg" alt="高为 12、底为 20 的三角形" height="135" width="217"></p>
+<p class="mc-orig-center"><i>（注意：12 是<b>高</b>，不是左边的长度）</i></p>
+<div class="mc-orig-gap"></div>
 
 <p class="mc-orig-center">高 <em>=</em> h <em>=</em> 12</p>
 <p class="mc-orig-center">底 <em>=</em> b <em>=</em> 20</p>

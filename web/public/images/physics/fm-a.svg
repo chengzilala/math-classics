@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="304.16116"
+   height="127.36787"
+   version="1.1"
+   id="svg114784"
+   sodipodi:docname="fm-a.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview114786"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="2.0626524"
+     inkscape:cx="138.89883"
+     inkscape:cy="71.509868"
+     inkscape:window-width="1422"
+     inkscape:window-height="719"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg114784" />
+  <defs
+     id="defs114760">
+    <marker
+       id="id2"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="fill:#204a87;stroke:#204a87;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path114754" />
+    </marker>
+    <marker
+       id="id1"
+       style="overflow:visible"
+       orient="auto">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="fill:#ff6600;stroke:#ff6600;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path114757" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id1595"
+       inkscape:stockid="id1595">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="fill:#a51d2d;fill-opacity:1;stroke:#a51d2d;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path114964" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       id="id25744"
+       inkscape:stockid="id25744">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="fill:#204a87;fill-opacity:1;stroke:#204a87;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path114967" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       inkscape:stockid="id257444027"
+       id="id257444027">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="fill:#3071d8;fill-opacity:1;stroke:#3071d8;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path35900" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       orient="auto"
+       inkscape:stockid="id15957187"
+       id="id15957187">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="fill:#ff4141;fill-opacity:1;stroke:#ff4141;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path35984" />
+    </marker>
+  </defs>
+  <text
+     x="35.590626"
+     y="60.47744"
+     style="color:#000000;font-weight:bold;font-size:45.4px;font-family:Arial;overflow:visible;fill:#3071d8;stroke-width:3.09px"
+     id="text114762">F</text>
+  <text
+     x="32.090626"
+     y="103.07744"
+     style="color:#000000;font-size:45.4px;font-family:Arial;overflow:visible;fill:#ff4141;stroke-width:3.09px"
+     id="text114764">m</text>
+  <text
+     x="170.19063"
+     y="80.377441"
+     style="color:#000000;font-weight:bold;font-size:45.4px;font-family:Arial;overflow:visible;fill:#f5c211;stroke-width:3.09px"
+     id="text114766">a</text>
+  <path
+     style="fill:none;stroke:#f5c211;stroke-width:2.27"
+     d="m 23.590625,68.277442 c 1.8,0 57.2,0 57.2,0"
+     id="path114768" />
+  <text
+     x="111.29063"
+     y="84.97744"
+     style="color:#000000;font-size:45.4px;font-family:Arial;overflow:visible;fill:#f5c211;stroke-width:3.09px"
+     id="text114770">=</text>
+  <text
+     x="-0.609375"
+     y="14.377441"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.5px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#3071d8;stroke-width:3.09px"
+     id="text114772">more force</text>
+  <text
+     x="-0.20937502"
+     y="127.17744"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.5px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#ff4141;stroke:none;stroke-width:3.09px"
+     id="text114774">more mass</text>
+  <text
+     x="144.59062"
+     y="14.377441"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.5px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#3071d8;stroke-width:3.09px"
+     id="text114776">more acceleration</text>
+  <text
+     x="144.29063"
+     y="127.17744"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.5px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#ff4141;stroke:none;stroke-width:3.09px"
+     id="text114778">less acceleration</text>
+  <path
+     style="fill:none;fill-opacity:0;stroke:#ff4141;stroke-width:1.12334px;marker-end:url(#id15957187)"
+     d="m 101.05512,121.57744 h 32.8"
+     id="path114780" />
+  <path
+     style="fill:none;fill-opacity:0;stroke:#3071d8;stroke-width:1.0994px;marker-end:url(#id257444027)"
+     d="m 102.50955,9.3774418 h 31.41659"
+     id="path114782" />
+</svg>

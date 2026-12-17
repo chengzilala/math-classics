@@ -105,23 +105,23 @@ B 是“顶点”</span></p>
 <div class="mc-mif-widget" data-mif-widget="geom-circle-inscribe2"></div>
 
 <div class="mc-orig-example">
-	<h3>例子：∠POQ 是多少度？（O 是圆心）</h3>
+<h3>例子：∠POQ 是多少度？（O 是圆心）</h3>
 
-	<p class="mc-orig-center"><img src="/images/geometry/inscribed-angle-ex1.svg" alt="圆中圆周角 PRQ 为 62 度，O 是圆心，要求圆心角 POQ" height="155" width="167"></p>
-	<p>∠POQ = 2 × ∠PRQ = 2 × 62° = <b>124°</b></p>
+<p class="mc-orig-center"><img src="/images/geometry/inscribed-angle-ex1.svg" alt="圆中圆周角 PRQ 为 62 度，O 是圆心，要求圆心角 POQ" height="155" width="167"></p>
+<p>∠POQ = 2 × ∠PRQ = 2 × 62° = <b>124°</b></p>
 </div>
 
 <div class="mc-orig-example">
-	<h3>例子：∠CBX 是多少度？</h3>
+<h3>例子：∠CBX 是多少度？</h3>
 
-	<p class="mc-orig-float-lt"><img src="/images/geometry/inscribed-angle-ex2.svg" alt="圆上有 A、D、B、C、X 各点。角 ADB 是 32 度，角 BXC 是 85 度。X 在线段 BC 上" height="167" width="175"></p>
-	<p>∠ADB = 32°，它也等于 ∠ACB。</p>
-	<p>而且 ∠ACB 也等于 ∠XCB。</p>
-	<p>所以在三角形 BXC 中，我们知道 ∠BXC = 85°，∠XCB = 32°</p>
-	<p>现在用三角形内角和是 180°：</p>
-	<div class="mc-orig-so">∠CBX + ∠BXC + ∠XCB = 180°</div>
-	<div class="mc-orig-so">∠CBX + 85° + 32° = 180°</div>
-	<div class="mc-orig-so">∠CBX = 63°</div>
+<p class="mc-orig-float-lt"><img src="/images/geometry/inscribed-angle-ex2.svg" alt="圆上有 A、D、B、C、X 各点。角 ADB 是 32 度，角 BXC 是 85 度。X 在线段 BC 上" height="167" width="175"></p>
+<p>∠ADB = 32°，它也等于 ∠ACB。</p>
+<p>而且 ∠ACB 也等于 ∠XCB。</p>
+<p>所以在三角形 BXC 中，我们知道 ∠BXC = 85°，∠XCB = 32°</p>
+<p>现在用三角形内角和是 180°：</p>
+<div class="mc-orig-so">∠CBX + ∠BXC + ∠XCB = 180°</div>
+<div class="mc-orig-so">∠CBX + 85° + 32° = 180°</div>
+<div class="mc-orig-so">∠CBX = 63°</div>
 </div>
 
 <h2>半圆上的角（泰勒斯定理）</h2>
@@ -134,15 +134,15 @@ B 是“顶点”</span></p>
 
 <div class="mc-mif-widget" data-mif-widget="geom-circle-thales"></div>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td>
+<table style="border: 0; margin:auto;">
+<tr>
+<td>
 <p>为什么？因为：</p>
 <p>圆周角 <span class="mc-orig-large">90°</span> 是圆心角 <span class="mc-orig-large">180°</span> 的一半</p>
 <p>（用上面的“圆心角定理”）</p></td>
-			<td><img src="/images/geometry/angle-semicircle-1a.gif" alt="动画：半圆中 90 度的圆周角及其对应的 180 度圆心角（一条直线）" height="180" width="182"></td>
-		</tr>
-	</table>
+<td><img src="/images/geometry/angle-semicircle-1a.gif" alt="动画：半圆中 90 度的圆周角及其对应的 180 度圆心角（一条直线）" height="180" width="182"></td>
+</tr>
+</table>
 <div class="mc-orig-gap"></div>
 
 <h3>它成立的另一个好理由</h3>
@@ -154,13 +154,13 @@ B 是“顶点”</span></p>
 <p>因此它的内角都是直角（90°）。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：∠BAC 是多少度？</h3>
+<h3>例子：∠BAC 是多少度？</h3>
 
-	<p class="mc-orig-center"><img src="/images/geometry/inscribed-angle-ex3.svg" alt="圆中有一条直径和内接三角形 ABC，其中角 ABC 是 55 度，要求角 BAC" height="162" width="183"></p>
-	<p>半圆上的角定理告诉我们 ∠ACB = 90°</p>
-	<p>现在用三角形内角和 180° 来求 ∠BAC：</p>
-	<div class="mc-orig-so">∠BAC + 55° + 90° = 180°</div>
-	<div class="mc-orig-so">∠BAC = 35°</div>
+<p class="mc-orig-center"><img src="/images/geometry/inscribed-angle-ex3.svg" alt="圆中有一条直径和内接三角形 ABC，其中角 ABC 是 55 度，要求角 BAC" height="162" width="183"></p>
+<p>半圆上的角定理告诉我们 ∠ACB = 90°</p>
+<p>现在用三角形内角和 180° 来求 ∠BAC：</p>
+<div class="mc-orig-so">∠BAC + 55° + 90° = 180°</div>
+<div class="mc-orig-so">∠BAC = 35°</div>
 </div>
 
 <div class="mc-orig-gap"></div>
@@ -173,8 +173,8 @@ B 是“顶点”</span></p>
 <p class="mc-orig-float-rt"><img src="/images/geometry/circle-theorems-diameters.svg" alt="通过从直角画出两条垂直的直径来找圆心" height="173" width="173"></p>
 <p>我们可以用这个想法来找一个圆的圆心：</p>
 <ul>
-	<li>从圆周上任意一点画一个直角，然后沿着两条边与圆相交的地方画出直径</li>
-	<li>再换一条不同的直径做一次</li>
+<li>从圆周上任意一点画一个直角，然后沿着两条边与圆相交的地方画出直径</li>
+<li>再换一条不同的直径做一次</li>
 </ul>
 <p>两条直径交叉的地方就是圆心！</p>
 <p><br></p>
@@ -188,31 +188,31 @@ B 是“顶点”</span></p>
 
 <h2>圆内接四边形</h2>
 
-	<table style="border: 0;">
-		<tr>
-			<td>
+<table style="border: 0;">
+<tr>
+<td>
 
 <p style="text-align: right;">一个“圆内接”<a href="https://www.mathsisfun.com/quadrilaterals.html" target="_blank" rel="noopener">四边形</a>的每个顶点都在圆周上：</p></td>
-			<td><img src="/images/geometry/quadrilateral-cyclic-1.svg" alt="圆内画着一个四边形，它的四个顶点都在圆周上，这就是圆内接四边形" height="173" width="173"></td>
-		</tr>
-		<tr>
-			<td>
+<td><img src="/images/geometry/quadrilateral-cyclic-1.svg" alt="圆内画着一个四边形，它的四个顶点都在圆周上，这就是圆内接四边形" height="173" width="173"></td>
+</tr>
+<tr>
+<td>
 
 <p id="firstHeading3">圆内接四边形的<b>对角相加等于 180°</b>：</p>
 <div class="mc-orig-center">a + c = 180°<br>
 b + d = 180°</div></td>
-			<td><img src="/images/geometry/quadrilateral-cyclic-2.svg" alt="圆内接四边形，对角分别标为 a 和 c、b 和 d，说明对角相加等于 180 度（a+c=180，b+d=180）" height="173" width="173"></td>
-		</tr>
-	</table>
+<td><img src="/images/geometry/quadrilateral-cyclic-2.svg" alt="圆内接四边形，对角分别标为 a 和 c、b 和 d，说明对角相加等于 180 度（a+c=180，b+d=180）" height="173" width="173"></td>
+</tr>
+</table>
 
 <div class="mc-orig-example">
-	<h3>例子：∠WXY 是多少度？</h3>
+<h3>例子：∠WXY 是多少度？</h3>
 
-	<p class="mc-orig-center"><img src="/images/geometry/inscribed-angle-ex4.svg" alt="圆内接四边形 WXYZ，角 WZY 标为 69 度，要求与 WZY 相对的角 WXY" height="154" width="165"></p>
-	<p>圆内接四边形的对角相加等于 180°</p>
-	<div class="mc-orig-so">∠WZY + ∠WXY = 180°</div>
-	<div class="mc-orig-so">69° + ∠WXY = 180°</div>
-	<div class="mc-orig-so">∠WXY = 111°</div>
+<p class="mc-orig-center"><img src="/images/geometry/inscribed-angle-ex4.svg" alt="圆内接四边形 WXYZ，角 WZY 标为 69 度，要求与 WZY 相对的角 WXY" height="154" width="165"></p>
+<p>圆内接四边形的对角相加等于 180°</p>
+<div class="mc-orig-so">∠WZY + ∠WXY = 180°</div>
+<div class="mc-orig-so">69° + ∠WXY = 180°</div>
+<div class="mc-orig-so">∠WXY = 111°</div>
 </div>
 
 <div class="mc-orig-gap"></div>

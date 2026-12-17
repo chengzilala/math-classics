@@ -114,20 +114,20 @@ updated: "2026-12-16"
 <h3>例子：这里有两个线性方程：</h3>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr>
-		<td style="width: 40px;"><span class="mc-orig-large">2x</span></td>
-		<td style="width: 30px;"><span class="mc-orig-large">+</span></td>
-		<td style="width: 40px;"><span class="mc-orig-large">y</span></td>
-		<td style="width: 30px;"><span class="mc-orig-large">=</span></td>
-		<td style="width: 30px;"><span class="mc-orig-large">5</span></td>
-	</tr>
-	<tr>
-		<td><span class="mc-orig-large">−x</span></td>
-		<td><span class="mc-orig-large">+</span></td>
-		<td><span class="mc-orig-large">y</span></td>
-		<td><span class="mc-orig-large">=</span></td>
-		<td><span class="mc-orig-large">2</span></td>
-	</tr>
+<tr>
+<td style="width: 40px;"><span class="mc-orig-large">2x</span></td>
+<td style="width: 30px;"><span class="mc-orig-large">+</span></td>
+<td style="width: 40px;"><span class="mc-orig-large">y</span></td>
+<td style="width: 30px;"><span class="mc-orig-large">=</span></td>
+<td style="width: 30px;"><span class="mc-orig-large">5</span></td>
+</tr>
+<tr>
+<td><span class="mc-orig-large">−x</span></td>
+<td><span class="mc-orig-large">+</span></td>
+<td><span class="mc-orig-large">y</span></td>
+<td><span class="mc-orig-large">=</span></td>
+<td><span class="mc-orig-large">2</span></td>
+</tr>
 </table>
 
 <p>它们合在一起就是一个线性方程组。</p>
@@ -147,14 +147,14 @@ updated: "2026-12-16"
 <div class="mc-orig-gap"></div>
 <p>我们可以列出<b>两个</b>方程（<b>d</b> = 距离，单位 km；<b>t</b> = 时间，单位分钟）</p>
 <ul class="mc-orig-list">
-	<li>你每分钟跑 0.2 km，所以 <b>d = 0.2t</b></li>
-	<li>马每分钟跑 0.5 km，但我们要从它的时间里减去 6 分钟：<b>d = 0.5(t−6)</b></li>
+<li>你每分钟跑 0.2 km，所以 <b>d = 0.2t</b></li>
+<li>马每分钟跑 0.5 km，但我们要从它的时间里减去 6 分钟：<b>d = 0.5(t−6)</b></li>
 </ul>
 <div class="mc-orig-gap"></div>
 <p>于是我们得到一个（<b>线性</b>的）<b>方程组</b>：</p>
 <ul class="mc-orig-list">
-	<li><b>d = 0.2t</b></li>
-	<li><b>d = 0.5(t−6)</b></li>
+<li><b>d = 0.2t</b></li>
+<li><b>d = 0.5(t−6)</b></li>
 </ul>
 <p>我们可以在图上解它：</p>
 <p class="mc-orig-center"><img src="/images/algebra/system-linear-horse.svg" alt="两条直线在 10 分钟、2 千米处相交的折线图" height="170" width="371"></p>
@@ -175,8 +175,8 @@ updated: "2026-12-16"
 <h3>例子：解这两个方程：</h3>
 
 <ul class="mc-orig-list">
-	<li>x + y = 6</li>
-	<li>−3x + y = 2</li>
+<li>x + y = 6</li>
+<li>−3x + y = 2</li>
 </ul>
 <div class="mc-orig-center">这些方程显示在这张图上：</div>
 
@@ -217,28 +217,28 @@ updated: "2026-12-16"
 <div class="simple">
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr>
-		<td style="text-align: right; width: 45%;">一个<b>线性方程</b>可以处在 <span class="mc-orig-larger">2 维……</span><br>
+<tr>
+<td style="text-align: right; width: 45%;">一个<b>线性方程</b>可以处在 <span class="mc-orig-larger">2 维……</span><br>
 （比如 <b>x</b> 和 <b>y</b>）</td>
-		<td>&nbsp;</td>
-		<td style="text-align: center;"><img src="/images/geometry/line-2d.svg" alt="二维直线" height="112" width="198"></td>
-	</tr>
-	<tr>
-		<td style="text-align: right;"><span class="mc-orig-larger">……或者 3 维……</span><br>
+<td>&nbsp;</td>
+<td style="text-align: center;"><img src="/images/geometry/line-2d.svg" alt="二维直线" height="112" width="198"></td>
+</tr>
+<tr>
+<td style="text-align: right;"><span class="mc-orig-larger">……或者 3 维……</span><br>
 （它会形成一个平面）</td>
-		<td>&nbsp;</td>
-		<td style="text-align: center;"><img src="/images/geometry/plane-3d.svg" alt="三维平面" height="140" width="200"></td>
-	</tr>
-	<tr>
-		<td style="text-align: right;"><span class="mc-orig-larger">……或者 4 维……</span></td>
-		<td style="text-align: center;">&nbsp;</td>
-		<td style="text-align: center;">&nbsp;</td>
-	</tr>
-	<tr>
-		<td style="text-align: right;"><span class="mc-orig-larger">……或者更多！</span></td>
-		<td style="text-align: center;">&nbsp;</td>
-		<td style="text-align: center;">&nbsp;</td>
-	</tr>
+<td>&nbsp;</td>
+<td style="text-align: center;"><img src="/images/geometry/plane-3d.svg" alt="三维平面" height="140" width="200"></td>
+</tr>
+<tr>
+<td style="text-align: right;"><span class="mc-orig-larger">……或者 4 维……</span></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+</tr>
+<tr>
+<td style="text-align: right;"><span class="mc-orig-larger">……或者更多！</span></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+</tr>
 </table>
 </div>
 
@@ -257,43 +257,43 @@ updated: "2026-12-16"
 <h3>例子：3 个方程、3 个变量</h3>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr>
-		<td style="width: 40px;"><span class="mc-orig-large">2x</span></td>
-		<td style="width: 30px;"><span class="mc-orig-large">+</span></td>
-		<td style="width: 40px;"><span class="mc-orig-large">y</span></td>
-		<td style="width: 30px;"><span class="mc-orig-large">−</span></td>
-		<td style="width: 40px;"><span class="mc-orig-large">2z</span></td>
-		<td style="width: 30px;"><span class="mc-orig-large">=</span></td>
-		<td style="width: 30px;"><span class="mc-orig-large">3</span></td>
-	</tr>
-	<tr>
-		<td><span class="mc-orig-large">x</span></td>
-		<td><span class="mc-orig-large">−</span></td>
-		<td><span class="mc-orig-large">y</span></td>
-		<td><span class="mc-orig-large">−</span></td>
-		<td><span class="mc-orig-large">z</span></td>
-		<td><span class="mc-orig-large">=</span></td>
-		<td><span class="mc-orig-large">0</span></td>
-	</tr>
-	<tr>
-		<td><span class="mc-orig-large">x</span></td>
-		<td><span class="mc-orig-large">+</span></td>
-		<td><span class="mc-orig-large">y</span></td>
-		<td><span class="mc-orig-large">+</span></td>
-		<td><span class="mc-orig-large">3z</span></td>
-		<td><span class="mc-orig-large">=</span></td>
-		<td><span class="mc-orig-large">12</span></td>
-	</tr>
+<tr>
+<td style="width: 40px;"><span class="mc-orig-large">2x</span></td>
+<td style="width: 30px;"><span class="mc-orig-large">+</span></td>
+<td style="width: 40px;"><span class="mc-orig-large">y</span></td>
+<td style="width: 30px;"><span class="mc-orig-large">−</span></td>
+<td style="width: 40px;"><span class="mc-orig-large">2z</span></td>
+<td style="width: 30px;"><span class="mc-orig-large">=</span></td>
+<td style="width: 30px;"><span class="mc-orig-large">3</span></td>
+</tr>
+<tr>
+<td><span class="mc-orig-large">x</span></td>
+<td><span class="mc-orig-large">−</span></td>
+<td><span class="mc-orig-large">y</span></td>
+<td><span class="mc-orig-large">−</span></td>
+<td><span class="mc-orig-large">z</span></td>
+<td><span class="mc-orig-large">=</span></td>
+<td><span class="mc-orig-large">0</span></td>
+</tr>
+<tr>
+<td><span class="mc-orig-large">x</span></td>
+<td><span class="mc-orig-large">+</span></td>
+<td><span class="mc-orig-large">y</span></td>
+<td><span class="mc-orig-large">+</span></td>
+<td><span class="mc-orig-large">3z</span></td>
+<td><span class="mc-orig-large">=</span></td>
+<td><span class="mc-orig-large">12</span></td>
+</tr>
 </table>
 
 </div>
 
 <p>可以有任意组合：</p>
 <ul class="mc-orig-list">
-	<li>2 个方程、3 个变量，</li>
-	<li>6 个方程、4 个变量，</li>
-	<li>9,000 个方程、567 个变量，</li>
-	<li>等等</li>
+<li>2 个方程、3 个变量，</li>
+<li>6 个方程、4 个变量，</li>
+<li>9,000 个方程、567 个变量，</li>
+<li>等等</li>
 </ul>
 
 <h2>解</h2>
@@ -304,9 +304,9 @@ updated: "2026-12-16"
 
 <p>事实上只有三种可能的情况：</p>
 <ul class="mc-orig-list">
-	<li><b>没有</b>解</li>
-	<li><b>一个</b>解</li>
-	<li><b>无穷多个</b>解</li>
+<li><b>没有</b>解</li>
+<li><b>一个</b>解</li>
+<li><b>无穷多个</b>解</li>
 </ul>
 <div class="mc-orig-words">
 <p>当<b>没有解</b>时，这些方程叫作「<b>不相容</b>」（inconsistent）。</p>
@@ -328,8 +328,8 @@ updated: "2026-12-16"
 <h3>例子：</h3>
 
 <ul class="mc-orig-list">
-	<li>x + y = 3</li>
-	<li>2x + 2y = 6</li>
+<li>x + y = 3</li>
+<li>2x + 2y = 6</li>
 </ul>
 <p>这两个方程是「<b>相关</b>」的，因为它们其实是<b>同一个方程</b>，只是乘了 2。</p>
 <p>所以第二个方程<b>没有给出新信息</b>。</p>
@@ -347,8 +347,8 @@ updated: "2026-12-16"
 <p>「你」那条线在它<b>整条线上都成立</b>（别的地方都不成立）。</p>
 <p>在那条线上的任何一点，<b>d</b> 都等于 <b>0.2t</b></p>
 <ul class="mc-orig-list">
-	<li>在 t=5、d=1 时，方程<b>成立</b>（d = 0.2t 吗？是的，因为 <b>1 = 0.2×5</b> 成立）</li>
-	<li>在 t=5、d=3 时，方程<b>不</b>成立（d = 0.2t 吗？不，因为 <b>3 = 0.2×5 不成立</b>）</li>
+<li>在 t=5、d=1 时，方程<b>成立</b>（d = 0.2t 吗？是的，因为 <b>1 = 0.2×5</b> 成立）</li>
+<li>在 t=5、d=3 时，方程<b>不</b>成立（d = 0.2t 吗？不，因为 <b>3 = 0.2×5 不成立</b>）</li>
 </ul>
 <p>同样，「马」那条线也在<b>整条线上成立</b>（别的地方都不成立）。</p>
 <p>但只有在它们<b>相交</b>的那一点（t=10、d=2），两个方程才<b>同时成立</b>。</p>
@@ -369,8 +369,8 @@ updated: "2026-12-16"
 
 <p>方程组是：</p>
 <ul class="mc-orig-list">
-	<li><span class="mc-orig-larger">d = 0.2t</span></li>
-	<li><span class="mc-orig-larger">d = 0.5(t−6)</span></li>
+<li><span class="mc-orig-larger">d = 0.2t</span></li>
+<li><span class="mc-orig-larger">d = 0.5(t−6)</span></li>
 </ul>
 <p><b>在这个例子里</b>，把它们彼此相等似乎最简单：</p>
 <p class="mc-orig-center"><span class="mc-orig-larger">d = 0.2t = 0.5(t−6)</span></p>
@@ -396,8 +396,8 @@ updated: "2026-12-16"
 <p>所以代数带着两种常用方法来救场：</p>
 <div class="mc-orig-bigul">
 <ul class="mc-orig-list">
-	<li>代入法求解</li>
-	<li>消元法求解</li>
+<li>代入法求解</li>
+<li>消元法求解</li>
 </ul>
 </div>
 
@@ -407,10 +407,10 @@ updated: "2026-12-16"
 
 <p>步骤如下：</p>
 <ul class="mc-orig-list">
-	<li>把其中一个方程写成「<b>变量 = ……</b>」的形式</li>
-	<li>在其他方程里<b>替换</b>（也就是代入）那个变量</li>
-	<li><b>解</b>其他方程</li>
-	<li>（必要时重复）</li>
+<li>把其中一个方程写成「<b>变量 = ……</b>」的形式</li>
+<li>在其他方程里<b>替换</b>（也就是代入）那个变量</li>
+<li><b>解</b>其他方程</li>
+<li>（必要时重复）</li>
 </ul>
 <p>下面是 <b>2 个方程、2 个变量</b>的例子：</p>
 
@@ -418,8 +418,8 @@ updated: "2026-12-16"
 <h3>例子：</h3>
 
 <ul class="mc-orig-list">
-	<li>3x + 2y = 19</li>
-	<li>x + y = 8</li>
+<li>3x + 2y = 19</li>
+<li>x + y = 8</li>
 </ul>
 <p>我们可以从<b>任意一个方程</b>和<b>任意一个变量</b>开始。</p>
 <p>我们用第二个方程和变量「y」（它看起来是最简单的方程）。</p>
@@ -427,37 +427,37 @@ updated: "2026-12-16"
 <p class="mc-orig-larger">把其中一个方程写成「变量 = ……」的形式：</p>
 <p>我们可以从 x + y = 8 两边减去 x，得到 <b>y = 8 − x</b>。现在我们的方程看起来是这样：</p>
 <ul class="mc-orig-list">
-	<li>3x + 2y = 19</li>
-	<li><b>y = 8 − x</b></li>
+<li>3x + 2y = 19</li>
+<li><b>y = 8 − x</b></li>
 </ul>
 <div class="mc-orig-gap"></div>
 <p class="mc-orig-larger">现在把另一个方程里的「y」换成「8 − x」：</p>
 <ul class="mc-orig-list">
-	<li>3x + 2<b>(8 − x)</b> = 19</li>
-	<li>y = 8 − x</li>
+<li>3x + 2<b>(8 − x)</b> = 19</li>
+<li>y = 8 − x</li>
 </ul>
 <div class="mc-orig-gap"></div>
 <p class="mc-orig-larger">用通常的代数方法解：</p>
 <p>展开 <b>2(8−x)</b>：</p>
 <ul class="mc-orig-list">
-	<li>3x + <b>16 − 2x</b> = 19</li>
-	<li>y = 8 − x</li>
+<li>3x + <b>16 − 2x</b> = 19</li>
+<li>y = 8 − x</li>
 </ul>
 <p>然后 <b>3x−2x = x</b>：</p>
 <ul class="mc-orig-list">
-	<li><b>x</b> + 16 = 19</li>
-	<li>y = 8 − x</li>
+<li><b>x</b> + 16 = 19</li>
+<li>y = 8 − x</li>
 </ul>
 <p>最后 <b>19−16=3</b></p>
 <ul class="mc-orig-list">
-	<li><b>x = 3</b></li>
-	<li>y = 8 − x</li>
+<li><b>x = 3</b></li>
+<li>y = 8 − x</li>
 </ul>
 <div class="mc-orig-gap"></div>
 <p>现在我们知道了 <b>x</b> 是多少，可以把它代入 <b>y = 8 − x</b> 这个方程：</p>
 <ul class="mc-orig-list">
-	<li>x = 3</li>
-	<li>y = 8 <b>− 3</b> = 5</li>
+<li>x = 3</li>
+<li>y = 8 <b>− 3</b> = 5</li>
 </ul>
 <p>所以答案是：</p>
 <p class="mc-orig-center"><span class="mc-orig-large">x = 3<br>
@@ -479,50 +479,50 @@ y = 5</span></p>
 <h3>例子：</h3>
 
 <ul class="mc-orig-list">
-	<li>x + z = 6</li>
-	<li>z − 3y = 7</li>
-	<li>2x + y + 3z = 15</li>
+<li>x + z = 6</li>
+<li>z − 3y = 7</li>
+<li>2x + y + 3z = 15</li>
 </ul>
 <p>我们应该把变量整整齐齐地排好，否则可能会搞不清自己在做什么：</p>
 <div class="mc-orig-gap"></div>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">z</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">6</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>+</td>
-		<td>z</td>
-		<td>=</td>
-		<td>7</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>2x</td>
-		<td>+</td>
-		<td>y</td>
-		<td>+</td>
-		<td>3z</td>
-		<td>=</td>
-		<td>15</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">z</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">6</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>−</td>
+<td>3y</td>
+<td>+</td>
+<td>z</td>
+<td>=</td>
+<td>7</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>2x</td>
+<td>+</td>
+<td>y</td>
+<td>+</td>
+<td>3z</td>
+<td>=</td>
+<td>15</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <div class="mc-orig-gap"></div>
@@ -531,41 +531,41 @@ y = 5</span></p>
 <p class="mc-orig-larger">把其中一个方程写成「变量 = ……」的形式：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;"><b>x</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;"><b>=</b></td>
-		<td colspan="2"><b>6 − z</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>+</td>
-		<td>z</td>
-		<td>=</td>
-		<td style="width: 30px;">7</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>2x</td>
-		<td>+</td>
-		<td>y</td>
-		<td>+</td>
-		<td>3z</td>
-		<td>=</td>
-		<td>15</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;"><b>x</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;"><b>=</b></td>
+<td colspan="2"><b>6 − z</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>−</td>
+<td>3y</td>
+<td>+</td>
+<td>z</td>
+<td>=</td>
+<td style="width: 30px;">7</td>
+<td style="width: 30px;">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>2x</td>
+<td>+</td>
+<td>y</td>
+<td>+</td>
+<td>3z</td>
+<td>=</td>
+<td>15</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <div class="mc-orig-gap"></div>
@@ -573,43 +573,43 @@ y = 5</span></p>
 <p>（幸运的是，只有一个其他方程里含有 x）</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">=</td>
-		<td colspan="2">6 − z</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>+</td>
-		<td>z</td>
-		<td>=</td>
-		<td style="width: 30px;">7</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td colspan="2">2<b>(6−z)</b></td>
-		<td>+</td>
-		<td>y</td>
-		<td>+</td>
-		<td>3z</td>
-		<td>=</td>
-		<td>15</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">=</td>
+<td colspan="2">6 − z</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>−</td>
+<td>3y</td>
+<td>+</td>
+<td>z</td>
+<td>=</td>
+<td style="width: 30px;">7</td>
+<td style="width: 30px;">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td colspan="2">2<b>(6−z)</b></td>
+<td>+</td>
+<td>y</td>
+<td>+</td>
+<td>3z</td>
+<td>=</td>
+<td>15</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <div class="mc-orig-gap"></div>
@@ -617,41 +617,41 @@ y = 5</span></p>
 <p><b>2(6−z) + y + 3z = 15</b> 化简为 <b>y + z = 3</b>：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">=</td>
-		<td colspan="2">6 − z</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>+</td>
-		<td>z</td>
-		<td>=</td>
-		<td style="width: 30px;">7</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>y</td>
-		<td>+</td>
-		<td>z</td>
-		<td>=</td>
-		<td>3</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">=</td>
+<td colspan="2">6 − z</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>−</td>
+<td>3y</td>
+<td>+</td>
+<td>z</td>
+<td>=</td>
+<td style="width: 30px;">7</td>
+<td style="width: 30px;">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>y</td>
+<td>+</td>
+<td>z</td>
+<td>=</td>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>很好。我们有了一些进展，但还没到终点。</p>
@@ -662,80 +662,80 @@ y = 5</span></p>
 <p>我们选最后一个方程和变量 z：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">=</td>
-		<td colspan="2">6 − z</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>+</td>
-		<td>z</td>
-		<td>=</td>
-		<td style="width: 30px;">7</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td><b>z</b></td>
-		<td><b>=</b></td>
-		<td colspan="2"><b>3 − y</b></td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">=</td>
+<td colspan="2">6 − z</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>−</td>
+<td>3y</td>
+<td>+</td>
+<td>z</td>
+<td>=</td>
+<td style="width: 30px;">7</td>
+<td style="width: 30px;">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><b>z</b></td>
+<td><b>=</b></td>
+<td colspan="2"><b>3 − y</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <div class="mc-orig-gap"></div>
 <p class="mc-orig-larger">现在把另一个方程里的「z」换成「3 − y」：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 60px;">&nbsp;</td>
-		<td style="width: 30px;">=</td>
-		<td colspan="2">6 − z</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>+</td>
-		<td><b>3 − y</b></td>
-		<td>=</td>
-		<td style="width: 30px;">7</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>z</td>
-		<td>=</td>
-		<td colspan="2">3 − y</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 60px;">&nbsp;</td>
+<td style="width: 30px;">=</td>
+<td colspan="2">6 − z</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>−</td>
+<td>3y</td>
+<td>+</td>
+<td><b>3 − y</b></td>
+<td>=</td>
+<td style="width: 30px;">7</td>
+<td style="width: 30px;">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>z</td>
+<td>=</td>
+<td colspan="2">3 − y</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <div class="mc-orig-gap"></div>
@@ -743,40 +743,40 @@ y = 5</span></p>
 <p><b>−3y + (3−y) = 7</b> 化简为 <b>−4y = 4</b>，也就是 <b>y = −1</b></p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">=</td>
-		<td colspan="2">6 − z</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td><b>y</b></td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td><b>=</b></td>
-		<td style="width: 30px;"><b>−1</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>z</td>
-		<td>=</td>
-		<td colspan="2">3 − y</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">=</td>
+<td colspan="2">6 − z</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><b>y</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><b>=</b></td>
+<td style="width: 30px;"><b>−1</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>z</td>
+<td>=</td>
+<td colspan="2">3 − y</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>快完成了！</p>
@@ -784,82 +784,82 @@ y = 5</span></p>
 <p>既然知道 <b>y = −1</b>，就能算出 <b>z = 3−y = 4</b>：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">=</td>
-		<td colspan="2">6 − z</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>y</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>=</td>
-		<td style="width: 30px;">−1</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td><b>z</b></td>
-		<td><b>=</b></td>
-		<td><b>4</b></td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">=</td>
+<td colspan="2">6 − z</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>y</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>=</td>
+<td style="width: 30px;">−1</td>
+<td style="width: 30px;">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><b>z</b></td>
+<td><b>=</b></td>
+<td><b>4</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>又因为知道 <b>z = 4</b>，可以算出 <b>x = 6−z = 2</b>：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;"><b>x</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;"><b>=</b></td>
-		<td><b>2</b></td>
-		<td>&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>y</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>=</td>
-		<td style="width: 30px;">−1</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>z</td>
-		<td>=</td>
-		<td>4</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;"><b>x</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;"><b>=</b></td>
+<td><b>2</b></td>
+<td>&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>y</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>=</td>
+<td style="width: 30px;">−1</td>
+<td style="width: 30px;">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>z</td>
+<td>=</td>
+<td>4</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <div class="mc-orig-gap"></div>
@@ -887,8 +887,8 @@ z = 4</span></p>
 
 <p>基本想法是，我们可以<b>安全地</b>：</p>
 <ul class="mc-orig-list">
-	<li>把一个方程<b>乘以</b>一个常数（零除外），</li>
-	<li>把一个方程<b>加</b>（或减）到另一个方程上</li>
+<li>把一个方程<b>乘以</b>一个常数（零除外），</li>
+<li>把一个方程<b>加</b>（或减）到另一个方程上</li>
 </ul>
 <p>就像这两个例子：</p>
 <p class="mc-orig-center"><img src="/images/algebra/system-linear-elimination.svg" alt="消元方法" height="163" width="435"></p>
@@ -917,32 +917,32 @@ x = 8</p>
 <h3>例子：</h3>
 
 <ul class="mc-orig-list">
-	<li>3x + 2y = 19</li>
-	<li>x + y = 8</li>
+<li>3x + 2y = 19</li>
+<li>x + y = 8</li>
 </ul>
 <p>保持整洁<b>非常</b>重要：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">3x</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">2y</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">19</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>x</td>
-		<td>+</td>
-		<td>y</td>
-		<td>=</td>
-		<td>8</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">3x</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">2y</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">19</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>x</td>
+<td>+</td>
+<td>y</td>
+<td>=</td>
+<td>8</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <div class="mc-orig-gap"></div>
@@ -951,51 +951,51 @@ x = 8</p>
 <p>把第二个方程<b>乘以</b> 2：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">3x</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">2y</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">19</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td><b>2</b>x</td>
-		<td>+</td>
-		<td><b>2</b>y</td>
-		<td>=</td>
-		<td><b>16</b></td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">3x</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">2y</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">19</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td><b>2</b>x</td>
+<td>+</td>
+<td><b>2</b>y</td>
+<td>=</td>
+<td><b>16</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>用第一个方程<b>减去</b>第二个方程：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;"><b>x</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;"><b>=</b></td>
-		<td style="width: 30px;"><b>3</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>2x</td>
-		<td>+</td>
-		<td>2y</td>
-		<td>=</td>
-		<td>16</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;"><b>x</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;"><b>=</b></td>
+<td style="width: 30px;"><b>3</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>2x</td>
+<td>+</td>
+<td>2y</td>
+<td>=</td>
+<td>16</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p><b>耶！现在我们知道 x 是多少了！</b></p>
@@ -1004,51 +1004,51 @@ x = 8</p>
 <p>把第二个方程<b>乘以 ½</b>（也就是除以 2）：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">3</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td><b>x</b></td>
-		<td><b>+</b></td>
-		<td><b>y</b></td>
-		<td><b>=</b></td>
-		<td><b>8</b></td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">3</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td><b>x</b></td>
+<td><b>+</b></td>
+<td><b>y</b></td>
+<td><b>=</b></td>
+<td><b>8</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>用第二个方程<b>减去</b>第一个方程：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">3</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td><b>y</b></td>
-		<td><b>=</b></td>
-		<td><b>5</b></td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">3</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><b>y</b></td>
+<td><b>=</b></td>
+<td><b>5</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p><b>完成了！</b></p>
@@ -1068,82 +1068,82 @@ x = 8</p>
 <h3>例子：</h3>
 
 <ul class="mc-orig-list">
-	<li>2x − y = 4</li>
-	<li>6x − 3y = 3</li>
+<li>2x − y = 4</li>
+<li>6x − 3y = 3</li>
 </ul>
 <p>整齐地排好：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">2x</td>
-		<td style="width: 30px;">−</td>
-		<td style="width: 30px;">y</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">4</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>6x</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>=</td>
-		<td>3</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">2x</td>
+<td style="width: 30px;">−</td>
+<td style="width: 30px;">y</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">4</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>6x</td>
+<td>−</td>
+<td>3y</td>
+<td>=</td>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>把第一个方程<b>乘以</b> 3：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;"><b>6x</b></td>
-		<td style="width: 30px;">−</td>
-		<td style="width: 30px;"><b>3y</b></td>
-		<td style="width: 30px;"><b>=</b></td>
-		<td style="width: 30px;"><b>12</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>6x</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>=</td>
-		<td>3</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;"><b>6x</b></td>
+<td style="width: 30px;">−</td>
+<td style="width: 30px;"><b>3y</b></td>
+<td style="width: 30px;"><b>=</b></td>
+<td style="width: 30px;"><b>12</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>6x</td>
+<td>−</td>
+<td>3y</td>
+<td>=</td>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>用第一个方程<b>减去</b>第二个方程：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;"><b>0</b></td>
-		<td style="width: 30px;">−</td>
-		<td style="width: 30px;"><b>0</b></td>
-		<td style="width: 30px;"><b>=</b></td>
-		<td style="width: 30px;"><b>9</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>6x</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>=</td>
-		<td>3</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;"><b>0</b></td>
+<td style="width: 30px;">−</td>
+<td style="width: 30px;"><b>0</b></td>
+<td style="width: 30px;"><b>=</b></td>
+<td style="width: 30px;"><b>9</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>6x</td>
+<td>−</td>
+<td>3y</td>
+<td>=</td>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p class="mc-orig-center mc-orig-large">0 − 0 = 9 ???</p>
@@ -1153,11 +1153,11 @@ x = 8</p>
 <div class="mc-orig-gap"></div>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr>
-		<td style="text-align: right;">它们其实是平行线：</td>
-		<td>&nbsp;</td>
-		<td><img src="/images/algebra/system-linear-b.svg" alt="两条平行线的图像" height="272" width="257"></td>
-	</tr>
+<tr>
+<td style="text-align: right;">它们其实是平行线：</td>
+<td>&nbsp;</td>
+<td><img src="/images/algebra/system-linear-b.svg" alt="两条平行线的图像" height="272" width="257"></td>
+</tr>
 </table>
 </div>
 
@@ -1167,82 +1167,82 @@ x = 8</p>
 <h3>例子：</h3>
 
 <ul class="mc-orig-list">
-	<li>2x − y = 4</li>
-	<li>6x − 3y = 12</li>
+<li>2x − y = 4</li>
+<li>6x − 3y = 12</li>
 </ul>
 <p>整齐地排好：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">2x</td>
-		<td style="width: 30px;">−</td>
-		<td style="width: 30px;">y</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">4</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>6x</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>=</td>
-		<td>12</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">2x</td>
+<td style="width: 30px;">−</td>
+<td style="width: 30px;">y</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">4</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>6x</td>
+<td>−</td>
+<td>3y</td>
+<td>=</td>
+<td>12</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>把第一个方程<b>乘以</b> 3：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;"><b>6x</b></td>
-		<td style="width: 30px;">−</td>
-		<td style="width: 30px;"><b>3y</b></td>
-		<td style="width: 30px;"><b>=</b></td>
-		<td style="width: 30px;"><b>12</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>6x</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>=</td>
-		<td>12</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;"><b>6x</b></td>
+<td style="width: 30px;">−</td>
+<td style="width: 30px;"><b>3y</b></td>
+<td style="width: 30px;"><b>=</b></td>
+<td style="width: 30px;"><b>12</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>6x</td>
+<td>−</td>
+<td>3y</td>
+<td>=</td>
+<td>12</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>用第一个方程<b>减去</b>第二个方程：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;"><b>0</b></td>
-		<td style="width: 30px;">−</td>
-		<td style="width: 30px;"><b>0</b></td>
-		<td style="width: 30px;"><b>=</b></td>
-		<td style="width: 30px;"><b>0</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>6x</td>
-		<td>−</td>
-		<td>3y</td>
-		<td>=</td>
-		<td>3</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;"><b>0</b></td>
+<td style="width: 30px;">−</td>
+<td style="width: 30px;"><b>0</b></td>
+<td style="width: 30px;"><b>=</b></td>
+<td style="width: 30px;"><b>0</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>6x</td>
+<td>−</td>
+<td>3y</td>
+<td>=</td>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p class="mc-orig-center mc-orig-large">0 − 0 = 0</p>
@@ -1253,19 +1253,19 @@ x = 8</p>
 <p class="mc-orig-center mc-orig-large">……所以有无穷多个解</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr>
-		<td style="text-align: right;">它们其实是同一条线：</td>
-		<td>&nbsp;</td>
-		<td><img src="/images/algebra/system-linear-c.svg" alt="两条线重叠的图像" height="268" width="257"></td>
-	</tr>
+<tr>
+<td style="text-align: right;">它们其实是同一条线：</td>
+<td>&nbsp;</td>
+<td><img src="/images/algebra/system-linear-c.svg" alt="两条线重叠的图像" height="268" width="257"></td>
+</tr>
 </table>
 </div>
 
 <p>所以现在我们已经看过了三种可能情况各一个例子：</p>
 <ul class="mc-orig-list">
-	<li><b>没有</b>解</li>
-	<li><b>一个</b>解</li>
-	<li><b>无穷多个</b>解</li>
+<li><b>没有</b>解</li>
+<li><b>一个</b>解</li>
+<li><b>无穷多个</b>解</li>
 </ul>
 
 <h2>消元法求解：3 个方程 3 个变量</h2>
@@ -1277,8 +1277,8 @@ x = 8</p>
 
 <p>首先，<b>按顺序</b>消去变量：</p>
 <ul class="mc-orig-list">
-	<li>先消去 <b>x</b>（按顺序从第 2 个和第 3 个方程）</li>
-	<li>再消去 <b>y</b>（从第 3 个方程）</li>
+<li>先消去 <b>x</b>（按顺序从第 2 个和第 3 个方程）</li>
+<li>再消去 <b>y</b>（从第 3 个方程）</li>
 </ul>
 <p class="mc-orig-center">从下面开始：</p>
 
@@ -1300,49 +1300,49 @@ x = 8</p>
 <h3>例子：</h3>
 
 <ul class="mc-orig-list">
-	<li>x + y + z = 6</li>
-	<li>2y + 5z = −4</li>
-	<li>2x + 5y − z = 27</li>
+<li>x + y + z = 6</li>
+<li>2y + 5z = −4</li>
+<li>2x + 5y − z = 27</li>
 </ul>
 <p>整齐地写出来：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">y</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">z</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">6</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>2y</td>
-		<td>+</td>
-		<td>5z</td>
-		<td>=</td>
-		<td>−4</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>2x</td>
-		<td>+</td>
-		<td>5y</td>
-		<td>−</td>
-		<td>z</td>
-		<td>=</td>
-		<td>27</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">y</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">z</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">6</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>2y</td>
+<td>+</td>
+<td>5z</td>
+<td>=</td>
+<td>−4</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>2x</td>
+<td>+</td>
+<td>5y</td>
+<td>−</td>
+<td>z</td>
+<td>=</td>
+<td>27</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <div class="mc-orig-gap"></div>
@@ -1353,42 +1353,42 @@ x = 8</p>
 <p>我们得到：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">y</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">z</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">6</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>2y</td>
-		<td>+</td>
-		<td>5z</td>
-		<td>=</td>
-		<td>−4</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td><b>3y</b></td>
-		<td>−</td>
-		<td><b>3z</b></td>
-		<td><b>=</b></td>
-		<td><b>15</b></td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">y</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">z</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">6</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>2y</td>
+<td>+</td>
+<td>5z</td>
+<td>=</td>
+<td>−4</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><b>3y</b></td>
+<td>−</td>
+<td><b>3z</b></td>
+<td><b>=</b></td>
+<td><b>15</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <div class="mc-orig-gap"></div>
@@ -1396,50 +1396,50 @@ x = 8</p>
 <p>我们<b>可以</b>用第 3 个方程减去第 2 个方程的 1½ 倍（因为 1½ 乘 2 是 3）……</p>
 <p>……但如果我们这样做，就能<b>避免分数</b>：</p>
 <ul class="mc-orig-list">
-	<li>把第 3 个方程乘以 <b>2</b>，并且</li>
-	<li>把第 2 个方程乘以 <b>3</b></li>
+<li>把第 3 个方程乘以 <b>2</b>，并且</li>
+<li>把第 2 个方程乘以 <b>3</b></li>
 </ul>
 <p>然后<i>再</i>做减法……像这样：</p>
 <p class="mc-orig-center"><img src="/images/algebra/system-linear-elimination-f.gif" alt="消元方法" height="103" width="308"></p>
 <p>最后我们得到：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">y</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">z</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">6</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>2y</td>
-		<td>+</td>
-		<td>5z</td>
-		<td>=</td>
-		<td>−4</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td><b>z</b></td>
-		<td><b>=</b></td>
-		<td><b>−2</b></td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">y</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">z</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">6</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>2y</td>
+<td>+</td>
+<td>5z</td>
+<td>=</td>
+<td>−4</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><b>z</b></td>
+<td><b>=</b></td>
+<td><b>−2</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>现在我们就有了那个「三角形」！</p>
@@ -1448,83 +1448,83 @@ x = 8</p>
 <p>我们知道 <b>z</b>，所以 <b>2y+5z=−4</b> 变成 <b>2y−10=−4</b>，然后 <b>2y=6</b>，所以 <b>y=3</b>：</p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;">x</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">y</td>
-		<td style="width: 30px;">+</td>
-		<td style="width: 30px;">z</td>
-		<td style="width: 30px;">=</td>
-		<td style="width: 30px;">6</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td><b>y</b></td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td><b>=</b></td>
-		<td><b>3</b></td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>z</td>
-		<td>=</td>
-		<td>−2</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;">x</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">y</td>
+<td style="width: 30px;">+</td>
+<td style="width: 30px;">z</td>
+<td style="width: 30px;">=</td>
+<td style="width: 30px;">6</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><b>y</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td><b>=</b></td>
+<td><b>3</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>z</td>
+<td>=</td>
+<td>−2</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <p>然后 <b>x+y+z=6</b> 变成 <b>x+3−2=6</b>，所以 <b>x=6−3+2=5</b></p>
 
 <table class="mc-orig-table-plain" style="margin: auto;">
-	<tr style="text-align: center;">
-		<td style="width: 30px;"><b>x</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;"><b>=</b></td>
-		<td style="width: 30px;"><b>5</b></td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-		<td style="width: 30px;">&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>y</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>=</td>
-		<td>3</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
-	<tr style="text-align: center;">
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>z</td>
-		<td>=</td>
-		<td>−2</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-		<td>&nbsp;</td>
-	</tr>
+<tr style="text-align: center;">
+<td style="width: 30px;"><b>x</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;"><b>=</b></td>
+<td style="width: 30px;"><b>5</b></td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+<td style="width: 30px;">&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>y</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>=</td>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align: center;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>z</td>
+<td>=</td>
+<td>−2</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </table>
 
 <div class="mc-orig-gap"></div>
@@ -1541,8 +1541,8 @@ z = −2</span></p>
 <p>一旦你习惯了消元法，它就会比代入法更容易，因为你只要按步骤走，答案就出来了。</p>
 <p>但有时候代入法能更快得到结果。</p>
 <ul class="mc-orig-list">
-	<li>小规模的情况（比如 2 个方程，有时 3 个方程）代入法往往更容易</li>
-	<li>规模更大的情况消元法更容易</li>
+<li>小规模的情况（比如 2 个方程，有时 3 个方程）代入法往往更容易</li>
+<li>规模更大的情况消元法更容易</li>
 </ul>
 <p>而且先把方程浏览一遍，看看有没有简单的捷径，总是值得的……所以经验有帮助……那就去积累经验吧！</p>
 <div class="mc-orig-gap"></div>

@@ -81,9 +81,9 @@ updated: "2026-12-17"
 <p class="mc-orig-center"><span class="mc-orig-larger">从 <b>F 到 P 再到 G</b> 的总距离保持不变</span></p>
 <p>换句话说，走下面这条路线时，我们总是走<b>同样的距离</b>：</p>
 <ul>
-	<li>从点“F”出发</li>
-	<li>到<b>椭圆上的任意一点</b></li>
-	<li>然后再到点“G”</li>
+<li>从点“F”出发</li>
+<li>到<b>椭圆上的任意一点</b></li>
+<li>然后再到点“G”</li>
 </ul>
 <div style="clear:both"></div>
 
@@ -154,12 +154,12 @@ updated: "2026-12-17"
 <p>记住，这只是一个近似值！（所以“等号”是波浪形的。）</p>
 
 <div class="mc-orig-example">
-	<h3>例子：一个椭圆的半长轴是 5 厘米，半短轴是 3 厘米</h3>
+<h3>例子：一个椭圆的半长轴是 5 厘米，半短轴是 3 厘米</h3>
 
-	<p><b>面积：</b></p>
-	<p class="mc-orig-center">面积 = <span class="mc-orig-times">π</span> × a × b = <span class="mc-orig-times">π</span> × 5 × 3 ≈ <b>47.12 厘米<sup>2</sup></b></p>
-	<p><b>周长（近似）：</b></p>
-	<p class="mc-orig-center">p ≈ 2<span class="mc-orig-times">π</span>√<span class="mc-orig-f"><u>5<sup>2</sup> + 3<sup>2</sup></u><em>2</em></span> ≈ 2<span class="mc-orig-times">π</span>√<span class="mc-orig-f"><u>25 + 9</u><em>2</em></span> ≈ 2<span class="mc-orig-times">π</span>√17 ≈ <b>25.9 厘米</b></p>
+<p><b>面积：</b></p>
+<p class="mc-orig-center">面积 = <span class="mc-orig-times">π</span> × a × b = <span class="mc-orig-times">π</span> × 5 × 3 ≈ <b>47.12 厘米<sup>2</sup></b></p>
+<p><b>周长（近似）：</b></p>
+<p class="mc-orig-center">p ≈ 2<span class="mc-orig-times">π</span>√<span class="mc-orig-f"><u>5<sup>2</sup> + 3<sup>2</sup></u><em>2</em></span> ≈ 2<span class="mc-orig-times">π</span>√<span class="mc-orig-f"><u>25 + 9</u><em>2</em></span> ≈ 2<span class="mc-orig-times">π</span>√17 ≈ <b>25.9 厘米</b></p>
 
 </div>
 
@@ -207,8 +207,8 @@ updated: "2026-12-17"
 
 <p>我们<b>也</b>可以用<a href="https://www.mathsisfun.com/sets/parametric-equations.html" target="_blank" rel="noopener">参数方程</a>，就是有另一个变量“t”，然后用它算出 x 和 y，像这样：</p>
 <ul>
-	<li>x = a cos(t)</li>
-	<li>y = b sin(t)</li>
+<li>x = a cos(t)</li>
+<li>y = b sin(t)</li>
 </ul>
 <p>（想象一下“t”从 0° 变到 360°，我们会得到什么样的 x 和 y 值？）</p>
 <div class="mc-orig-gap"></div>

@@ -83,23 +83,23 @@ updated: "2026-12-17"
 
 <p>最简单的对称是<a href="https://www.mathsisfun.com/geometry/symmetry-reflection.html" target="_blank" rel="noopener">镜面对称</a>（有时也叫<i>轴对称</i>或<i>左右对称</i>）。它很容易看出来，因为一半正是另一半的镜像。</p>
 
-	<table style="border: 0; margin: auto;">
-		<tr>
-			<td><img src="/images/geometry/flame-mirror.jpg" alt="对称的狗脸，中间有一条竖直的白色对称轴" height="214" width="156"></td>
-			<td>&nbsp;</td>
-			<td>
+<table style="border: 0; margin: auto;">
+<tr>
+<td><img src="/images/geometry/flame-mirror.jpg" alt="对称的狗脸，中间有一条竖直的白色对称轴" height="214" width="156"></td>
+<td>&nbsp;</td>
+<td>
 <div class="mc-orig-gap"></div>
 <p class="mc-orig-center">这里我的狗 “Flame” 的脸，<br>
 用一点照片魔法变得完全对称了。</p>
 <p class="mc-orig-center">中间那条白线就是<br>
 <b>对称轴</b></p></td>
-		</tr>
-	</table>
+</tr>
+</table>
 <p class="mc-orig-float-rt"><img src="/images/geometry/reflection-parinacota.jpg" alt="山和它在湖中的倒影，显示出水平方向的对称" height="205" width="299"></p>
 <p>这幅湖里的倒影也有对称，不过在这个例子里：</p>
 <ul>
-	<li><b>对称轴</b>是左右方向延伸的</li>
-	<li>它不是完美的对称，因为湖面让图像有了一点变化</li>
+<li><b>对称轴</b>是左右方向延伸的</li>
+<li>它不是完美的对称，因为湖面让图像有了一点变化</li>
 </ul>
 <div style="clear: both;"></div>
 <p>对称轴可以是任意方向的（不只是上下或左右）。想了解更多，去看<a href="https://www.mathsisfun.com/geometry/symmetry-reflection.html" target="_blank" rel="noopener">镜面对称</a>。</p>
@@ -116,26 +116,26 @@ updated: "2026-12-17"
 <p>下面是一些例子（它们是用<a href="https://www.mathsisfun.com/geometry/symmetry-artist.html" target="_blank" rel="noopener">对称艺术家</a>做出来的，你也可以自己试试！）</p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin: auto;">
-		<tr>
-			<th scope="col">阶数</th>
-			<th scope="col">图形例子</th>
-			<th scope="col">艺术作品</th>
-		</tr>
-		<tr>
-			<td><img src="/images/geometry/symmetry-order-2.jpg" alt="数字 2，表示 2 阶旋转对称" height="151" width="151"></td>
-			<td><img src="/images/geometry/symmetry-shape-r2.gif" alt="两叶螺旋桨形状，展示 2 阶旋转对称" height="151" width="151"></td>
-			<td><img src="/images/geometry/symmetry-art-r2.gif" alt="圆形图案，有两个相同部分，展示 2 阶旋转对称" height="151" width="151"></td>
-		</tr>
-		<tr>
-			<td><img src="/images/geometry/symmetry-order-3.jpg" alt="数字 3，表示 3 阶旋转对称" height="151" width="151"></td>
-			<td><img src="/images/geometry/symmetry-shape-r3.gif" alt="三叶螺旋桨形状，展示 3 阶旋转对称" height="151" width="151"></td>
-			<td><img src="/images/geometry/symmetry-art-r3.gif" alt="圆形图案，有三个相同部分，展示 3 阶旋转对称" height="151" width="151"></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td colspan="3"><b>……还有 4 阶、5 阶，等等……</b></td>
-		</tr>
-	</table>
+<table style="border: 0; margin: auto;">
+<tr>
+<th scope="col">阶数</th>
+<th scope="col">图形例子</th>
+<th scope="col">艺术作品</th>
+</tr>
+<tr>
+<td><img src="/images/geometry/symmetry-order-2.jpg" alt="数字 2，表示 2 阶旋转对称" height="151" width="151"></td>
+<td><img src="/images/geometry/symmetry-shape-r2.gif" alt="两叶螺旋桨形状，展示 2 阶旋转对称" height="151" width="151"></td>
+<td><img src="/images/geometry/symmetry-art-r2.gif" alt="圆形图案，有两个相同部分，展示 2 阶旋转对称" height="151" width="151"></td>
+</tr>
+<tr>
+<td><img src="/images/geometry/symmetry-order-3.jpg" alt="数字 3，表示 3 阶旋转对称" height="151" width="151"></td>
+<td><img src="/images/geometry/symmetry-shape-r3.gif" alt="三叶螺旋桨形状，展示 3 阶旋转对称" height="151" width="151"></td>
+<td><img src="/images/geometry/symmetry-art-r3.gif" alt="圆形图案，有三个相同部分，展示 3 阶旋转对称" height="151" width="151"></td>
+</tr>
+<tr style="text-align: center;">
+<td colspan="3"><b>……还有 4 阶、5 阶，等等……</b></td>
+</tr>
+</table>
 </div>
 
 <h2>点对称</h2>
@@ -143,8 +143,8 @@ updated: "2026-12-17"
 <p class="mc-orig-float-lt"><img src="/images/geometry/origin-symmetry.svg" alt="坐标网格上的蓝色曲线，展示关于原点的点对称" height="186" width="218"><br></p>
 <p><a href="https://www.mathsisfun.com/geometry/symmetry-point.html" target="_blank" rel="noopener">点对称</a>是指每个部分都有与之匹配的部分：</p>
 <ul>
-	<li>到中心点的<b>距离相同</b></li>
-	<li>但方向<b>相反</b>（隔着中心点）</li>
+<li>到中心点的<b>距离相同</b></li>
+<li>但方向<b>相反</b>（隔着中心点）</li>
 </ul>
 <p>这和把图形旋转 180°（半圈）后又得到一样的图形是同一回事。</p>
 <p><i>所以点对称和上面的“2 阶旋转对称”是一样的。</i></p>

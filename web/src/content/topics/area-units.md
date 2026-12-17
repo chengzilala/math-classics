@@ -72,11 +72,11 @@ updated: "2026-12-17"
 
 <p>下面是最常用的面积单位（从小到大）：</p>
 <ul>
-	<li><b>平方毫米</b></li>
-	<li><b>平方厘米</b></li>
-	<li><b>平方米</b></li>
-	<li><b>公顷</b></li>
-	<li><b>平方千米</b></li>
+<li><b>平方毫米</b></li>
+<li><b>平方厘米</b></li>
+<li><b>平方米</b></li>
+<li><b>公顷</b></li>
+<li><b>平方千米</b></li>
 </ul>
 <div class="mc-orig-gap"></div>
 
@@ -94,10 +94,10 @@ updated: "2026-12-17"
 <p>你也可以有其他形状（比如一个 ½ 米 × 2 米的长方形），面积也是 1 平方米。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：这个长方形有多大？</h3>
+<h3>例子：这个长方形有多大？</h3>
 
-	<p class="mc-orig-center"><img src="/images/measure/rect-3x2.svg" alt="3×2 长方形" height="128" width="183"></p>
-	<p>它是 3 米 × 2 米，所以是 <b>3 m × 2 m = 6 m<sup>2</sup></b>（6 平方米）</p>
+<p class="mc-orig-center"><img src="/images/measure/rect-3x2.svg" alt="3×2 长方形" height="128" width="183"></p>
+<p>它是 3 米 × 2 米，所以是 <b>3 m × 2 m = 6 m<sup>2</sup></b>（6 平方米）</p>
 </div>
 
 <div class="mc-orig-gap"></div>
@@ -158,22 +158,22 @@ updated: "2026-12-17"
 
 <p>1 平方米是：</p>
 <ul>
-	<li>一张 <a href="https://www.mathsisfun.com/geometry/paper-sizes.html" target="_blank" rel="noopener">A0 纸</a>的面积（或者 16 张 A4 纸）</li>
-	<li>大约是一把撑开的大雨伞覆盖的面积 <img src="/images/sets/umbrella.svg" alt="雨伞" style="vertical-align: middle;" height="74" width="105"></li>
-	<li>大约是一扇门面积的一半</li>
+<li>一张 <a href="https://www.mathsisfun.com/geometry/paper-sizes.html" target="_blank" rel="noopener">A0 纸</a>的面积（或者 16 张 A4 纸）</li>
+<li>大约是一把撑开的大雨伞覆盖的面积 <img src="/images/sets/umbrella.svg" alt="雨伞" style="vertical-align: middle;" height="74" width="105"></li>
+<li>大约是一扇门面积的一半</li>
 </ul>
 <div class="mc-orig-gap"></div>
 
 <p>1 公顷是：</p>
 <div class="mc-orig-float-rt"><img src="/images/measure/park.jpg" alt="公园" height="225" width="300"></div>
 <ul>
-	<li>大约两个“足球场”</li>
-	<li>大约两英亩半</li>
-	<li>2.471 英亩（精确到 3 位小数）</li>
-	<li>大约 100,000 平方英尺</li>
-	<li>107,639 平方英尺（精确到 1 平方英尺）</li>
-	<li>大约 12,000 平方码</li>
-	<li>11,960 平方码（精确到 1 平方码）</li>
+<li>大约两个“足球场”</li>
+<li>大约两英亩半</li>
+<li>2.471 英亩（精确到 3 位小数）</li>
+<li>大约 100,000 平方英尺</li>
+<li>107,639 平方英尺（精确到 1 平方英尺）</li>
+<li>大约 12,000 平方码</li>
+<li>11,960 平方码（精确到 1 平方码）</li>
 </ul>
 <p>公园的面积常常有几公顷。在你住的地方找一个公园量一量：你可以用步测，也可以看地图。</p>
 <div class="mc-orig-gap"></div>

@@ -106,9 +106,9 @@ updated: "2026-12-16"
 <p>一元二次方程的<b>标准形式</b>看起来是这样的：</p>
 <p class="mc-orig-center"><img src="/images/algebra/quadratic-equation.svg" alt="一元二次方程的标准形式：ax 的平方加 bx 加 c 等于 0" height="33" width="301"><br></p>
 <ul class="mc-orig-list">
-	<li><b>a</b>、<b>b</b> 和 <b>c</b> 是已知的值</li>
-	<li><b>a</b> 不能是 0，否则它就不是二次方程了！</li>
-	<li><b>x</b> 是<b><a href="https://www.mathsisfun.com/algebra/definitions.html" target="_blank" rel="noopener">变量</a></b>或未知数（我们还不知道它是多少）</li>
+<li><b>a</b>、<b>b</b> 和 <b>c</b> 是已知的值</li>
+<li><b>a</b> 不能是 0，否则它就不是二次方程了！</li>
+<li><b>x</b> 是<b><a href="https://www.mathsisfun.com/algebra/definitions.html" target="_blank" rel="noopener">变量</a></b>或未知数（我们还不知道它是多少）</li>
 </ul>
 <div class="mc-orig-gap"></div>
 
@@ -125,9 +125,9 @@ updated: "2026-12-16"
 
 <p>这个稍微有点绕：</p>
 <ul class="mc-orig-list">
-	<li><b>a</b> 在哪儿？嗯，<b>a = 1</b>，因为我们通常不写「1x<sup>2</sup>」</li>
-	<li><b>b = −3</b></li>
-	<li>那 <b>c</b> 呢？嗯，<b>c = 0</b>，所以没写出来</li>
+<li><b>a</b> 在哪儿？嗯，<b>a = 1</b>，因为我们通常不写「1x<sup>2</sup>」</li>
+<li><b>b = −3</b></li>
+<li>那 <b>c</b> 呢？嗯，<b>c = 0</b>，所以没写出来</li>
 </ul>
 <p>所以 <b>a = 1</b>、<b>b = −3</b>、<b>c = 0</b></p>
 </div>
@@ -148,8 +148,8 @@ updated: "2026-12-16"
 
 <p>玩玩<a href="https://www.mathsisfun.com/algebra/quadratic-equation-graph.html" target="_blank" rel="noopener">一元二次方程探索器</a>，你就能看到：</p>
 <ul class="mc-orig-list">
-	<li>函数的图像，以及</li>
-	<li>方程的解（叫作「根」）</li>
+<li>函数的图像，以及</li>
+<li>方程的解（叫作「根」）</li>
 </ul>
 </div>
 
@@ -163,31 +163,31 @@ updated: "2026-12-16"
 <div class="simple">
 
 <table class="mc-orig-simple-table">
-	<tr>
-		<th scope="col">伪装的样子</th>
-		<th scope="col" class="mc-orig-large"><img src="/images/style/right-arrow.gif" alt="右箭头" height="46" width="46"></th>
-		<th scope="col">标准形式</th>
-		<th scope="col">a、b 和 c</th>
-	</tr>
-	<tr>
-		<td><b>x<sup>2</sup> = 3x − 1</b></td>
-		<td>把所有项移到左边</td>
-		<td><b>x<sup>2</sup> − 3x + 1 = 0</b></td>
-		<td>a=1, b=−3, c=1</td>
-	</tr>
-	<tr>
-		<td><b>2(w<sup>2</sup> − 2w) = 5</b></td>
-		<td><a href="https://www.mathsisfun.com/algebra/expanding.html" target="_blank" rel="noopener">展开</a>（把<a href="https://www.mathsisfun.com/algebra/brackets.html" target="_blank" rel="noopener">括号</a>拆开），<br>
+<tr>
+<th scope="col">伪装的样子</th>
+<th scope="col" class="mc-orig-large"><img src="/images/style/right-arrow.gif" alt="右箭头" height="46" width="46"></th>
+<th scope="col">标准形式</th>
+<th scope="col">a、b 和 c</th>
+</tr>
+<tr>
+<td><b>x<sup>2</sup> = 3x − 1</b></td>
+<td>把所有项移到左边</td>
+<td><b>x<sup>2</sup> − 3x + 1 = 0</b></td>
+<td>a=1, b=−3, c=1</td>
+</tr>
+<tr>
+<td><b>2(w<sup>2</sup> − 2w) = 5</b></td>
+<td><a href="https://www.mathsisfun.com/algebra/expanding.html" target="_blank" rel="noopener">展开</a>（把<a href="https://www.mathsisfun.com/algebra/brackets.html" target="_blank" rel="noopener">括号</a>拆开），<br>
 并把 5 移到左边</td>
-		<td><b>2w<sup>2</sup> − 4w − 5 = 0</b></td>
-		<td>a=2, b=−4, c=−5</td>
-	</tr>
-	<tr>
-		<td><b>z(z−1) = 3</b></td>
-		<td>展开，并把 3 移到左边</td>
-		<td><b>z<sup>2</sup> − z − 3 = 0</b></td>
-		<td>a=1, b=−1, c=−3</td>
-	</tr>
+<td><b>2w<sup>2</sup> − 4w − 5 = 0</b></td>
+<td>a=2, b=−4, c=−5</td>
+</tr>
+<tr>
+<td><b>z(z−1) = 3</b></td>
+<td>展开，并把 3 移到左边</td>
+<td><b>z<sup>2</sup> − z − 3 = 0</b></td>
+<td>a=1, b=−1, c=−3</td>
+</tr>
 </table>
 </div>
 
@@ -239,9 +239,9 @@ updated: "2026-12-16"
 <p>你看到上面公式里的 <b>b<sup>2</sup> − 4ac</b> 了吗？它叫<b>判别式</b>，因为它能「判别」出答案可能是什么类型：</p>
 <div class="mc-orig-bigul">
 <ul class="mc-orig-list">
-	<li class="mc-orig-indent50px">当 <b>b<sup>2</sup> − 4ac</b> 是正数时，我们得到两个<a href="https://www.mathsisfun.com/numbers/real-numbers.html" target="_blank" rel="noopener">实数</a>解</li>
-	<li class="mc-orig-indent50px">当它是零时，我们只得到一个实数解（两个答案是一样的）</li>
-	<li class="mc-orig-indent50px">当它是负数时，我们得到一对<a href="https://www.mathsisfun.com/numbers/complex-numbers.html" target="_blank" rel="noopener">复数</a>解</li>
+<li class="mc-orig-indent50px">当 <b>b<sup>2</sup> − 4ac</b> 是正数时，我们得到两个<a href="https://www.mathsisfun.com/numbers/real-numbers.html" target="_blank" rel="noopener">实数</a>解</li>
+<li class="mc-orig-indent50px">当它是零时，我们只得到一个实数解（两个答案是一样的）</li>
+<li class="mc-orig-indent50px">当它是负数时，我们得到一对<a href="https://www.mathsisfun.com/numbers/complex-numbers.html" target="_blank" rel="noopener">复数</a>解</li>
 </ul>
 </div>
 
@@ -447,16 +447,16 @@ b 的平方减 4ac<br>
 <h2>小结</h2>
 
 <ul class="mc-orig-larger">
-	<li>一元二次方程的<b>标准形式</b>：ax<sup>2</sup> + bx + c = 0</li>
-	<li>一元二次方程可以<a href="https://www.mathsisfun.com/algebra/factoring-quadratics.html" target="_blank" rel="noopener">因式分解</a></li>
-	<li>求根公式：<span class="mc-orig-center">x = <span class="mc-orig-f"><u>−b ± √(b<sup>2 </sup>− 4ac)</u><em>2a</em></span></span></li>
-	<li>当判别式（<b>b<sup>2</sup>−4ac</b>）是：
-	<ul>
-		<li>正数时，有两个实数解</li>
-		<li>零时，有一个实数解</li>
-		<li>负数时，有两个复数解</li>
-	</ul>
-	</li>
+<li>一元二次方程的<b>标准形式</b>：ax<sup>2</sup> + bx + c = 0</li>
+<li>一元二次方程可以<a href="https://www.mathsisfun.com/algebra/factoring-quadratics.html" target="_blank" rel="noopener">因式分解</a></li>
+<li>求根公式：<span class="mc-orig-center">x = <span class="mc-orig-f"><u>−b ± √(b<sup>2 </sup>− 4ac)</u><em>2a</em></span></span></li>
+<li>当判别式（<b>b<sup>2</sup>−4ac</b>）是：
+<ul>
+<li>正数时，有两个实数解</li>
+<li>零时，有一个实数解</li>
+<li>负数时，有两个复数解</li>
+</ul>
+</li>
 </ul>
 <div class="mc-orig-gap"></div>
 

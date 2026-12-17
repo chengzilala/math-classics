@@ -71,25 +71,25 @@ updated: "2026-12-17"
 <p>想象你调查你的朋友，看看他们最喜欢哪一类电影：</p>
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr style="text-align:center;">
-			<td colspan="5"><b><em>表：</em> <em>最喜欢的电影类型</em></b></td>
-		</tr>
-		<tr style="text-align:center;">
-			<th style="width: 80px;" scope="col">喜剧</th>
-			<th style="width: 80px;" scope="col">动作</th>
-			<th style="width: 80px;" scope="col">爱情</th>
-			<th style="width: 80px;" scope="col">剧情</th>
-			<th style="width: 80px;" scope="col">科幻</th>
-		</tr>
-		<tr style="text-align:center;">
-			<td>4</td>
-			<td>5</td>
-			<td>6</td>
-			<td>1</td>
-			<td>4</td>
-		</tr>
-	</table>
+<table class="mc-orig-center">
+<tr style="text-align:center;">
+<td colspan="5"><b><em>表：</em> <em>最喜欢的电影类型</em></b></td>
+</tr>
+<tr style="text-align:center;">
+<th style="width: 80px;" scope="col">喜剧</th>
+<th style="width: 80px;" scope="col">动作</th>
+<th style="width: 80px;" scope="col">爱情</th>
+<th style="width: 80px;" scope="col">剧情</th>
+<th style="width: 80px;" scope="col">科幻</th>
+</tr>
+<tr style="text-align:center;">
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>1</td>
+<td>4</td>
+</tr>
+</table>
 </div>
 
 <p>我们可以把它画成这样的条形图：</p>
@@ -100,9 +100,9 @@ updated: "2026-12-17"
 <h3>条形图需要：</h3>
 
 <ul>
-	<li>一个<b>标题</b>，告诉我们这张图讲的是什么</li>
-	<li>坐标轴上的<b>标签</b>，让我们知道自己在看什么</li>
-	<li>数值要<b>从零开始</b>。如果从更高的数开始，会让很小的差别看起来比实际大得多</li>
+<li>一个<b>标题</b>，告诉我们这张图讲的是什么</li>
+<li>坐标轴上的<b>标签</b>，让我们知道自己在看什么</li>
+<li>数值要<b>从零开始</b>。如果从更高的数开始，会让很小的差别看起来比实际大得多</li>
 </ul>
 
 </div>
@@ -110,31 +110,31 @@ updated: "2026-12-17"
 <p>我们可以用条形图来展示很多事物的相对大小，比如人们开什么类型的车、一家商店在不同日子有多少顾客，等等。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：最喜欢的水果</h3>
+<h3>例子：最喜欢的水果</h3>
 
-	<p>一项针对 145 人的调查问：“哪种水果最好吃？”</p>
-	<div class="mc-orig-simple-table">
+<p>一项针对 145 人的调查问：“哪种水果最好吃？”</p>
+<div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center" style="border-spacing: 5px;">
-		<tr style="text-align:center;">
-			<td>水果：</td>
-			<td style="width: 60px;"><b>苹果</b></td>
-			<td style="width: 60px;"><b>橙子</b></td>
-			<td style="width: 60px;"><b>香蕉</b></td>
-			<td style="width: 60px;"><b>猕猴桃</b></td>
-			<td style="width: 60px;"><b>蓝莓</b></td>
-			<td style="width: 60px;"><b>葡萄</b></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>人数：</td>
-			<td>35</td>
-			<td>30</td>
-			<td>10</td>
-			<td>25</td>
-			<td>40</td>
-			<td>5</td>
-		</tr>
-	</table>
+<table class="mc-orig-center" style="border-spacing: 5px;">
+<tr style="text-align:center;">
+<td>水果：</td>
+<td style="width: 60px;"><b>苹果</b></td>
+<td style="width: 60px;"><b>橙子</b></td>
+<td style="width: 60px;"><b>香蕉</b></td>
+<td style="width: 60px;"><b>猕猴桃</b></td>
+<td style="width: 60px;"><b>蓝莓</b></td>
+<td style="width: 60px;"><b>葡萄</b></td>
+</tr>
+<tr style="text-align:center;">
+<td>人数：</td>
+<td>35</td>
+<td>30</td>
+<td>10</td>
+<td>25</td>
+<td>40</td>
+<td>5</td>
+</tr>
+</table>
 </div>
 
 <p>下面是它的条形图：</p>
@@ -145,28 +145,28 @@ updated: "2026-12-17"
 </div>
 
 <div class="mc-orig-example">
-	<h3>例子：学生成绩</h3>
+<h3>例子：学生成绩</h3>
 
-	<p>在最近的一次测验里，有这么多学生拿到了这些等级：</p>
+<p>在最近的一次测验里，有这么多学生拿到了这些等级：</p>
 
-	<table class="mc-orig-center">
-		<tr style="text-align:center;">
-			<td>成绩：</td>
-			<td style="width: 45px;"><b>A</b></td>
-			<td style="width: 45px;"><b>B</b></td>
-			<td style="width: 45px;"><b>C</b></td>
-			<td style="width: 45px;"><b>D</b></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>学生：</td>
-			<td>4</td>
-			<td>12</td>
-			<td>10</td>
-			<td>2</td>
-		</tr>
-	</table>
-	<p>下面是它的条形图：</p>
-	<p class="mc-orig-center"><img src="/images/data/bar-chart-example.svg" alt="学生成绩条形图：A（4）、B（12）、C（10）、D（2）" height="244" width="360"></p>
+<table class="mc-orig-center">
+<tr style="text-align:center;">
+<td>成绩：</td>
+<td style="width: 45px;"><b>A</b></td>
+<td style="width: 45px;"><b>B</b></td>
+<td style="width: 45px;"><b>C</b></td>
+<td style="width: 45px;"><b>D</b></td>
+</tr>
+<tr style="text-align:center;">
+<td>学生：</td>
+<td>4</td>
+<td>12</td>
+<td>10</td>
+<td>2</td>
+</tr>
+</table>
+<p>下面是它的条形图：</p>
+<p class="mc-orig-center"><img src="/images/data/bar-chart-example.svg" alt="学生成绩条形图：A（4）、B（12）、C（10）、D（2）" height="244" width="360"></p>
 </div>
 
 <p>你可以用我们的<a href="https://www.mathsisfun.com/data/data-graph.html" target="_blank" rel="noopener">数据图表（条形图、折线图、点图、扇形图、直方图）</a>页面来做出这样的图。</p>
@@ -177,8 +177,8 @@ updated: "2026-12-17"
 <p>当我们的数据属于<b>类别</b>（比如喜剧、剧情等等）时，条形图最合适。</p>
 <p>当我们有<a href="https://www.mathsisfun.com/data/data-discrete-continuous.html" target="_blank" rel="noopener">连续数据</a>（比如一个人的身高）时，我们用<a href="https://www.mathsisfun.com/data/histograms.html" target="_blank" rel="noopener">直方图</a>。</p>
 <ul class="mc-orig-large">
-	<li>在<b>条形图</b>里，每根条是一个<b>类别</b>（比如国家或最喜欢的电影）。条通常可以按任意顺序排列，彼此之间<b>有间隙</b>。</li>
-	<li>在<b>直方图</b>里，每根条是一个<b>数值范围</b>（比如 150-200 cm）。顺序很重要，而且这些条通常<b>彼此相连</b>，因为数轴是连续的</li>
+<li>在<b>条形图</b>里，每根条是一个<b>类别</b>（比如国家或最喜欢的电影）。条通常可以按任意顺序排列，彼此之间<b>有间隙</b>。</li>
+<li>在<b>直方图</b>里，每根条是一个<b>数值范围</b>（比如 150-200 cm）。顺序很重要，而且这些条通常<b>彼此相连</b>，因为数轴是连续的</li>
 </ul>
 <div class="mc-orig-gap"></div>
 

@@ -78,9 +78,9 @@ updated: "2026-12-17"
 <p class="mc-orig-larger">棱柱是一个立体物体，它有：</p>
 <div class="mc-orig-bigul">
 <ul>
-	<li>相同的两端</li>
-	<li>平的各个面</li>
-	<li>并且沿着它的长度方向有相同的<b><a href="https://www.mathsisfun.com/geometry/cross-sections.html" target="_blank" rel="noopener">横截面</a></b>！</li>
+<li>相同的两端</li>
+<li>平的各个面</li>
+<li>并且沿着它的长度方向有相同的<b><a href="https://www.mathsisfun.com/geometry/cross-sections.html" target="_blank" rel="noopener">横截面</a></b>！</li>
 </ul>
 </div>
 
@@ -94,16 +94,16 @@ updated: "2026-12-17"
 
 <div class="mc-mif-widget" data-mif-widget="geom-prism-grow"></div>
 
-	<table style="border: 0;">
-		<tr>
-			<td style="text-align:right;">
+<table style="border: 0;">
+<tr>
+<td style="text-align:right;">
 <p class="mc-orig-large">试着在一张纸上画一个<b>图形</b><br>
 （用直线画）</p>
 <p class="mc-orig-large">然后想象它从纸面向上延伸……<br>
 ……那就是一个棱柱！</p></td>
-			<td><img src="/images/geometry/prism-draw.gif" alt="画一个棱柱" height="147" width="172"></td>
-		</tr>
-	</table>
+<td><img src="/images/geometry/prism-draw.gif" alt="画一个棱柱" height="147" width="172"></td>
+</tr>
+</table>
 <p class="mc-orig-float-lt"><img src="/images/geometry/prism-not-cylinder.jpg" alt="棱柱不是圆柱" height="202" width="138"></p>
 
 
@@ -135,82 +135,82 @@ updated: "2026-12-17"
 
 <div style="overflow:auto">
 
-	<table style="border: 0; margin:auto;">
-		<tr style="text-align:center;">
-			<td class="mc-orig-large" colspan="2"> <hr></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td class="mc-orig-large">方形棱柱：</td>
-			<td class="mc-orig-large">横截面：</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td><img src="/images/geometry/cuboid.svg" alt="长方体" height="133" width="188"></td>
-			<td><img src="/images/geometry/square.svg" alt="正方形" height="100" width="100"></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td colspan="2" class="mc-orig-large"> <hr></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td class="mc-orig-large">正方体：</td>
-			<td class="mc-orig-large">横截面：</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td><img src="/images/geometry/cube.svg" alt="正方体" height="139" width="138"></td>
-			<td><img src="/images/geometry/square.svg" alt="正方形" height="100" width="100"></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td colspan="2">（是的，正方体是棱柱，因为沿着它的长度方向<br>
+<table style="border: 0; margin:auto;">
+<tr style="text-align:center;">
+<td class="mc-orig-large" colspan="2"> <hr></td>
+</tr>
+<tr style="text-align:center;">
+<td class="mc-orig-large">方形棱柱：</td>
+<td class="mc-orig-large">横截面：</td>
+</tr>
+<tr style="text-align:center;">
+<td><img src="/images/geometry/cuboid.svg" alt="长方体" height="133" width="188"></td>
+<td><img src="/images/geometry/square.svg" alt="正方形" height="100" width="100"></td>
+</tr>
+<tr style="text-align:center;">
+<td colspan="2" class="mc-orig-large"> <hr></td>
+</tr>
+<tr style="text-align:center;">
+<td class="mc-orig-large">正方体：</td>
+<td class="mc-orig-large">横截面：</td>
+</tr>
+<tr style="text-align:center;">
+<td><img src="/images/geometry/cube.svg" alt="正方体" height="139" width="138"></td>
+<td><img src="/images/geometry/square.svg" alt="正方形" height="100" width="100"></td>
+</tr>
+<tr style="text-align:center;">
+<td colspan="2">（是的，正方体是棱柱，因为沿着它的长度方向<br>
 都是正方形）<br>
 （另见<a href="https://www.mathsisfun.com/geometry/cuboids-rectangular-prisms.html" target="_blank" rel="noopener">长方体／矩形棱柱</a>）</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td colspan="2"> <hr></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td class="mc-orig-large">三棱柱：</td>
-			<td class="mc-orig-large">横截面：</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td><img src="/images/geometry/tri-prism.svg" alt="三棱柱" height="172" width="217"></td>
-			<td><img src="/images/geometry/triangle.svg" alt="三角形" height="89" width="103"></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td colspan="2" class="mc-orig-large"> <hr></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td class="mc-orig-large">五棱柱：</td>
-			<td class="mc-orig-large">横截面：</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td><br>
+</tr>
+<tr style="text-align:center;">
+<td colspan="2"> <hr></td>
+</tr>
+<tr style="text-align:center;">
+<td class="mc-orig-large">三棱柱：</td>
+<td class="mc-orig-large">横截面：</td>
+</tr>
+<tr style="text-align:center;">
+<td><img src="/images/geometry/tri-prism.svg" alt="三棱柱" height="172" width="217"></td>
+<td><img src="/images/geometry/triangle.svg" alt="三角形" height="89" width="103"></td>
+</tr>
+<tr style="text-align:center;">
+<td colspan="2" class="mc-orig-large"> <hr></td>
+</tr>
+<tr style="text-align:center;">
+<td class="mc-orig-large">五棱柱：</td>
+<td class="mc-orig-large">横截面：</td>
+</tr>
+<tr style="text-align:center;">
+<td><br>
 <img src="/images/geometry/poly-pent-prism.svg" alt="紫色 3D 五棱柱" height="73" width="113"></td>
-			<td><img src="/images/geometry/pentagon.svg" alt="五边形" height="97" width="102"></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td colspan="2"> <hr></td>
-		</tr>
-	</table>
+<td><img src="/images/geometry/pentagon.svg" alt="五边形" height="97" width="102"></td>
+</tr>
+<tr style="text-align:center;">
+<td colspan="2"> <hr></td>
+</tr>
+</table>
 </div>
 
 <p class="mc-orig-center">还有更多！</p>
 
 <div class="mc-orig-example">
-	<p class="mc-orig-float-rt"><img src="/images/geometry/honeycomb3.jpg" alt="蜂巢特写" height="219" width="300"></p>
+<p class="mc-orig-float-rt"><img src="/images/geometry/honeycomb3.jpg" alt="蜂巢特写" height="219" width="300"></p>
 
-	<h3>例子：蜂巢</h3>
+<h3>例子：蜂巢</h3>
 
-	<p>蜜蜂把蜂蜜储存在<b>六棱柱</b>里。</p>
-	<p>两端是六边形，6 个侧面是长方形。</p>
+<p>蜜蜂把蜂蜜储存在<b>六棱柱</b>里。</p>
+<p>两端是六边形，6 个侧面是长方形。</p>
 </div>
 
 <div class="mc-orig-example">
-	<p class="mc-orig-float-rt"><img src="/images/geometry/snowflake2.jpg" alt="六角形冰晶" height="384" width="359"></p>
+<p class="mc-orig-float-rt"><img src="/images/geometry/snowflake2.jpg" alt="六角形冰晶" height="384" width="359"></p>
 
-	<h3>例子：这个六角形冰晶。</h3>
+<h3>例子：这个六角形冰晶。</h3>
 
-	<p><br>
+<p><br>
 它看起来像一个六边形，但因为它有一定厚度，它实际上是一个六棱柱！</p>
-	<div class="mc-orig-gap"></div>
+<div class="mc-orig-gap"></div>
 
 <p><i>照片由 NASA / Alexey Kljatov 拍摄。</i></p>
 </div>
@@ -221,27 +221,27 @@ updated: "2026-12-17"
 <p>前面所有的例子都是<b>正</b>棱柱，因为它们的横截面是正多边形（换句话说，它是一个所有边长相等、所有角也相等的形状。）</p>
 <p>下面是一个<b>不规则棱柱</b>的例子：</p>
 
-	<table style="border: 0; margin:auto;">
-		<tr style="text-align:center;">
-			<td class="mc-orig-large">不规则五棱柱：</td>
-			<td class="mc-orig-large">&nbsp;</td>
-			<td class="mc-orig-large">&nbsp;</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td rowspan="2"><br>
+<table style="border: 0; margin:auto;">
+<tr style="text-align:center;">
+<td class="mc-orig-large">不规则五棱柱：</td>
+<td class="mc-orig-large">&nbsp;</td>
+<td class="mc-orig-large">&nbsp;</td>
+</tr>
+<tr style="text-align:center;">
+<td rowspan="2"><br>
 <img src="/images/geometry/irr-pentagonal-prism.png" alt="不规则五棱柱" height="119" width="181"></td>
-			<td>&nbsp;</td>
-			<td><img src="/images/geometry/irregular-pentagon.png" alt="不规则五边形" height="110" width="141"></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>&nbsp;</td>
-			<td>横截面</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td colspan="3">它之所以「不规则」，是因为它的<br>
+<td>&nbsp;</td>
+<td><img src="/images/geometry/irregular-pentagon.png" alt="不规则五边形" height="110" width="141"></td>
+</tr>
+<tr style="text-align:center;">
+<td>&nbsp;</td>
+<td>横截面</td>
+</tr>
+<tr style="text-align:center;">
+<td colspan="3">它之所以「不规则」，是因为它的<br>
 横截面的形状不是「正」的。</td>
-		</tr>
-	</table> <a id="Area"></a>
+</tr>
+</table> <a id="Area"></a>
 
 
 <h2>直棱柱与斜棱柱</h2>
@@ -261,10 +261,10 @@ updated: "2026-12-17"
 <div style="clear:both"></div>
 
 <div class="mc-orig-example">
-	<h3>例子：一个棱柱的底面积是 25&nbsp;m<sup>2</sup>、底面周长是 24 m、长度是 12 m，它的表面积是多少：</h3><br>
+<h3>例子：一个棱柱的底面积是 25&nbsp;m<sup>2</sup>、底面周长是 24 m、长度是 12 m，它的表面积是多少：</h3><br>
 
 
-	<div class="mc-orig-two"> <span class="mc-orig-lt">表面积 </span><span class="mc-orig-rt">= 2 × 底面积 + 底面周长 × 长度</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 2 × 25 <span class="mc-orig-center"> m<sup>2</sup></span> + 24 m × 12 m</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 50 <span class="mc-orig-center"> m<sup>2</sup></span> + 288 <span class="mc-orig-center"> m<sup>2</sup></span></span><span class="mc-orig-lt"></span><span class="mc-orig-rt"><span class="mc-orig-center">= <b>338 m<sup>2</sup></b></span></span></div>
+<div class="mc-orig-two"> <span class="mc-orig-lt">表面积 </span><span class="mc-orig-rt">= 2 × 底面积 + 底面周长 × 长度</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 2 × 25 <span class="mc-orig-center"> m<sup>2</sup></span> + 24 m × 12 m</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 50 <span class="mc-orig-center"> m<sup>2</sup></span> + 288 <span class="mc-orig-center"> m<sup>2</sup></span></span><span class="mc-orig-lt"></span><span class="mc-orig-rt"><span class="mc-orig-center">= <b>338 m<sup>2</sup></b></span></span></div>
 
 </div><br>
 
@@ -279,9 +279,9 @@ updated: "2026-12-17"
 <p class="mc-orig-large mc-orig-center">体积 = 底面积 × 高</p>
 
 <div class="mc-orig-example">
-	<h3>例子：一个棱柱的底面积是 25&nbsp;m<sup>2</sup>，高是 12 m，它的体积是多少：<br></h3>
+<h3>例子：一个棱柱的底面积是 25&nbsp;m<sup>2</sup>，高是 12 m，它的体积是多少：<br></h3>
 
-	<div class="mc-orig-two"> <span class="mc-orig-lt">体积 </span><span class="mc-orig-rt">= 底面积 × 高</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 25 m<sup>2</sup> × 12 m</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= <b>300 m<sup>3</sup></b></span></div>
+<div class="mc-orig-two"> <span class="mc-orig-lt">体积 </span><span class="mc-orig-rt">= 底面积 × 高</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= 25 m<sup>2</sup> × 12 m</span><span class="mc-orig-lt"></span><span class="mc-orig-rt">= <b>300 m<sup>3</sup></b></span></div>
 
 </div>
 

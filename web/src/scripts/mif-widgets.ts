@@ -18,6 +18,8 @@ import { initGeometryConicsWidget } from './mif-widgets-geometry-conics';
 import { initMeasurementWidget } from './mif-widgets-measurement';
 import { initDataWidget } from './mif-widgets-data';
 import { initCalculusWidget } from './mif-widgets-calculus';
+import { initPhysicsWidget } from './mif-widgets-physics';
+import { initPhysicsWavesWidget } from './mif-widgets-physics-waves';
 
 type Box = HTMLElement;
 
@@ -3348,5 +3350,7 @@ export function initMifWidgets(): void {
     else if (kind && initMeasurementWidget(box, kind)) return;
     else if (kind && initDataWidget(box, kind)) return;
     else if (kind && initCalculusWidget(box, kind)) return;
+    else if (kind && initPhysicsWidget(box, kind)) return;
+    else if (kind && initPhysicsWavesWidget(box, kind)) return;
   });
 }

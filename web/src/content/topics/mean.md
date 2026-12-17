@@ -73,15 +73,15 @@ updated: "2026-12-17"
 <div class="mc-orig-gap"></div>
 
 <div class="mc-orig-example">
-	<h3>例 1：这些数的平均数是多少？</h3>
+<h3>例 1：这些数的平均数是多少？</h3>
 
-	<p class="mc-orig-center mc-orig-larger">6、11、7</p>
-	<ul>
-		<li>把数加起来：<b>6 + 11 + 7 = 24</b></li>
-		<li>除以<i>有多少个</i>数（这里有 3 个数）：<b>24 / 3 = 8</b></li>
-	</ul>
+<p class="mc-orig-center mc-orig-larger">6、11、7</p>
+<ul>
+<li>把数加起来：<b>6 + 11 + 7 = 24</b></li>
+<li>除以<i>有多少个</i>数（这里有 3 个数）：<b>24 / 3 = 8</b></li>
+</ul>
 
-	<h3 class="mc-orig-center"><b>平均数是 8</b></h3>
+<h3 class="mc-orig-center"><b>平均数是 8</b></h3>
 
 </div>
 
@@ -92,14 +92,14 @@ updated: "2026-12-17"
 <p class="mc-orig-center">就好像你在把数“摊平”</p>
 
 <div class="mc-orig-example">
-	<h3>例 2：看看这些数：<br></h3>
+<h3>例 2：看看这些数：<br></h3>
 
-	<p class="mc-orig-larger mc-orig-center">3、7、5、13、20、23、39、23、40、23、14、12、56、23、29</p>
-	<p>这些数的和是 330</p>
-	<p>一共有十五个数。</p>
-	<p>平均数等于 330 / 15 = 22</p>
+<p class="mc-orig-larger mc-orig-center">3、7、5、13、20、23、39、23、40、23、14、12、56、23、29</p>
+<p>这些数的和是 330</p>
+<p>一共有十五个数。</p>
+<p>平均数等于 330 / 15 = 22</p>
 
-	<h3 class="mc-orig-center"><b>上面这些数的平均数是 22</b></h3>
+<h3 class="mc-orig-center"><b>上面这些数的平均数是 22</b></h3>
 
 </div>
 
@@ -109,19 +109,19 @@ updated: "2026-12-17"
 <p>知道了这一点，我们来看一个例子：</p>
 
 <div class="mc-orig-example">
-	<h3>例 3：求这些数的平均数：</h3>
+<h3>例 3：求这些数的平均数：</h3>
 
-	<p class="mc-orig-center mc-orig-larger">3、−7、5、13、−2</p>
-	<ul>
-		<li>这些数的和是 <b>3 − 7 + 5 + 13 − 2 = 12</b></li>
-		<li>一共有 <b>5</b> 个数</li>
-		<li>平均数等于 <b>12 ÷ 5 = 2.4</b></li>
-	</ul>
+<p class="mc-orig-center mc-orig-larger">3、−7、5、13、−2</p>
+<ul>
+<li>这些数的和是 <b>3 − 7 + 5 + 13 − 2 = 12</b></li>
+<li>一共有 <b>5</b> 个数</li>
+<li>平均数等于 <b>12 ÷ 5 = 2.4</b></li>
+</ul>
 
-	<h3 class="mc-orig-center"><b>上面这些数的平均数是 2.4</b></h3>
+<h3 class="mc-orig-center"><b>上面这些数的平均数是 2.4</b></h3>
 
-	<p>写成一行就是这样：</p>
-	<p class="mc-orig-center mc-orig-larger">平均数 = <span class="mc-orig-f"><u>3 − 7 + 5 + 13 − 2</u><em>5</em></span> = <span class="mc-orig-f"><u>12</u><em>5</em></span> = <b>2.4</b></p>
+<p>写成一行就是这样：</p>
+<p class="mc-orig-center mc-orig-larger">平均数 = <span class="mc-orig-f"><u>3 − 7 + 5 + 13 − 2</u><em>5</em></span> = <span class="mc-orig-f"><u>12</u><em>5</em></span> = <b>2.4</b></p>
 </div>
 
 <h2>自己试试看！</h2>

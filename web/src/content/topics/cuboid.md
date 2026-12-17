@@ -119,9 +119,9 @@ updated: "2026-12-17"
 <p>而且正方体是<a href="https://www.mathsisfun.com/platonic_solids.html" target="_blank" rel="noopener">柏拉图立体</a>之一。</p>
 <div class="mc-orig-gap"></div>所以：
 <ul class="mc-orig-disc">
-	<li>正方体只是方形棱柱的一种特殊情况，并且</li>
-	<li>方形棱柱只是矩形棱柱的一种特殊情况，并且</li>
-	<li>它们全都是长方体！</li>
+<li>正方体只是方形棱柱的一种特殊情况，并且</li>
+<li>方形棱柱只是矩形棱柱的一种特殊情况，并且</li>
+<li>它们全都是长方体！</li>
 </ul><br>
 
 <div class="mc-orig-words">
@@ -141,11 +141,11 @@ updated: "2026-12-17"
 <div style="clear:both"></div>
 
 <div class="mc-orig-example">
-	<h3>例子：求这个长方体的表面积</h3>
+<h3>例子：求这个长方体的表面积</h3>
 
-	<p class="mc-orig-center"><img src="/images/geometry/cuboid-example.svg" alt="长方体 10×4×5" height="141" width="206"></p>
-	<div class="mc-orig-two">
-	<div class="mc-orig-lt">A</div>
+<p class="mc-orig-center"><img src="/images/geometry/cuboid-example.svg" alt="长方体 10×4×5" height="141" width="206"></p>
+<div class="mc-orig-two">
+<div class="mc-orig-lt">A</div>
 <div class="mc-orig-rt">= 2wl + 2lh + 2hw</div>
 <div class="mc-orig-lt"></div>
 <div class="mc-orig-rt">= 2×4×10 + 2×10×5 + 2×5×4</div>
@@ -168,9 +168,9 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-larger">V = lwh</p>
 
 <div class="mc-orig-example">
-	<h3>例子：求这个长方体的体积</h3>
+<h3>例子：求这个长方体的体积</h3>
 
-	<div class="mc-orig-center"><img src="/images/geometry/cuboid-example.svg" alt="长方体 10×5×4" height="141" width="206"></div>
+<div class="mc-orig-center"><img src="/images/geometry/cuboid-example.svg" alt="长方体 10×5×4" height="141" width="206"></div>
 <div class="mc-orig-two">
 <div class="mc-orig-lt">V</div>
 <div class="mc-orig-rt">= lwh</div>
@@ -185,9 +185,9 @@ updated: "2026-12-17"
 </div>
 
 <div class="mc-orig-example">
-	<h3>例子：山姆想给鱼缸加水</h3>
+<h3>例子：山姆想给鱼缸加水</h3>
 
-	<div class="mc-orig-center"><img src="/images/geometry/fish-tank.jpg" alt="长方体 10×5×4" height="238" width="400"></div>
+<div class="mc-orig-center"><img src="/images/geometry/fish-tank.jpg" alt="长方体 10×5×4" height="238" width="400"></div>
 <p>它宽 140 厘米，前后深 50 厘米。水深 60 厘米：</p>
 <div class="mc-orig-two">
 <div class="mc-orig-lt">V</div>

@@ -74,8 +74,8 @@ updated: "2026-12-17"
 <p>一天有 24 小时，每小时有 60 分钟。</p>
 
 <div class="mc-orig-example">
-	<p>例子：<b><span class="mc-orig-larger">10:25</span></b> 表示 10 小时 25 分钟</p>
-	</div>
+<p>例子：<b><span class="mc-orig-larger">10:25</span></b> 表示 10 小时 25 分钟</p>
+</div>
 
 <h2>显示时间</h2>
 
@@ -85,8 +85,8 @@ updated: "2026-12-17"
 <div class="mc-orig-def"><b>24 小时制：</b>时间表示成从午夜起过了多少小时多少分钟。</div>
 <div class="mc-orig-def"><b>AM/PM</b>（也叫“12 小时制”）：一天被分成：
 <ul style="margin: 10px 0 0 0;">
-	<li>从午夜到正午的 12 小时（<b>AM</b> 时段），以及</li>
-	<li>从正午到午夜的另外 12 小时（<b>PM</b> 时段）。</li>
+<li>从午夜到正午的 12 小时（<b>AM</b> 时段），以及</li>
+<li>从正午到午夜的另外 12 小时（<b>PM</b> 时段）。</li>
 </ul>
 </div>
 <p>就像这样（试着拖动滑块）：</p>
@@ -95,36 +95,36 @@ updated: "2026-12-17"
 <p class="mc-orig-center"><img src="/images/measure/day-am-pm.svg" alt="一天的 AM 与 PM" height="204" width="535"></p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin: auto;">
-		<tr>
-			<th style="width:190px;" scope="col">
+<table style="border: 0; margin: auto;">
+<tr>
+<th style="width:190px;" scope="col">
 <div class="mc-orig-center"><b>AM</b></div></th>
-			<th style="width:190px;" scope="col">
+<th style="width:190px;" scope="col">
 <div class="mc-orig-center"><b>PM</b></div></th>
-		</tr>
-		<tr>
-			<td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>A</b>nte <b>M</b>eridiem*<br>
 <i>拉丁语，意思是“正午之前”</i></div></td>
-			<td>
+<td>
 <div class="mc-orig-center"><b>P</b>ost <b>M</b>eridiem*<br>
 <i>拉丁语，意思是“正午之后”</i></div></td>
-		</tr>
-		<tr>
-			<td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center">午夜到正午</div></td>
-			<td>
+<td>
 <div class="mc-orig-center">正午到午夜</div></td>
-		</tr>
-		<tr>
-			<td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center mc-orig-large">24 小时制：<br>
 00:00 到 11:59</div></td>
-			<td>
+<td>
 <div class="mc-orig-center mc-orig-large">24 小时制：<br>
 12:00 到 23:59</div></td>
-		</tr>
-	</table>
+</tr>
+</table>
 </div>
 
 <p class="mc-orig-center"><i>*到底拼作 “Meridiem” 还是 “Meridian”？看<a href="#meridiem">这里</a>。</i></p>
@@ -155,203 +155,203 @@ updated: "2026-12-17"
 <p>下面是 24 小时制与 AM/PM 的并排对照：</p>
 
 <div class="mc-orig-simple-table">
-	<table style="border: 0; margin:auto; color:black;">
-		<tr style="text-align:right;">
-			<td colspan="2" style="background-color:#FFFFCC">
+<table style="border: 0; margin:auto; color:black;">
+<tr style="text-align:right;">
+<td colspan="2" style="background-color:#FFFFCC">
 <div class="mc-orig-center"></div>
 <div class="mc-orig-center"><b>例子：整点</b></div></td>
-			<td><br>
+<td><br>
 </td>
-			<td colspan="2" style="background-color:#FFFFCC">
+<td colspan="2" style="background-color:#FFFFCC">
 <div class="mc-orig-center"><b>例子：过 10 分</b></div></td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#FFFFCC">
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#FFFFCC">
 <div class="mc-orig-center"><b>24 小时制</b></div></td>
-			<td style="background-color:#FFFFCC"> <b>AM / PM</b></td>
-			<td><br>
+<td style="background-color:#FFFFCC"> <b>AM / PM</b></td>
+<td><br>
 </td>
-			<td style="background-color:#FFFFCC">
+<td style="background-color:#FFFFCC">
 <div class="mc-orig-center"><b>24 小时制</b></div></td>
-			<td style="background-color:#FFFFCC"> <b>AM / PM</b></td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>&nbsp;</td>
-			<td>&nbsp;</td>
-			<td>&nbsp;</td>
-			<td>&nbsp;</td>
-			<td>&nbsp;</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#5577BB"><b>00:00</b></td>
-			<td style="background-color:#5577BB"><b>12 午夜</b></td>
-			<td><br>
+<td style="background-color:#FFFFCC"> <b>AM / PM</b></td>
+</tr>
+<tr style="text-align:right;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#5577BB"><b>00:00</b></td>
+<td style="background-color:#5577BB"><b>12 午夜</b></td>
+<td><br>
 </td>
-			<td style="background-color:#5577BB"><b>00:10</b></td>
-			<td style="background-color:#5577BB"><b>12:10 AM</b></td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#5577BB">01:00</td>
-			<td style="background-color:#5577BB">1:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#5577BB">01:10</td>
-			<td style="background-color:#5577BB">1:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#6688BB">02:00</td>
-			<td style="background-color:#6688BB">2:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#6688BB">02:10</td>
-			<td style="background-color:#6688BB">2:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#7788BB">03:00</td>
-			<td style="background-color:#7788BB">3:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#7788BB">03:10</td>
-			<td style="background-color:#7788BB">3:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#8899BB">04:00</td>
-			<td style="background-color:#8899BB">4:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#8899BB">04:10</td>
-			<td style="background-color:#8899BB">4:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#99AABB">05:00</td>
-			<td style="background-color:#99AABB">5:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#99AABB">05:10</td>
-			<td style="background-color:#99AABB">5:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#AABBCC">06:00</td>
-			<td style="background-color:#AABBCC">6:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#AABBCC">06:10</td>
-			<td style="background-color:#AABBCC">6:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#AABBCC">07:00</td>
-			<td style="background-color:#AABBCC">7:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#AABBCC">07:10</td>
-			<td style="background-color:#AABBCC">7:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#BBCCCC">08:00</td>
-			<td style="background-color:#BBCCCC">8:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#BBCCCC">08:10</td>
-			<td style="background-color:#BBCCCC">8:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#CCDDCC">09:00</td>
-			<td style="background-color:#CCDDCC">9:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#CCDDCC">09:10</td>
-			<td style="background-color:#CCDDCC">9:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#DDEECC">10:00</td>
-			<td style="background-color:#DDEECC">10:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#DDEECC">10:10</td>
-			<td style="background-color:#DDEECC">10:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#EEEECC">11:00</td>
-			<td style="background-color:#EEEECC">11:00 AM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#EEEECC">11:10</td>
-			<td style="background-color:#EEEECC">11:10 AM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#FFFFCC"><b>12:00</b></td>
-			<td style="background-color:#FFFFCC"><b>12 正午</b></td>
-			<td>&nbsp;</td>
-			<td style="background-color:#FFFFCC"><b>12:10</b></td>
-			<td style="background-color:#FFFFCC"><b>12:10 PM</b></td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#EEEECC">13:00</td>
-			<td style="background-color:#EEEECC">1:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#EEEECC">13:10</td>
-			<td style="background-color:#EEEECC">1:10 PM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#DDEECC">14:00</td>
-			<td style="background-color:#DDEECC">2:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#DDEECC">14:10</td>
-			<td style="background-color:#DDEECC">2:10 PM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#CCDDCC">15:00</td>
-			<td style="background-color:#CCDDCC">3:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#CCDDCC">15:10</td>
-			<td style="background-color:#CCDDCC">3:10 PM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#BBCCCC">16:00</td>
-			<td style="background-color:#BBCCCC">4:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#BBCCCC">16:10</td>
-			<td style="background-color:#BBCCCC">4:10 PM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#AABBCC">17:00</td>
-			<td style="background-color:#AABBCC">5:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#AABBCC">17:10</td>
-			<td style="background-color:#AABBCC">5:10 PM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#AABBCC">18:00</td>
-			<td style="background-color:#AABBCC">6:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#AABBCC">18:10</td>
-			<td style="background-color:#AABBCC">6:10 PM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#99AABB">19:00</td>
-			<td style="background-color:#99AABB">7:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#99AABB">19:10</td>
-			<td style="background-color:#99AABB">7:10 PM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#8899BB">20:00</td>
-			<td style="background-color:#8899BB">8:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#8899BB">20:10</td>
-			<td style="background-color:#8899BB">8:10 PM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#7788BB">21:00</td>
-			<td style="background-color:#7788BB">9:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#7788BB">21:10</td>
-			<td style="background-color:#7788BB">9:10 PM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#6688BB">22:00</td>
-			<td style="background-color:#6688BB">10:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#6688BB">22:10</td>
-			<td style="background-color:#6688BB">10:10 PM</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="background-color:#5577BB">23:00</td>
-			<td style="background-color:#5577BB">11:00 PM</td>
-			<td>&nbsp;</td>
-			<td style="background-color:#5577BB">23:10</td>
-			<td style="background-color:#5577BB">11:10 PM</td>
-		</tr>
-	</table>
+<td style="background-color:#5577BB"><b>00:10</b></td>
+<td style="background-color:#5577BB"><b>12:10 AM</b></td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#5577BB">01:00</td>
+<td style="background-color:#5577BB">1:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#5577BB">01:10</td>
+<td style="background-color:#5577BB">1:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#6688BB">02:00</td>
+<td style="background-color:#6688BB">2:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#6688BB">02:10</td>
+<td style="background-color:#6688BB">2:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#7788BB">03:00</td>
+<td style="background-color:#7788BB">3:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#7788BB">03:10</td>
+<td style="background-color:#7788BB">3:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#8899BB">04:00</td>
+<td style="background-color:#8899BB">4:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#8899BB">04:10</td>
+<td style="background-color:#8899BB">4:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#99AABB">05:00</td>
+<td style="background-color:#99AABB">5:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#99AABB">05:10</td>
+<td style="background-color:#99AABB">5:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#AABBCC">06:00</td>
+<td style="background-color:#AABBCC">6:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#AABBCC">06:10</td>
+<td style="background-color:#AABBCC">6:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#AABBCC">07:00</td>
+<td style="background-color:#AABBCC">7:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#AABBCC">07:10</td>
+<td style="background-color:#AABBCC">7:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#BBCCCC">08:00</td>
+<td style="background-color:#BBCCCC">8:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#BBCCCC">08:10</td>
+<td style="background-color:#BBCCCC">8:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#CCDDCC">09:00</td>
+<td style="background-color:#CCDDCC">9:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#CCDDCC">09:10</td>
+<td style="background-color:#CCDDCC">9:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#DDEECC">10:00</td>
+<td style="background-color:#DDEECC">10:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#DDEECC">10:10</td>
+<td style="background-color:#DDEECC">10:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#EEEECC">11:00</td>
+<td style="background-color:#EEEECC">11:00 AM</td>
+<td>&nbsp;</td>
+<td style="background-color:#EEEECC">11:10</td>
+<td style="background-color:#EEEECC">11:10 AM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#FFFFCC"><b>12:00</b></td>
+<td style="background-color:#FFFFCC"><b>12 正午</b></td>
+<td>&nbsp;</td>
+<td style="background-color:#FFFFCC"><b>12:10</b></td>
+<td style="background-color:#FFFFCC"><b>12:10 PM</b></td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#EEEECC">13:00</td>
+<td style="background-color:#EEEECC">1:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#EEEECC">13:10</td>
+<td style="background-color:#EEEECC">1:10 PM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#DDEECC">14:00</td>
+<td style="background-color:#DDEECC">2:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#DDEECC">14:10</td>
+<td style="background-color:#DDEECC">2:10 PM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#CCDDCC">15:00</td>
+<td style="background-color:#CCDDCC">3:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#CCDDCC">15:10</td>
+<td style="background-color:#CCDDCC">3:10 PM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#BBCCCC">16:00</td>
+<td style="background-color:#BBCCCC">4:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#BBCCCC">16:10</td>
+<td style="background-color:#BBCCCC">4:10 PM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#AABBCC">17:00</td>
+<td style="background-color:#AABBCC">5:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#AABBCC">17:10</td>
+<td style="background-color:#AABBCC">5:10 PM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#AABBCC">18:00</td>
+<td style="background-color:#AABBCC">6:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#AABBCC">18:10</td>
+<td style="background-color:#AABBCC">6:10 PM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#99AABB">19:00</td>
+<td style="background-color:#99AABB">7:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#99AABB">19:10</td>
+<td style="background-color:#99AABB">7:10 PM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#8899BB">20:00</td>
+<td style="background-color:#8899BB">8:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#8899BB">20:10</td>
+<td style="background-color:#8899BB">8:10 PM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#7788BB">21:00</td>
+<td style="background-color:#7788BB">9:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#7788BB">21:10</td>
+<td style="background-color:#7788BB">9:10 PM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#6688BB">22:00</td>
+<td style="background-color:#6688BB">10:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#6688BB">22:10</td>
+<td style="background-color:#6688BB">10:10 PM</td>
+</tr>
+<tr style="text-align:right;">
+<td style="background-color:#5577BB">23:00</td>
+<td style="background-color:#5577BB">11:00 PM</td>
+<td>&nbsp;</td>
+<td style="background-color:#5577BB">23:10</td>
+<td style="background-color:#5577BB">11:10 PM</td>
+</tr>
+</table>
 </div>
 
 <h2>午夜与正午</h2>
@@ -363,17 +363,17 @@ updated: "2026-12-17"
 <p>午夜还有一个问题：没有任何信息能告诉我们“这是一天的开始还是结束”。</p>
 
 <div class="mc-orig-example">
-	<p style="float:right; margin: 0 0 5px 10px;"><img src="/images/holiday.jpg" alt="假期" height="180" width="120"></p>
-	<p>想象你的朋友说，他们要在 3 月 12 日的“午夜”出发去度假，你该哪天到那里跟他们道别呢？</p>
-	<p>你是 11 日到（假设他们在 12 日一开始就出发），还是 12 日到（假设他们在 12 日结束时才出发）？</p>
-	<div class="mc-orig-indent50px">
-	<p>最好用：</p>
-	<ul>
-		<li>11:59 PM 或 12:01 AM，或者</li>
-		<li>23:59 或 00:01（24 小时制）</li>
-	</ul>
-	<p>铁路、航空公司和军队实际上就是这么做的。</p>
-	</div>
+<p style="float:right; margin: 0 0 5px 10px;"><img src="/images/holiday.jpg" alt="假期" height="180" width="120"></p>
+<p>想象你的朋友说，他们要在 3 月 12 日的“午夜”出发去度假，你该哪天到那里跟他们道别呢？</p>
+<p>你是 11 日到（假设他们在 12 日一开始就出发），还是 12 日到（假设他们在 12 日结束时才出发）？</p>
+<div class="mc-orig-indent50px">
+<p>最好用：</p>
+<ul>
+<li>11:59 PM 或 12:01 AM，或者</li>
+<li>23:59 或 00:01（24 小时制）</li>
+</ul>
+<p>铁路、航空公司和军队实际上就是这么做的。</p>
+</div>
 </div>
 
 <p>所以，当你看到“优惠截止到 10 月 15 日午夜”这样的话，就让他们用午夜前一分钟或后一分钟来表示，这样就不会混淆了！</p>

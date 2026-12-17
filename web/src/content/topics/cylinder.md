@@ -86,11 +86,11 @@ updated: "2026-12-17"
 <p><b>注意这些有趣的事情：</b></p>
 <p class="mc-orig-center"><img src="/images/geometry/cylinder-shiny.jpg" alt="一个发亮的蓝色圆柱，有两个圆形底面和一个曲面" height="157" width="180"></p>
 <ul style="text-align: left;">
-	<li>它有一个平的底面和一个平的顶面</li>
-	<li>底面和顶面是相同的</li>
-	<li>从底面到顶面，形状始终保持不变</li>
-	<li>它有一个弯曲的侧面</li>
-	<li>它<b>不是</b>一个<a href="https://www.mathsisfun.com/geometry/polyhedron.html" target="_blank" rel="noopener">多面体</a>，因为它有曲面</li>
+<li>它有一个平的底面和一个平的顶面</li>
+<li>底面和顶面是相同的</li>
+<li>从底面到顶面，形状始终保持不变</li>
+<li>它有一个弯曲的侧面</li>
+<li>它<b>不是</b>一个<a href="https://www.mathsisfun.com/geometry/polyhedron.html" target="_blank" rel="noopener">多面体</a>，因为它有曲面</li>
 </ul>
 </div>
 
@@ -119,9 +119,9 @@ updated: "2026-12-17"
 <p class="mc-orig-float-rt"><img src="/images/geometry/cylinder-dimensions.svg" alt="圆柱，底面标有半径 r，竖直方向标有高 h" height="186" width="215"></p>
 <p>表面积由这些部分组成：</p>
 <ul>
-	<li><b>一端</b> = <span class="mc-orig-times">π</span> × r<sup>2</sup></li>
-	<li><b>另一端</b> = <span class="mc-orig-times">π</span> × r<sup>2</sup></li>
-	<li><b>侧面</b> = 2 × <span class="mc-orig-times">π</span> × r × h</li>
+<li><b>一端</b> = <span class="mc-orig-times">π</span> × r<sup>2</sup></li>
+<li><b>另一端</b> = <span class="mc-orig-times">π</span> × r<sup>2</sup></li>
+<li><b>侧面</b> = 2 × <span class="mc-orig-times">π</span> × r × h</li>
 </ul>
 <p>合在一起就是：</p>
 <div class="mc-orig-two">
@@ -137,9 +137,9 @@ updated: "2026-12-17"
 <div style="clear:both"></div>
 
 <div class="mc-orig-example">
-	<h3>例子：h = 7，r = 2</h3>
+<h3>例子：h = 7，r = 2</h3>
 
-	<div class="mc-orig-two"> <span class="mc-orig-lt"><span class="mc-orig-center">表面积 </span></span><span class="mc-orig-rt">= 2 × <span class="mc-orig-times">π</span> × r × (r+h)</span><span class="mc-orig-lt"></span><span class="mc-orig-rt"><span class="mc-orig-center">= 2 × <span class="mc-orig-times">π</span> × 2 × (2+7)</span></span><span class="mc-orig-lt"></span><span class="mc-orig-rt"><span class="mc-orig-center">= 2 × <span class="mc-orig-times">π</span> × 2 × 9</span></span><span class="mc-orig-lt"></span><span class="mc-orig-rt"><span class="mc-orig-center">= 36 <span class="mc-orig-times">π</span></span></span><span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ <b>113.097</b></span></div>
+<div class="mc-orig-two"> <span class="mc-orig-lt"><span class="mc-orig-center">表面积 </span></span><span class="mc-orig-rt">= 2 × <span class="mc-orig-times">π</span> × r × (r+h)</span><span class="mc-orig-lt"></span><span class="mc-orig-rt"><span class="mc-orig-center">= 2 × <span class="mc-orig-times">π</span> × 2 × (2+7)</span></span><span class="mc-orig-lt"></span><span class="mc-orig-rt"><span class="mc-orig-center">= 2 × <span class="mc-orig-times">π</span> × 2 × 9</span></span><span class="mc-orig-lt"></span><span class="mc-orig-rt"><span class="mc-orig-center">= 36 <span class="mc-orig-times">π</span></span></span><span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ <b>113.097</b></span></div>
 </div>
 
 <p>自己试一试：剪一张恰好能绕住圆柱的纸，然后把它展开量一量。</p>
@@ -165,10 +165,10 @@ updated: "2026-12-17"
 </div>
 
 <div class="mc-orig-example">
-	<h3>例子：半径 r = 2，高 h = 7</h3>
+<h3>例子：半径 r = 2，高 h = 7</h3>
 
-	<div class="mc-orig-two">
-	<div class="mc-orig-lt">体积</div>
+<div class="mc-orig-two">
+<div class="mc-orig-lt">体积</div>
 <div class="mc-orig-rt">= <span class="mc-orig-times">π</span> × r<sup>2</sup> × h</div>
 <div class="mc-orig-lt"></div>
 <div class="mc-orig-rt">= <span class="mc-orig-times">π</span> × 2<sup>2</sup> × 7</div>
@@ -186,7 +186,7 @@ updated: "2026-12-17"
 <div style="clear: both;"></div>
 
 <div class="mc-orig-example">
-	<div class="mc-orig-float-rt"><img src="/images/geometry/cylinder-water-tank.jpg" alt="一个圆柱形水箱" height="300" width="235"></div>
+<div class="mc-orig-float-rt"><img src="/images/geometry/cylinder-water-tank.jpg" alt="一个圆柱形水箱" height="300" width="235"></div>
 
 <h3>例子：水箱的容积</h3>
 
@@ -212,8 +212,8 @@ updated: "2026-12-17"
 <p class="mc-orig-float-rt"><img src="/images/geometry/cylinder-pizza.svg" alt="一个半径为 z、厚度为 a 的厚披萨，用来展示体积公式 pi 乘 z 的平方乘 a" height="85" width="197"></p>
 <p>想象你刚烤好一个<b>披萨</b>。</p>
 <ul>
-	<li>半径是「z」</li>
-	<li>厚度「a」处处相同</li>
+<li>半径是「z」</li>
+<li>厚度「a」处处相同</li>
 </ul>
 <p>体积是多少？</p>
 <p class="mc-orig-center"><b>体积 =</b> <span class="mc-orig-large"><b>pi</b> × <b>z</b> × <b>z</b> × <b>a</b></span></p>
@@ -241,16 +241,16 @@ updated: "2026-12-17"
 <p class="mc-orig-center"><img src="/images/geometry/cone-vs-cylinder.svg" alt="圆锥与圆柱" height="126" width="232"></p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin:auto;">
-		<tr >
-			<td style="text-align:right;">圆柱的体积：</td>
-			<td style="text-align:right;"><span class="mc-orig-center mc-orig-larger"><span class="mc-orig-times"> π</span> × r<sup>2 </sup>× h</span></td>
-		</tr>
-		<tr >
-			<td style="text-align:right;">圆锥的体积：</td>
-			<td style="text-align:right;"><span class="mc-orig-center mc-orig-larger"> <span class="mc-orig-f"><u>1</u><em>3</em></span> <span class="mc-orig-times"> π</span> × r<sup>2 </sup>× h</span></td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr >
+<td style="text-align:right;">圆柱的体积：</td>
+<td style="text-align:right;"><span class="mc-orig-center mc-orig-larger"><span class="mc-orig-times"> π</span> × r<sup>2 </sup>× h</span></td>
+</tr>
+<tr >
+<td style="text-align:right;">圆锥的体积：</td>
+<td style="text-align:right;"><span class="mc-orig-center mc-orig-larger"> <span class="mc-orig-f"><u>1</u><em>3</em></span> <span class="mc-orig-times"> π</span> × r<sup>2 </sup>× h</span></td>
+</tr>
+</table>
 </div>
 
 <p>所以圆锥的体积正好是圆柱体积的三分之一（ <span class="mc-orig-f"><u>1</u><em>3</em></span> ）。</p>
@@ -272,11 +272,11 @@ updated: "2026-12-17"
 
 <h2>更多圆柱</h2>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td><img src="/images/geometry/cylinder-wood1.jpg" alt="高的木制圆柱" height="220" width="139"><img src="/images/geometry/cylinder-wood2.jpg" alt="矮的木制圆柱" height="220" width="206"><img src="/images/geometry/cylinder-wood3.jpg" alt="细的木制圆柱" height="220" width="101"></td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr>
+<td><img src="/images/geometry/cylinder-wood1.jpg" alt="高的木制圆柱" height="220" width="139"><img src="/images/geometry/cylinder-wood2.jpg" alt="矮的木制圆柱" height="220" width="206"><img src="/images/geometry/cylinder-wood3.jpg" alt="细的木制圆柱" height="220" width="101"></td>
+</tr>
+</table>
 
 <p class="mc-orig-center"><img src="/images/geometry/soup-can.svg" alt="汤罐头" height="239" width="158"><br>
 <i>「能吃的我们就吃，<br>

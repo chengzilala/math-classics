@@ -67,42 +67,42 @@ updated: "2026-12-17"
 
 <p>数据可以是定性的，也可以是定量的。</p>
 <ul>
-	<li><strong>定性数据</strong>是描述性的信息（它<i>描述</i>某样东西）</li>
-	<li><strong>定量数据</strong>是数值性的信息（数字）</li>
+<li><strong>定性数据</strong>是描述性的信息（它<i>描述</i>某样东西）</li>
+<li><strong>定量数据</strong>是数值性的信息（数字）</li>
 </ul>
 <p class="mc-orig-center"><img src="/images/data/data-types.svg" alt="数据的类型" height="244" width="351"></p>
 <p><strong>定量数据</strong>可以分成<a href="https://www.mathsisfun.com/data/data-discrete-continuous.html" target="_blank" rel="noopener">离散的或连续的</a>：</p>
 <ul>
-	<li><b>离散数据</b>只能取某些特定的值（比如整数）</li>
-	<li><b>连续数据</b>可以取（某个范围内的）任何值</li>
+<li><b>离散数据</b>只能取某些特定的值（比如整数）</li>
+<li><b>连续数据</b>可以取（某个范围内的）任何值</li>
 </ul>
 <p>简单说：<b>离散数据</b>是数出来的，<b>连续数据</b>是量出来的。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：关于狗狗阿罗（Arrow），我们知道些什么？</h3>
+<h3>例子：关于狗狗阿罗（Arrow），我们知道些什么？</h3>
 
-	<p class="mc-orig-float-rt"><img src="/images/data/ariel.jpg" alt="狗狗阿罗" height="185" width="200"></p>
-	<p><b>定性</b>：</p>
-	<ul>
-		<li>它是棕色和黑色的</li>
-		<li>它的毛很长</li>
-		<li>它精力很旺盛</li>
-	</ul>
-	<p><b>定量</b>：</p>
-	<ul>
-		<li>离散：
-		<ul>
-			<li>它有 4 条腿</li>
-			<li>它有 2 个兄弟</li>
-		</ul>
-		</li>
-		<li>连续：
-		<ul>
-			<li>它重 25.5 千克</li>
-			<li>它高 565 毫米</li>
-		</ul>
-		</li>
-	</ul>
+<p class="mc-orig-float-rt"><img src="/images/data/ariel.jpg" alt="狗狗阿罗" height="185" width="200"></p>
+<p><b>定性</b>：</p>
+<ul>
+<li>它是棕色和黑色的</li>
+<li>它的毛很长</li>
+<li>它精力很旺盛</li>
+</ul>
+<p><b>定量</b>：</p>
+<ul>
+<li>离散：
+<ul>
+<li>它有 4 条腿</li>
+<li>它有 2 个兄弟</li>
+</ul>
+</li>
+<li>连续：
+<ul>
+<li>它重 25.5 千克</li>
+<li>它高 565 毫米</li>
+</ul>
+</li>
+</ul>
 </div>
 
 <div class="mc-orig-words">
@@ -113,16 +113,16 @@ updated: "2026-12-17"
 
 <p><b>定性</b>：</p>
 <ul>
-	<li>朋友们最喜欢的度假目的地</li>
-	<li>你所在小镇最常见的名字</li>
-	<li>人们怎样形容一款新香水的气味</li>
+<li>朋友们最喜欢的度假目的地</li>
+<li>你所在小镇最常见的名字</li>
+<li>人们怎样形容一款新香水的气味</li>
 </ul>
 <p><b>定量</b>：</p>
 <ul>
-	<li>身高（连续）</li>
-	<li>体重（连续）</li>
-	<li>一朵花的花瓣数（离散）</li>
-	<li>商店里的顾客数（离散）</li>
+<li>身高（连续）</li>
+<li>体重（连续）</li>
+<li>一朵花的花瓣数（离散）</li>
+<li>商店里的顾客数（离散）</li>
 </ul>
 
 <h2>收集</h2>
@@ -130,12 +130,12 @@ updated: "2026-12-17"
 <p>数据可以通过很多方式收集。最简单的方式是直接观察。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：数汽车</h3>
+<h3>例子：数汽车</h3>
 
-	<p class="mc-orig-center"><img src="/images/data/cars-road.jpg" alt="路上的汽车" height="129" width="400"></p>
-	<p>你想知道在 10 分钟的时间里有多少辆汽车经过路上某个固定点。</p>
-	<p>那就：站在那条路附近，数一数 10 分钟里经过的汽车。</p>
-	<p>你还可以在一天里的不同时段、以及不同的日子，多记录一些 10 分钟的时段！</p>
+<p class="mc-orig-center"><img src="/images/data/cars-road.jpg" alt="路上的汽车" height="129" width="400"></p>
+<p>你想知道在 10 分钟的时间里有多少辆汽车经过路上某个固定点。</p>
+<p>那就：站在那条路附近，数一数 10 分钟里经过的汽车。</p>
+<p>你还可以在一天里的不同时段、以及不同的日子，多记录一些 10 分钟的时段！</p>
 </div>
 
 <p>我们通过做<a href="https://www.mathsisfun.com/data/survey-conducting.html" target="_blank" rel="noopener">调查</a>来收集数据。</p>
@@ -146,10 +146,10 @@ updated: "2026-12-17"
 <p><b>抽样</b>是只对群体中<b>被选中的成员</b>收集数据。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：你当地足球俱乐部有 120 人</h3>
+<h3>例子：你当地足球俱乐部有 120 人</h3>
 
-	<p>你可以问每个人（全部 120 人）他们的年龄。这就是普查。</p>
-	<p>或者，你也可以只选今天下午在那里的人。这就是抽样。</p>
+<p>你可以问每个人（全部 120 人）他们的年龄。这就是普查。</p>
+<p>或者，你也可以只选今天下午在那里的人。这就是抽样。</p>
 </div>
 <p>普查很准确，但很难做。抽样没有那么准确，但可能已经够好，而且容易得多。</p>
 

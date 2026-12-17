@@ -344,9 +344,6 @@ const siteExtras = [
         <a href={`${EXTRA}links/external.html`} target="_blank" rel="noopener">数学链接 ↗</a>
       </p>
       <p class="mc-more-note">
-        <i>数学（Mathematics）</i>在美国通常叫 <i>Math</i>，在英国叫 <i>Maths</i>。
-      </p>
-      <p class="mc-more-note">
         原站版权：Copyright © 2025 Rod Pierce
       </p>
     </section>
@@ -1100,6 +1097,17 @@ const siteExtras = [
     border: 0;
     background: none;
     box-shadow: none;
+  }
+
+  /* 最后一列（Math is Fun 论坛）文字靠右：贴齐上方分隔线的右端 */
+  .mc-extra__card:last-child {
+    align-items: flex-end;
+    text-align: right;
+  }
+
+  .mc-extra__card:last-child .mc-extra__title,
+  .mc-extra__card:last-child .mc-extra__links {
+    justify-content: flex-end;
   }
 
   .mc-extra__title {

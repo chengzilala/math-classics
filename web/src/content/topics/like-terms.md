@@ -89,10 +89,10 @@ updated: "2026-12-16"
 <p>注意：<b>系数</b>（你乘的那个数，比如 5x 里的「5」）可以不同。</p>
 
 <div class="mc-orig-example">
-	<h3>例：</h3>
+<h3>例：</h3>
 
-	<div class="mc-orig-box-row mc-orig-larger" style="gap: 1rem;">
-	<div class="mc-orig-box">7<b>x</b></div>
+<div class="mc-orig-box-row mc-orig-larger" style="gap: 1rem;">
+<div class="mc-orig-box">7<b>x</b></div>
 <div class="mc-orig-box"><b>x</b></div>
 <div class="mc-orig-box">−2<b>x</b></div>
 </div>
@@ -101,10 +101,10 @@ updated: "2026-12-16"
 </div>
 
 <div class="mc-orig-example">
-	<h3>例：</h3>
+<h3>例：</h3>
 
-	<div class="mc-orig-box-row mc-orig-larger">
-	<div class="mc-orig-box">(1/3)<b>xy<sup>2</sup></b></div>
+<div class="mc-orig-box-row mc-orig-larger">
+<div class="mc-orig-box">(1/3)<b>xy<sup>2</sup></b></div>
 <div class="mc-orig-box">−2<b>xy<sup>2</sup></b></div>
 <div class="mc-orig-box">6<b>xy<sup>2</sup></b></div>
 <div class="mc-orig-box"><b>xy<sup>2</sup></b>/2</div>
@@ -118,10 +118,10 @@ updated: "2026-12-16"
 <p>如果它们不是同类项，就叫「<b>非同类项</b>」：</p>
 
 <div class="mc-orig-example">
-	<h3>例：这些都是<b>非同类项</b>，因为字母和/或它们的指数不同：</h3><br>
+<h3>例：这些都是<b>非同类项</b>，因为字母和/或它们的指数不同：</h3><br>
 
-	<div class="mc-orig-box-row mc-orig-larger">
-	<div class="mc-orig-box">2<b style="color:blue;">x</b></div>
+<div class="mc-orig-box-row mc-orig-larger">
+<div class="mc-orig-box">2<b style="color:blue;">x</b></div>
 <div class="mc-orig-box">2<b style="color:red;">x<sup>2</sup></b></div>
 <div class="mc-orig-box">2<b style="color:green;">y</b></div>
 <div class="mc-orig-box">2<b style="color:orange;">xy</b></div>
@@ -131,10 +131,10 @@ updated: "2026-12-16"
 </div>
 
 <div class="mc-orig-example">
-	<h3>例：这些也是<b>非同类项</b></h3><br>
+<h3>例：这些也是<b>非同类项</b></h3><br>
 
-	<div class="mc-orig-box-row mc-orig-larger">
-	<div class="mc-orig-box">−3xy</div>
+<div class="mc-orig-box-row mc-orig-larger">
+<div class="mc-orig-box">−3xy</div>
 <div class="mc-orig-box">−3y</div>
 <div class="mc-orig-box">12y<sup>2</sup></div>
 </div>
@@ -147,10 +147,10 @@ updated: "2026-12-16"
 <p>你可以把<b>同类项</b>加起来，合并成一项：</p>
 
 <div class="mc-orig-example">
-	<h3>例：7<b>x</b> + <b>x</b></h3>
+<h3>例：7<b>x</b> + <b>x</b></h3>
 
-	<p>它们都是<b>同类项</b>，所以直接把它们加起来就行：</p>
-	<p class="mc-orig-center mc-orig-larger">7<b>x</b> + <b>x</b> = 8<b>x</b></p>
+<p>它们都是<b>同类项</b>，所以直接把它们加起来就行：</p>
+<p class="mc-orig-center mc-orig-larger">7<b>x</b> + <b>x</b> = 8<b>x</b></p>
 </div>
 
 <div class="mc-orig-fun">
@@ -162,14 +162,14 @@ updated: "2026-12-16"
 <div class="mc-orig-gap"></div>
 
 <div class="mc-orig-example">
-	<h3>例：4<b>x<sup>3</sup></b> + 3<b>x<sup>2</sup></b> − 7 − <b>x<sup>2</sup></b> + 2</h3>
+<h3>例：4<b>x<sup>3</sup></b> + 3<b>x<sup>2</sup></b> − 7 − <b>x<sup>2</sup></b> + 2</h3>
 
-	<p>其中有些项是<b>同类项</b>。</p>
-	<p>把<b>同类项</b>放在一起：</p>
-	<p class="mc-orig-center">(4<b>x<sup>3</sup></b>) + (3<b>x<sup>2</sup></b> − <b>x<sup>2</sup></b>) + (2 − 7)</p>
-	<p>然后合并<b>同类项</b>：</p>
-	<p class="mc-orig-center">4<b>x<sup>3</sup></b> + 2<b>x<sup>2</sup></b> − 5</p>
-	<p>完成了！</p>
+<p>其中有些项是<b>同类项</b>。</p>
+<p>把<b>同类项</b>放在一起：</p>
+<p class="mc-orig-center">(4<b>x<sup>3</sup></b>) + (3<b>x<sup>2</sup></b> − <b>x<sup>2</sup></b>) + (2 − 7)</p>
+<p>然后合并<b>同类项</b>：</p>
+<p class="mc-orig-center">4<b>x<sup>3</sup></b> + 2<b>x<sup>2</sup></b> − 5</p>
+<p>完成了！</p>
 </div>
 
 <div class="mc-orig-gap"></div>

@@ -67,39 +67,39 @@ updated: "2026-12-17"
 <p class="mc-orig-large">某件事发生的次数除以所有结果。</p>
 
 <div class="mc-orig-example">
-	<p class="mc-orig-float-rt"><img src="/images/data/basketball.jpg" alt="一个人把篮球投进篮筐" height="182" width="298"></p>
+<p class="mc-orig-float-rt"><img src="/images/data/basketball.jpg" alt="一个人把篮球投进篮筐" height="182" width="298"></p>
 
-	<h3>例：你们队在 12 场比赛里一共赢了 9 场：</h3>
+<h3>例：你们队在 12 场比赛里一共赢了 9 场：</h3>
 
-	<ul>
-		<li>获胜的频数是 9</li>
-		<li>获胜的相对频率是 9/12 = 75%</li>
-	</ul>
+<ul>
+<li>获胜的频数是 9</li>
+<li>获胜的相对频率是 9/12 = 75%</li>
+</ul>
 </div>
 
 <p>所有相对频率加起来等于 <span class="mc-orig-larger">1</span>（除了可能有四舍五入的误差）。</p>
 
 <div class="mc-orig-example">
-	<p class="mc-orig-float-rt"><img src="/images/data/road.jpg" alt="车流繁忙的多车道高速公路" height="117" width="200"></p>
+<p class="mc-orig-float-rt"><img src="/images/data/road.jpg" alt="车流繁忙的多车道高速公路" height="117" width="200"></p>
 
-	<h3>例：出行调查</h3>
+<h3>例：出行调查</h3>
 
-	<p>有人问了 92 个人是怎么去上班的：</p>
-	<ul>
-		<li>35 人开车</li>
-		<li>42 人乘公共交通</li>
-		<li>8 人骑自行车</li>
-		<li>7 人步行</li>
-	</ul>
-	<p>相对频率（保留两位小数）是：</p>
-	<ul>
-		<li>开车：35/92 = <b>0.38</b></li>
-		<li>公共交通：42/92 = <b>0.46</b></li>
-		<li>自行车：8/92 = <b>0.09</b></li>
-		<li>步行：7/92 = <b>0.08</b></li>
-	</ul>
-	<p class="mc-orig-center mc-orig-larger">0.38+0.46+0.09+0.08 = <b>1.01</b></p>
-	<p>（如果用完全精确的数值，它会正好等于 1）</p>
+<p>有人问了 92 个人是怎么去上班的：</p>
+<ul>
+<li>35 人开车</li>
+<li>42 人乘公共交通</li>
+<li>8 人骑自行车</li>
+<li>7 人步行</li>
+</ul>
+<p>相对频率（保留两位小数）是：</p>
+<ul>
+<li>开车：35/92 = <b>0.38</b></li>
+<li>公共交通：42/92 = <b>0.46</b></li>
+<li>自行车：8/92 = <b>0.09</b></li>
+<li>步行：7/92 = <b>0.08</b></li>
+</ul>
+<p class="mc-orig-center mc-orig-larger">0.38+0.46+0.09+0.08 = <b>1.01</b></p>
+<p>（如果用完全精确的数值，它会正好等于 1）</p>
 </div>
 
 <p>自己试试看：</p>

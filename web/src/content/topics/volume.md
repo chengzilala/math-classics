@@ -84,12 +84,12 @@ updated: "2026-12-17"
 
 <p>体积的单位包括：</p>
 <ul>
-	<li><a href="https://www.mathsisfun.com/measure/metric-volume.html" target="_blank" rel="noopener">公制</a>：立方厘米（cm<sup>3</sup>）、立方米（m<sup>3</sup>）、升</li>
-	<li><a href="https://www.mathsisfun.com/measure/us-standard-volume.html" target="_blank" rel="noopener">美制</a>：液量盎司、立方英寸、立方英尺、品脱、加仑</li>
+<li><a href="https://www.mathsisfun.com/measure/metric-volume.html" target="_blank" rel="noopener">公制</a>：立方厘米（cm<sup>3</sup>）、立方米（m<sup>3</sup>）、升</li>
+<li><a href="https://www.mathsisfun.com/measure/us-standard-volume.html" target="_blank" rel="noopener">美制</a>：液量盎司、立方英寸、立方英尺、品脱、加仑</li>
 </ul>
 
 <div class="mc-orig-example">
-	<div class="mc-orig-float-rt"><img src="/images/geometry/cuboid-example.svg" alt="10×4×5 的长方体" height="141" width="206"></div>
+<div class="mc-orig-float-rt"><img src="/images/geometry/cuboid-example.svg" alt="10×4×5 的长方体" height="141" width="206"></div>
 
 <h3>例子：用米（m）来测量：</h3>
 

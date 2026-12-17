@@ -71,8 +71,8 @@ updated: "2026-12-17"
 
 <div class="mc-orig-example">
 
-	<h3>每小时 90 千米换算成每秒多少米</h3>
-	<div class="mc-orig-center"><img src="/images/measure/car-turn.jpg" alt="汽车" height="130" width="400"></div>
+<h3>每小时 90 千米换算成每秒多少米</h3>
+<div class="mc-orig-center"><img src="/images/measure/car-turn.jpg" alt="汽车" height="130" width="400"></div>
 
 <p>1 千米有 1000 米，1 小时有 3600 秒，所以：</p>
 <div class="mc-orig-center mc-orig-large">90 千米每小时 × <span class="mc-orig-intbl"><em>1000</em><strong>3600</strong></span><span style="display:inline-block;width:25px;"></span>= 25 米每秒</div>
@@ -82,56 +82,56 @@ updated: "2026-12-17"
 <p>窍门是把换算写成<a href="https://www.mathsisfun.com/fractions-menu.html" target="_blank" rel="noopener">分数</a>！</p>
 
 <div class="mc-orig-example">
-	<h3>例子：<b>把 3 km 换算成 m</b>（3 千米换算成米）</h3>
+<h3>例子：<b>把 3 km 换算成 m</b>（3 千米换算成米）</h3>
 
-	<p>1 km 里有 1000 m，所以换算很简单，但我们还是按一套步骤来做。</p>
-	<p>步骤是：</p>
-	<ul>
-		<li>把换算写成一个等于 1 的分数</li>
-		<li>乘出来（答案里保留所有单位）</li>
-		<li>把上下都有的单位约掉</li>
-	</ul>
-	<p>我们可以把换算写成一个<b>等于 1 的分数</b>：</p>
-	<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"><em>1000 m</em><strong>1 km</strong></span> <span style="display:inline-block;width:25px;"></span> = 1</p>
-	<p>乘 1 是安全的（不会影响答案）：</p>
-	<p class="mc-orig-center mc-orig-larger">3 km × <span class="mc-orig-hilite">1</span> <span style="display:inline-block;width:25px;"></span> = 3 km</p>
-	<p>所以我们可以这样做：</p>
-	<p class="mc-orig-center mc-orig-larger">3 km × <span class="mc-orig-intbl mc-orig-hilite"> <em>1000 m</em> <strong>1 km</strong></span> <span style="display:inline-block;width:25px;"></span> = <span class="mc-orig-intbl"><em>3000 km &middot; m</em> <strong> 1 km</strong></span></p>
-	<p>答案看起来有点怪！但我们还没做完……我们可以把上下都有的单位“约掉”：</p>
-	<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>3000 <span style="text-decoration:line-through">km</span> &middot; m</em> <strong>1 <span style="text-decoration:line-through">km</span></strong></span><span style="display:inline-block;width:25px;"></span>=3000 m</p>
-	<p>所以，3 km 等于 3000 m。这个我们本来就知道，但我们要遵循一套<b>步骤</b>，这样遇到难题时才知道该怎么做！</p>
-	<p>只要做对了，我们就能约掉上下都有的单位，得到一个干净的答案。</p>
-	<div>
-	<p>注意：如果做<b>错</b>了（把换算写反了），会得到：</p>
-	<p class="mc-orig-center mc-orig-larger" style="border: 3px solid red; border-radius: 10px;">3 km × <span class="mc-orig-intbl"> <em>1 km</em> <strong>1000 m</strong></span><span style="display:inline-block;width:25px;"></span>=<span class="mc-orig-intbl"> <em>3 km &middot; km</em> <strong>1000 m</strong></span></p>
-	<p>这样就没法约掉任何单位！</p>
+<p>1 km 里有 1000 m，所以换算很简单，但我们还是按一套步骤来做。</p>
+<p>步骤是：</p>
+<ul>
+<li>把换算写成一个等于 1 的分数</li>
+<li>乘出来（答案里保留所有单位）</li>
+<li>把上下都有的单位约掉</li>
+</ul>
+<p>我们可以把换算写成一个<b>等于 1 的分数</b>：</p>
+<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"><em>1000 m</em><strong>1 km</strong></span> <span style="display:inline-block;width:25px;"></span> = 1</p>
+<p>乘 1 是安全的（不会影响答案）：</p>
+<p class="mc-orig-center mc-orig-larger">3 km × <span class="mc-orig-hilite">1</span> <span style="display:inline-block;width:25px;"></span> = 3 km</p>
+<p>所以我们可以这样做：</p>
+<p class="mc-orig-center mc-orig-larger">3 km × <span class="mc-orig-intbl mc-orig-hilite"> <em>1000 m</em> <strong>1 km</strong></span> <span style="display:inline-block;width:25px;"></span> = <span class="mc-orig-intbl"><em>3000 km &middot; m</em> <strong> 1 km</strong></span></p>
+<p>答案看起来有点怪！但我们还没做完……我们可以把上下都有的单位“约掉”：</p>
+<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>3000 <span style="text-decoration:line-through">km</span> &middot; m</em> <strong>1 <span style="text-decoration:line-through">km</span></strong></span><span style="display:inline-block;width:25px;"></span>=3000 m</p>
+<p>所以，3 km 等于 3000 m。这个我们本来就知道，但我们要遵循一套<b>步骤</b>，这样遇到难题时才知道该怎么做！</p>
+<p>只要做对了，我们就能约掉上下都有的单位，得到一个干净的答案。</p>
+<div>
+<p>注意：如果做<b>错</b>了（把换算写反了），会得到：</p>
+<p class="mc-orig-center mc-orig-larger" style="border: 3px solid red; border-radius: 10px;">3 km × <span class="mc-orig-intbl"> <em>1 km</em> <strong>1000 m</strong></span><span style="display:inline-block;width:25px;"></span>=<span class="mc-orig-intbl"> <em>3 km &middot; km</em> <strong>1000 m</strong></span></p>
+<p>这样就没法约掉任何单位！</p>
 </div>
 
 </div>
 
 <div class="mc-orig-example">
-	<h3>例子：<b>km/h</b> 换算成 <b>m/s</b>（每小时千米换算成每秒米）</h3>
+<h3>例子：<b>km/h</b> 换算成 <b>m/s</b>（每小时千米换算成每秒米）</h3>
 
-	<p>我们分两个阶段来做：</p> <ol>
-	<li>从 km/h（每小时千米）到 m/h（每小时米），然后</li>
-	<li>从 m/h（每小时米）到 m/s（每秒米）</li> </ol>
+<p>我们分两个阶段来做：</p> <ol>
+<li>从 km/h（每小时千米）到 m/h（每小时米），然后</li>
+<li>从 m/h（每小时米）到 m/s（每秒米）</li> </ol>
 
-	<h4 class="mc-orig-h4">1. 从 km/h（每小时千米）到 m/h（每小时米）</h4>
+<h4 class="mc-orig-h4">1. 从 km/h（每小时千米）到 m/h（每小时米）</h4>
 
-	<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>1 km</em> <strong> h</strong></span>  ×  <span class="mc-orig-intbl mc-orig-hilite"><em>1000 m</em><strong>1 km</strong></span> <span style="display:inline-block;width:25px;"></span> = <span class="mc-orig-intbl"> <em>1000 km &middot; m</em> <strong>1 h &middot; km</strong></span></p>
-	<p>现在把上下都有的单位“约掉”：</p>
-	<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>1000 <span style="text-decoration:line-through">km</span> &middot; m</em> <strong>1 h &middot; <span style="text-decoration:line-through">km</span></strong> </span> <span style="display:inline-block;width:25px;"></span> = <span class="mc-orig-intbl"> <em>1000 m</em> <strong> 1 h</strong> </span></p>
-	<p>现在它是每小时米了。</p>
+<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>1 km</em> <strong> h</strong></span>  ×  <span class="mc-orig-intbl mc-orig-hilite"><em>1000 m</em><strong>1 km</strong></span> <span style="display:inline-block;width:25px;"></span> = <span class="mc-orig-intbl"> <em>1000 km &middot; m</em> <strong>1 h &middot; km</strong></span></p>
+<p>现在把上下都有的单位“约掉”：</p>
+<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>1000 <span style="text-decoration:line-through">km</span> &middot; m</em> <strong>1 h &middot; <span style="text-decoration:line-through">km</span></strong> </span> <span style="display:inline-block;width:25px;"></span> = <span class="mc-orig-intbl"> <em>1000 m</em> <strong> 1 h</strong> </span></p>
+<p>现在它是每小时米了。</p>
 
-	<h4 class="mc-orig-h4">2. 从 m/h（每小时米）到 m/s（每秒米）</h4>
+<h4 class="mc-orig-h4">2. 从 m/h（每小时米）到 m/s（每秒米）</h4>
 
-	<p>要从 m/h（每小时米）到 m/s（每秒米），我们把“1 小时有 3600 秒”这个换算“倒过来”写，因为我们希望“h”在上面（这样后面就能约掉）：</p>
-	<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>1000 m</em> <strong> 1 h</strong> </span>  ×  <span class="mc-orig-intbl mc-orig-hilite"> <em>1 h</em> <strong>3600 s</strong> </span> <span style="display:inline-block;width:25px;"></span> = <span class="mc-orig-intbl"> <em>1000 m &middot; h</em> <strong>3600 h &middot; s</strong> </span></p>
-	<p>然后把上下都有的单位“约掉”：</p>
-	<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>1000 m &middot; <span style="text-decoration:line-through">h</span></em> <strong>3600 <span style="text-decoration:line-through">h</span> &middot; s </strong> </span> <span style="display:inline-block;width:25px;"></span> = <span class="mc-orig-intbl"> <em>1000 m</em> <strong> 3600 s</strong> </span></p>
-	<p>所以我们的答案是：</p>
-	<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>1000 m</em> <strong>3600 s</strong> </span> <span style="display:inline-block;width:25px;"></span> = <b>0.2777... m/s</b></p>
-	<div class="mc-orig-gap"></div>
+<p>要从 m/h（每小时米）到 m/s（每秒米），我们把“1 小时有 3600 秒”这个换算“倒过来”写，因为我们希望“h”在上面（这样后面就能约掉）：</p>
+<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>1000 m</em> <strong> 1 h</strong> </span>  ×  <span class="mc-orig-intbl mc-orig-hilite"> <em>1 h</em> <strong>3600 s</strong> </span> <span style="display:inline-block;width:25px;"></span> = <span class="mc-orig-intbl"> <em>1000 m &middot; h</em> <strong>3600 h &middot; s</strong> </span></p>
+<p>然后把上下都有的单位“约掉”：</p>
+<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>1000 m &middot; <span style="text-decoration:line-through">h</span></em> <strong>3600 <span style="text-decoration:line-through">h</span> &middot; s </strong> </span> <span style="display:inline-block;width:25px;"></span> = <span class="mc-orig-intbl"> <em>1000 m</em> <strong> 3600 s</strong> </span></p>
+<p>所以我们的答案是：</p>
+<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>1000 m</em> <strong>3600 s</strong> </span> <span style="display:inline-block;width:25px;"></span> = <b>0.2777... m/s</b></p>
+<div class="mc-orig-gap"></div>
 <div>
 <p>如果做<b>错</b>（把 3600 秒每小时反过来写），会得到：</p>
 <p class="mc-orig-center mc-orig-larger" style="border: 3px solid red; border-radius: 10px;"><span class="mc-orig-intbl"> <em>1000 m</em> <strong>1 h</strong></span> × <span class="mc-orig-intbl"> <em>3600 s</em> <strong>1 h</strong></span><span style="display:inline-block;width:25px;"></span>=<span class="mc-orig-intbl"> <em>1000 × 3600 m &middot; s</em> <strong>1 h &middot; h</strong></span></p>
@@ -152,21 +152,21 @@ updated: "2026-12-17"
 </div>
 
 <div class="mc-orig-example">
-	<h3>例子：60 mph（每小时英里）等于多少 m/s（每秒米）？</h3>
+<h3>例子：60 mph（每小时英里）等于多少 m/s（每秒米）？</h3>
 
-	<p>1 英里有 1609 米，1 小时有 3600 秒</p>
-	<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>60 mile</em> <strong>h</strong></span> × <span class="mc-orig-intbl mc-orig-hilite"> <em>1609 m</em> <strong>mile</strong></span> × <span class="mc-orig-intbl mc-orig-hilite"> <em>1 h</em> <strong>3600 s</strong></span></p>
-	<p class="mc-orig-center mc-orig-larger">= <span class="mc-orig-intbl"> <em>60 × 1609 <span style="text-decoration:line-through">mile</span> &middot; m &middot; <span style="text-decoration:line-through">h</span></em> <strong>3600 <span style="text-decoration:line-through">h</span> &middot; <span style="text-decoration:line-through">mile</span> &middot; s</strong></span></p>
-	<p class="mc-orig-center mc-orig-larger">= 26.82 m/s</p>
+<p>1 英里有 1609 米，1 小时有 3600 秒</p>
+<p class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>60 mile</em> <strong>h</strong></span> × <span class="mc-orig-intbl mc-orig-hilite"> <em>1609 m</em> <strong>mile</strong></span> × <span class="mc-orig-intbl mc-orig-hilite"> <em>1 h</em> <strong>3600 s</strong></span></p>
+<p class="mc-orig-center mc-orig-larger">= <span class="mc-orig-intbl"> <em>60 × 1609 <span style="text-decoration:line-through">mile</span> &middot; m &middot; <span style="text-decoration:line-through">h</span></em> <strong>3600 <span style="text-decoration:line-through">h</span> &middot; <span style="text-decoration:line-through">mile</span> &middot; s</strong></span></p>
+<p class="mc-orig-center mc-orig-larger">= 26.82 m/s</p>
 </div>
 
 <h2>总结</h2>
 
 <p>要点是：</p>
 <ul>
-	<li>把换算写成一个分数（它等于 1）</li>
-	<li>乘出来（答案里保留所有单位）</li>
-	<li>把上下都有的单位约掉</li>
+<li>把换算写成一个分数（它等于 1）</li>
+<li>乘出来（答案里保留所有单位）</li>
+<li>把上下都有的单位约掉</li>
 </ul>
 <div class="mc-orig-gap"></div>
 <div class="mc-orig-questions">

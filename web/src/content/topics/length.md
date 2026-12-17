@@ -75,10 +75,10 @@ updated: "2026-12-17"
 <p>下面是最常用的长度单位：</p>
 <div>
 <ul>
-	<li><b>毫米</b></li>
-	<li><b>厘米</b></li>
-	<li><b>米</b></li>
-	<li><b>千米</b></li>
+<li><b>毫米</b></li>
+<li><b>厘米</b></li>
+<li><b>米</b></li>
+<li><b>千米</b></li>
 </ul>
 </div>
 <div class="mc-orig-gap"></div>
@@ -128,69 +128,69 @@ updated: "2026-12-17"
 
 <p>1 厘米（cm）大约：</p>
 <ul>
-	<li>和一枚订书钉差不多长</li>
-	<li>一支荧光笔的宽度</li>
-	<li>肚脐的直径</li>
-	<li>5 张 CD 叠在一起的厚度</li>
-	<li>一本记事本的厚度</li>
-	<li>一枚美分硬币的半径（直径的一半）</li>
+<li>和一枚订书钉差不多长</li>
+<li>一支荧光笔的宽度</li>
+<li>肚脐的直径</li>
+<li>5 张 CD 叠在一起的厚度</li>
+<li>一本记事本的厚度</li>
+<li>一枚美分硬币的半径（直径的一半）</li>
 </ul>
 <p>1 米（m）大约：</p>
 <ul>
-	<li>比 1 码多一点（1 码正好是 0.9144 米）</li>
-	<li>一扇门的宽度（大多数门大约 0.8 到 0.9 米宽）</li>
-	<li>一张床长度的一半</li>
-	<li>一台大冰箱的宽度</li>
-	<li>厨房台面的高度</li>
-	<li>梯子的四格横档</li>
-	<li>楼梯的五级台阶</li>
-	<li>游泳池浅水区的深度</li>
-	<li>一张餐桌的宽度</li>
-	<li>成年人从脚跟到手肘的距离</li>
-	<li>成年人从肩膀到另一侧手腕的距离</li>
-	<li>一个孩子双臂张开、指尖到指尖的距离</li>
-	<li>一个 5 岁孩子的身高</li>
+<li>比 1 码多一点（1 码正好是 0.9144 米）</li>
+<li>一扇门的宽度（大多数门大约 0.8 到 0.9 米宽）</li>
+<li>一张床长度的一半</li>
+<li>一台大冰箱的宽度</li>
+<li>厨房台面的高度</li>
+<li>梯子的四格横档</li>
+<li>楼梯的五级台阶</li>
+<li>游泳池浅水区的深度</li>
+<li>一张餐桌的宽度</li>
+<li>成年人从脚跟到手肘的距离</li>
+<li>成年人从肩膀到另一侧手腕的距离</li>
+<li>一个孩子双臂张开、指尖到指尖的距离</li>
+<li>一个 5 岁孩子的身高</li>
 </ul>
 
-	<table style="border: 0;">
-		<tr>
-			<td><img src="/images/measure/man-step.gif" alt="迈步的人" height="121" width="100"></td>
-			<td> 1 米大约是一个成年人迈出的一大<b>步</b>。<br>
+<table style="border: 0;">
+<tr>
+<td><img src="/images/measure/man-step.gif" alt="迈步的人" height="121" width="100"></td>
+<td> 1 米大约是一个成年人迈出的一大<b>步</b>。<br>
 <br>
 <br>
 
 <div style="text-align: right;"></div></td>
-		</tr>
-	</table>
+</tr>
+</table>
 <div class="mc-orig-gap"></div>
 
 <p>1 千米（km）大约：</p>
 <ul>
-	<li>半英里多一点</li>
-	<li>海洋平均深度的四分之一</li>
+<li>半英里多一点</li>
+<li>海洋平均深度的四分之一</li>
 </ul>
 
-	<table style="border: 0;">
-		<tr>
-			<td><img src="/images/measure/walking.gif" alt="走路" height="120" width="69"></td>
-			<td>&nbsp;</td>
-			<td> 1 千米大约要走 12 分钟。<br>
+<table style="border: 0;">
+<tr>
+<td><img src="/images/measure/walking.gif" alt="走路" height="120" width="69"></td>
+<td>&nbsp;</td>
+<td> 1 千米大约要走 12 分钟。<br>
 <br>
 <br>
 
 <div style="text-align: right;"></div></td>
-		</tr>
-	</table>
+</tr>
+</table>
 <div class="mc-orig-gap"></div>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td><a href="https://www.mathsisfun.com/measure/lengths-small-large.html" target="_blank" rel="noopener"><img src="/images/measure/length-continuum-thumb.gif" alt="长度连续谱" height="94" width="177"></a></td>
-			<td>&nbsp;</td>
-			<td>另见<br>
+<table style="border: 0; margin:auto;">
+<tr>
+<td><a href="https://www.mathsisfun.com/measure/lengths-small-large.html" target="_blank" rel="noopener"><img src="/images/measure/length-continuum-thumb.gif" alt="长度连续谱" height="94" width="177"></a></td>
+<td>&nbsp;</td>
+<td>另见<br>
 <a href="https://www.mathsisfun.com/measure/lengths-small-large.html" target="_blank" rel="noopener">从极小到极大的长度</a></td>
-		</tr>
-	</table>
+</tr>
+</table>
 <div class="mc-orig-gap"></div>
 
 <div class="mc-orig-questions">

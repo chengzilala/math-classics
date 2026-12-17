@@ -119,17 +119,17 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-large">但如果我们想谈论非常大或非常小的东西呢？</p>
 <p class="mc-orig-larger">答案是：我们可以用<a href="https://www.mathsisfun.com/metric-numbers.html" target="_blank" rel="noopener">公制数字词头</a></p>
 <ul>
-	<li>比如 “kilo”（一千）</li>
-	<li>以及 “milli”（千分之一）</li>
-	<li>等等</li>
+<li>比如 “kilo”（一千）</li>
+<li>以及 “milli”（千分之一）</li>
+<li>等等</li>
 </ul>
 
 <div class="mc-orig-example">
-	<h3>例子：</h3>
+<h3>例子：</h3>
 
-	<p>1,000 米就是 1 “<b>kilo</b>米”</p>
-	<p>非常短的时间——<b>千分之一</b>秒，就是 1 “<b>milli</b>秒”</p>
-	</div>
+<p>1,000 米就是 1 “<b>kilo</b>米”</p>
+<p>非常短的时间——<b>千分之一</b>秒，就是 1 “<b>milli</b>秒”</p>
+</div>
 <div class="mc-orig-center80">
 <p>事实上，千克已经在用这个方法了：它是<b>一千克</b>，一<b>千</b>克。</p>
 </div>
@@ -139,103 +139,103 @@ updated: "2026-12-17"
 
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center" style="border-spacing: 15px;">
-		<tr>
-			<th scope="col"><b>名称</b></th>
-			<th scope="col"><b>数值</b></th>
-			<th class="mc-orig-large" scope="col"><b>词头</b></th>
-			<th scope="col"><b>符号</b></th>
-		</tr>
-		<tr>
-			<td>万亿</td>
-			<td>1,000,000,000,000</td>
-			<td class="mc-orig-large">tera</td>
-			<td>T</td>
-		</tr>
-		<tr>
-			<td>十亿</td>
-			<td>1,000,000,000</td>
-			<td class="mc-orig-large">giga</td>
-			<td>G</td>
-		</tr>
-		<tr>
-			<td>百万</td>
-			<td>1,000,000</td>
-			<td class="mc-orig-large">mega</td>
-			<td>M</td>
-		</tr>
-		<tr>
-			<td>千</td>
-			<td>1,000</td>
-			<td class="mc-orig-large">kilo</td>
-			<td>k</td>
-		</tr>
-		<tr>
-			<td>百</td>
-			<td>100</td>
-			<td class="mc-orig-large">hecto</td>
-			<td>h</td>
-		</tr>
-		<tr>
-			<td>十</td>
-			<td>10</td>
-			<td class="mc-orig-large">deka</td>
-			<td>da</td>
-		</tr>
-		<tr>
-			<td><b>单位</b></td>
-			<td><b>1</b></td>
-			<td><br>
+<table class="mc-orig-center" style="border-spacing: 15px;">
+<tr>
+<th scope="col"><b>名称</b></th>
+<th scope="col"><b>数值</b></th>
+<th class="mc-orig-large" scope="col"><b>词头</b></th>
+<th scope="col"><b>符号</b></th>
+</tr>
+<tr>
+<td>万亿</td>
+<td>1,000,000,000,000</td>
+<td class="mc-orig-large">tera</td>
+<td>T</td>
+</tr>
+<tr>
+<td>十亿</td>
+<td>1,000,000,000</td>
+<td class="mc-orig-large">giga</td>
+<td>G</td>
+</tr>
+<tr>
+<td>百万</td>
+<td>1,000,000</td>
+<td class="mc-orig-large">mega</td>
+<td>M</td>
+</tr>
+<tr>
+<td>千</td>
+<td>1,000</td>
+<td class="mc-orig-large">kilo</td>
+<td>k</td>
+</tr>
+<tr>
+<td>百</td>
+<td>100</td>
+<td class="mc-orig-large">hecto</td>
+<td>h</td>
+</tr>
+<tr>
+<td>十</td>
+<td>10</td>
+<td class="mc-orig-large">deka</td>
+<td>da</td>
+</tr>
+<tr>
+<td><b>单位</b></td>
+<td><b>1</b></td>
+<td><br>
 </td>
-			<td><br>
+<td><br>
 </td>
-		</tr>
-		<tr>
-			<td>十分之一</td>
-			<td>0.1</td>
-			<td class="mc-orig-large">deci</td>
-			<td>d</td>
-		</tr>
-		<tr>
-			<td>百分之一</td>
-			<td>0.01</td>
-			<td class="mc-orig-large">centi</td>
-			<td>c</td>
-		</tr>
-		<tr>
-			<td>千分之一</td>
-			<td>0.001</td>
-			<td class="mc-orig-large">milli</td>
-			<td>m</td>
-		</tr>
-		<tr>
-			<td>百万分之一</td>
-			<td>0.000 001</td>
-			<td class="mc-orig-large">micro</td>
-			<td>µ</td>
-		</tr>
-		<tr>
-			<td>十亿分之一</td>
-			<td>0.000 000 001</td>
-			<td class="mc-orig-large">nano</td>
-			<td>n</td>
-		</tr>
-		<tr>
-			<td>万亿分之一</td>
-			<td>0.000 000 000 001</td>
-			<td class="mc-orig-large">pico</td>
-			<td>p</td>
-		</tr>
-	</table>
+</tr>
+<tr>
+<td>十分之一</td>
+<td>0.1</td>
+<td class="mc-orig-large">deci</td>
+<td>d</td>
+</tr>
+<tr>
+<td>百分之一</td>
+<td>0.01</td>
+<td class="mc-orig-large">centi</td>
+<td>c</td>
+</tr>
+<tr>
+<td>千分之一</td>
+<td>0.001</td>
+<td class="mc-orig-large">milli</td>
+<td>m</td>
+</tr>
+<tr>
+<td>百万分之一</td>
+<td>0.000 001</td>
+<td class="mc-orig-large">micro</td>
+<td>µ</td>
+</tr>
+<tr>
+<td>十亿分之一</td>
+<td>0.000 000 001</td>
+<td class="mc-orig-large">nano</td>
+<td>n</td>
+</tr>
+<tr>
+<td>万亿分之一</td>
+<td>0.000 000 000 001</td>
+<td class="mc-orig-large">pico</td>
+<td>p</td>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-example">
-	<h3>例子：</h3>
+<h3>例子：</h3>
 
-	<p>一千米就是 1 千米，缩写为 <b>km</b>（k 代表 kilo，m 代表 meter）</p>
-	<p>一百万升就是 1 兆升，缩写为 <b>ML</b></p>
-	<p>百万分之一秒就是 1 微秒，缩写为 <b>µs</b>（µ 是希腊字母“mu”）</p>
-	</div>
+<p>一千米就是 1 千米，缩写为 <b>km</b>（k 代表 kilo，m 代表 meter）</p>
+<p>一百万升就是 1 兆升，缩写为 <b>ML</b></p>
+<p>百万分之一秒就是 1 微秒，缩写为 <b>µs</b>（µ 是希腊字母“mu”）</p>
+</div>
 <p>这些词头也用在电脑上！1 兆字节（MB）是一百万字节，1 吉字节（GB）是十亿字节，以此类推。</p>
 <div class="mc-orig-words">
 <p><b>怎么记住？</b></p>
@@ -250,13 +250,13 @@ updated: "2026-12-17"
 <p>我们还可以把米、千克和秒<b>组合</b>起来，造出新的<a href="https://www.mathsisfun.com/measure/unit.html" target="_blank" rel="noopener">测量单位</a>！</p>
 
 <div class="mc-orig-example">
-	<h3>例子：速度</h3>
+<h3>例子：速度</h3>
 
-	<p>速度描述的是物体在一段时间内移动了<b>多远</b>。</p>
-	<p>所以它可以用每<b>秒</b>多少<b>米</b>来测量</p>
-	<p>意思是：<b>一个物体在 1 秒内走了多少米</b></p>
-	<p>我们可以把它写成 <span class="mc-orig-large">米/秒</span>，或者更简单地写成 <span class="mc-orig-large">m/s</span></p>
-	</div>
+<p>速度描述的是物体在一段时间内移动了<b>多远</b>。</p>
+<p>所以它可以用每<b>秒</b>多少<b>米</b>来测量</p>
+<p>意思是：<b>一个物体在 1 秒内走了多少米</b></p>
+<p>我们可以把它写成 <span class="mc-orig-large">米/秒</span>，或者更简单地写成 <span class="mc-orig-large">m/s</span></p>
+</div>
 <p>下面是一些基于<b>米</b>、<b>千克</b>和<b>秒</b>的常用单位：</p>
 
 <h2>面积</h2>
@@ -295,8 +295,8 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-large">1 升 = <span class="mc-orig-f"><u>1</u><em>1000</em></span> m<sup>3</sup></p>
 <p>另一种理解升的方法是：</p>
 <ul>
-	<li>一个每条边都是 0.1 米（10 cm）的盒子，</li>
-	<li>1 平方米、1 毫米厚的一层</li>
+<li>一个每条边都是 0.1 米（10 cm）的盒子，</li>
+<li>1 平方米、1 毫米厚的一层</li>
 </ul>
 </div>
 
@@ -307,7 +307,7 @@ updated: "2026-12-17"
 <div class="mc-orig-indent50px">
 <p>1 小时是 60 分钟，1 分钟是 60 秒，所以 1 小时是：</p>
 <ul>
-	<li>60 × 60 = 3,600 秒</li>
+<li>60 × 60 = 3,600 秒</li>
 </ul>
 </div>
 
@@ -316,7 +316,7 @@ updated: "2026-12-17"
 <div class="mc-orig-indent50px">
 <p>1 天是 24 小时，所以：</p>
 <ul>
-	<li>1 天 = 24 × 60 × 60 = 86,400 秒</li>
+<li>1 天 = 24 × 60 × 60 = 86,400 秒</li>
 </ul>
 </div>
 
@@ -338,7 +338,7 @@ updated: "2026-12-17"
 <div class="mc-orig-indent50px">
 <p>1 千米有 1000 米，1 小时有 3600 秒，所以 1 千米每小时是：</p>
 <ul>
-	<li>1000 / 3600 = 1/3.6 = 0.277... m/s</li>
+<li>1000 / 3600 = 1/3.6 = 0.277... m/s</li>
 </ul>
 <p>我怎么知道要写成 <b>1000/3600</b>，而不是反过来写 3600/1000？读一读<a href="https://www.mathsisfun.com/measure/unit-conversion-method.html" target="_blank" rel="noopener">如何安全地把一个单位换算成另一个单位</a>。</p>
 </div>
@@ -370,61 +370,61 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-large">所以我们其实应该叫它“<b>SI</b>”，但大多数人就管它叫“公制”。</p>
 <p>要补全 SI 体系，还需要几个特殊单位：</p>
 <ul>
-	<li>安培，用于电流，</li>
-	<li>开尔文，用于温度，</li>
-	<li>摩尔，用于物质的量，以及</li>
-	<li>坎德拉，用于发光强度</li>
+<li>安培，用于电流，</li>
+<li>开尔文，用于温度，</li>
+<li>摩尔，用于物质的量，以及</li>
+<li>坎德拉，用于发光强度</li>
 </ul>
 <p>所以完整的列表是：</p>
 <div class="mc-orig-beach">
 
-	<table class="mc-orig-center">
-		<tr>
-			<th style="text-align:right; width:auto;" scope="col" >物理量</th>
-			<th style="text-align:right; width:130px;" scope="col">名称</th>
-			<th style="text-align:right; width:100px;" scope="col">符号</th>
-		</tr>
-		<tr style="text-align:right;">
-			<td>长度</td>
-			<td><b>米</b></td>
-			<td>m</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>质量</td>
-			<td><b>千克</b></td>
-			<td>kg</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>时间</td>
-			<td><b>秒</b></td>
-			<td>s</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>&nbsp;</td>
-			<td>&nbsp;</td>
-			<td>&nbsp;</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>电流</td>
-			<td><b>安培</b></td>
-			<td>A</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>温度</td>
-			<td><b>开尔文</b></td>
-			<td>K</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>物质的量</td>
-			<td><b>摩尔</b></td>
-			<td>mol</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>发光强度</td>
-			<td><b>坎德拉</b></td>
-			<td>cd</td>
-		</tr>
-	</table>
+<table class="mc-orig-center">
+<tr>
+<th style="text-align:right; width:auto;" scope="col" >物理量</th>
+<th style="text-align:right; width:130px;" scope="col">名称</th>
+<th style="text-align:right; width:100px;" scope="col">符号</th>
+</tr>
+<tr style="text-align:right;">
+<td>长度</td>
+<td><b>米</b></td>
+<td>m</td>
+</tr>
+<tr style="text-align:right;">
+<td>质量</td>
+<td><b>千克</b></td>
+<td>kg</td>
+</tr>
+<tr style="text-align:right;">
+<td>时间</td>
+<td><b>秒</b></td>
+<td>s</td>
+</tr>
+<tr style="text-align:right;">
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align:right;">
+<td>电流</td>
+<td><b>安培</b></td>
+<td>A</td>
+</tr>
+<tr style="text-align:right;">
+<td>温度</td>
+<td><b>开尔文</b></td>
+<td>K</td>
+</tr>
+<tr style="text-align:right;">
+<td>物质的量</td>
+<td><b>摩尔</b></td>
+<td>mol</td>
+</tr>
+<tr style="text-align:right;">
+<td>发光强度</td>
+<td><b>坎德拉</b></td>
+<td>cd</td>
+</tr>
+</table>
 </div>
 
 <p>所有其他单位（比如<a href="https://www.mathsisfun.com/measure/metric-speed.html" target="_blank" rel="noopener">速度</a>、<a href="https://www.mathsisfun.com/physics/force.html" target="_blank" rel="noopener">力</a>、<a href="https://www.mathsisfun.com/physics/power.html" target="_blank" rel="noopener">功率</a>等等）都是用这七个基本单位定义的“导出单位”。</p>

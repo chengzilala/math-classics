@@ -73,8 +73,8 @@ updated: "2026-12-17"
 <div class="mc-orig-float-rt"><img src="/images/measure/thermom.svg" alt="显示温度的圆形表盘温度计" height="172" width="229"></div>
 <p>主要有两种温标：</p>
 <ul>
-	<li><strong>°C</strong>，<b>摄氏温标</b>（公制的一部分，大多数国家使用）</li>
-	<li><strong>°F</strong>，<b>华氏温标</b>（美国使用）</li>
+<li><strong>°C</strong>，<b>摄氏温标</b>（公制的一部分，大多数国家使用）</li>
+<li><strong>°F</strong>，<b>华氏温标</b>（美国使用）</li>
 </ul>
 <p>它们测量的是同一件事（温度！），只是用的数字不同。</p>
 
@@ -94,16 +94,16 @@ updated: "2026-12-17"
 <p style="min-width:250px;">或者用这个方法：</p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td style="text-align:center; width:80px;"><strong>°C&nbsp;换&nbsp;°F</strong></td>
-			<td>除以 5，再乘 9，再加 32</td>
-		</tr>
-		<tr>
-			<td style="text-align:center; width:80px;"><strong>°F&nbsp;换&nbsp;°C</strong></td>
-			<td>减 32，再乘 5，再除以 9</td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr>
+<td style="text-align:center; width:80px;"><strong>°C&nbsp;换&nbsp;°F</strong></td>
+<td>除以 5，再乘 9，再加 32</td>
+</tr>
+<tr>
+<td style="text-align:center; width:80px;"><strong>°F&nbsp;换&nbsp;°C</strong></td>
+<td>减 32，再乘 5，再除以 9</td>
+</tr>
+</table>
 </div>
 
 <p class="mc-orig-center">（<a href="#explanation">解释见下文……</a>）</p>
@@ -116,81 +116,81 @@ updated: "2026-12-17"
 <p>（只有<b>粗体</b>的是完全相同的）</p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td style="width:60px; " >&nbsp;</td>
-			<th scope="col" class="mc-orig-center">°C</th>
-			<th scope="col" class="mc-orig-center">°F</th>
-			<th scope="col">说明</th>
-		</tr>
-		<tr>
-			<td style="background-color: #ff0000;">&nbsp;</td>
-			<td style="text-align:center;">220</td>
-			<td style="text-align:center;">430</td>
-			<td>热烤箱</td>
-		</tr>
-		<tr>
-			<td style="background-color: #f62734;">&nbsp;</td>
-			<td style="text-align:center;">180</td>
-			<td style="text-align:center;">360</td>
-			<td>中等烤箱</td>
-		</tr>
-		<tr>
-			<td style="background-color: #e4434d;">&nbsp;</td>
-			<td style="text-align:center;"><b>100</b></td>
-			<td style="text-align:center;"><b>212</b></td>
-			<td>水沸腾</td>
-		</tr>
-		<tr>
-			<td style="background-color: #cf6269;">&nbsp;</td>
-			<td style="text-align:center;"><b>40</b></td>
-			<td style="text-align:center;"><b>104</b></td>
-			<td>热水澡</td>
-		</tr>
-		<tr>
-			<td style="background-color: #bd7e82;">&nbsp;</td>
-			<td style="text-align:center;"><b>37</b></td>
-			<td style="text-align:center;"><b>98.6</b></td>
-			<td>体温</td>
-		</tr>
-		<tr>
-			<td style="background-color: #a89d9d;">&nbsp;</td>
-			<td style="text-align:center;"><b>30</b></td>
-			<td style="text-align:center;"><b>86</b></td>
-			<td> 海滩天气</td>
-		</tr>
-		<tr>
-			<td style="background-color: #a4a3b0;">&nbsp;</td>
-			<td style="text-align:center;">21</td>
-			<td style="text-align:center;">70</td>
-			<td> 室温</td>
-		</tr>
-		<tr>
-			<td style="background-color: #a3b8c3;">&nbsp;</td>
-			<td style="text-align:center;"><b>10</b></td>
-			<td style="text-align:center;"><b>50</b></td>
-			<td> 凉爽的一天</td>
-		</tr>
-		<tr>
-			<td style="background-color: #a3c5d7;">&nbsp;</td>
-			<td style="text-align:center;"><b>0</b></td>
-			<td style="text-align:center;"><b> 32</b></td>
-			<td> 水的冰点</td>
-		</tr>
-		<tr>
-			<td style="background-color: #a3cfe7;">&nbsp;</td>
-			<td style="text-align:center;">−18</td>
-			<td style="text-align:center;">0</td>
-			<td>非常冷的一天</td>
-		</tr>
-		<tr>
-			<td style="background-color: #a2daf8;">&nbsp;</td>
-			<td style="text-align:center;"><b>−40</b></td>
-			<td style="text-align:center;"><b>−40</b></td>
-			<td> 极冷的一天<br>
+<table style="border: 0; margin:auto;">
+<tr>
+<td style="width:60px; " >&nbsp;</td>
+<th scope="col" class="mc-orig-center">°C</th>
+<th scope="col" class="mc-orig-center">°F</th>
+<th scope="col">说明</th>
+</tr>
+<tr>
+<td style="background-color: #ff0000;">&nbsp;</td>
+<td style="text-align:center;">220</td>
+<td style="text-align:center;">430</td>
+<td>热烤箱</td>
+</tr>
+<tr>
+<td style="background-color: #f62734;">&nbsp;</td>
+<td style="text-align:center;">180</td>
+<td style="text-align:center;">360</td>
+<td>中等烤箱</td>
+</tr>
+<tr>
+<td style="background-color: #e4434d;">&nbsp;</td>
+<td style="text-align:center;"><b>100</b></td>
+<td style="text-align:center;"><b>212</b></td>
+<td>水沸腾</td>
+</tr>
+<tr>
+<td style="background-color: #cf6269;">&nbsp;</td>
+<td style="text-align:center;"><b>40</b></td>
+<td style="text-align:center;"><b>104</b></td>
+<td>热水澡</td>
+</tr>
+<tr>
+<td style="background-color: #bd7e82;">&nbsp;</td>
+<td style="text-align:center;"><b>37</b></td>
+<td style="text-align:center;"><b>98.6</b></td>
+<td>体温</td>
+</tr>
+<tr>
+<td style="background-color: #a89d9d;">&nbsp;</td>
+<td style="text-align:center;"><b>30</b></td>
+<td style="text-align:center;"><b>86</b></td>
+<td> 海滩天气</td>
+</tr>
+<tr>
+<td style="background-color: #a4a3b0;">&nbsp;</td>
+<td style="text-align:center;">21</td>
+<td style="text-align:center;">70</td>
+<td> 室温</td>
+</tr>
+<tr>
+<td style="background-color: #a3b8c3;">&nbsp;</td>
+<td style="text-align:center;"><b>10</b></td>
+<td style="text-align:center;"><b>50</b></td>
+<td> 凉爽的一天</td>
+</tr>
+<tr>
+<td style="background-color: #a3c5d7;">&nbsp;</td>
+<td style="text-align:center;"><b>0</b></td>
+<td style="text-align:center;"><b> 32</b></td>
+<td> 水的冰点</td>
+</tr>
+<tr>
+<td style="background-color: #a3cfe7;">&nbsp;</td>
+<td style="text-align:center;">−18</td>
+<td style="text-align:center;">0</td>
+<td>非常冷的一天</td>
+</tr>
+<tr>
+<td style="background-color: #a2daf8;">&nbsp;</td>
+<td style="text-align:center;"><b>−40</b></td>
+<td style="text-align:center;"><b>−40</b></td>
+<td> 极冷的一天<br>
 （而且两个数字一样！）</td>
-		</tr>
-	</table>
+</tr>
+</table>
 </div>
 
 <p class="mc-orig-float-lt"><img src="/images/art/sage-pup-front.svg" alt="正在思考的小狗 Sage" height="87" width="50"></p>
@@ -205,35 +205,35 @@ updated: "2026-12-17"
 <p>150°C 到 200°C 范围的烤箱温度：<b>把 °C 翻倍就得到 °F</b>（误差在 8°F 以内）：</p>
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr>
-			<td>°C</td>
-			<td>°F<br>
+<table class="mc-orig-center">
+<tr>
+<td>°C</td>
+<td>°F<br>
 估算值</td>
-			<td><i>°F<br>
+<td><i>°F<br>
 实际值</i></td>
-		</tr>
-		<tr>
-			<td>200</td>
-			<td>400</td>
-			<td><i>392</i></td>
-		</tr>
-		<tr>
-			<td>180</td>
-			<td>360</td>
-			<td><i>356</i></td>
-		</tr>
-		<tr>
-			<td>160</td>
-			<td>320</td>
-			<td><i>320</i></td>
-		</tr>
-		<tr>
-			<td>150</td>
-			<td>300</td>
-			<td><i>302</i></td>
-		</tr>
-	</table>
+</tr>
+<tr>
+<td>200</td>
+<td>400</td>
+<td><i>392</i></td>
+</tr>
+<tr>
+<td>180</td>
+<td>360</td>
+<td><i>356</i></td>
+</tr>
+<tr>
+<td>160</td>
+<td>320</td>
+<td><i>320</i></td>
+</tr>
+<tr>
+<td>150</td>
+<td>300</td>
+<td><i>302</i></td>
+</tr>
+</table>
 </div>
 
 <p>反过来：300°F 到 400°F 的范围，我们可以<b>把 °F 减半就得到 °C</b>（误差在 4°C 以内）。</p>
@@ -242,15 +242,15 @@ updated: "2026-12-17"
 
 <p><b>摄氏度</b>和<b>华氏度</b>测量的是同一件事（温度！），只是用的数字不同：</p>
 <ul>
-	<li>沸腾的水（在正常气压下）在<b>摄氏度里是 100°，在华氏度里是 212°</b></li>
-	<li>而水结冰时，在<b>摄氏度里是 0°，在华氏度里是 32°</b></li>
+<li>沸腾的水（在正常气压下）在<b>摄氏度里是 100°，在华氏度里是 212°</b></li>
+<li>而水结冰时，在<b>摄氏度里是 0°，在华氏度里是 32°</b></li>
 </ul>
 <p>就像这样：</p>
 <p class="mc-orig-center"><img src="/images/measure/temp-freeze-boil.svg" alt="比较摄氏度与华氏度的冰点和沸点" height="400" width="360"></p>
 <p>看看这张图，注意：</p>
 <ul>
-	<li>两个温标从不同的数字开始（0 和 32），所以我们需要加或减 32</li>
-	<li>两个温标上升的速率不同（100 和 180），所以我们也需要乘</li>
+<li>两个温标从不同的数字开始（0 和 32），所以我们需要加或减 32</li>
+<li>两个温标上升的速率不同（100 和 180），所以我们也需要乘</li>
 </ul>
 <p>于是，要换算：</p>
 <div class="mc-orig-so"> 从摄氏度到华氏度：先乘 <span class="mc-orig-f"><u>180</u><em>100</em></span>，再加 32</div>
@@ -265,30 +265,30 @@ updated: "2026-12-17"
 </div><br>
 
 <div class="mc-orig-example">
-	<h3>例子：把 25°C<i>（一个暖和的天气）</i>换算成华氏度</h3>
+<h3>例子：把 25°C<i>（一个暖和的天气）</i>换算成华氏度</h3>
 
-	<p><i>先：</i>25° / 5 = 5<br>
+<p><i>先：</i>25° / 5 = 5<br>
 <i>再：</i>5 × 9 = 45<br>
 <i>再：</i>45 + 32 = <b>77°F</b></p>
-	</div>
+</div>
 
 <div class="mc-orig-example">
-	<h3>例子：把 98.6°F<i>（正常体温）</i>换算成摄氏度</h3>
+<h3>例子：把 98.6°F<i>（正常体温）</i>换算成摄氏度</h3>
 
-	<p><i>先：</i>98.6° − 32 = 66.6<br>
+<p><i>先：</i>98.6° − 32 = 66.6<br>
 <i>再：</i>66.6 × 5 = 333<br>
 <i>再：</i>333 / 9 = <b> 37°C</b></p>
-	</div>
+</div>
 <p>如果愿意，我们可以交换除和乘的顺序，但加或减不能变。所以这样也可以：</p>
 
 <div class="mc-orig-example">
-	<h3>例子：再把 98.6°F 换算成摄氏度（再来一次）</h3>
+<h3>例子：再把 98.6°F 换算成摄氏度（再来一次）</h3>
 
-	<p><i>先：</i>98.6° − 32 = 66.6<br>
+<p><i>先：</i>98.6° − 32 = 66.6<br>
 <i>再：</i>66.6 / 9 = 7.4<br>
 <i>再：</i>7.4 × 5 = <b> 37° C</b></p>
-	<p>（和之前答案一样，这样算更简单还是更难？）</p>
-	</div>
+<p>（和之前答案一样，这样算更简单还是更难？）</p>
+</div>
 <p>我们可以把它们写成公式：</p>
 <div class="mc-orig-def mc-orig-center mc-orig-large">摄氏度到华氏度：&nbsp;（°C × <span class="mc-orig-f"><u>9</u><em>5</em></span>）+ 32 = °F<br>
 华氏度到摄氏度：&nbsp;（°F − 32）× <span class="mc-orig-f"><u>5</u><em>9</em></span> = °C</div>&nbsp;
@@ -305,37 +305,37 @@ updated: "2026-12-17"
 <div class="mc-orig-def mc-orig-center mc-orig-large">摄氏度到华氏度：&nbsp;（°C × 2）减去 10% + 32 = °F</div>
 
 <div class="mc-orig-example">
-	<h3>例子：把 20°C<i>（一个晴好的日子）</i>换算成华氏度</h3>
+<h3>例子：把 20°C<i>（一个晴好的日子）</i>换算成华氏度</h3>
 
-	<ul>
-		<li><b>20</b>×2 = 40</li>
-		<li>减去 10% 是 40−4 = 36</li>
-		<li>36+32 = <b>68°F</b></li>
-	</ul>
-	</div>
+<ul>
+<li><b>20</b>×2 = 40</li>
+<li>减去 10% 是 40−4 = 36</li>
+<li>36+32 = <b>68°F</b></li>
+</ul>
+</div>
 <div class="mc-orig-gap"></div>
 
 <h3>加 40、乘、减 40</h3>
 
 <p>因为两个温标在 <b>−40°</b> 相交（−40°C 等于 −40°F），我们可以：</p>
 <ul>
-	<li>加 40，</li>
-	<li>乘 5/9（°F 换 °C），或乘 9/5（°C 换 °F）</li>
-	<li>减 40</li>
+<li>加 40，</li>
+<li>乘 5/9（°F 换 °C），或乘 9/5（°C 换 °F）</li>
+<li>减 40</li>
 </ul>
 <p>就像这样：</p>
 <div class="mc-orig-def mc-orig-center mc-orig-large">摄氏度到华氏度：&nbsp; 加 40，乘 9/5，再减 40<br>
 华氏度到摄氏度：&nbsp; 加 40，乘 5/9，再减 40</div>
 
 <div class="mc-orig-example">
-	<h3>例子：把 10°C<i>（一个凉爽的日子）</i>换算成华氏度</h3>
+<h3>例子：把 10°C<i>（一个凉爽的日子）</i>换算成华氏度</h3>
 
-	<ul>
-		<li><b>10</b>+40 = 50</li>
-		<li>50×9/5 = 90</li>
-		<li>90−40 = <b>50°F</b></li>
-	</ul>
-	</div>
+<ul>
+<li><b>10</b>+40 = 50</li>
+<li>50×9/5 = 90</li>
+<li>90−40 = <b>50°F</b></li>
+</ul>
+</div>
 <div class="mc-orig-gap"></div>
 
 <h3>快，但<b>不准确</b></h3>
@@ -344,17 +344,17 @@ updated: "2026-12-17"
 华氏度到摄氏度：&nbsp; 减 30，再减半</div>
 <p>°C → °F 的例子：</p>
 <ul>
-	<li><b>0°C</b> → 0+30 → <b>30°F</b>（低了 2°）</li>
-	<li><b>10°C</b> → 20+30 → <b>50°F</b>（正好！）</li>
-	<li><b>30°C</b> → 60+30 → <b>90°F</b>（高了 4°）</li>
-	<li><b>180°C</b> → 360+30 → <b>390°F</b>（高了 34°，不行）</li>
+<li><b>0°C</b> → 0+30 → <b>30°F</b>（低了 2°）</li>
+<li><b>10°C</b> → 20+30 → <b>50°F</b>（正好！）</li>
+<li><b>30°C</b> → 60+30 → <b>90°F</b>（高了 4°）</li>
+<li><b>180°C</b> → 360+30 → <b>390°F</b>（高了 34°，不行）</li>
 </ul>
 <p>°F → °C 的例子：</p>
 <ul>
-	<li><b>40°F</b> → 10/2 → <b>5°C</b>（几乎对）</li>
-	<li><b>80°F</b> → 50/2 → <b>25°C</b>（低了约 2°）</li>
-	<li><b>120°F</b> → 90/2 → <b>45°C</b>（低了约 4°）</li>
-	<li><b>450°F</b> → 420/2 → <b>210°C</b>（低了约 22°，不行）</li>
+<li><b>40°F</b> → 10/2 → <b>5°C</b>（几乎对）</li>
+<li><b>80°F</b> → 50/2 → <b>25°C</b>（低了约 2°）</li>
+<li><b>120°F</b> → 90/2 → <b>45°C</b>（低了约 4°）</li>
+<li><b>450°F</b> → 420/2 → <b>210°C</b>（低了约 22°，不行）</li>
 </ul>
 <div class="mc-orig-gap"></div>
 

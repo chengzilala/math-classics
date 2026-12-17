@@ -76,18 +76,18 @@ checks:
 updated: "2026-12-17"
 ---
 
-	<table style="border: 0; margin: auto;">
-		<tr>
-			<td><img src="/images/geometry/circle.svg" alt="圆" height="231" width="220"></td>
-			<td>&nbsp;</td>
-			<td>
+<table style="border: 0; margin: auto;">
+<tr>
+<td><img src="/images/geometry/circle.svg" alt="圆" height="231" width="220"></td>
+<td>&nbsp;</td>
+<td>
 
 <p>画一个圆很简单：</p>
 <p class="mc-orig-center mc-orig-larger" style="max-width: 300px;"><i>画一条离中心点 “半径” 那么远的曲线。</i></p>
 <p>于是：</p>
 <p class="mc-orig-center mc-orig-large">所有点到中心的距离都相等。</p></td>
-		</tr>
-	</table>
+</tr>
+</table>
 <p class="mc-orig-float-rt"><img src="/images/geometry/circle-draw.jpg" alt="画圆" height="180" width="180"></p>
 
 <h2>你可以自己画出来</h2>
@@ -122,18 +122,18 @@ updated: "2026-12-17"
 
 <div class="mc-orig-gap"></div>
 <div class="mc-orig-center">
-	<div class="mc-orig-box"><img src="/images/numbers/pi-dia.svg" alt="圆：直径 = 1，周长 = π" height="202" width="179"><br>所以当直径是 1 时，周长是 3.14159265</div>
+<div class="mc-orig-box"><img src="/images/numbers/pi-dia.svg" alt="圆：直径 = 1，周长 = π" height="202" width="179"><br>所以当直径是 1 时，周长是 3.14159265</div>
 </div>
 
 <p>我们可以说：</p>
 <p class="mc-orig-center mc-orig-larger"><span class="mc-orig-large">周长 <em>=</em> <span class="mc-orig-times"><b>π</b></span> × 直径</span></p>
 
 <div class="mc-orig-example">
-	<h3>例子：你绕着一个直径 100 米的圆走一圈，走了多远？</h3>
+<h3>例子：你绕着一个直径 100 米的圆走一圈，走了多远？</h3>
 
-	<p class="mc-orig-float-lt"><img src="/images/geometry/pi-circle-ex1.svg" alt="直径 100 米的圆" height="116" width="244"></p>
-	<p class="mc-orig-center">走的距离 <em>=</em> 周长 <em>=</em> <span class="mc-orig-times">π</span> × 100 米</p>
-	<p class="mc-orig-center">= <b>314 米</b>（取整到米）</p>
+<p class="mc-orig-float-lt"><img src="/images/geometry/pi-circle-ex1.svg" alt="直径 100 米的圆" height="116" width="244"></p>
+<p class="mc-orig-center">走的距离 <em>=</em> 周长 <em>=</em> <span class="mc-orig-times">π</span> × 100 米</p>
+<p class="mc-orig-center">= <b>314 米</b>（取整到米）</p>
 </div>
 
 <p>还要注意，直径是半径的两倍：</p>
@@ -142,46 +142,46 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-larger"><span class="mc-orig-large">周长 <em>=</em> 2 × <span class="mc-orig-times"><b>π</b></span> × 半径</span></p>
 <p>总结一下：</p>
 <div>
-	<table style="border: 0; margin: auto;">
-		<tr style="text-align: center;" class="mc-orig-larger">
-			<td style="width: 120px;">× <b>2</b></td>
-			<td style="width: 120px;">× <span class="mc-orig-times"><b>π</b></span></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td><img src="/images/style/arrow-rt-over.svg" alt="向右上的箭头" height="30" width="79"></td>
-			<td><img src="/images/style/arrow-rt-over.svg" alt="向右上的箭头" height="30" width="79"></td>
-		</tr>
-	</table>
+<table style="border: 0; margin: auto;">
+<tr style="text-align: center;" class="mc-orig-larger">
+<td style="width: 120px;">× <b>2</b></td>
+<td style="width: 120px;">× <span class="mc-orig-times"><b>π</b></span></td>
+</tr>
+<tr style="text-align: center;">
+<td><img src="/images/style/arrow-rt-over.svg" alt="向右上的箭头" height="30" width="79"></td>
+<td><img src="/images/style/arrow-rt-over.svg" alt="向右上的箭头" height="30" width="79"></td>
+</tr>
+</table>
 
-	<table class="mc-orig-larger mc-orig-center">
-		<tr style="text-align: center;" class="mc-orig-larger">
-			<td style="width: 120px;">半径</td>
-			<td style="width: 120px;">直径</td>
-			<td style="width: 120px;">周长</td>
-		</tr>
-	</table>
+<table class="mc-orig-larger mc-orig-center">
+<tr style="text-align: center;" class="mc-orig-larger">
+<td style="width: 120px;">半径</td>
+<td style="width: 120px;">直径</td>
+<td style="width: 120px;">周长</td>
+</tr>
+</table>
 </div>
 
 <h2>帮助记忆</h2>
 
 <p>这些词的长短可以帮你记住：</p>
 <ul>
-	<li><b>半径（Radius）</b>是最短的词，也是最短的量</li>
-	<li><b>直径（Diameter）</b>更长一些</li>
-	<li><b>周长（Circumference）</b>最长</li>
+<li><b>半径（Radius）</b>是最短的词，也是最短的量</li>
+<li><b>直径（Diameter）</b>更长一些</li>
+<li><b>周长（Circumference）</b>最长</li>
 </ul>
 
 <h2>定义</h2>
 
-	<table style="border: 0; margin: auto;">
-		<tr>
-			<td><img src="/images/geometry/plane.svg" alt="平面" height="109" width="250"></td>
-			<td>&nbsp;</td>
-			<td>
+<table style="border: 0; margin: auto;">
+<tr>
+<td><img src="/images/geometry/plane.svg" alt="平面" height="109" width="250"></td>
+<td>&nbsp;</td>
+<td>
 
 <p>圆是一个平面图形（二维的），所以：</p></td>
-		</tr>
-	</table>
+</tr>
+</table>
 <div class="mc-orig-def">
 <p class="mc-orig-center"><b>圆</b>：在<a href="https://www.mathsisfun.com/geometry/plane.html" target="_blank" rel="noopener">平面</a>上，到中心距离都相等的<a href="https://www.mathsisfun.com/sets/set-of-points.html" target="_blank" rel="noopener">所有点的集合</a>。</p>
 </div>
@@ -193,8 +193,8 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-larger">A <em>=</em> <b class="mc-orig-times">π</b> r<sup>2</sup></p>
 <p>其中</p>
 <ul>
-	<li><b>A</b> 是面积</li>
-	<li><b>r</b> 是半径</li>
+<li><b>A</b> 是面积</li>
+<li><b>r</b> 是半径</li>
 </ul>
 <div class="mc-orig-fun">
 <p><span class="mc-orig-center">为了帮你记住，可以想 “Pie Are Squared”（馅饼是圆的）</span>：</p>
@@ -202,9 +202,9 @@ updated: "2026-12-17"
 </div>
 
 <div class="mc-orig-example">
-	<h3>例子：半径是 1.2 米的圆，面积是多少？</h3>
+<h3>例子：半径是 1.2 米的圆，面积是多少？</h3>
 
-	<div class="mc-orig-two"><span class="mc-orig-lt">面积</span><span class="mc-orig-rt">= <span class="mc-orig-times">π</span>r<sup>2</sup></span>
+<div class="mc-orig-two"><span class="mc-orig-lt">面积</span><span class="mc-orig-rt">= <span class="mc-orig-times">π</span>r<sup>2</sup></span>
 <span class="mc-orig-lt"></span><span class="mc-orig-rt">= <span class="mc-orig-times">π</span> × 1.2<sup>2</sup></span>
 <span class="mc-orig-lt"></span><span class="mc-orig-rt">= 3.14159…… × (1.2 × 1.2)</span>
 <span class="mc-orig-lt"></span><span class="mc-orig-rt">= <b>4.52</b>（保留两位小数）</span>
@@ -212,7 +212,7 @@ updated: "2026-12-17"
 </div>
 
 <div class="mc-orig-example">
-	<div class="mc-orig-float-rt"><img src="/images/geometry/circle-garden.jpg" alt="圆形花园" height="179" width="250"></div>
+<div class="mc-orig-float-rt"><img src="/images/geometry/circle-garden.jpg" alt="圆形花园" height="179" width="250"></div>
 
 <h3>例子：一个圆形花园的面积</h3>
 
@@ -256,8 +256,8 @@ updated: "2026-12-17"
 <p>圆有两种主要的<b>切片</b>。</p>
 
 <ul class="mc-orig-disc">
-	<li>像“披萨”那一块的切片叫<a href="https://www.mathsisfun.com/geometry/circle-sector-segment.html" target="_blank" rel="noopener">扇形</a></li>
-	<li>由一条弦切出来的那一块叫<a href="https://www.mathsisfun.com/geometry/circle-sector-segment.html" target="_blank" rel="noopener">弓形</a></li>
+<li>像“披萨”那一块的切片叫<a href="https://www.mathsisfun.com/geometry/circle-sector-segment.html" target="_blank" rel="noopener">扇形</a></li>
+<li>由一条弦切出来的那一块叫<a href="https://www.mathsisfun.com/geometry/circle-sector-segment.html" target="_blank" rel="noopener">弓形</a></li>
 </ul>
 
 <div style="clear: both;"></div>

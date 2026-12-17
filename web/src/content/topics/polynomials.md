@@ -98,15 +98,15 @@ updated: "2026-12-16"
 <p class="mc-orig-larger">多项式长这样：</p>
 <div class="mc-orig-beach">
 
-	<table class="mc-orig-center" style="border-spacing: 5px; margin:auto;">
-		<tr style="text-align:center;">
-			<td><img src="/images/algebra/polynomial-example.svg" alt="多项式的例子" height="97" width="197"></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>多项式的例子<br>
+<table class="mc-orig-center" style="border-spacing: 5px; margin:auto;">
+<tr style="text-align:center;">
+<td><img src="/images/algebra/polynomial-example.svg" alt="多项式的例子" height="97" width="197"></td>
+</tr>
+<tr style="text-align:center;">
+<td>多项式的例子<br>
 这个式子有 3 项</td>
-		</tr>
-	</table>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-words">
@@ -116,9 +116,9 @@ updated: "2026-12-16"
 <p><img src="/images/algebra/sage-walks-poly.svg" alt="沿着多项式曲线走路的代数女孩" height="226" width="635"></p>
 <p class="mc-orig-larger" style="margin-top:-40px;">多项式可以包含：</p>
 <ul class="mc-orig-larger">
-	<li><b><a href="https://www.mathsisfun.com/algebra/definitions.html" target="_blank" rel="noopener">常数</a></b>（像 <b>3</b>、<b>−20</b> 或 <b>½</b>）</li>
-	<li><b><a href="https://www.mathsisfun.com/algebra/definitions.html" target="_blank" rel="noopener">变量</a></b>（像 <i><b>x</b></i> 和 <i><b>y</b></i>）</li>
-	<li><b><a href="https://www.mathsisfun.com/exponent.html" target="_blank" rel="noopener">指数</a></b>（像 y<sup>2</sup> 里的 2），但只允许 <b>0、1、2、3、……</b> 这样的非负整数</li>
+<li><b><a href="https://www.mathsisfun.com/algebra/definitions.html" target="_blank" rel="noopener">常数</a></b>（像 <b>3</b>、<b>−20</b> 或 <b>½</b>）</li>
+<li><b><a href="https://www.mathsisfun.com/algebra/definitions.html" target="_blank" rel="noopener">变量</a></b>（像 <i><b>x</b></i> 和 <i><b>y</b></i>）</li>
+<li><b><a href="https://www.mathsisfun.com/exponent.html" target="_blank" rel="noopener">指数</a></b>（像 y<sup>2</sup> 里的 2），但只允许 <b>0、1、2、3、……</b> 这样的非负整数</li>
 </ul>
 <p class="mc-orig-large">这些可以用<b>加、减、乘、除</b>组合起来……</p>
 <p class="mc-orig-center"><span class="mc-orig-larger">……但<b>不能</b>除以变量</span>（所以像 <b>2/x</b> 这样的就绝对不行）</p>
@@ -135,30 +135,30 @@ updated: "2026-12-16"
 <p class="mc-orig-center"><img src="/images/algebra/polynomial.svg" alt="多项式" height="192" width="463"></p>
 <p>这些<b>是</b>多项式：</p>
 <ul class="mc-orig-list-large">
-	<li><b>3x</b></li>
-	<li><b>x − 2</b></li>
-	<li><b>−6y<sup>2</sup> − (<span class="mc-orig-f"><u>7</u><em>9</em></span>)x</b></li>
-	<li><b>3xyz + 3xy<sup>2</sup>z − 0.1xz − 200y + 0.5</b></li>
-	<li><b>512v<sup>5</sup></b> + <b>99w<sup>5</sup></b></li>
-	<li><b>5</b></li>
+<li><b>3x</b></li>
+<li><b>x − 2</b></li>
+<li><b>−6y<sup>2</sup> − (<span class="mc-orig-f"><u>7</u><em>9</em></span>)x</b></li>
+<li><b>3xyz + 3xy<sup>2</sup>z − 0.1xz − 200y + 0.5</b></li>
+<li><b>512v<sup>5</sup></b> + <b>99w<sup>5</sup></b></li>
+<li><b>5</b></li>
 </ul>
 <p>（没错，「5」也是多项式——<b>允许只有一项</b>，而且它甚至可以只是一个常数！）</p>
 <div class="mc-orig-gap"></div>
 
 <p>这些<b>不是</b>多项式：</p>
 <ul>
-	<li><b>3xy<sup>-2</sup></b> 不是，因为指数是「−2」（指数只能是 0、1、2、……）</li>
-	<li><b>2/(x+2)</b> 不是，因为不允许除以变量</li>
-	<li><b>1/x</b> 也不是</li>
-	<li><b>√x</b> 不是，因为指数是「½」（见<a href="https://www.mathsisfun.com/algebra/exponent-fractional.html" target="_blank" rel="noopener">分数指数</a>）</li>
+<li><b>3xy<sup>-2</sup></b> 不是，因为指数是「−2」（指数只能是 0、1、2、……）</li>
+<li><b>2/(x+2)</b> 不是，因为不允许除以变量</li>
+<li><b>1/x</b> 也不是</li>
+<li><b>√x</b> 不是，因为指数是「½」（见<a href="https://www.mathsisfun.com/algebra/exponent-fractional.html" target="_blank" rel="noopener">分数指数</a>）</li>
 </ul>
 <div class="mc-orig-gap"></div>
 
 <p><b>但</b>这些<b>是</b>可以的：</p>
 <ul class="mc-orig-list-large">
-	<li><b>x/2</b> <b>可以</b>，因为我们可以除以一个常数</li>
-	<li>还有 <b>3x/8</b>，理由相同</li>
-	<li><b>√2</b> 可以，因为它是一个常数（= 1.4142…… 一直下去）</li>
+<li><b>x/2</b> <b>可以</b>，因为我们可以除以一个常数</li>
+<li>还有 <b>3x/8</b>，理由相同</li>
+<li><b>√2</b> 可以，因为它是一个常数（= 1.4142…… 一直下去）</li>
 </ul>
 
 <h2>单项式、二项式、三项式</h2>
@@ -175,17 +175,17 @@ updated: "2026-12-16"
 <p>多项式也可以完全没有变量。</p>
 
 <div class="mc-orig-example">
-	<p>例子：<span class="mc-orig-large">21</span> 是一个多项式。它只有一项，而且是一个常数。</p>
+<p>例子：<span class="mc-orig-large">21</span> 是一个多项式。它只有一项，而且是一个常数。</p>
 </div>
 <p>也可以有一个变量。</p>
 
 <div class="mc-orig-example">
-	<p>例子：<span class="mc-orig-large">x<sup>4 </sup>− 2x<sup>2 </sup>+ x</span> 有三项，但只有一个变量（x）。</p>
+<p>例子：<span class="mc-orig-large">x<sup>4 </sup>− 2x<sup>2 </sup>+ x</span> 有三项，但只有一个变量（x）。</p>
 </div>
 <p>也可以有两个或更多变量。</p>
 
 <div class="mc-orig-example">
-	<p>例子：<span class="mc-orig-large">xy<sup>4 </sup>− 5x<sup>2</sup>z</span> 有两项，三个变量（x、y 和 z）。</p>
+<p>例子：<span class="mc-orig-large">xy<sup>4 </sup>− 5x<sup>2</sup>z</span> 有两项，三个变量（x、y 和 z）。</p>
 </div>
 
 <h2>多项式有什么特别之处？</h2>
@@ -193,8 +193,8 @@ updated: "2026-12-16"
 <p>因为定义很严格，多项式<b>很容易处理</b>。</p>
 <p>比如我们知道：</p>
 <ul>
-	<li>把<a href="https://www.mathsisfun.com/algebra/polynomials-adding-subtracting.html" target="_blank" rel="noopener">多项式相加</a>，得到的是多项式</li>
-	<li>把<a href="https://www.mathsisfun.com/algebra/polynomials-multiplying.html" target="_blank" rel="noopener">多项式相乘</a>，得到的是多项式</li>
+<li>把<a href="https://www.mathsisfun.com/algebra/polynomials-adding-subtracting.html" target="_blank" rel="noopener">多项式相加</a>，得到的是多项式</li>
+<li>把<a href="https://www.mathsisfun.com/algebra/polynomials-multiplying.html" target="_blank" rel="noopener">多项式相乘</a>，得到的是多项式</li>
 </ul>
 <p>所以我们可以做很多次加法和乘法，结果仍然是多项式。</p>
 <p>而且，只有一个变量的多项式很容易画图，因为它们的线条平滑又连续。</p>
@@ -203,14 +203,14 @@ updated: "2026-12-16"
 <h3>例子：<span class="mc-orig-large">x<sup>4</sup>−2x<sup>2</sup>+x</span></h3>
 
 <div>
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td><img src="/images/algebra/polynomial-turning-points1.gif" alt="x 的 4 次方减 2x 的平方加 x 的图像" height="212" width="216"></td>
-			<td>
-	<p>看这条曲线多漂亮、<br>
+<table style="border: 0; margin:auto;">
+<tr>
+<td><img src="/images/algebra/polynomial-turning-points1.gif" alt="x 的 4 次方减 2x 的平方加 x 的图像" height="212" width="216"></td>
+<td>
+<p>看这条曲线多漂亮、<br>
 多平滑？</p></td>
-		</tr>
-	</table>
+</tr>
+</table>
 </div>
 
 </div>
@@ -237,8 +237,8 @@ updated: "2026-12-16"
 
 <p>因为</p>
 <ul>
-	<li>x<sup>1</sup> 就是 x</li>
-	<li>x<sup>0</sup> 就是 1，所以 2x<sup>0</sup> 就是 2 × 1 = 2</li>
+<li>x<sup>1</sup> 就是 x</li>
+<li>x<sup>0</sup> 就是 1，所以 2x<sup>0</sup> 就是 2 × 1 = 2</li>
 </ul>
 <p>想了解更多，看<a href="https://www.mathsisfun.com/algebra/degree-expression.html" target="_blank" rel="noopener">次数（式子）</a>。</p>
 
@@ -256,7 +256,7 @@ updated: "2026-12-16"
 <p>多项式写成标准形式后，第一项叫做<b>首项</b>，它数字的部分叫做<b>首项系数</b>。</p>
 
 <div class="mc-orig-example">
-	<p>在我们这个例子里，首项是 <b>x<sup>6</sup></b>，它的首项系数是 <b>1</b>（因为 <b>x<sup>6</sup></b> 其实意思是 <b>1x<sup>6</sup></b>）。</p>
+<p>在我们这个例子里，首项是 <b>x<sup>6</sup></b>，它的首项系数是 <b>1</b>（因为 <b>x<sup>6</sup></b> 其实意思是 <b>1x<sup>6</sup></b>）。</p>
 </div>
 
 <p>你<b>不必</b>使用标准形式，但它很有帮助。</p>

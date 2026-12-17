@@ -97,7 +97,7 @@ updated: "2026-12-17"
 
 <p><span class="mc-orig-lt">圆的面积是</span>：</p>
 <div class="mc-orig-two"> <span class="mc-orig-lt"><span class="mc-orig-times">π</span>（<a href="https://www.mathsisfun.com/numbers/pi.html" target="_blank" rel="noopener">圆周率</a>）乘半径的<a href="https://www.mathsisfun.com/square-root.html" target="_blank" rel="noopener">平方</a>：</span><span class="mc-orig-rt">A <em>=</em> <span class="mc-orig-times">π</span> r<sup>2</sup></span>
- <span class="mc-orig-lt">或者，当你知道直径时：</span><span class="mc-orig-rt">A <em>=</em> (<span class="mc-orig-times">π</span>/4) × D<sup>2</sup></span>
+<span class="mc-orig-lt">或者，当你知道直径时：</span><span class="mc-orig-rt">A <em>=</em> (<span class="mc-orig-times">π</span>/4) × D<sup>2</sup></span>
 <span class="mc-orig-lt">或者，当你知道周长时：</span><span class="mc-orig-rt">A <em>=</em> C<sup>2</sup> / 4<span class="mc-orig-times">π</span></span>
 
 </div>

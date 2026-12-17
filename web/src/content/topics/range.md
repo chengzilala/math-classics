@@ -64,9 +64,9 @@ updated: "2026-12-17"
 <p><b>极差</b>是最低值与最高值之间的差。</p>
 
 <div class="mc-orig-example">
-	<p>例子：在 <b>{4, 6, 9, 3, 7}</b> 里，最低值是 3，最高值是 9。</p>
-	<p class="mc-orig-center mc-orig-larger">所以极差是 9 − 3 <em>=</em> <b>6</b>。</p>
-	<p class="mc-orig-center"><img src="/images/data/range.svg" alt="从 3 到 9 的极差是 6" height="113" width="289"></p>
+<p>例子：在 <b>{4, 6, 9, 3, 7}</b> 里，最低值是 3，最高值是 9。</p>
+<p class="mc-orig-center mc-orig-larger">所以极差是 9 − 3 <em>=</em> <b>6</b>。</p>
+<p class="mc-orig-center"><img src="/images/data/range.svg" alt="从 3 到 9 的极差是 6" height="113" width="289"></p>
 </div>
 
 <p>就这么简单！</p>
@@ -77,13 +77,13 @@ updated: "2026-12-17"
 <p>当数据里有极高或极低的值时，极差有时会误导人。</p>
 
 <div class="mc-orig-example">
-	<p>例子：在 <b>{8, 11, 5, 9, 7, 6, 3616}</b> 里：</p>
-	<ul>
-		<li>最低值是 5，</li>
-		<li>最高值是 3616，</li>
-	</ul>
-	<p class="mc-orig-center mc-orig-larger">所以极差是 3616 − 5 <em>=</em> <b>3611</b>。</p>
-	<p>光是 3616 这一个值就让极差变得很大，但大多数值都在 10 左右。</p>
+<p>例子：在 <b>{8, 11, 5, 9, 7, 6, 3616}</b> 里：</p>
+<ul>
+<li>最低值是 5，</li>
+<li>最高值是 3616，</li>
+</ul>
+<p class="mc-orig-center mc-orig-larger">所以极差是 3616 − 5 <em>=</em> <b>3611</b>。</p>
+<p>光是 3616 这一个值就让极差变得很大，但大多数值都在 10 左右。</p>
 </div>
 
 <p>所以，也许用<a href="https://www.mathsisfun.com/data/quartiles.html" target="_blank" rel="noopener">四分位距</a>或<a href="https://www.mathsisfun.com/data/standard-deviation.html" target="_blank" rel="noopener">标准差</a>会更好。</p>

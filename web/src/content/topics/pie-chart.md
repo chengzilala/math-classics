@@ -74,25 +74,25 @@ updated: "2026-12-17"
 <p>想象一下，你调查你的朋友们最喜欢哪一类电影：</p>
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr style="text-align:center;">
-			<td colspan="5"><b><em>表格：</em> <em>最喜欢的电影类型</em></b></td>
-		</tr>
-		<tr style="text-align:center;">
-			<th scope="col" style="width: 80px;" >Comedy</th>
-			<th scope="col" style="width: 80px;" >Action</th>
-			<th scope="col" style="width: 80px;" >Romance</th>
-			<th scope="col" style="width: 80px;" >Drama</th>
-			<th scope="col" style="width: 80px;" >SciFi</th>
-		</tr>
-		<tr style="text-align:center;">
-			<td>4</td>
-			<td>5</td>
-			<td>6</td>
-			<td>1</td>
-			<td>4</td>
-		</tr>
-	</table>
+<table class="mc-orig-center">
+<tr style="text-align:center;">
+<td colspan="5"><b><em>表格：</em> <em>最喜欢的电影类型</em></b></td>
+</tr>
+<tr style="text-align:center;">
+<th scope="col" style="width: 80px;" >Comedy</th>
+<th scope="col" style="width: 80px;" >Action</th>
+<th scope="col" style="width: 80px;" >Romance</th>
+<th scope="col" style="width: 80px;" >Drama</th>
+<th scope="col" style="width: 80px;" >SciFi</th>
+</tr>
+<tr style="text-align:center;">
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>1</td>
+<td>4</td>
+</tr>
+</table>
 </div>
 
 <p>你可以用这张饼图来显示这些数据：</p>
@@ -106,63 +106,63 @@ updated: "2026-12-17"
 <p>首先，把你的数据放进表格里（像上面那样），然后把所有数值加起来得到总数：</p>
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr style="text-align:center;">
-			<td colspan="6"><b><em>表格：</em> <em>最喜欢的电影类型</em></b></td>
-		</tr>
-		<tr style="text-align:center;">
-			<th scope="col" style="width: 80px;" >Comedy</th>
-			<th scope="col" style="width: 80px;" >Action</th>
-			<th scope="col" style="width: 80px;">Romance</th>
-			<th scope="col" style="width: 80px;">Drama</th>
-			<th scope="col" style="width: 80px;" >SciFi</th>
-			<th scope="col" style="width: 80px;">合计</th>
-		</tr>
-		<tr style="text-align:center;">
-			<td>4</td>
-			<td>5</td>
-			<td>6</td>
-			<td>1</td>
-			<td>4</td>
-			<th scope="col"><b>20</b></th>
-		</tr>
-	</table>
+<table class="mc-orig-center">
+<tr style="text-align:center;">
+<td colspan="6"><b><em>表格：</em> <em>最喜欢的电影类型</em></b></td>
+</tr>
+<tr style="text-align:center;">
+<th scope="col" style="width: 80px;" >Comedy</th>
+<th scope="col" style="width: 80px;" >Action</th>
+<th scope="col" style="width: 80px;">Romance</th>
+<th scope="col" style="width: 80px;">Drama</th>
+<th scope="col" style="width: 80px;" >SciFi</th>
+<th scope="col" style="width: 80px;">合计</th>
+</tr>
+<tr style="text-align:center;">
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>1</td>
+<td>4</td>
+<th scope="col"><b>20</b></th>
+</tr>
+</table>
 </div>
 
 <p>接下来，把每个数值除以总数再乘 100，得到百分比：</p>
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr style="text-align:center;">
-			<th scope="col" style="width: 80px;">Comedy</th>
-			<th scope="col" style="width: 80px;" >Action</th>
-			<th scope="col" style="width: 80px;" >Romance</th>
-			<th scope="col" style="width: 80px;" >Drama</th>
-			<th scope="col" style="width: 80px;">SciFi</th>
-			<th scope="col" style="width: 80px;">合计</th>
-		</tr>
-		<tr style="text-align:center;">
-			<td>4</td>
-			<td>5</td>
-			<td>6</td>
-			<td>1</td>
-			<td>4</td>
-			<th scope="col"><b>20</b></th>
-		</tr>
-		<tr style="text-align:center;">
-			<td>4/20<br>
+<table class="mc-orig-center">
+<tr style="text-align:center;">
+<th scope="col" style="width: 80px;">Comedy</th>
+<th scope="col" style="width: 80px;" >Action</th>
+<th scope="col" style="width: 80px;" >Romance</th>
+<th scope="col" style="width: 80px;" >Drama</th>
+<th scope="col" style="width: 80px;">SciFi</th>
+<th scope="col" style="width: 80px;">合计</th>
+</tr>
+<tr style="text-align:center;">
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>1</td>
+<td>4</td>
+<th scope="col"><b>20</b></th>
+</tr>
+<tr style="text-align:center;">
+<td>4/20<br>
 = <b class="mc-orig-hilite">20%</b></td>
-			<td>5/20<br>
+<td>5/20<br>
 = <b class="mc-orig-hilite">25%</b></td>
-			<td>6/20<br>
+<td>6/20<br>
 = <b class="mc-orig-hilite">30%</b></td>
-			<td>1/20<br>
+<td>1/20<br>
 = <b class="mc-orig-hilite">5%</b></td>
-			<td>4/20<br>
+<td>4/20<br>
 = <b class="mc-orig-hilite">20%</b></td>
-			<th scope="col"><b>100%</b></th>
-		</tr>
-	</table>
+<th scope="col"><b>100%</b></th>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-gap"></div>
@@ -170,45 +170,45 @@ updated: "2026-12-17"
 <p class="mc-orig-large">一个整圆有 <b>360 度</b>，所以我们这样算：</p>
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr style="text-align:center;">
-			<th scope="col" >Comedy</th>
-			<th scope="col" >Action</th>
-			<th scope="col" >Romance</th>
-			<th scope="col" >Drama</th>
-			<th scope="col" >SciFi</th>
-			<th scope="col" >合计</th>
-		</tr>
-		<tr style="text-align:center;">
-			<td>4</td>
-			<td>5</td>
-			<td>6</td>
-			<td>1</td>
-			<td>4</td>
-			<th scope="col"><b>20</b></th>
-		</tr>
-		<tr style="text-align:center;">
-			<td><b>20%</b></td>
-			<td><b>25%</b></td>
-			<td><b>30%</b></td>
-			<td><b>5%</b></td>
-			<td><b>20%</b></td>
-			<th scope="col"><b>100%</b></th>
-		</tr>
-		<tr style="text-align:center;">
-			<td>4/20 × 360°<br>
+<table class="mc-orig-center">
+<tr style="text-align:center;">
+<th scope="col" >Comedy</th>
+<th scope="col" >Action</th>
+<th scope="col" >Romance</th>
+<th scope="col" >Drama</th>
+<th scope="col" >SciFi</th>
+<th scope="col" >合计</th>
+</tr>
+<tr style="text-align:center;">
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>1</td>
+<td>4</td>
+<th scope="col"><b>20</b></th>
+</tr>
+<tr style="text-align:center;">
+<td><b>20%</b></td>
+<td><b>25%</b></td>
+<td><b>30%</b></td>
+<td><b>5%</b></td>
+<td><b>20%</b></td>
+<th scope="col"><b>100%</b></th>
+</tr>
+<tr style="text-align:center;">
+<td>4/20 × 360°<br>
 = <b class="mc-orig-hilite">72°</b></td>
-			<td>5/20 × 360°<br>
+<td>5/20 × 360°<br>
 = <b class="mc-orig-hilite">90°</b></td>
-			<td>6/20 × 360°<br>
+<td>6/20 × 360°<br>
 = <b class="mc-orig-hilite">108°</b></td>
-			<td>1/20 × 360°<br>
+<td>1/20 × 360°<br>
 = <b class="mc-orig-hilite">18°</b></td>
-			<td>4/20 × 360°<br>
+<td>4/20 × 360°<br>
 = <b class="mc-orig-hilite">72°</b></td>
-			<th scope="col"><b>360°</b></th>
-		</tr>
-	</table>
+<th scope="col"><b>360°</b></th>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-gap"></div>
@@ -225,31 +225,31 @@ updated: "2026-12-17"
 
 <p>你可以用饼图显示很多东西的相对大小，比如：</p>
 <ul>
-	<li>人们开的是什么类型的车，</li>
-	<li>一家商店在不同日子有多少顾客，等等</li>
-	<li>不同品种的狗有多受欢迎</li>
+<li>人们开的是什么类型的车，</li>
+<li>一家商店在不同日子有多少顾客，等等</li>
+<li>不同品种的狗有多受欢迎</li>
 </ul>
 
 <div class="mc-orig-example">
-	<h3>例：学生成绩</h3>
+<h3>例：学生成绩</h3>
 
-	<p>下面是最近一次考试中各个成绩的学生人数：</p>
-	<div class="mc-orig-simple-table">
+<p>下面是最近一次考试中各个成绩的学生人数：</p>
+<div class="mc-orig-simple-table">
 
-	<table border="1" class="mc-orig-center">
-		<tr style="text-align:center;">
-			<td style="width: 50px;"><b>A</b></td>
-			<td style="width: 50px;"><b>B</b></td>
-			<td style="width: 50px;"><b>C</b></td>
-			<td style="width: 50px;"><b>D</b></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>4</td>
-			<td>12</td>
-			<td>10</td>
-			<td>2</td>
-		</tr>
-	</table>
+<table border="1" class="mc-orig-center">
+<tr style="text-align:center;">
+<td style="width: 50px;"><b>A</b></td>
+<td style="width: 50px;"><b>B</b></td>
+<td style="width: 50px;"><b>C</b></td>
+<td style="width: 50px;"><b>D</b></td>
+</tr>
+<tr style="text-align:center;">
+<td>4</td>
+<td>12</td>
+<td>10</td>
+<td>2</td>
+</tr>
+</table>
 </div>
 
 <p>下面是对应的饼图：</p>

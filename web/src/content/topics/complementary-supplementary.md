@@ -101,11 +101,11 @@ updated: "2026-12-17"
 <p>如果知道一个角，用 90° 减去它，就能求出它的余角。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：35° 的余角是多少？</h3>
+<h3>例子：35° 的余角是多少？</h3>
 
-	<p>从 90° 里减去 35°：</p>
-	<p class="mc-orig-center">90° − 35° = <b>55°</b></p>
-	<p>所以它的余角是 <b>55°</b>（因为 35° + 55° = 90°）。</p>
+<p>从 90° 里减去 35°：</p>
+<p class="mc-orig-center">90° − 35° = <b>55°</b></p>
+<p>所以它的余角是 <b>55°</b>（因为 35° + 55° = 90°）。</p>
 </div>
 
 <div class="mc-orig-info">
@@ -132,18 +132,18 @@ updated: "2026-12-17"
 <div class="mc-orig-center80">
 <p>怎么记住哪个是哪个？按<b>字母顺序</b>：</p>
 <ul>
-	<li><b>C</b>omplementary（余角）加起来是 90°</li>
-	<li><b>S</b>upplementary（补角）加起来是 180°</li>
+<li><b>C</b>omplementary（余角）加起来是 90°</li>
+<li><b>S</b>upplementary（补角）加起来是 180°</li>
 </ul>
 <p>你也可以这样想：</p>
 <ul>
-	<li><b>C</b>omplementary 的 “<b>C</b>” 代表 “<b>C</b>orner”（墙角）<img src="/images/geometry/symbol-right-angle.svg" alt="表示 90 度直角的方形角标" height="32" width="32">（直角），</li>
-	<li><b>S</b>upplementary 的 “<b>S</b>” 代表 “<b>S</b>traight”（直的，180° 是一条直线）</li>
+<li><b>C</b>omplementary 的 “<b>C</b>” 代表 “<b>C</b>orner”（墙角）<img src="/images/geometry/symbol-right-angle.svg" alt="表示 90 度直角的方形角标" height="32" width="32">（直角），</li>
+<li><b>S</b>upplementary 的 “<b>S</b>” 代表 “<b>S</b>traight”（直的，180° 是一条直线）</li>
 </ul>
 <p>或者你也可以想：</p>
 <ul>
-	<li>当你很 <b>right</b>（对／直角）时，你会得到一句 <b>compliment</b>（夸奖，发音像 compl<b>e</b>ment）</li>
-	<li>“supplement”（补充剂，像维生素补充剂）是额外加的东西，所以更大</li>
+<li>当你很 <b>right</b>（对／直角）时，你会得到一句 <b>compliment</b>（夸奖，发音像 compl<b>e</b>ment）</li>
+<li>“supplement”（补充剂，像维生素补充剂）是额外加的东西，所以更大</li>
 </ul>
 </div>
 

@@ -79,21 +79,21 @@ updated: "2026-12-17"
 <p>求中位数，先把数按<b>大小顺序</b>排好，再找<b>正中间</b>。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：求 <b>12、3 和 5</b> 的中位数</h3>
+<h3>例子：求 <b>12、3 和 5</b> 的中位数</h3>
 
-	<p>把它们按顺序排好：</p>
-	<p class="mc-orig-center mc-orig-large">3、5、12</p>
-	<p>正中间是 <b>5</b>，所以中位数是 <b>5</b>。</p>
+<p>把它们按顺序排好：</p>
+<p class="mc-orig-center mc-orig-large">3、5、12</p>
+<p>正中间是 <b>5</b>，所以中位数是 <b>5</b>。</p>
 </div>
 
 <h3>&nbsp;</h3>
 
 <div class="mc-orig-example">
-	<h3>例子：3、13、7、5、21、23、39、23、40、23、14、12、56、23、29</h3>
+<h3>例子：3、13、7、5、21、23、39、23、40、23、14、12、56、23、29</h3>
 
-	<p>把这些数按顺序排好，得到：</p>
-	<p class="mc-orig-mono mc-orig-center">3、5、7、12、13、14、21、23、23、23、23、29、39、40、56</p>
-	<div class="mc-orig-gap"></div>
+<p>把这些数按顺序排好，得到：</p>
+<p class="mc-orig-mono mc-orig-center">3、5、7、12、13、14、21、23、23、23、23、29、39、40、56</p>
+<div class="mc-orig-gap"></div>
 <p>一共有<b>十五个</b>数。正中间的是<b>第八个</b>数：</p>
 <p class="mc-orig-mono mc-orig-center">3、5、7、12、13、14、21、<span class="mc-orig-largest">23</span>、23、23、23、29、39、40、56</p>
 <div class="mc-orig-gap"></div>
@@ -109,11 +109,11 @@ updated: "2026-12-17"
 这时我们要找出<b>中间的一对</b>数，再找它们<b>正中间</b>的那个值。方法很简单：把它们加起来，再除以二。</p>
 
 <div class="mc-orig-example">
-	<h3>例子：3、13、7、5、21、23、23、40、23、14、12、56、23、29</h3>
+<h3>例子：3、13、7、5、21、23、23、40、23、14、12、56、23、29</h3>
 
-	<p>把这些数按顺序排好，得到：</p>
-	<p class="mc-orig-mono mc-orig-center">3、5、7、12、13、14、21、23、23、23、23、29、40、56</p>
-	<div class="mc-orig-gap"></div>
+<p>把这些数按顺序排好，得到：</p>
+<p class="mc-orig-mono mc-orig-center">3、5、7、12、13、14、21、23、23、23、23、29、40、56</p>
+<div class="mc-orig-gap"></div>
 <p>现在一共有<b>十四个</b>数，所以没有唯一的正中间数，而是有<b>一对中间数</b>：</p>
 <p class="mc-orig-mono mc-orig-center">3、5、7、12、13、14、<span class="mc-orig-largest">21</span>、<span class="mc-orig-largest">23</span>、23、23、23、29、40、56</p>
 <div class="mc-orig-gap"></div>
@@ -137,19 +137,19 @@ updated: "2026-12-17"
 <p class="mc-orig-center"><b>数一数一共有多少个数，加 1，再除以 2</b></p>
 
 <div class="mc-orig-example">
-	<h3>例子：一共有 45 个数</h3>
+<h3>例子：一共有 45 个数</h3>
 
-	<p>45 加 1 是 46，再除以 2 得到 <b>23</b></p>
-	<p>所以中位数是排好序的列表里的<b>第 23 个数</b>。</p>
-	</div>
+<p>45 加 1 是 46，再除以 2 得到 <b>23</b></p>
+<p>所以中位数是排好序的列表里的<b>第 23 个数</b>。</p>
+</div>
 
 <div class="mc-orig-example">
-	<h3>例子：一共有 66 个数</h3>
+<h3>例子：一共有 66 个数</h3>
 
-	<p>66 加 1 是 67，再除以 2 得到 <b>33.5</b></p>
-	<p><b>33 又二分之一？</b> 这表示排好序的列表里的<b>第 33 个和第 34 个</b>数是中间的两个数。</p>
-	<p>所以求中位数：把<b>第 33 个和第 34 个</b>数加起来，再除以 2。</p>
-	</div>
+<p>66 加 1 是 67，再除以 2 得到 <b>33.5</b></p>
+<p><b>33 又二分之一？</b> 这表示排好序的列表里的<b>第 33 个和第 34 个</b>数是中间的两个数。</p>
+<p>所以求中位数：把<b>第 33 个和第 34 个</b>数加起来，再除以 2。</p>
+</div>
 
 <div class="mc-orig-gap"></div>
 <div class="mc-orig-questions">

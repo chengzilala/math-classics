@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="42.713"
+   height="42.713"
+   version="1.1"
+   id="svg52309"
+   sodipodi:docname="em-rays.svg"
+   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview52311"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="5.52693"
+     inkscape:cx="26.1447"
+     inkscape:cy="22.8879"
+     inkscape:current-layer="svg52309" />
+  <defs
+     id="defs52293" />
+  <path
+     style="fill:none;stroke-width:0.712219;stroke-linecap:round"
+     d="M 42.713,21.3565 C 42.713,33.1498 33.1498,42.713 21.3565,42.713 9.56322,42.713 0,33.1498 0,21.3565 0,9.56322 9.56322,0 21.3565,0 33.1498,0 42.713,9.56322 42.713,21.3565 Z"
+     id="path52297" />
+  <path
+     style="fill:#00e700;fill-opacity:1;stroke-width:0.712219;stroke-linecap:round"
+     d="m 25.6258,21.3565 c 0,2.3606 -1.9086,4.2693 -4.2693,4.2693 -2.3607,0 -4.2693,-1.9087 -4.2693,-4.2693 0,-2.3607 1.9086,-4.2693 4.2693,-4.2693 2.3607,0 4.2693,1.9086 4.2693,4.2693 z"
+     id="path52299" />
+  <path
+     style="fill:#00e700;fill-opacity:1;stroke-width:0.712219;stroke-linecap:round"
+     d="M 10.6883,2.87298 C 4.30947,6.56969 0,13.4608 0,21.3565 h 14.9475 c 0,-2.3707 1.2959,-4.4401 3.2045,-5.5451 z m 21.3364,0 -7.4637,12.93842 c 1.9086,1.105 3.2045,3.1744 3.2045,5.5451 H 42.713 C 42.713,13.4608 38.4036,6.56969 32.0247,2.87298 Z M 24.561,26.9015 c -0.9443,0.5425 -2.0292,0.8639 -3.1944,0.8639 -1.1653,0 -2.2603,-0.3114 -3.2045,-0.8639 L 10.6983,39.83 c 3.1443,1.8182 6.7807,2.883 10.6683,2.883 3.8875,0 7.524,-1.0648 10.6682,-2.883 z"
+     id="path52301" />
+</svg>

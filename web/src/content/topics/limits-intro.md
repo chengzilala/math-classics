@@ -75,9 +75,9 @@ updated: "2026-12-17"
 <p>有时候我们不能直接算出某个东西……但当我们越来越靠近它时，我们<b>能</b>看出它应该是多少！</p>
 
 <div class="mc-orig-example">
-	<h3>例：</h3>
+<h3>例：</h3>
 
-	<div class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>(x<sup>2</sup> − 1)</em> <strong>(x − 1)</strong> </span></div>
+<div class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>(x<sup>2</sup> − 1)</em> <strong>(x − 1)</strong> </span></div>
 <p>让我们算一算 x=1 时的情况：</p>
 <div class="mc-orig-center mc-orig-larger"><span class="mc-orig-intbl"> <em>(1<sup>2 </sup>− 1)</em> <strong>(1 − 1)</strong> </span> = <span class="mc-orig-intbl"> <em>(1 − 1)</em> <strong>(1 − 1)</strong> </span> = <span class="mc-orig-intbl"> <em>0</em> <strong>0</strong> </span></div>
 </div>
@@ -86,52 +86,52 @@ updated: "2026-12-17"
 <p>所以与其试着算出 x=1 时的值，不如试试<b>越来越靠近</b>它：</p>
 
 <div class="mc-orig-example">
-	<h3>例（续）：</h3>
+<h3>例（续）：</h3>
 
-	<div class="mc-orig-beach">
+<div class="mc-orig-beach">
 
-	<table style="border: 0; margin:auto;">
-		<tr style="text-align:right;">
-			<td class="mc-orig-larger">x</td>
-			<td style="width:30px;">&nbsp;</td>
-			<td class="mc-orig-larger"><span class="mc-orig-intbl"> <em>(x<sup>2</sup> − 1)</em> <strong>(x − 1)</strong> </span></td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>0.5</td>
-			<td>&nbsp;</td>
-			<td>1.50000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>0.9</td>
-			<td>&nbsp;</td>
-			<td>1.90000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>0.99</td>
-			<td>&nbsp;</td>
-			<td>1.99000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>0.999</td>
-			<td>&nbsp;</td>
-			<td>1.99900</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>0.9999</td>
-			<td>&nbsp;</td>
-			<td>1.99990</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>0.99999</td>
-			<td>&nbsp;</td>
-			<td>1.99999</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>...</td>
-			<td>&nbsp;</td>
-			<td>...</td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr style="text-align:right;">
+<td class="mc-orig-larger">x</td>
+<td style="width:30px;">&nbsp;</td>
+<td class="mc-orig-larger"><span class="mc-orig-intbl"> <em>(x<sup>2</sup> − 1)</em> <strong>(x − 1)</strong> </span></td>
+</tr>
+<tr style="text-align:right;">
+<td>0.5</td>
+<td>&nbsp;</td>
+<td>1.50000</td>
+</tr>
+<tr style="text-align:right;">
+<td>0.9</td>
+<td>&nbsp;</td>
+<td>1.90000</td>
+</tr>
+<tr style="text-align:right;">
+<td>0.99</td>
+<td>&nbsp;</td>
+<td>1.99000</td>
+</tr>
+<tr style="text-align:right;">
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>1.99900</td>
+</tr>
+<tr style="text-align:right;">
+<td>0.9999</td>
+<td>&nbsp;</td>
+<td>1.99990</td>
+</tr>
+<tr style="text-align:right;">
+<td>0.99999</td>
+<td>&nbsp;</td>
+<td>1.99999</td>
+</tr>
+<tr style="text-align:right;">
+<td>...</td>
+<td>&nbsp;</td>
+<td>...</td>
+</tr>
+</table>
 </div>
 
 <p>现在我们看到：当 x 越来越接近 1 时，<span class="mc-orig-intbl"> <em>(x<sup>2</sup>−1)</em> <strong>(x−1)</strong> </span> 也越来越<b>接近 2</b></p>
@@ -139,8 +139,8 @@ updated: "2026-12-17"
 
 <p>现在我们面对一个有趣的情况：</p>
 <ul>
-	<li>当 x=1 时，我们不知道答案（它是<b>不确定的</b>）</li>
-	<li>但我们能看出它<b>将要成为 2</b></li>
+<li>当 x=1 时，我们不知道答案（它是<b>不确定的</b>）</li>
+<li>但我们能看出它<b>将要成为 2</b></li>
 </ul>
 <p>我们想回答「2」却办不到，于是数学家就用一个特别的词「极限」，把正在发生的事准确地说出来。</p>
 <p class="mc-orig-center mc-orig-larger">当 x 趋近 1 时，<span class="mc-orig-intbl"> <em>(x<sup>2</sup>−1)</em> <strong>(x−1)</strong> </span> 的<b>极限</b>是<b> 2</b></p>
@@ -148,16 +148,16 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-large"><span class="mc-orig-lim"><em>lim</em><strong>x→1</strong></span><span class="mc-orig-intbl"><em>x<sup>2</sup>−1</em><strong>x−1</strong></span> = 2</p>
 <p>所以它是一种特别的说法：<i>「先不管走到那里时发生什么，只是当我们越来越靠近时，答案就越来越接近 2」</i></p>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td style="text-align:right;">
+<table style="border: 0; margin:auto;">
+<tr>
+<td style="text-align:right;">
 <p>画成图就像这样：</p>
 <p>所以说实话，我们<b>说不出 x=1 时的值是多少。</b></p>
 <p>但我们<b>能</b>说：当我们趋近 1 时，<b>极限是 2。</b></p></td>
-			<td style="text-align:right;">&nbsp;</td>
-			<td><img src="/images/calculus/graph-x2-1-x-1.svg" alt="带洞的图" height="147" width="137"></td>
-		</tr>
-	</table>
+<td style="text-align:right;">&nbsp;</td>
+<td><img src="/images/calculus/graph-x2-1-x-1.svg" alt="带洞的图" height="147" width="137"></td>
+</tr>
+</table>
 
 <h2>两边都试一试！</h2>
 
@@ -170,53 +170,53 @@ updated: "2026-12-17"
 <div style="clear:both"></div>
 
 <div class="mc-orig-example">
-	<h3>例（续）</h3>
+<h3>例（续）</h3>
 
-	<p>那么，让我们从另一边试试：</p>
-	<div class="mc-orig-beach">
+<p>那么，让我们从另一边试试：</p>
+<div class="mc-orig-beach">
 
-	<table style="border: 0; margin:auto;">
-		<tr style="text-align:right;">
-			<td class="mc-orig-larger">x</td>
-			<td>&nbsp;</td>
-			<td class="mc-orig-larger"><span class="mc-orig-intbl"> <em>(x<sup>2</sup> − 1)</em> <strong>(x − 1)</strong> </span></td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>1.5</td>
-			<td>&nbsp;</td>
-			<td>2.50000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>1.1</td>
-			<td>&nbsp;</td>
-			<td>2.10000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>1.01</td>
-			<td>&nbsp;</td>
-			<td>2.01000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>1.001</td>
-			<td>&nbsp;</td>
-			<td>2.00100</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>1.0001</td>
-			<td>&nbsp;</td>
-			<td>2.00010</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>1.00001</td>
-			<td>&nbsp;</td>
-			<td>2.00001</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td>...</td>
-			<td>&nbsp;</td>
-			<td>...</td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr style="text-align:right;">
+<td class="mc-orig-larger">x</td>
+<td>&nbsp;</td>
+<td class="mc-orig-larger"><span class="mc-orig-intbl"> <em>(x<sup>2</sup> − 1)</em> <strong>(x − 1)</strong> </span></td>
+</tr>
+<tr style="text-align:right;">
+<td>1.5</td>
+<td>&nbsp;</td>
+<td>2.50000</td>
+</tr>
+<tr style="text-align:right;">
+<td>1.1</td>
+<td>&nbsp;</td>
+<td>2.10000</td>
+</tr>
+<tr style="text-align:right;">
+<td>1.01</td>
+<td>&nbsp;</td>
+<td>2.01000</td>
+</tr>
+<tr style="text-align:right;">
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>2.00100</td>
+</tr>
+<tr style="text-align:right;">
+<td>1.0001</td>
+<td>&nbsp;</td>
+<td>2.00010</td>
+</tr>
+<tr style="text-align:right;">
+<td>1.00001</td>
+<td>&nbsp;</td>
+<td>2.00001</td>
+</tr>
+<tr style="text-align:right;">
+<td>...</td>
+<td>&nbsp;</td>
+<td>...</td>
+</tr>
+</table>
 </div>
 
 <p>同样奔向 2，所以没问题</p>
@@ -229,13 +229,13 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-large">在「a」处极限不存在</p>
 <p><b>我们说不出「a」处的值是多少</b>，因为有两个互相竞争的答案：</p>
 <ul>
-	<li>从左边来是 3.8，</li>
-	<li>从右边来是 1.3</li>
+<li>从左边来是 3.8，</li>
+<li>从右边来是 1.3</li>
 </ul>
 <p>但我们可以用特别的「−」或「+」号（如图中所示）来定义单侧极限：</p>
 <ul>
-	<li><b>左极限</b>（−）是 3.8</li>
-	<li><b>右极限</b>（+）是 1.3</li>
+<li><b>左极限</b>（−）是 3.8</li>
+<li><b>右极限</b>（+）是 1.3</li>
 </ul>
 <p>而普通的极限<b>「不存在」</b></p>
 
@@ -244,10 +244,10 @@ updated: "2026-12-17"
 <p>就算我们<b>已经知道走到那里时的值</b>，也可以用极限！没人说过极限只用于难搞的函数。</p>
 
 <div class="mc-orig-example">
-	<h3>例：</h3>
+<h3>例：</h3>
 
-	<p class="mc-orig-center mc-orig-large"><span class="mc-orig-lim"><em>lim</em><strong>x→10</strong></span><span class="mc-orig-intbl"><em>x</em><strong>2</strong></span> = 5</p>
-	<p>我们非常清楚 10/2 = 5，但如果想用，极限照样可以用！</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-lim"><em>lim</em><strong>x→10</strong></span><span class="mc-orig-intbl"><em>x</em><strong>2</strong></span> = 5</p>
+<p>我们非常清楚 10/2 = 5，但如果想用，极限照样可以用！</p>
 </div>
 
 <h2>趋近无穷大</h2>
@@ -258,16 +258,16 @@ updated: "2026-12-17"
 <h3>让我们从一个有趣的例子开始。</h3>
 
 <div class="simple">
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td class="mc-orig-larger">问题：<span class="mc-orig-intbl"><em>1</em><strong><span class="mc-orig-times">∞</span></strong> </span> 的值是多少？</td>
-		</tr>
-	</table><br>
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td class="mc-orig-large">答案：我们不知道！</td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr>
+<td class="mc-orig-larger">问题：<span class="mc-orig-intbl"><em>1</em><strong><span class="mc-orig-times">∞</span></strong> </span> 的值是多少？</td>
+</tr>
+</table><br>
+<table style="border: 0; margin:auto;">
+<tr>
+<td class="mc-orig-large">答案：我们不知道！</td>
+</tr>
+</table>
 </div>
 
 <p class="mc-orig-center mc-orig-large">&nbsp;</p>
@@ -284,45 +284,45 @@ updated: "2026-12-17"
 <p>所以与其试着算出无穷大时的值（因为我们得不到合理的答案），不如试试越来越大的 x 值：</p>
 <p style="float:right; margin: 0 0 5px 10px;"><img src="/images/sets/function-reciprocal-pos.svg" alt="1/x 的图" height="163" width="266"></p>
 
-	<table style="border: 0; margin:auto;">
-		<tr style="text-align:right;">
-			<td style="width:150px;"><b>x</b></td>
-			<td style="width:150px;"><b><span class="mc-orig-intbl"> <em>1</em> <strong>x</strong> </span></b></td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="width:150px;">1</td>
-			<td style="width:150px;">1.00000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="width:150px;">2</td>
-			<td style="width:150px;">0.50000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="width:150px;">4</td>
-			<td style="width:150px;">0.25000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="width:150px;">10</td>
-			<td style="width:150px;">0.10000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="width:150px;">100</td>
-			<td style="width:150px;">0.01000</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="width:150px;">1,000</td>
-			<td style="width:150px;">0.00100</td>
-		</tr>
-		<tr style="text-align:right;">
-			<td style="width:150px;">10,000</td>
-			<td style="width:150px;">0.00010</td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr style="text-align:right;">
+<td style="width:150px;"><b>x</b></td>
+<td style="width:150px;"><b><span class="mc-orig-intbl"> <em>1</em> <strong>x</strong> </span></b></td>
+</tr>
+<tr style="text-align:right;">
+<td style="width:150px;">1</td>
+<td style="width:150px;">1.00000</td>
+</tr>
+<tr style="text-align:right;">
+<td style="width:150px;">2</td>
+<td style="width:150px;">0.50000</td>
+</tr>
+<tr style="text-align:right;">
+<td style="width:150px;">4</td>
+<td style="width:150px;">0.25000</td>
+</tr>
+<tr style="text-align:right;">
+<td style="width:150px;">10</td>
+<td style="width:150px;">0.10000</td>
+</tr>
+<tr style="text-align:right;">
+<td style="width:150px;">100</td>
+<td style="width:150px;">0.01000</td>
+</tr>
+<tr style="text-align:right;">
+<td style="width:150px;">1,000</td>
+<td style="width:150px;">0.00100</td>
+</tr>
+<tr style="text-align:right;">
+<td style="width:150px;">10,000</td>
+<td style="width:150px;">0.00010</td>
+</tr>
+</table>
 <p>现在我们看到：当 x 越来越大，<b><span class="mc-orig-intbl"> <em>1</em> <strong>x</strong> </span></b> 趋向 0</p>
 <p>现在我们面对一个有趣的情况：</p>
 <ul>
-	<li>我们说不出 x 到达无穷大时会发生什么</li>
-	<li>但我们能看出 <b><span class="mc-orig-intbl"> <em>1</em> <strong>x</strong> </span></b> <b>正在趋向 0</b></li>
+<li>我们说不出 x 到达无穷大时会发生什么</li>
+<li>但我们能看出 <b><span class="mc-orig-intbl"> <em>1</em> <strong>x</strong> </span></b> <b>正在趋向 0</b></li>
 </ul>
 <p>我们想回答「0」却办不到，于是数学家就用一个特别的词「极限」，把正在发生的事准确地说出来。</p>
 <p class="mc-orig-center mc-orig-larger">当 x 趋近无穷大时，<b><span class="mc-orig-intbl"> <em>1</em> <strong>x</strong> </span></b> 的<b>极限</b>是<b> 0</b></p>

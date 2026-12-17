@@ -76,63 +76,63 @@ updated: "2026-12-17"
 
 <p>当地的冰淇淋店记录了每天卖出的冰淇淋数量与当天中午的气温。下面是他们最近 12 天的数据：</p>
 
-	<table class="mc-orig-center" style="border-spacing: 4px;" border="3">
-		<tr style="text-align:center;">
-			<td colspan="2"><b><em>冰淇淋销售额与气温</em></b></td>
-		</tr>
-		<tr style="text-align:center;">
-			<th scope="col">气温 °C</th>
-			<th scope="col">冰淇淋销售额</th>
-		</tr>
-		<tr style="text-align:center;">
-			<td>14.2°</td>
-			<td>$215</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>16.4°</td>
-			<td>$325</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>11.9°</td>
-			<td>$185</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>15.2°</td>
-			<td>$332</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>18.5°</td>
-			<td>$406</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>22.1°</td>
-			<td>$522</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>19.4°</td>
-			<td>$412</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>25.1°</td>
-			<td>$614</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>23.4°</td>
-			<td>$544</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>18.1°</td>
-			<td>$421</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>22.6°</td>
-			<td>$445</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td>17.2°</td>
-			<td>$408</td>
-		</tr>
-	</table>
+<table class="mc-orig-center" style="border-spacing: 4px;" border="3">
+<tr style="text-align:center;">
+<td colspan="2"><b><em>冰淇淋销售额与气温</em></b></td>
+</tr>
+<tr style="text-align:center;">
+<th scope="col">气温 °C</th>
+<th scope="col">冰淇淋销售额</th>
+</tr>
+<tr style="text-align:center;">
+<td>14.2°</td>
+<td>$215</td>
+</tr>
+<tr style="text-align:center;">
+<td>16.4°</td>
+<td>$325</td>
+</tr>
+<tr style="text-align:center;">
+<td>11.9°</td>
+<td>$185</td>
+</tr>
+<tr style="text-align:center;">
+<td>15.2°</td>
+<td>$332</td>
+</tr>
+<tr style="text-align:center;">
+<td>18.5°</td>
+<td>$406</td>
+</tr>
+<tr style="text-align:center;">
+<td>22.1°</td>
+<td>$522</td>
+</tr>
+<tr style="text-align:center;">
+<td>19.4°</td>
+<td>$412</td>
+</tr>
+<tr style="text-align:center;">
+<td>25.1°</td>
+<td>$614</td>
+</tr>
+<tr style="text-align:center;">
+<td>23.4°</td>
+<td>$544</td>
+</tr>
+<tr style="text-align:center;">
+<td>18.1°</td>
+<td>$421</td>
+</tr>
+<tr style="text-align:center;">
+<td>22.6°</td>
+<td>$445</td>
+</tr>
+<tr style="text-align:center;">
+<td>17.2°</td>
+<td>$408</td>
+</tr>
+</table>
 <p>把这些数据画成<span>散点图</span>就是：</p>
 <p class="mc-orig-center"><img src="/images/data/scatter-ice-cream1.svg" alt="冰淇淋销售额对气温的散点图" height="368" width="604"></p>
 <p>现在很容易看出：<b>天气越暖，卖得越多</b>，不过这种关系并不是完全精确的。</p>
@@ -146,18 +146,18 @@ updated: "2026-12-17"
 
 <h2>例：海平面上升</h2>
 
-	<table style="border: 0;">
-		<tr>
-			<td>
+<table style="border: 0;">
+<tr>
+<td>
 
 <p>海平面上升的散点图：</p></td>
-			<td><img src="/images/data/mean-sea-level.gif" alt="平均海平面" height="239" width="400"></td>
-		</tr>
-		<tr>
-			<td>而这里我画上了一条「最佳拟合线」。</td>
-			<td><img src="/images/data/mean-sea-level-line.gif" alt="带拟合线的平均海平面" height="239" width="400"></td>
-		</tr>
-	</table>
+<td><img src="/images/data/mean-sea-level.gif" alt="平均海平面" height="239" width="400"></td>
+</tr>
+<tr>
+<td>而这里我画上了一条「最佳拟合线」。</td>
+<td><img src="/images/data/mean-sea-level-line.gif" alt="带拟合线的平均海平面" height="239" width="400"></td>
+</tr>
+</table>
 
 <h2>插值与外推</h2>
 
@@ -174,13 +174,13 @@ updated: "2026-12-17"
 <p>除了像上面那样用图之外，我们还可以列出一个公式来帮我们。</p>
 
 <div class="mc-orig-example">
-	<h3>例：直线方程</h3>
+<h3>例：直线方程</h3>
 
-	<p>我们可以从上面的图里<a href="https://www.mathsisfun.com/algebra/line-equation-2points.html" target="_blank" rel="noopener">由两点估计一条直线方程</a></p>
-	<p>让我们在靠近实际数值处估两个点：<b>（12°, $180）</b>和<b>（25°, $610）</b></p>
-	<p>先求斜率：</p>
-	<div class="mc-orig-two">
-	<div class="mc-orig-lt">斜率「m」</div>
+<p>我们可以从上面的图里<a href="https://www.mathsisfun.com/algebra/line-equation-2points.html" target="_blank" rel="noopener">由两点估计一条直线方程</a></p>
+<p>让我们在靠近实际数值处估两个点：<b>（12°, $180）</b>和<b>（25°, $610）</b></p>
+<p>先求斜率：</p>
+<div class="mc-orig-two">
+<div class="mc-orig-lt">斜率「m」</div>
 <div class="mc-orig-rt">= <span class="mc-orig-f"><u>y 的变化量</u><em>x 的变化量</em></span></div>
 <div class="mc-orig-lt"></div>
 <div class="mc-orig-rt">= <span class="mc-orig-f"><u>$610 − $180</u><em>25° − 12°</em></span></div>
@@ -223,8 +223,8 @@ updated: "2026-12-17"
 </div>
 
 <ul>
-	<li>当两个值<b>一起增大</b>时，是<b>正</b>相关，</li>
-	<li>当一个值增加而另一个值<b>减少</b>时，是<b>负</b>相关</li>
+<li>当两个值<b>一起增大</b>时，是<b>正</b>相关，</li>
+<li>当一个值增加而另一个值<b>减少</b>时，是<b>负</b>相关</li>
 </ul>
 <p>就像这样：</p>
 <div class="mc-orig-center"><img src="/images/data/correlation-examples.svg" alt="相关程度" height="144" width="700"></div>
@@ -235,43 +235,43 @@ updated: "2026-12-17"
 <p>相关性可以是负的，意思是<b>确实有</b>相关性，但一个值随另一个值增大而减小。</p>
 
 <div class="mc-orig-example">
-	<h3>例：出生率与收入</h3>
+<h3>例：出生率与收入</h3>
 
-	<p>富裕国家的出生率往往<b>更低</b>：</p>
-	<div class="mc-orig-simple-table">
+<p>富裕国家的出生率往往<b>更低</b>：</p>
+<div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center" style="border: 0;">
-		<tr>
-			<th scope="col">国家</th>
-			<th scope="col" style="text-align:right;">人均年产值</th>
-			<th scope="col" style="text-align:right;">出生率</th>
-		</tr>
-		<tr>
-			<td>Madagascar</td>
-			<td style="text-align:right;">$800</td>
-			<td style="text-align:right;">5.70</td>
-		</tr>
-		<tr>
-			<td>India</td>
-			<td style="text-align:right;">$3,100</td>
-			<td style="text-align:right;">2.85</td>
-		</tr>
-		<tr>
-			<td>Mexico</td>
-			<td style="text-align:right;">$9,600</td>
-			<td style="text-align:right;">2.49</td>
-		</tr>
-		<tr>
-			<td>Taiwan</td>
-			<td style="text-align:right;">$25,300</td>
-			<td style="text-align:right;">1.57</td>
-		</tr>
-		<tr>
-			<td>Norway</td>
-			<td style="text-align:right;">$40,000</td>
-			<td style="text-align:right;">1.78</td>
-		</tr>
-	</table>
+<table class="mc-orig-center" style="border: 0;">
+<tr>
+<th scope="col">国家</th>
+<th scope="col" style="text-align:right;">人均年产值</th>
+<th scope="col" style="text-align:right;">出生率</th>
+</tr>
+<tr>
+<td>Madagascar</td>
+<td style="text-align:right;">$800</td>
+<td style="text-align:right;">5.70</td>
+</tr>
+<tr>
+<td>India</td>
+<td style="text-align:right;">$3,100</td>
+<td style="text-align:right;">2.85</td>
+</tr>
+<tr>
+<td>Mexico</td>
+<td style="text-align:right;">$9,600</td>
+<td style="text-align:right;">2.49</td>
+</tr>
+<tr>
+<td>Taiwan</td>
+<td style="text-align:right;">$25,300</td>
+<td style="text-align:right;">1.57</td>
+</tr>
+<tr>
+<td>Norway</td>
+<td style="text-align:right;">$40,000</td>
+<td style="text-align:right;">1.78</td>
+</tr>
+</table>
 </div>
 
 <p>下面是大约 100 个不同国家的散点图。</p>

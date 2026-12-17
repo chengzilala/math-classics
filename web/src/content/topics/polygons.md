@@ -100,7 +100,7 @@ updated: "2026-12-17"
 </div>
 
 <div class="mc-orig-example">
-	<div class="mc-orig-float-rt" style="margin-bottom: -20px;"><img src="/images/geometry/stop-sign.svg" alt="八边形停车标志" height="257" width="145"></div>
+<div class="mc-orig-float-rt" style="margin-bottom: -20px;"><img src="/images/geometry/stop-sign.svg" alt="八边形停车标志" height="257" width="145"></div>
 
 <h3>例子：停车标志</h3>
 
@@ -115,18 +115,18 @@ updated: "2026-12-17"
 
 <p><b>正</b>多边形的所有角都相等，所有边也都相等。否则它就是<b>不规则的</b>。</p>
 
-	<table style="border: 0; margin: auto;">
-		<tr style="text-align: center;">
-			<td><b><img src="/images/geometry/pentagon-regular.svg" alt="正五边形" height="100" width="110"></b></td>
-			<td style="width: 40px;">&nbsp;</td>
-			<td><b><img src="/images/geometry/pentagon-irregular.svg" alt="不规则五边形" height="100" width="110"></b></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>正</td>
-			<td>&nbsp;</td>
-			<td>不规则</td>
-		</tr>
-	</table>
+<table style="border: 0; margin: auto;">
+<tr style="text-align: center;">
+<td><b><img src="/images/geometry/pentagon-regular.svg" alt="正五边形" height="100" width="110"></b></td>
+<td style="width: 40px;">&nbsp;</td>
+<td><b><img src="/images/geometry/pentagon-irregular.svg" alt="不规则五边形" height="100" width="110"></b></td>
+</tr>
+<tr style="text-align: center;">
+<td>正</td>
+<td>&nbsp;</td>
+<td>不规则</td>
+</tr>
+</table>
 <div class="mc-orig-gap"></div>
 
 <h3>凹或凸</h3>
@@ -134,38 +134,38 @@ updated: "2026-12-17"
 <p><b>凸</b>多边形没有向内凹的角：内角都不超过 180°。</p>
 <p>如果有一个内角大于 180°，这个多边形就是<b>凹</b>的。（<i>可以这样记：concave 里面有 “cave”（洞穴）</i>）</p>
 
-	<table style="border: 0; margin: auto;">
-		<tr style="text-align: center;">
-			<td><b><img src="/images/geometry/pentagon-irregular.svg" alt="不规则五边形" height="100" width="110"></b></td>
-			<td style="width: 40px;">&nbsp;</td>
-			<td><b><img src="/images/geometry/pentagon-irregular-concave.svg" alt="凹五边形" height="100" width="110"></b></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>凸</td>
-			<td>&nbsp;</td>
-			<td>凹</td>
-		</tr>
-	</table>
+<table style="border: 0; margin: auto;">
+<tr style="text-align: center;">
+<td><b><img src="/images/geometry/pentagon-irregular.svg" alt="不规则五边形" height="100" width="110"></b></td>
+<td style="width: 40px;">&nbsp;</td>
+<td><b><img src="/images/geometry/pentagon-irregular-concave.svg" alt="凹五边形" height="100" width="110"></b></td>
+</tr>
+<tr style="text-align: center;">
+<td>凸</td>
+<td>&nbsp;</td>
+<td>凹</td>
+</tr>
+</table>
 <div class="mc-orig-gap"></div>
 
 <h3>简单或复杂</h3>
 
 <p><b>简单</b>多边形只有一条不间断的边界，而且不会自己交叉。如果多边形的边相交，就叫<b>复杂</b>多边形，许多多边形的规律就不成立了。</p>
 
-	<table style="border: 0; margin: auto;">
-		<tr style="text-align: center;">
-			<td><b><img src="/images/geometry/pentagon-irregular.svg" alt="不规则五边形" height="100" width="110"></b></td>
-			<td style="width: 40px;">&nbsp;</td>
-			<td><b><img src="/images/geometry/pentagon-complex.svg" alt="复杂五边形" height="96" width="106"></b></td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>简单多边形<br>
+<table style="border: 0; margin: auto;">
+<tr style="text-align: center;">
+<td><b><img src="/images/geometry/pentagon-irregular.svg" alt="不规则五边形" height="100" width="110"></b></td>
+<td style="width: 40px;">&nbsp;</td>
+<td><b><img src="/images/geometry/pentagon-complex.svg" alt="复杂五边形" height="96" width="106"></b></td>
+</tr>
+<tr style="text-align: center;">
+<td>简单多边形<br>
 （这也是五边形）</td>
-			<td>&nbsp;</td>
-			<td>复杂多边形<br>
+<td>&nbsp;</td>
+<td>复杂多边形<br>
 （这也是五边形）</td>
-		</tr>
-	</table>
+</tr>
+</table>
 <div class="mc-orig-gap"></div>
 
 <h2>更多例子</h2>
@@ -198,351 +198,351 @@ updated: "2026-12-17"
 
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr>
-			<td>&nbsp;</td>
-			<td>&nbsp;</td>
-			<td colspan="2" class="mc-orig-center">如果是<b>正多边形</b>……</td>
-		</tr>
-		<tr style="text-align: center;">
-			<th scope="col">名称</th>
-			<th scope="col">边数</th>
-			<th scope="col">形状</th>
-			<th scope="col">每个内角</th>
-		</tr>
-		<tr style="text-align: center;">
-			<td><a href="https://www.mathsisfun.com/triangle.html" target="_blank" rel="noopener">三角形</a> <i>（或 Trigon）</i></td>
-			<td><b>3</b></td>
-			<td><img src="/images/geometry/triangle-regular.svg" alt="正三角形" height="100" width="110"></td>
-			<td>60°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td><a href="https://www.mathsisfun.com/quadrilaterals.html" target="_blank" rel="noopener">四边形</a> <i>（或 Tetragon）</i></td>
-			<td><b>4</b></td>
-			<td><img src="/images/geometry/quadrilateral-regular.svg" alt="正四边形" height="100" width="110"></td>
-			<td>90°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td><a href="https://www.mathsisfun.com/geometry/pentagon.html" target="_blank" rel="noopener">五边形</a></td>
-			<td><b>5</b></td>
-			<td><b><img src="/images/geometry/pentagon-regular.svg" alt="正五边形" height="100" width="110"></b></td>
-			<td>108°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td><a href="https://www.mathsisfun.com/geometry/hexagon.html" target="_blank" rel="noopener">六边形</a></td>
-			<td><b>6</b></td>
-			<td><b><img src="/images/geometry/hexagon-regular.svg" alt="正六边形" height="100" width="110"></b></td>
-			<td>120°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>七边形 <i>（或 Septagon）</i></td>
-			<td><b>7</b></td>
-			<td><b><img src="/images/geometry/heptagon-regular.svg" alt="正七边形" height="100" width="110"></b></td>
-			<td>128.571°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td><a href="https://www.mathsisfun.com/geometry/octagon.html" target="_blank" rel="noopener">八边形</a></td>
-			<td><b>8</b></td>
-			<td><b><img src="/images/geometry/octagon-regular.svg" alt="正八边形" height="100" width="110"></b></td>
-			<td>135°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>九边形 <i>（或 Enneagon）</i></td>
-			<td><b>9</b></td>
-			<td><img src="/images/geometry/nonagon-regular.svg" alt="正九边形" height="100" width="110"></td>
-			<td>140°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>十边形</td>
-			<td><b>10</b></td>
-			<td><img src="/images/geometry/decagon-regular.svg" alt="正十边形" height="100" width="110"></td>
-			<td>144°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>十一边形 <i>（或 Undecagon）</i></td>
-			<td><b>11</b></td>
-			<td><img src="/images/geometry/hendecagon-regular.svg" alt="正十一边形" height="100" width="110"></td>
-			<td>147.273°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>十二边形</td>
-			<td><b>12</b></td>
-			<td><img src="/images/geometry/dodecagon-regular.svg" alt="正十二边形" height="100" width="110"></td>
-			<td>150°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>十三边形（Triskaidecagon）</td>
-			<td><b>13</b></td>
-			<td>&nbsp;</td>
-			<td>152.308°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>十四边形（Tetrakaidecagon）</td>
-			<td><b>14</b></td>
-			<td>&nbsp;</td>
-			<td>154.286°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>十五边形（Pentadecagon）</td>
-			<td><b>15</b></td>
-			<td>&nbsp;</td>
-			<td>156°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>十六边形（Hexakaidecagon）</td>
-			<td><b>16</b></td>
-			<td>&nbsp;</td>
-			<td>157.5°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>十七边形（Heptadecagon）</td>
-			<td><b>17</b></td>
-			<td>&nbsp;</td>
-			<td>158.824°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>十八边形（Octakaidecagon）</td>
-			<td><b>18</b></td>
-			<td>&nbsp;</td>
-			<td>160°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>十九边形（Enneadecagon）</td>
-			<td><b>19</b></td>
-			<td>&nbsp;</td>
-			<td>161.053°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>二十边形（Icosagon）</td>
-			<td><b>20</b></td>
-			<td>&nbsp;</td>
-			<td>162°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>三十边形（Triacontagon）</td>
-			<td><b>30</b></td>
-			<td>&nbsp;</td>
-			<td>168°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>四十边形（Tetracontagon）</td>
-			<td><b>40</b></td>
-			<td>&nbsp;</td>
-			<td>171°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>五十边形（Pentacontagon）</td>
-			<td><b>50</b></td>
-			<td>&nbsp;</td>
-			<td>172.8°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>六十边形（Hexacontagon）</td>
-			<td><b>60</b></td>
-			<td>&nbsp;</td>
-			<td>174°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>七十边形（Heptacontagon）</td>
-			<td><b>70</b></td>
-			<td>&nbsp;</td>
-			<td>174.857°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>八十边形（Octacontagon）</td>
-			<td><b>80</b></td>
-			<td>&nbsp;</td>
-			<td>175.5°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>九十边形（Enneacontagon）</td>
-			<td><b>90</b></td>
-			<td>&nbsp;</td>
-			<td>176°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>百边形（Hectogon）</td>
-			<td><b>100</b></td>
-			<td>&nbsp;</td>
-			<td>176.4°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>千边形（Chiliagon）</td>
-			<td><b>1,000</b></td>
-			<td>&nbsp;</td>
-			<td>179.64°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>万边形（Myriagon）</td>
-			<td><b>10,000</b></td>
-			<td>&nbsp;</td>
-			<td>179.964°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>百万边形（Megagon）</td>
-			<td><b>1,000,000</b></td>
-			<td>&nbsp;</td>
-			<td>~180°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>古戈尔边形（Googolgon）</td>
-			<td><b>10<sup>100</sup></b></td>
-			<td>&nbsp;</td>
-			<td>~180°</td>
-		</tr>
-		<tr style="text-align: center;">
-			<td>n 边形</td>
-			<td><b>n</b></td>
-			<td><img src="/images/geometry/n-gon-regular.svg" alt="正 n 边形" height="100" width="110"></td>
-			<td>(<b>n</b>−2) × 180<b>°</b> / <b>n</b></td>
-		</tr>
-	</table>
+<table class="mc-orig-center">
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td colspan="2" class="mc-orig-center">如果是<b>正多边形</b>……</td>
+</tr>
+<tr style="text-align: center;">
+<th scope="col">名称</th>
+<th scope="col">边数</th>
+<th scope="col">形状</th>
+<th scope="col">每个内角</th>
+</tr>
+<tr style="text-align: center;">
+<td><a href="https://www.mathsisfun.com/triangle.html" target="_blank" rel="noopener">三角形</a> <i>（或 Trigon）</i></td>
+<td><b>3</b></td>
+<td><img src="/images/geometry/triangle-regular.svg" alt="正三角形" height="100" width="110"></td>
+<td>60°</td>
+</tr>
+<tr style="text-align: center;">
+<td><a href="https://www.mathsisfun.com/quadrilaterals.html" target="_blank" rel="noopener">四边形</a> <i>（或 Tetragon）</i></td>
+<td><b>4</b></td>
+<td><img src="/images/geometry/quadrilateral-regular.svg" alt="正四边形" height="100" width="110"></td>
+<td>90°</td>
+</tr>
+<tr style="text-align: center;">
+<td><a href="https://www.mathsisfun.com/geometry/pentagon.html" target="_blank" rel="noopener">五边形</a></td>
+<td><b>5</b></td>
+<td><b><img src="/images/geometry/pentagon-regular.svg" alt="正五边形" height="100" width="110"></b></td>
+<td>108°</td>
+</tr>
+<tr style="text-align: center;">
+<td><a href="https://www.mathsisfun.com/geometry/hexagon.html" target="_blank" rel="noopener">六边形</a></td>
+<td><b>6</b></td>
+<td><b><img src="/images/geometry/hexagon-regular.svg" alt="正六边形" height="100" width="110"></b></td>
+<td>120°</td>
+</tr>
+<tr style="text-align: center;">
+<td>七边形 <i>（或 Septagon）</i></td>
+<td><b>7</b></td>
+<td><b><img src="/images/geometry/heptagon-regular.svg" alt="正七边形" height="100" width="110"></b></td>
+<td>128.571°</td>
+</tr>
+<tr style="text-align: center;">
+<td><a href="https://www.mathsisfun.com/geometry/octagon.html" target="_blank" rel="noopener">八边形</a></td>
+<td><b>8</b></td>
+<td><b><img src="/images/geometry/octagon-regular.svg" alt="正八边形" height="100" width="110"></b></td>
+<td>135°</td>
+</tr>
+<tr style="text-align: center;">
+<td>九边形 <i>（或 Enneagon）</i></td>
+<td><b>9</b></td>
+<td><img src="/images/geometry/nonagon-regular.svg" alt="正九边形" height="100" width="110"></td>
+<td>140°</td>
+</tr>
+<tr style="text-align: center;">
+<td>十边形</td>
+<td><b>10</b></td>
+<td><img src="/images/geometry/decagon-regular.svg" alt="正十边形" height="100" width="110"></td>
+<td>144°</td>
+</tr>
+<tr style="text-align: center;">
+<td>十一边形 <i>（或 Undecagon）</i></td>
+<td><b>11</b></td>
+<td><img src="/images/geometry/hendecagon-regular.svg" alt="正十一边形" height="100" width="110"></td>
+<td>147.273°</td>
+</tr>
+<tr style="text-align: center;">
+<td>十二边形</td>
+<td><b>12</b></td>
+<td><img src="/images/geometry/dodecagon-regular.svg" alt="正十二边形" height="100" width="110"></td>
+<td>150°</td>
+</tr>
+<tr style="text-align: center;">
+<td>十三边形（Triskaidecagon）</td>
+<td><b>13</b></td>
+<td>&nbsp;</td>
+<td>152.308°</td>
+</tr>
+<tr style="text-align: center;">
+<td>十四边形（Tetrakaidecagon）</td>
+<td><b>14</b></td>
+<td>&nbsp;</td>
+<td>154.286°</td>
+</tr>
+<tr style="text-align: center;">
+<td>十五边形（Pentadecagon）</td>
+<td><b>15</b></td>
+<td>&nbsp;</td>
+<td>156°</td>
+</tr>
+<tr style="text-align: center;">
+<td>十六边形（Hexakaidecagon）</td>
+<td><b>16</b></td>
+<td>&nbsp;</td>
+<td>157.5°</td>
+</tr>
+<tr style="text-align: center;">
+<td>十七边形（Heptadecagon）</td>
+<td><b>17</b></td>
+<td>&nbsp;</td>
+<td>158.824°</td>
+</tr>
+<tr style="text-align: center;">
+<td>十八边形（Octakaidecagon）</td>
+<td><b>18</b></td>
+<td>&nbsp;</td>
+<td>160°</td>
+</tr>
+<tr style="text-align: center;">
+<td>十九边形（Enneadecagon）</td>
+<td><b>19</b></td>
+<td>&nbsp;</td>
+<td>161.053°</td>
+</tr>
+<tr style="text-align: center;">
+<td>二十边形（Icosagon）</td>
+<td><b>20</b></td>
+<td>&nbsp;</td>
+<td>162°</td>
+</tr>
+<tr style="text-align: center;">
+<td>三十边形（Triacontagon）</td>
+<td><b>30</b></td>
+<td>&nbsp;</td>
+<td>168°</td>
+</tr>
+<tr style="text-align: center;">
+<td>四十边形（Tetracontagon）</td>
+<td><b>40</b></td>
+<td>&nbsp;</td>
+<td>171°</td>
+</tr>
+<tr style="text-align: center;">
+<td>五十边形（Pentacontagon）</td>
+<td><b>50</b></td>
+<td>&nbsp;</td>
+<td>172.8°</td>
+</tr>
+<tr style="text-align: center;">
+<td>六十边形（Hexacontagon）</td>
+<td><b>60</b></td>
+<td>&nbsp;</td>
+<td>174°</td>
+</tr>
+<tr style="text-align: center;">
+<td>七十边形（Heptacontagon）</td>
+<td><b>70</b></td>
+<td>&nbsp;</td>
+<td>174.857°</td>
+</tr>
+<tr style="text-align: center;">
+<td>八十边形（Octacontagon）</td>
+<td><b>80</b></td>
+<td>&nbsp;</td>
+<td>175.5°</td>
+</tr>
+<tr style="text-align: center;">
+<td>九十边形（Enneacontagon）</td>
+<td><b>90</b></td>
+<td>&nbsp;</td>
+<td>176°</td>
+</tr>
+<tr style="text-align: center;">
+<td>百边形（Hectogon）</td>
+<td><b>100</b></td>
+<td>&nbsp;</td>
+<td>176.4°</td>
+</tr>
+<tr style="text-align: center;">
+<td>千边形（Chiliagon）</td>
+<td><b>1,000</b></td>
+<td>&nbsp;</td>
+<td>179.64°</td>
+</tr>
+<tr style="text-align: center;">
+<td>万边形（Myriagon）</td>
+<td><b>10,000</b></td>
+<td>&nbsp;</td>
+<td>179.964°</td>
+</tr>
+<tr style="text-align: center;">
+<td>百万边形（Megagon）</td>
+<td><b>1,000,000</b></td>
+<td>&nbsp;</td>
+<td>~180°</td>
+</tr>
+<tr style="text-align: center;">
+<td>古戈尔边形（Googolgon）</td>
+<td><b>10<sup>100</sup></b></td>
+<td>&nbsp;</td>
+<td>~180°</td>
+</tr>
+<tr style="text-align: center;">
+<td>n 边形</td>
+<td><b>n</b></td>
+<td><img src="/images/geometry/n-gon-regular.svg" alt="正 n 边形" height="100" width="110"></td>
+<td>(<b>n</b>−2) × 180<b>°</b> / <b>n</b></td>
+</tr>
+</table>
 </div><br>
 
 <p>你可以用这个方法自己拼出名称：</p>
 
-	<table class="mc-orig-center" style="border-spacing: 5px;">
-		<tr>
-			<td>
+<table class="mc-orig-center" style="border-spacing: 5px;">
+<tr>
+<td>
 
-	<table style="border: 0;">
-		<tr>
-			<td>
+<table style="border: 0;">
+<tr>
+<td>
 <div class="mc-orig-center"><b>边数</b></div></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">开头用……</td>
-		</tr>
-		<tr>
-			<td>
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">开头用……</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>20</b></div></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">Icosi……</td>
-		</tr>
-		<tr>
-			<td>
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">Icosi……</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>30</b></div></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">Triaconta……</td>
-		</tr>
-		<tr>
-			<td>
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">Triaconta……</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>40</b></div></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">Tetraconta……</td>
-		</tr>
-		<tr>
-			<td>
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">Tetraconta……</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>50</b></div></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">Pentaconta……</td>
-		</tr>
-		<tr>
-			<td>
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">Pentaconta……</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>60</b></div></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">Hexaconta……</td>
-		</tr>
-		<tr>
-			<td>
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">Hexaconta……</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>70</b></div></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">Heptaconta……</td>
-		</tr>
-		<tr>
-			<td>
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">Heptaconta……</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>80</b></div></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">Octaconta……</td>
-		</tr>
-		<tr>
-			<td>
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">Octaconta……</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>90</b></div></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">Enneaconta……</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;"><b>100</b></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">Hecto……</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;"><b>等等……</b></td>
-			<td style="text-align: right;">&nbsp;</td>
-			<td style="text-align: right;">&nbsp;</td>
-		</tr>
-	</table></td>
-			<td style="width: 50px;">
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">Enneaconta……</td>
+</tr>
+<tr>
+<td style="text-align: center;"><b>100</b></td>
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">Hecto……</td>
+</tr>
+<tr>
+<td style="text-align: center;"><b>等等……</b></td>
+<td style="text-align: right;">&nbsp;</td>
+<td style="text-align: right;">&nbsp;</td>
+</tr>
+</table></td>
+<td style="width: 50px;">
 <div class="mc-orig-center"><img src="/images/style/right-arrow.gif" alt="右箭头" height="46" width="46"></div></td>
-			<td>
+<td>
 
-	<table style="border: 0;">
-		<tr>
-			<td>
+<table style="border: 0;">
+<tr>
+<td>
 <div class="mc-orig-center"><b>边数</b></div></td>
-			<td>&nbsp;</td>
-			<td>……结尾用</td>
-		</tr>
-		<tr>
-			<td>
+<td>&nbsp;</td>
+<td>……结尾用</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>+1</b></div></td>
-			<td>&nbsp;</td>
-			<td>……henagon</td>
-		</tr>
-		<tr>
-			<td>
+<td>&nbsp;</td>
+<td>……henagon</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>+2</b></div></td>
-			<td>&nbsp;</td>
-			<td>……digon</td>
-		</tr>
-		<tr>
-			<td>
+<td>&nbsp;</td>
+<td>……digon</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>+3</b></div></td>
-			<td>&nbsp;</td>
-			<td>……trigon</td>
-		</tr>
-		<tr>
-			<td>
+<td>&nbsp;</td>
+<td>……trigon</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>+4</b></div></td>
-			<td>&nbsp;</td>
-			<td>……tetragon</td>
-		</tr>
-		<tr>
-			<td>
+<td>&nbsp;</td>
+<td>……tetragon</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>+5</b></div></td>
-			<td>&nbsp;</td>
-			<td>……pentagon</td>
-		</tr>
-		<tr>
-			<td>
+<td>&nbsp;</td>
+<td>……pentagon</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>+6</b></div></td>
-			<td>&nbsp;</td>
-			<td>……hexagon</td>
-		</tr>
-		<tr>
-			<td>
+<td>&nbsp;</td>
+<td>……hexagon</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>+7</b></div></td>
-			<td>&nbsp;</td>
-			<td>……heptagon</td>
-		</tr>
-		<tr>
-			<td>
+<td>&nbsp;</td>
+<td>……heptagon</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>+8</b></div></td>
-			<td>&nbsp;</td>
-			<td>……octagon</td>
-		</tr>
-		<tr>
-			<td>
+<td>&nbsp;</td>
+<td>……octagon</td>
+</tr>
+<tr>
+<td>
 <div class="mc-orig-center"><b>+9</b></div></td>
-			<td>&nbsp;</td>
-			<td>……enneagon</td>
-		</tr>
-	</table></td>
-		</tr>
-		<tr>
-			<td colspan="3">
+<td>&nbsp;</td>
+<td>……enneagon</td>
+</tr>
+</table></td>
+</tr>
+<tr>
+<td colspan="3">
 <p>例子：62 条边的多边形叫 Hexacontadigon</p></td>
-		</tr>
-	</table>
+</tr>
+</table>
 <div class="mc-orig-words">
 <p>不过，对于 13 条边或更多的多边形，直接写 “<b>13-gon</b>”、“<b>14-gon</b>”……“<b>100-gon</b>” 等等也可以（而且更简单）。</p>
 </div>

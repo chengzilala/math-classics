@@ -79,8 +79,8 @@ updated: "2026-12-17"
 
 <p><a href="https://www.mathsisfun.com/geometry/circle.html" target="_blank" rel="noopener">圆</a>有两种主要的“切片”：</p>
 <ul class="mc-orig-disc">
-	<li><b>扇形</b>就像一块披萨切片，两条边都是半径</li>
-	<li><b>弓形</b>是被一条“弦”（连接圆上两点的线段）切下来的那部分圆</li>
+<li><b>扇形</b>就像一块披萨切片，两条边都是半径</li>
+<li><b>弓形</b>是被一条“弦”（连接圆上两点的线段）切下来的那部分圆</li>
 
 </ul>
 
@@ -88,20 +88,20 @@ updated: "2026-12-17"
 
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin:auto;">
-		<tr style="text-align:center;">
-			<th scope="col">扇形</th>
-			<th scope="col">弓形</th>
-		</tr>
-		<tr>
-			<td>
+<table style="border: 0; margin:auto;">
+<tr style="text-align:center;">
+<th scope="col">扇形</th>
+<th scope="col">弓形</th>
+</tr>
+<tr>
+<td>
 
 <div class="mc-mif-widget" data-mif-widget="geom-circle-sector"></div></td>
-			<td>
+<td>
 
 <div class="mc-mif-widget" data-mif-widget="geom-circle-segment"></div></td>
-		</tr>
-	</table>
+</tr>
+</table>
 </div>
 
 <h2>扇形的面积</h2>

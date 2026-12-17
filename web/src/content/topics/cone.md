@@ -85,10 +85,10 @@ updated: "2026-12-17"
 
 <p><b>注意这些有趣的事情：</b></p> <p class="mc-orig-center"><img src="/images/geometry/cone-shiny.jpg" alt="发亮的圆锥" height="193" width="170"></p>
 <ul class="mc-orig-large">
-	<li>它的一端有一个圆</li>
-	<li>另一端有一个点</li>
-	<li>还有一个弯曲的侧面</li>
-	<li>它<b>不是</b>一个<a href="https://www.mathsisfun.com/geometry/polyhedron.html" target="_blank" rel="noopener">多面体</a>，因为它有曲面</li>
+<li>它的一端有一个圆</li>
+<li>另一端有一个点</li>
+<li>还有一个弯曲的侧面</li>
+<li>它<b>不是</b>一个<a href="https://www.mathsisfun.com/geometry/polyhedron.html" target="_blank" rel="noopener">多面体</a>，因为它有曲面</li>
 </ul>
 
 </div>
@@ -103,8 +103,8 @@ updated: "2026-12-17"
 <p class="mc-orig-float-rt"><img src="/images/geometry/cone-apex-base.svg" alt="圆锥的顶点与底面" height="196" width="210"></p>
 <div class="mc-orig-gap"></div>
 <ul>
-	<li>圆锥尖的那一端叫作<b>顶点</b></li>
-	<li>平的部分是<b>底面</b></li>
+<li>圆锥尖的那一端叫作<b>顶点</b></li>
+<li>平的部分是<b>底面</b></li>
 </ul>
 <div style="clear:both"></div>
 <div class="mc-orig-words">
@@ -142,8 +142,8 @@ updated: "2026-12-17"
 <p class="mc-orig-float-rt"><img src="/images/geometry/cone-dimensions.svg" alt="圆锥尺寸：h = 高，r = 半径，s = 斜边长度" height="226" width="233"></p>
 <p>表面积由两部分组成：</p>
 <ul>
-	<li><i>底面积</i> <em>=</em> <span class="mc-orig-times">π</span> × r<sup>2</sup></li>
-	<li><i>侧面积</i> <em>=</em> <span class="mc-orig-times">π</span> × r × s</li>
+<li><i>底面积</i> <em>=</em> <span class="mc-orig-times">π</span> × r<sup>2</sup></li>
+<li><i>侧面积</i> <em>=</em> <span class="mc-orig-times">π</span> × r × s</li>
 </ul>
 <p>其中 <b>r</b> 是底面的半径，<b>h</b> 是圆锥的高，<b>s</b> 是斜边长度。</p>
 <p>合在一起就是：</p>
@@ -153,9 +153,9 @@ updated: "2026-12-17"
 <div style="clear:both"></div>
 
 <div class="mc-orig-example">
-	<h3>例子：h <em>=</em> 7，r <em>=</em> 2</h3>
+<h3>例子：h <em>=</em> 7，r <em>=</em> 2</h3>
 
-	<div class="mc-orig-two"> <span class="mc-orig-lt">底面积</span><span class="mc-orig-rt">= <span class="mc-orig-times">π</span> × r<sup>2</sup> </span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= <span class="mc-orig-times">π</span> × 2<sup>2</sup> </span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= 4<span class="mc-orig-times">π</span></span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ <b>12.57</b></span></div>
+<div class="mc-orig-two"> <span class="mc-orig-lt">底面积</span><span class="mc-orig-rt">= <span class="mc-orig-times">π</span> × r<sup>2</sup> </span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= <span class="mc-orig-times">π</span> × 2<sup>2</sup> </span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= 4<span class="mc-orig-times">π</span></span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ <b>12.57</b></span></div>
 <div class="mc-orig-gap"></div>
 <div class="mc-orig-two"> <span class="mc-orig-lt">侧面积</span><span class="mc-orig-rt">= <span class="mc-orig-times">π</span> × r × √(r<sup>2</sup>+h<sup>2</sup>)</span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= <span class="mc-orig-times">π</span> × 2 × √(2<sup>2</sup>+7<sup>2</sup>)</span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= <span class="mc-orig-times">π</span> × 2 × √(4+49)</span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= 2<span class="mc-orig-times">π</span>√(53)</span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ <b>45.74</b></span></div>
 <p>总表面积 ≈ 12.57 + 45.74 ≈ <b>58.31</b></p>
@@ -167,9 +167,9 @@ updated: "2026-12-17"
 <p class="mc-orig-def mc-orig-center mc-orig-large">体积 <em>=</em> <span class="mc-orig-intbl"> <em>1</em> <strong>3</strong> </span> <span class="mc-orig-times"> π</span> × r<sup>2 </sup>× h</p>
 
 <div class="mc-orig-example">
-	<h3>例子：h <em>=</em> 7，r <em>=</em> 2</h3>
+<h3>例子：h <em>=</em> 7，r <em>=</em> 2</h3>
 
-	<div class="mc-orig-two"> <span class="mc-orig-lt">体积</span><span class="mc-orig-rt">= <span class="mc-orig-intbl"> <em>1</em> <strong>3</strong> </span> <span class="mc-orig-times"> π</span> × r<sup>2</sup> × h</span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= <span class="mc-orig-intbl"> <em>1</em> <strong>3</strong> </span> <span class="mc-orig-times"> π</span> × 2<sup>2</sup> × 7</span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= <span class="mc-orig-intbl"> <em>28</em> <strong>3</strong> </span> <span class="mc-orig-times"> π</span></span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ <b>29.32</b></span></div>
+<div class="mc-orig-two"> <span class="mc-orig-lt">体积</span><span class="mc-orig-rt">= <span class="mc-orig-intbl"> <em>1</em> <strong>3</strong> </span> <span class="mc-orig-times"> π</span> × r<sup>2</sup> × h</span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= <span class="mc-orig-intbl"> <em>1</em> <strong>3</strong> </span> <span class="mc-orig-times"> π</span> × 2<sup>2</sup> × 7</span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">= <span class="mc-orig-intbl"> <em>28</em> <strong>3</strong> </span> <span class="mc-orig-times"> π</span></span> <span class="mc-orig-lt"></span><span class="mc-orig-rt">≈ <b>29.32</b></span></div>
 </div>
 
 <p>在这里玩一玩。当它「倾斜」时公式也成立，但记住高始终与底面成直角：</p>
@@ -183,16 +183,16 @@ updated: "2026-12-17"
 <p>圆锥和<a href="https://www.mathsisfun.com/geometry/cylinder.html" target="_blank" rel="noopener">圆柱</a>的体积公式非常相似：</p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin:auto;">
-		<tr >
-			<td style="text-align:right;">圆柱的体积是： &nbsp;</td>
-			<td style="text-align:right;"><span class="mc-orig-larger"><span class="mc-orig-times"> π</span> × r<sup>2 </sup>× h</span></td>
-		</tr>
-		<tr >
-			<td style="text-align:right;">圆锥的体积是： &nbsp;</td>
-			<td style="text-align:right;"><span class="mc-orig-larger"> <span class="mc-orig-intbl"> <em>1</em> <strong>3</strong> </span> <span class="mc-orig-times"> π</span> × r<sup>2 </sup>× h</span></td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr >
+<td style="text-align:right;">圆柱的体积是： &nbsp;</td>
+<td style="text-align:right;"><span class="mc-orig-larger"><span class="mc-orig-times"> π</span> × r<sup>2 </sup>× h</span></td>
+</tr>
+<tr >
+<td style="text-align:right;">圆锥的体积是： &nbsp;</td>
+<td style="text-align:right;"><span class="mc-orig-larger"> <span class="mc-orig-intbl"> <em>1</em> <strong>3</strong> </span> <span class="mc-orig-times"> π</span> × r<sup>2 </sup>× h</span></td>
+</tr>
+</table>
 </div>
 
 <p>所以圆锥的体积正好是圆柱体积的三分之一（ <span class="mc-orig-intbl"> <em>1</em> <strong>3</strong> </span> ）。</p>

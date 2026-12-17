@@ -88,8 +88,8 @@ updated: "2026-12-17"
 
 <p>抛物线是这样的曲线：其中任意一点到以下两者的距离<b>相等</b>：</p>
 <ul>
-	<li>一个固定点（<b>焦点</b>），以及</li>
-	<li>一条固定的直线（<b>准线</b>）</li>
+<li>一个固定点（<b>焦点</b>），以及</li>
+<li>一条固定的直线（<b>准线</b>）</li>
 </ul>
 </div>
 
@@ -108,9 +108,9 @@ updated: "2026-12-17"
 
 <p>下面是一些重要的名称：</p>
 <ul>
-	<li><b>准线</b>和<b>焦点</b>（上面已经解释过）</li>
-	<li><b>对称轴</b>（经过焦点，与准线成直角）</li>
-	<li><b>顶点</b>（抛物线转弯最急的地方）在焦点和准线的正中间</li>
+<li><b>准线</b>和<b>焦点</b>（上面已经解释过）</li>
+<li><b>对称轴</b>（经过焦点，与准线成直角）</li>
+<li><b>顶点</b>（抛物线转弯最急的地方）在焦点和准线的正中间</li>
 </ul>
 
 <h2>反射器</h2>
@@ -124,11 +124,11 @@ updated: "2026-12-17"
 <p>所以抛物线可以用于：</p>
 <p class="mc-orig-float-rt"><img src="/images/geometry/parabolic-dish.jpg" alt="卫星天线，抛物面反射器在现实中的一个例子" height="109" width="116"></p>
 <ul>
-	<li>卫星天线，</li>
-	<li>雷达天线，</li>
-	<li>汇聚太阳光线来制造一个热点，</li>
-	<li>聚光灯和手电筒里的反射器，</li>
-	<li>等等</li>
+<li>卫星天线，</li>
+<li>雷达天线，</li>
+<li>汇聚太阳光线来制造一个热点，</li>
+<li>聚光灯和手电筒里的反射器，</li>
+<li>等等</li>
 </ul>
 <div class="mc-orig-gap"></div>
 <div class="mc-orig-float-lt"><img src="/images/geometry/conic-parabola.jpg" alt="一个圆锥被平行于其侧面的平面切开，形成抛物线" height="200" width="122"></div>
@@ -160,8 +160,8 @@ updated: "2026-12-17"
 <p>看上面的图，顶点在原点 <b>(0,0)</b>：</p>
 
 <ul>
-	<li><b>焦点</b>在 <b>(a, 0)</b></li>
-	<li><b>准线</b>是竖直线 <b>x = −a</b></li>
+<li><b>焦点</b>在 <b>(a, 0)</b></li>
+<li><b>准线</b>是竖直线 <b>x = −a</b></li>
 
 </ul>
 
@@ -186,13 +186,13 @@ updated: "2026-12-17"
 </div>
 
 <div class="mc-orig-example">
-	<h3>例子：求方程 y<sup>2</sup> = 5x 的焦点</h3>
+<h3>例子：求方程 y<sup>2</sup> = 5x 的焦点</h3>
 
-	<p>把 <b>y<sup>2</sup> = 5x</b> 化成 <b>y<sup>2</sup> = 4ax</b> 的形式，得到 <b>y<sup>2</sup> = 4 (5/4) x</b>，</p>
-	<p>所以 <b>a = 5/4</b>，y<sup>2</sup> = 5x 的焦点是：</p>
-	<div class="mc-orig-larger">
-	<p class="mc-orig-center">F = (a, 0) = (5/4, 0)</p>
-	</div>
+<p>把 <b>y<sup>2</sup> = 5x</b> 化成 <b>y<sup>2</sup> = 4ax</b> 的形式，得到 <b>y<sup>2</sup> = 4 (5/4) x</b>，</p>
+<p>所以 <b>a = 5/4</b>，y<sup>2</sup> = 5x 的焦点是：</p>
+<div class="mc-orig-larger">
+<p class="mc-orig-center">F = (a, 0) = (5/4, 0)</p>
+</div>
 
 </div>
 
@@ -225,8 +225,8 @@ updated: "2026-12-17"
 <p><b>它朝哪个方向开口？</b></p>
 
 <ul>
-	<li>当 <b>x 被平方</b>时（例如 x<sup>2</sup> = 4ay），它朝<b>上或朝下</b>开口（像一个碗）。</li>
-	<li>当 <b>y 被平方</b>时（例如 y<sup>2</sup> = 4ax），它朝<b>左或朝右</b>开口（侧躺着）</li>
+<li>当 <b>x 被平方</b>时（例如 x<sup>2</sup> = 4ay），它朝<b>上或朝下</b>开口（像一个碗）。</li>
+<li>当 <b>y 被平方</b>时（例如 y<sup>2</sup> = 4ax），它朝<b>左或朝右</b>开口（侧躺着）</li>
 
 </ul>
 
@@ -242,45 +242,45 @@ updated: "2026-12-17"
 <p class="mc-orig-center"><span class="mc-orig-large">y</span> <span class="mc-orig-large">= x<sup>2</sup>/800</span></p>
 <p>下面是一些沿着方向量下去得到的高度尺寸：</p>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td rowspan="9"> <img src="/images/geometry/parabola-dish-graph.svg" alt="抛物面碟形曲线 y = x² / 800 的图象，标出各点" height="227" width="287"></td>
-			<td style="text-align:right;">沿方向的距离（“x”）</td>
-			<td style="text-align:right; width:100px;">高度（“y”）</td>
-		</tr>
-		<tr>
-			<td style="text-align:right;">0 毫米</td>
-			<td style="text-align:right; width:100px;">0.0 毫米</td>
-		</tr>
-		<tr>
-			<td style="text-align:right;">100 毫米</td>
-			<td style="text-align:right; width:100px;">12.5 毫米</td>
-		</tr>
-		<tr>
-			<td style="text-align:right;">200 毫米</td>
-			<td style="text-align:right; width:100px;">50.0 毫米</td>
-		</tr>
-		<tr>
-			<td style="text-align:right;">300 毫米</td>
-			<td style="text-align:right; width:100px;">112.5 毫米</td>
-		</tr>
-		<tr>
-			<td style="text-align:right;">400 毫米</td>
-			<td style="text-align:right; width:100px;">200.0 毫米</td>
-		</tr>
-		<tr>
-			<td style="text-align:right;">500 毫米</td>
-			<td style="text-align:right; width:100px;">312.5 毫米</td>
-		</tr>
-		<tr>
-			<td style="text-align:right;">600 毫米</td>
-			<td style="text-align:right; width:100px;">450.0 毫米</td>
-		</tr>
-		<tr>
-			<td>&nbsp;</td>
-			<td style="width:100px;">&nbsp;</td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr>
+<td rowspan="9"> <img src="/images/geometry/parabola-dish-graph.svg" alt="抛物面碟形曲线 y = x² / 800 的图象，标出各点" height="227" width="287"></td>
+<td style="text-align:right;">沿方向的距离（“x”）</td>
+<td style="text-align:right; width:100px;">高度（“y”）</td>
+</tr>
+<tr>
+<td style="text-align:right;">0 毫米</td>
+<td style="text-align:right; width:100px;">0.0 毫米</td>
+</tr>
+<tr>
+<td style="text-align:right;">100 毫米</td>
+<td style="text-align:right; width:100px;">12.5 毫米</td>
+</tr>
+<tr>
+<td style="text-align:right;">200 毫米</td>
+<td style="text-align:right; width:100px;">50.0 毫米</td>
+</tr>
+<tr>
+<td style="text-align:right;">300 毫米</td>
+<td style="text-align:right; width:100px;">112.5 毫米</td>
+</tr>
+<tr>
+<td style="text-align:right;">400 毫米</td>
+<td style="text-align:right; width:100px;">200.0 毫米</td>
+</tr>
+<tr>
+<td style="text-align:right;">500 毫米</td>
+<td style="text-align:right; width:100px;">312.5 毫米</td>
+</tr>
+<tr>
+<td style="text-align:right;">600 毫米</td>
+<td style="text-align:right; width:100px;">450.0 毫米</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td style="width:100px;">&nbsp;</td>
+</tr>
+</table>
 <p>试着自己做一个吧，会很有趣！不过要小心，反射面会在焦点处汇聚大量的热。</p>
 <div class="mc-orig-gap"></div>
 <div class="mc-orig-questions">

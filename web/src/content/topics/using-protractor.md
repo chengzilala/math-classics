@@ -79,7 +79,7 @@ updated: "2026-12-17"
 <p>这就是量角器，它帮我们量<span class="mc-orig-center">角的度数（用<a href="https://www.mathsisfun.com/geometry/degrees.html" target="_blank" rel="noopener">度</a>表示）：</span></p>
 
 <div class="mc-orig-example" style="text-align: center;"><img src="/images/geometry/protractor.svg" alt="半圆量角器，标有 0 到 180 度的刻度" height="264" width="456">
-	</div>
+</div>
 
 <h2>量角器既有趣又好用</h2>
 

@@ -132,8 +132,8 @@ updated: "2026-12-16"
 
 <p>2y 和 6 都有公因数 2：</p>
 <ul>
-	<li><span class="mc-orig-large mc-orig-center">2y 就是 2×y</span></li>
-	<li><span class="mc-orig-large mc-orig-center">6 就是 2×3</span></li>
+<li><span class="mc-orig-large mc-orig-center">2y 就是 2×y</span></li>
+<li><span class="mc-orig-large mc-orig-center">6 就是 2×3</span></li>
 </ul>
 <p>所以我们可以把整个式子分解成：</p>
 <p class="mc-orig-center mc-orig-larger">2y+6 <em>=</em> 2(y+3)</p>
@@ -158,8 +158,8 @@ updated: "2026-12-16"
 <p><span class="mc-orig-large">3y<sup>2</sup></span> 和 <span class="mc-orig-large">12y</span> 还都有变量 <span class="mc-orig-large">y</span>。</p>
 <p>合在一起就是 <span class="mc-orig-large">3y</span>：</p>
 <ul>
-	<li><span class="mc-orig-large mc-orig-center">3y<sup>2</sup> 就是 3y × y</span></li>
-	<li><span class="mc-orig-large mc-orig-center">12y 就是 3y × 4</span></li>
+<li><span class="mc-orig-large mc-orig-center">3y<sup>2</sup> 就是 3y × y</span></li>
+<li><span class="mc-orig-large mc-orig-center">12y 就是 3y × 4</span></li>
 </ul>
 <div class="mc-orig-gap"></div>
 <p>所以我们可以把整个式子分解成：</p>
@@ -214,44 +214,44 @@ updated: "2026-12-16"
 <p>这些值得记住，它们能让因式分解变得更容易。</p>
 
 <table class="mc-orig-center" style="border-spacing: 6px; margin:auto;">
-	<tr>
-		<td colspan="3" class="mc-orig-center"><img src="/images/algebra/expand-factor.svg" alt="因式分解与展开" height="93" width="113"></td>
-	</tr>
-	<tr>
-		<td style="text-align:right;"><span class="mc-orig-large">a<sup>2</sup> − b<sup>2</sup></span></td>
-		<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
-		<td><span class="mc-orig-large">(a+b)(a−b)</span></td>
-	</tr>
-	<tr>
-		<td style="text-align:right;"><span class="mc-orig-large">a<sup>2</sup> + 2ab + b<sup>2</sup></span></td>
-		<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
-		<td><span class="mc-orig-large">(a+b)</span><span class="mc-orig-large">(a+b)</span></td>
-	</tr>
-	<tr>
-		<td style="text-align:right;"><span class="mc-orig-large">a<sup>2</sup> − 2ab + b<sup>2</sup></span></td>
-		<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
-		<td><span class="mc-orig-large">(a−b)</span><span class="mc-orig-large">(a−b)</span></td>
-	</tr>
-	<tr>
-		<td style="text-align:right;"><span class="mc-orig-large">a<sup>3</sup> + b<sup>3</sup></span></td>
-		<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
-		<td><span class="mc-orig-large">(a+b)(a<sup>2</sup>−ab+b<sup>2</sup>)</span></td>
-	</tr>
-	<tr>
-		<td style="text-align:right;"><span class="mc-orig-large">a<sup>3</sup> − b<sup>3</sup></span></td>
-		<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
-		<td><span class="mc-orig-large">(a−b)(a<sup>2</sup>+ab+b<sup>2</sup>)</span></td>
-	</tr>
-	<tr>
-		<td style="text-align:right;"><span class="mc-orig-large">a<sup>3</sup>+3a<sup>2</sup>b+3ab<sup>2</sup>+b<sup>3</sup></span></td>
-		<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
-		<td><span class="mc-orig-large">(a+b)<sup>3</sup></span></td>
-	</tr>
-	<tr>
-		<td style="text-align:right;"><span class="mc-orig-large">a<sup>3</sup>−3a<sup>2</sup>b+3ab<sup>2</sup>−b<sup>3</sup></span></td>
-		<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
-		<td><span class="mc-orig-large">(a−b)<sup>3</sup></span></td>
-	</tr>
+<tr>
+<td colspan="3" class="mc-orig-center"><img src="/images/algebra/expand-factor.svg" alt="因式分解与展开" height="93" width="113"></td>
+</tr>
+<tr>
+<td style="text-align:right;"><span class="mc-orig-large">a<sup>2</sup> − b<sup>2</sup></span></td>
+<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
+<td><span class="mc-orig-large">(a+b)(a−b)</span></td>
+</tr>
+<tr>
+<td style="text-align:right;"><span class="mc-orig-large">a<sup>2</sup> + 2ab + b<sup>2</sup></span></td>
+<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
+<td><span class="mc-orig-large">(a+b)</span><span class="mc-orig-large">(a+b)</span></td>
+</tr>
+<tr>
+<td style="text-align:right;"><span class="mc-orig-large">a<sup>2</sup> − 2ab + b<sup>2</sup></span></td>
+<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
+<td><span class="mc-orig-large">(a−b)</span><span class="mc-orig-large">(a−b)</span></td>
+</tr>
+<tr>
+<td style="text-align:right;"><span class="mc-orig-large">a<sup>3</sup> + b<sup>3</sup></span></td>
+<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
+<td><span class="mc-orig-large">(a+b)(a<sup>2</sup>−ab+b<sup>2</sup>)</span></td>
+</tr>
+<tr>
+<td style="text-align:right;"><span class="mc-orig-large">a<sup>3</sup> − b<sup>3</sup></span></td>
+<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
+<td><span class="mc-orig-large">(a−b)(a<sup>2</sup>+ab+b<sup>2</sup>)</span></td>
+</tr>
+<tr>
+<td style="text-align:right;"><span class="mc-orig-large">a<sup>3</sup>+3a<sup>2</sup>b+3ab<sup>2</sup>+b<sup>3</sup></span></td>
+<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
+<td><span class="mc-orig-large">(a+b)<sup>3</sup></span></td>
+</tr>
+<tr>
+<td style="text-align:right;"><span class="mc-orig-large">a<sup>3</sup>−3a<sup>2</sup>b+3ab<sup>2</sup>−b<sup>3</sup></span></td>
+<td><span class="mc-orig-large">&nbsp;=&nbsp;</span></td>
+<td><span class="mc-orig-large">(a−b)<sup>3</sup></span></td>
+</tr>
 </table>
 <p>类似的恒等式还有很多，但这些是最有用的。</p>
 
@@ -260,9 +260,9 @@ updated: "2026-12-16"
 <p>因式分解后的形式通常最好。</p>
 <p>试着因式分解时，按这些步骤来：</p>
 <ul class="mc-orig-larger">
-	<li>「提出」所有公因式</li>
-	<li>看它是否符合上面任何一条恒等式，或你知道的其他恒等式</li>
-	<li>一直分下去，直到不能再分</li>
+<li>「提出」所有公因式</li>
+<li>看它是否符合上面任何一条恒等式，或你知道的其他恒等式</li>
+<li>一直分下去，直到不能再分</li>
 </ul>
 <p>也有计算机代数系统（简称「CAS」），比如 <i>Axiom、Derive、Macsyma、Maple、Mathematica、MuPAD、Reduce</i> 等等，都能做因式分解。</p>
 

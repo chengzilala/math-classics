@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Copyright 2017 mathsisfun.com -->
+
+<svg
+   width="521.79089"
+   height="129.25642"
+   version="1.1"
+   id="svg1005"
+   sodipodi:docname="interest2s.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1007"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.2725404"
+     inkscape:cx="260.89545"
+     inkscape:cy="64.830948"
+     inkscape:window-width="1280"
+     inkscape:window-height="639"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1005" />
+  <defs
+     id="defs945" />
+  <ellipse
+     cx="217.8"
+     cy="70.987793"
+     rx="70.300003"
+     ry="57.900002"
+     style="color:#000000;overflow:visible;fill:none;stroke:#999999;stroke-width:0.74;stroke-dasharray:2.2, 2.2"
+     id="ellipse947" />
+  <ellipse
+     cx="70.300003"
+     cy="70.987793"
+     rx="70.300003"
+     ry="57.900002"
+     style="color:#000000;overflow:visible;fill:#fef9ce;stroke-width:0.74"
+     id="ellipse951" />
+  <text
+     x="14.199905"
+     y="73.287598"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.2px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#000000;stroke-width:0.13px"
+     id="text953">Alex</text>
+  <text
+     x="82.499954"
+     y="73.487793"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.2px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#000000;stroke-width:0.13px"
+     id="text955">Bank</text>
+  <g
+     transform="matrix(0.13,0,0,0.13,145.68995,-141.0922)"
+     id="g961">
+    <path
+       style="color:#000000;overflow:visible;fill:#ad7fa8;stroke-width:6"
+       d="m -385.4,1534.6 c -6.7,-11.4 -16.9,-19 -27.5,-26.4 -11.9,-7.3 -24.3,-13.8 -36.7,-20.3 -12.7,-6.8 -25.9,-12.5 -39.2,-18 -12.5,-5.5 -25.8,-8 -39.2,-10.2 -12.7,-2.2 -25.5,-3.4 -38.3,-4.5 -13,-1.3 -26,-0.2 -38.9,0.8 -13.1,0.9 -26.2,2.9 -39.2,4.9 -13.4,2.1 -26.5,5.3 -39.6,8.5 -31.6,8.6 27.5,-8 -12.6,3.6 -12.9,4 -25.7,8.4 -38.4,12.9 -12.4,4.1 -24.1,9.8 -35.6,15.9 -10.9,6.1 -20.8,13.5 -30.5,21.3 -5.1,4.6 -10.7,8.5 -16.1,12.7 l -33,-8.6 c 5.4,-3.7 11.1,-6.9 15.8,-11.5 9.9,-8.4 19.7,-16.9 31.1,-23.4 11.6,-7.2 23.5,-14 36.5,-18.5 12.8,-4.8 25.7,-9.3 38.6,-13.6 21.5,-6.7 43.3,-12.7 65.2,-17.9 13.5,-3 26.9,-5.9 40.6,-7.7 13.3,-1.7 26.6,-3.5 40.1,-4.1 13.5,-0.6 27,-0.9 40.5,0.7 13.1,1.4 26.2,3 39.2,5.4 14.1,3.1 28,6.6 41.1,12.6 13.5,6 27,12.1 40,19.1 12.8,6.9 25.7,13.6 37.7,21.8 11.7,9.3 23,18.8 30.4,32.2 z"
+       id="path957" />
+    <path
+       style="color:#000000;overflow:visible;fill:#ad7fa8;stroke-width:6"
+       d="m -809.8,1459.8 c -0.6,14.6 -5.7,28 -10.8,41.4 -5.3,12.1 -9.8,24.5 -14.3,36.8 8.3,-5 21.1,-5.6 31.5,-7.9 12.4,-3.5 25.2,-5.3 38,-7.3 11.1,-1.8 22.2,-2.9 33.3,-4.1 l -22.3,25.9 c -11,1.3 -22,2.6 -32.9,4.5 -12.6,2.2 -25.1,4.8 -37.6,7.5 -19.5,2.2 -36,3 -44.2,-18.7 4.7,-12.5 9.1,-25 14.3,-37.2 4.9,-11.7 10,-23.5 11.1,-36.3 z"
+       id="path959" />
+  </g>
+  <text
+     x="39.199905"
+     y="42.587891"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#ad7fa8;stroke-width:0.13px"
+     id="text963">$1,000</text>
+  <text
+     x="197.98763"
+     y="111.68799"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#c4a000;stroke-width:0.13px"
+     id="text965">$100</text>
+  <text
+     x="45.112526"
+     y="13.787599"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#fce94f;stroke-width:0.13px"
+     id="text967">Today</text>
+  <text
+     x="170.22981"
+     y="13.787599"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#999999;stroke-width:0.13px"
+     id="text969">(Next Year)</text>
+  <ellipse
+     cx="366.89984"
+     cy="70.987793"
+     rx="70.300003"
+     ry="57.900002"
+     style="color:#000000;overflow:visible;fill:#aae2ff;stroke-width:0.74"
+     id="ellipse971" />
+  <text
+     x="316.19989"
+     y="75.687988"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.2px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#000000;stroke-width:0.13px"
+     id="text973">Alex</text>
+  <text
+     x="384.49994"
+     y="75.887695"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.2px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#000000;stroke-width:0.13px"
+     id="text975">Bank</text>
+  <text
+     x="347.08588"
+     y="111.68799"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#c4a000;stroke-width:0.13px"
+     id="text977">$200</text>
+  <text
+     x="326.53687"
+     y="13.787599"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#0084c8;stroke-width:0.13px"
+     id="text979">In 2 Years</text>
+  <g
+     transform="matrix(-0.13,0,0,0.13,287.51995,-140.9222)"
+     id="g985">
+    <path
+       style="color:#000000;overflow:visible;fill:#ad7fa8;stroke-width:6"
+       d="m -385.4,1534.6 c -6.7,-11.4 -16.9,-19 -27.5,-26.4 -11.9,-7.3 -24.3,-13.8 -36.7,-20.3 -12.7,-6.8 -25.9,-12.5 -39.2,-18 -12.5,-5.5 -25.8,-8 -39.2,-10.2 -12.7,-2.2 -25.5,-3.4 -38.3,-4.5 -13,-1.3 -26,-0.2 -38.9,0.8 -13.1,0.9 -26.2,2.9 -39.2,4.9 -13.4,2.1 -26.5,5.3 -39.6,8.5 -31.6,8.6 27.5,-8 -12.6,3.6 -12.9,4 -25.7,8.4 -38.4,12.9 -12.4,4.1 -24.1,9.8 -35.6,15.9 -10.9,6.1 -20.8,13.5 -30.5,21.3 -5.1,4.6 -10.7,8.5 -16.1,12.7 l -33,-8.6 c 5.4,-3.7 11.1,-6.9 15.8,-11.5 9.9,-8.4 19.7,-16.9 31.1,-23.4 11.6,-7.2 23.5,-14 36.5,-18.5 12.8,-4.8 25.7,-9.3 38.6,-13.6 21.5,-6.7 43.3,-12.7 65.2,-17.9 13.5,-3 26.9,-5.9 40.6,-7.7 13.3,-1.7 26.6,-3.5 40.1,-4.1 13.5,-0.6 27,-0.9 40.5,0.7 13.1,1.4 26.2,3 39.2,5.4 14.1,3.1 28,6.6 41.1,12.6 13.5,6 27,12.1 40,19.1 12.8,6.9 25.7,13.6 37.7,21.8 11.7,9.3 23,18.8 30.4,32.2 z"
+       id="path981" />
+    <path
+       style="color:#000000;overflow:visible;fill:#ad7fa8;stroke-width:6"
+       d="m -809.8,1459.8 c -0.6,14.6 -5.7,28 -10.8,41.4 -5.3,12.1 -9.8,24.5 -14.3,36.8 8.3,-5 21.1,-5.6 31.5,-7.9 12.4,-3.5 25.2,-5.3 38,-7.3 11.1,-1.8 22.2,-2.9 33.3,-4.1 l -22.3,25.9 c -11,1.3 -22,2.6 -32.9,4.5 -12.6,2.2 -25.1,4.8 -37.6,7.5 -19.5,2.2 -36,3 -44.2,-18.7 4.7,-12.5 9.1,-25 14.3,-37.2 4.9,-11.7 10,-23.5 11.1,-36.3 z"
+       id="path983" />
+  </g>
+  <text
+     x="338.74939"
+     y="41.887695"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#ad7fa8;stroke-width:0.13px"
+     id="text987">$1,000</text>
+  <g
+     transform="matrix(-0.13,0,0,-0.13,287.62995,280.7078)"
+     id="g993">
+    <path
+       style="color:#000000;overflow:visible;fill:#c4a000;stroke-width:6"
+       d="m -385.4,1534.6 c -6.7,-11.4 -16.9,-19 -27.5,-26.4 -11.9,-7.3 -24.3,-13.8 -36.7,-20.3 -12.7,-6.8 -25.9,-12.5 -39.2,-18 -12.5,-5.5 -25.8,-8 -39.2,-10.2 -12.7,-2.2 -25.5,-3.4 -38.3,-4.5 -13,-1.3 -26,-0.2 -38.9,0.8 -13.1,0.9 -26.2,2.9 -39.2,4.9 -13.4,2.1 -26.5,5.3 -39.6,8.5 -31.6,8.6 27.5,-8 -12.6,3.6 -12.9,4 -25.7,8.4 -38.4,12.9 -12.4,4.1 -24.1,9.8 -35.6,15.9 -10.9,6.1 -20.8,13.5 -30.5,21.3 -5.1,4.6 -10.7,8.5 -16.1,12.7 l -33,-8.6 c 5.4,-3.7 11.1,-6.9 15.8,-11.5 9.9,-8.4 19.7,-16.9 31.1,-23.4 11.6,-7.2 23.5,-14 36.5,-18.5 12.8,-4.8 25.7,-9.3 38.6,-13.6 21.5,-6.7 43.3,-12.7 65.2,-17.9 13.5,-3 26.9,-5.9 40.6,-7.7 13.3,-1.7 26.6,-3.5 40.1,-4.1 13.5,-0.6 27,-0.9 40.5,0.7 13.1,1.4 26.2,3 39.2,5.4 14.1,3.1 28,6.6 41.1,12.6 13.5,6 27,12.1 40,19.1 12.8,6.9 25.7,13.6 37.7,21.8 11.7,9.3 23,18.8 30.4,32.2 z"
+       id="path989" />
+    <path
+       style="color:#000000;overflow:visible;fill:#c4a000;stroke-width:6"
+       d="m -809.8,1459.8 c -0.6,14.6 -5.7,28 -10.8,41.4 -5.3,12.1 -9.8,24.5 -14.3,36.8 8.3,-5 21.1,-5.6 31.5,-7.9 12.4,-3.5 25.2,-5.3 38,-7.3 11.1,-1.8 22.2,-2.9 33.3,-4.1 l -22.3,25.9 c -11,1.3 -22,2.6 -32.9,4.5 -12.6,2.2 -25.1,4.8 -37.6,7.5 -19.5,2.2 -36,3 -44.2,-18.7 4.7,-12.5 9.1,-25 14.3,-37.2 4.9,-11.7 10,-23.5 11.1,-36.3 z"
+       id="path991" />
+  </g>
+  <text
+     x="217.67448"
+     y="88.887695"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-align:center;text-anchor:middle;overflow:visible;fill:#c4a000;stroke-width:0.13px"
+     id="text995">owed to Bank</text>
+  <text
+     x="453.19989"
+     y="115.58789"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';overflow:visible;fill:#c4a000;stroke-width:0.13px"
+     id="text997">$100 × 2</text>
+  <path
+     style="color:#000000;overflow:visible;fill:#c4a000;stroke-width:0.73"
+     d="m 395.59995,103.9878 c 1.9,-1 3.9,-1.5 6,-1.9 1.6,-0.3 3.2,-0.3 4.8,-0.3 1.5,0 3,0.3 4.5,0.6 1.6,0.4 3.2,1 4.8,1.6 1.5,0.7 3.1,1.2 4.7,1.6 1.6,0.5 3.2,1.1 4.7,1.5 1.6,0.5 3.2,0.8 4.7,1.3 1.6,0.5 3.1,0.7 4.7,0.9 1.7,0.1 3.3,0.3 5,0.2 1.6,-0.1 3.2,-0.4 4.8,-0.6 1.5,-0.2 3.1,-0.6 4.6,-0.9 l -1.2,2 c -1.5,0.4 -3.1,0.7 -4.6,0.9 -1.6,0.2 -3.2,0.5 -4.8,0.5 -1.7,0 -3.4,-0.1 -5,-0.3 -1.6,-0.2 -3.2,-0.6 -4.8,-1 -1.6,-0.4 -3.2,-0.8 -4.8,-1.3 -1.6,-0.5 -3.1,-1.1 -4.7,-1.5 -1.6,-0.5 -3.2,-1 -4.7,-1.7 -1.6,-0.6 -3.1,-1.1 -4.7,-1.5 -1.5,-0.3 -3,-0.5 -4.4,-0.5 -1.6,0 -3.1,0.1 -4.7,0.4 -2.9,0.6 -0.7,0.1 -2.9,0.8 z"
+     id="path999" />
+  <text
+     x="217.62767"
+     y="74.987793"
+     style="color:#000000;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.7px;font-family:'Trebuchet MS';-inkscape-font-specification:'Trebuchet MS Italic';text-align:center;text-anchor:middle;overflow:visible;fill:#c4a000;stroke-width:0.13px"
+     id="text1001">Interest</text>
+</svg>

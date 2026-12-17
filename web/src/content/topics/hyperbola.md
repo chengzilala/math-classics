@@ -90,9 +90,9 @@ updated: "2026-12-17"
 <p>用公式表示：</p>
 <p class="mc-orig-center mc-orig-larger">|PF &minus; PG| = 常数</p>
 <ul>
-	<li>PF 是 P 到 F 的距离</li>
-	<li>PG 是 P 到 G 的距离</li>
-	<li>|| 是<a href="https://www.mathsisfun.com/numbers/absolute-value.html" target="_blank" rel="noopener">绝对值</a>函数（把任何负数变成正数）</li>
+<li>PF 是 P 到 F 的距离</li>
+<li>PG 是 P 到 G 的距离</li>
+<li>|| 是<a href="https://www.mathsisfun.com/numbers/absolute-value.html" target="_blank" rel="noopener">绝对值</a>函数（把任何负数变成正数）</li>
 </ul>
 </div>
 
@@ -106,16 +106,16 @@ updated: "2026-12-17"
 <p class="mc-orig-center"><img src="/images/geometry/hyperbola-foci.svg" alt="标出焦点、顶点和渐近线的双曲线" height="314" width="404"></p>
 <p>在图上你可以看到：</p>
 <ul>
-	<li>两个<b>顶点</b>（每一支转弯最急的地方）</li>
-	<li><b>实轴</b>（穿过每个焦点的对称轴）</li>
-	<li><b>虚轴</b>（把两支分开的对称轴）</li>
-	<li>两条<b>渐近线</b>，它们不是双曲线的一部分，但显示了曲线在四个方向上无限延伸时会往哪里去</li>
+<li>两个<b>顶点</b>（每一支转弯最急的地方）</li>
+<li><b>实轴</b>（穿过每个焦点的对称轴）</li>
+<li><b>虚轴</b>（把两支分开的对称轴）</li>
+<li>两条<b>渐近线</b>，它们不是双曲线的一部分，但显示了曲线在四个方向上无限延伸时会往哪里去</li>
 </ul>
 <p>顶点之间的距离（图中是 2a）就是我们在<b>定义</b>双曲线时用的，长度 <b>PF</b> 与 <b>PG</b> 之间那个<b>固定的差</b></p>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td>
+<table style="border: 0; margin:auto;">
+<tr>
+<td>
 
 <h2>圆锥曲线</h2>
 
@@ -123,10 +123,10 @@ updated: "2026-12-17"
 <p>切面必须比得到抛物线的切面更陡，但双曲线要对称并不要求<br>
 切面平行于圆锥的轴。</p>
 <p>所以双曲线是<a href="https://www.mathsisfun.com/geometry/conic-sections.html" target="_blank" rel="noopener">圆锥曲线</a>（圆锥的截面）。</p></td>
-			<td>&nbsp;</td>
-			<td><img src="/images/geometry/conic-hyperbola2.jpg" alt="双圆锥被一个平面切开，形成双曲线" height="200" width="116"></td>
-		</tr>
-	</table>
+<td>&nbsp;</td>
+<td><img src="/images/geometry/conic-hyperbola2.jpg" alt="双圆锥被一个平面切开，形成双曲线" height="200" width="116"></td>
+</tr>
+</table>
 
 <h2 id="equation">方程</h2>
 
@@ -137,15 +137,15 @@ updated: "2026-12-17"
 <p>一个<b>顶点</b>在 (a, 0)，另一个在 (&minus;a, 0)</p>
 <p><b>渐近线</b>是这些直线：</p>
 <ul>
-	<li><b>y = <span class="mc-orig-f"><u>b</u><em>a</em></span>x</b></li>
-	<li><b>y = −<span class="mc-orig-f"><u>b</u><em>a</em></span>x</b></li>
+<li><b>y = <span class="mc-orig-f"><u>b</u><em>a</em></span>x</b></li>
+<li><b>y = −<span class="mc-orig-f"><u>b</u><em>a</em></span>x</b></li>
 </ul>
 <p>（注：这个方程与<a href="https://www.mathsisfun.com/geometry/ellipse.html#equation" target="_blank" rel="noopener">椭圆</a>的方程相似：<b>x<sup>2</sup>/a<sup>2</sup> + y<sup>2</sup>/b<sup>2</sup> = 1</b>，只是把“+”换成了“−”）</p>
 <div class="mc-orig-center80">
 <p>注：我们也可以用<a href="https://www.mathsisfun.com/sets/parametric-equations.html" target="_blank" rel="noopener">参数方程</a>，就是有另一个变量“t”，然后用它算出 x 和 y，像这样：</p>
 <ul>
-	<li>x = a sec(t)</li>
-	<li>y = b tan(t)</li>
+<li>x = a sec(t)</li>
+<li>y = b tan(t)</li>
 </ul>
 <p>（想象一下“t”从 0° 变到 360°，我们会得到什么样的 x 和 y 值？）</p>
 </div>
@@ -166,8 +166,8 @@ updated: "2026-12-17"
 
 <p>双曲线的任意一支也可以定义为这样的曲线：其中任意一点到以下两者的距离：</p>
 <ul>
-	<li>一个固定点（<b>焦点</b>），以及</li>
-	<li>一条固定的直线（<b>准线</b>）之比总是相同</li>
+<li>一个固定点（<b>焦点</b>），以及</li>
+<li>一条固定的直线（<b>准线</b>）之比总是相同</li>
 </ul>
 <p class="mc-orig-center"><img src="/images/geometry/hyperbola2.svg" alt="双曲线，显示焦点和准线之间的关系" height="283" width="321"></p>
 <p>这个比叫做<a href="https://www.mathsisfun.com/geometry/eccentricity.html" target="_blank" rel="noopener">离心率</a>，对双曲线来说它总是大于 1。</p>
@@ -175,9 +175,9 @@ updated: "2026-12-17"
 <p class="mc-orig-float-rt"><img src="/images/geometry/hyperbola7.svg" alt="离心率比 PF/PN 的几何构造" height="260" width="261"></p>
 <p>在这张图上：</p>
 <ul>
-	<li>P 是曲线上的一点，</li>
-	<li>F 是焦点，并且</li>
-	<li>N 是准线上的点，使得 PN 垂直于准线</li>
+<li>P 是曲线上的一点，</li>
+<li>F 是焦点，并且</li>
+<li>N 是准线上的点，使得 PN 垂直于准线</li>
 </ul>
 <p>离心率是比值 PF/PN，公式是：</p>
 <p class="mc-orig-center mc-orig-large">e = <span class="mc-orig-f"><u>&radic;(a<sup>2</sup>+b<sup>2</sup>)</u><em>a</em></span></p>
@@ -185,15 +185,15 @@ updated: "2026-12-17"
 
 <h2>通径</h2>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td><img src="/images/geometry/hyperbola8.svg" alt="双曲线，焦点处有一条通径弦" height="260" width="261"></td>
-			<td>
+<table style="border: 0; margin:auto;">
+<tr>
+<td><img src="/images/geometry/hyperbola8.svg" alt="双曲线，焦点处有一条通径弦" height="260" width="261"></td>
+<td>
 
 <p>通径是经过焦点并且平行于准线的直线。</p>
 <p>通径的长度是 2b<sup>2</sup>/a。</p></td>
-		</tr>
-	</table>
+</tr>
+</table>
 
 <h2>1/x</h2>
 

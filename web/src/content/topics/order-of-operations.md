@@ -96,101 +96,101 @@ updated: "2026-12-16"
 <p class="mc-orig-large">先算括号里的</p>
 
 <table class="mc-orig-table-plain">
-	<tr>
-		<td class="mc-orig-large"><img src="/images/style/yes.svg" alt="对" height="30" width="30"></td>
-		<td class="mc-orig-large">&nbsp;</td>
-		<td class="mc-orig-large">4 × <span class="mc-orig-hilite">(5 + 3)</span></td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large">4 × <span class="mc-orig-hilite">8</span></td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><div class="mc-orig-center"><b>32</b></div></td>
-		<td class="mc-orig-large">&nbsp;</td>
-	</tr>
-	<tr>
-		<td class="mc-orig-large"><img src="/images/style/no.svg" alt="错" height="30" width="30"></td>
-		<td class="mc-orig-large">&nbsp;</td>
-		<td class="mc-orig-large">4 × (5 + 3)</td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><span style="color:#ff4444;">20</span> + 3</td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><div class="mc-orig-center">23</div></td>
-		<td class="mc-orig-large">（错）</td>
-	</tr>
+<tr>
+<td class="mc-orig-large"><img src="/images/style/yes.svg" alt="对" height="30" width="30"></td>
+<td class="mc-orig-large">&nbsp;</td>
+<td class="mc-orig-large">4 × <span class="mc-orig-hilite">(5 + 3)</span></td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large">4 × <span class="mc-orig-hilite">8</span></td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><div class="mc-orig-center"><b>32</b></div></td>
+<td class="mc-orig-large">&nbsp;</td>
+</tr>
+<tr>
+<td class="mc-orig-large"><img src="/images/style/no.svg" alt="错" height="30" width="30"></td>
+<td class="mc-orig-large">&nbsp;</td>
+<td class="mc-orig-large">4 × (5 + 3)</td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><span style="color:#ff4444;">20</span> + 3</td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><div class="mc-orig-center">23</div></td>
+<td class="mc-orig-large">（错）</td>
+</tr>
 </table><br>
 
 <p class="mc-orig-large"><a href="https://www.mathsisfun.com/exponent.html" target="_blank" rel="noopener">指数</a>（幂、根）先于乘、除、加、减</p>
 
 <table class="mc-orig-table-plain">
-	<tr>
-		<td class="mc-orig-large"><img src="/images/style/yes.svg" alt="对" height="30" width="30"></td>
-		<td class="mc-orig-large">&nbsp;</td>
-		<td class="mc-orig-large">5 × <span class="mc-orig-hilite">2<sup>2</sup></span></td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large">5 × <span class="mc-orig-hilite">4</span></td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><div class="mc-orig-center"><b>20</b></div></td>
-		<td class="mc-orig-large">&nbsp;</td>
-	</tr>
-	<tr>
-		<td class="mc-orig-large"><img src="/images/style/no.svg" alt="错" height="30" width="30"></td>
-		<td class="mc-orig-large">&nbsp;</td>
-		<td class="mc-orig-large">5 × 2<sup>2</sup></td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><span style="color:#ff4444;">10</span><sup>2</sup></td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><div class="mc-orig-center">100</div></td>
-		<td class="mc-orig-large">（错）</td>
-	</tr>
+<tr>
+<td class="mc-orig-large"><img src="/images/style/yes.svg" alt="对" height="30" width="30"></td>
+<td class="mc-orig-large">&nbsp;</td>
+<td class="mc-orig-large">5 × <span class="mc-orig-hilite">2<sup>2</sup></span></td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large">5 × <span class="mc-orig-hilite">4</span></td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><div class="mc-orig-center"><b>20</b></div></td>
+<td class="mc-orig-large">&nbsp;</td>
+</tr>
+<tr>
+<td class="mc-orig-large"><img src="/images/style/no.svg" alt="错" height="30" width="30"></td>
+<td class="mc-orig-large">&nbsp;</td>
+<td class="mc-orig-large">5 × 2<sup>2</sup></td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><span style="color:#ff4444;">10</span><sup>2</sup></td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><div class="mc-orig-center">100</div></td>
+<td class="mc-orig-large">（错）</td>
+</tr>
 </table><br>
 
 <p class="mc-orig-large">先乘或除，再加减</p>
 
 <table class="mc-orig-table-plain">
-	<tr>
-		<td class="mc-orig-large"><img src="/images/style/yes.svg" alt="对" height="30" width="30"></td>
-		<td class="mc-orig-large">&nbsp;</td>
-		<td class="mc-orig-large">2 + <span class="mc-orig-hilite">5 × 3</span></td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large">2 + <span class="mc-orig-hilite">15</span></td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><div class="mc-orig-center"><b>17</b></div></td>
-		<td class="mc-orig-large">&nbsp;</td>
-	</tr>
-	<tr>
-		<td class="mc-orig-large"><img src="/images/style/no.svg" alt="错" height="30" width="30"></td>
-		<td class="mc-orig-large">&nbsp;</td>
-		<td class="mc-orig-large">2 + 5 × 3</td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><span style="color:#ff4444;">7</span> × 3</td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><div class="mc-orig-center">21</div></td>
-		<td class="mc-orig-large">（错）</td>
-	</tr>
+<tr>
+<td class="mc-orig-large"><img src="/images/style/yes.svg" alt="对" height="30" width="30"></td>
+<td class="mc-orig-large">&nbsp;</td>
+<td class="mc-orig-large">2 + <span class="mc-orig-hilite">5 × 3</span></td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large">2 + <span class="mc-orig-hilite">15</span></td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><div class="mc-orig-center"><b>17</b></div></td>
+<td class="mc-orig-large">&nbsp;</td>
+</tr>
+<tr>
+<td class="mc-orig-large"><img src="/images/style/no.svg" alt="错" height="30" width="30"></td>
+<td class="mc-orig-large">&nbsp;</td>
+<td class="mc-orig-large">2 + 5 × 3</td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><span style="color:#ff4444;">7</span> × 3</td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><div class="mc-orig-center">21</div></td>
+<td class="mc-orig-large">（错）</td>
+</tr>
 </table><br>
 
 <p class="mc-orig-large">否则就按从左到右的顺序</p>
 
 <table class="mc-orig-table-plain">
-	<tr>
-		<td class="mc-orig-large"><img src="/images/style/yes.svg" alt="对" height="30" width="30"></td>
-		<td class="mc-orig-large">&nbsp;</td>
-		<td class="mc-orig-large"><span class="mc-orig-hilite">30 ÷ 5</span> × 3</td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><span class="mc-orig-hilite">6</span> × 3</td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><div class="mc-orig-center"><b>18</b></div></td>
-		<td class="mc-orig-large">&nbsp;</td>
-	</tr>
-	<tr>
-		<td class="mc-orig-large"><img src="/images/style/no.svg" alt="错" height="30" width="30"></td>
-		<td class="mc-orig-large">&nbsp;</td>
-		<td class="mc-orig-large">30 ÷ 5 × 3</td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large">30 ÷ <span style="color:#ff4444;">15</span></td>
-		<td class="mc-orig-large">=</td>
-		<td class="mc-orig-large"><div class="mc-orig-center">2</div></td>
-		<td class="mc-orig-large">（错）</td>
-	</tr>
+<tr>
+<td class="mc-orig-large"><img src="/images/style/yes.svg" alt="对" height="30" width="30"></td>
+<td class="mc-orig-large">&nbsp;</td>
+<td class="mc-orig-large"><span class="mc-orig-hilite">30 ÷ 5</span> × 3</td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><span class="mc-orig-hilite">6</span> × 3</td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><div class="mc-orig-center"><b>18</b></div></td>
+<td class="mc-orig-large">&nbsp;</td>
+</tr>
+<tr>
+<td class="mc-orig-large"><img src="/images/style/no.svg" alt="错" height="30" width="30"></td>
+<td class="mc-orig-large">&nbsp;</td>
+<td class="mc-orig-large">30 ÷ 5 × 3</td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large">30 ÷ <span style="color:#ff4444;">15</span></td>
+<td class="mc-orig-large">=</td>
+<td class="mc-orig-large"><div class="mc-orig-center">2</div></td>
+<td class="mc-orig-large">（错）</td>
+</tr>
 </table><br>
 
 <h2>怎么把这些全记住……？PEMDAS！</h2>
@@ -228,34 +228,34 @@ updated: "2026-12-16"
 各地的人们都为算式做决定
 </div>
 <ul>
-	<li>你可能更喜欢 <a href="https://www.mathsisfun.com/operation-order-gems.html" target="_blank" rel="noopener">GEMS</a>（<b>G</b>rouping 分组、<b>E</b>xponents 指数、<b>M</b>ultiply or Divide 乘或除、Add or <b>S</b>ubtract 加或减）</li>
-	<li>在加拿大，他们说 BEDMAS（括号、指数、除、乘、加、减）</li>
-	<li>在英国，他们说 <a href="https://www.mathsisfun.com/operation-order-bodmas.html" target="_blank" rel="noopener">BODMAS</a>（括号、阶、除、乘、加、减）</li>
+<li>你可能更喜欢 <a href="https://www.mathsisfun.com/operation-order-gems.html" target="_blank" rel="noopener">GEMS</a>（<b>G</b>rouping 分组、<b>E</b>xponents 指数、<b>M</b>ultiply or Divide 乘或除、Add or <b>S</b>ubtract 加或减）</li>
+<li>在加拿大，他们说 BEDMAS（括号、指数、除、乘、加、减）</li>
+<li>在英国，他们说 <a href="https://www.mathsisfun.com/operation-order-bodmas.html" target="_blank" rel="noopener">BODMAS</a>（括号、阶、除、乘、加、减）</li>
 </ul>
 <p>它们的意思都一样！你怎么记都无所谓，只要算对就行。</p>
 
 <h2>例子</h2>
 
 <div class="mc-orig-example">
-	<h3>例：<b>3 + 6 × 2</b> 怎么算？</h3>
+<h3>例：<b>3 + 6 × 2</b> 怎么算？</h3>
 
-	<p><b>乘</b>先于<b>加</b>：</p>
-	<p>先算 <b>6 × 2 <em>=</em> 12</b>，再算 <b>3 + 12 <em>=</em> 15</b></p>
-	</div><br>
-
-<div class="mc-orig-example">
-	<h3>例：<b>(3 + 6) × 2</b> 怎么算？</h3>
-
-	<p><b>括号</b>优先：</p>
-	<p>先算 <b>(3 + 6) <em>=</em> 9</b>，再算 <b>9 × 2 <em>=</em> 18</b></p>
-	</div><br>
+<p><b>乘</b>先于<b>加</b>：</p>
+<p>先算 <b>6 × 2 <em>=</em> 12</b>，再算 <b>3 + 12 <em>=</em> 15</b></p>
+</div><br>
 
 <div class="mc-orig-example">
-	<h3>例：<b>12 / 6 × 3 / 2</b> 怎么算？</h3>
+<h3>例：<b>(3 + 6) × 2</b> 怎么算？</h3>
 
-	<p><b>乘</b>法和<b>除</b>法地位相同，所以从左到右算：</p>
-	<p>先算 <b>12 / 6 <em>=</em> 2</b>，再算 <b>2 × 3 <em>=</em> 6</b>，再算 <b>6 / 2 <em>=</em> 3</b></p>
-	</div>
+<p><b>括号</b>优先：</p>
+<p>先算 <b>(3 + 6) <em>=</em> 9</b>，再算 <b>9 × 2 <em>=</em> 18</b></p>
+</div><br>
+
+<div class="mc-orig-example">
+<h3>例：<b>12 / 6 × 3 / 2</b> 怎么算？</h3>
+
+<p><b>乘</b>法和<b>除</b>法地位相同，所以从左到右算：</p>
+<p>先算 <b>12 / 6 <em>=</em> 2</b>，再算 <b>2 × 3 <em>=</em> 6</b>，再算 <b>6 / 2 <em>=</em> 3</b></p>
+</div>
 
 <div class="mc-orig-fun">
 <div class="mc-orig-float-rt"> <a href="https://www.mathsisfun.com/algebra/operations-order-calculator.html" target="_blank" rel="noopener"><img src="/images/numbers/operation-calc.gif" alt="运算次序计算器" height="100" width="83"> </a>
@@ -268,16 +268,16 @@ updated: "2026-12-16"
 <p>一个实际的例子：</p>
 
 <div class="mc-orig-example">
-	<p class="mc-orig-float-rt"><img src="/images/algebra/ball-throw.jpg" alt="抛球" height="283" width="110"></p>
+<p class="mc-orig-float-rt"><img src="/images/algebra/ball-throw.jpg" alt="抛球" height="283" width="110"></p>
 
-	<h3>例：山姆以每秒 20 米的速度竖直向上抛出一个球，2 秒后它飞了多高？</h3>
+<h3>例：山姆以每秒 20 米的速度竖直向上抛出一个球，2 秒后它飞了多高？</h3>
 
-	<p>山姆用这个包含重力影响的特殊公式：</p>
-	<p class="mc-orig-center mc-orig-large">高度 <em>=</em> 速度 × 时间 − (1/2) × 9.8 × 时间<sup>2</sup></p>
-	<p>山姆代入速度每秒 20 米和时间 2 秒：</p>
-	<p class="mc-orig-center mc-orig-large">高度 <em>=</em> 20 × 2 − (1/2) × 9.8 × 2<sup>2</sup></p>
-	<p>现在开始计算！</p>
-	<div class="mc-orig-two"> <span class="mc-orig-lt">从下式开始：</span><span class="mc-orig-rt">20 × 2 − (1/2) × 9.8 × 2<sup>2</sup></span><span class="mc-orig-lt"> 括号优先：</span><span class="mc-orig-rt">20 × 2 − <span class="mc-orig-hilite">0.5</span> × 9.8 × 2<sup>2</sup></span><span class="mc-orig-lt">然后指数（2<sup>2</sup>=4）：</span><span class="mc-orig-rt">20 × 2 − 0.5 × 9.8 × <span class="mc-orig-hilite">4</span></span><span class="mc-orig-lt">然后乘法：</span><span class="mc-orig-rt"><span class="mc-orig-hilite">40</span> − <span class="mc-orig-hilite">19.6</span></span><span class="mc-orig-lt">相减，完成！</span><span class="mc-orig-rt"><b><span class="mc-orig-hilite">20.4</span></b></span></div>
+<p>山姆用这个包含重力影响的特殊公式：</p>
+<p class="mc-orig-center mc-orig-large">高度 <em>=</em> 速度 × 时间 − (1/2) × 9.8 × 时间<sup>2</sup></p>
+<p>山姆代入速度每秒 20 米和时间 2 秒：</p>
+<p class="mc-orig-center mc-orig-large">高度 <em>=</em> 20 × 2 − (1/2) × 9.8 × 2<sup>2</sup></p>
+<p>现在开始计算！</p>
+<div class="mc-orig-two"> <span class="mc-orig-lt">从下式开始：</span><span class="mc-orig-rt">20 × 2 − (1/2) × 9.8 × 2<sup>2</sup></span><span class="mc-orig-lt"> 括号优先：</span><span class="mc-orig-rt">20 × 2 − <span class="mc-orig-hilite">0.5</span> × 9.8 × 2<sup>2</sup></span><span class="mc-orig-lt">然后指数（2<sup>2</sup>=4）：</span><span class="mc-orig-rt">20 × 2 − 0.5 × 9.8 × <span class="mc-orig-hilite">4</span></span><span class="mc-orig-lt">然后乘法：</span><span class="mc-orig-rt"><span class="mc-orig-hilite">40</span> − <span class="mc-orig-hilite">19.6</span></span><span class="mc-orig-lt">相减，完成！</span><span class="mc-orig-rt"><b><span class="mc-orig-hilite">20.4</span></b></span></div>
 
 <p><b>2 秒后球达到了 20.4 米</b></p>
 </div>
@@ -289,23 +289,23 @@ updated: "2026-12-16"
 <p>指数比较特殊：<b>它们从上往下算</b>（先算最上面的指数）。所以这样计算：</p>
 
 <div class="mc-orig-simple-table" style="display:table; margin-left:auto; margin-right:auto;">
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td style="text-align:right;">从下式开始：</td>
-			<td>&nbsp;</td>
-			<td style="text-align:center;"><span class="mc-orig-large">4<sup>3<sup>2</sup></sup></span></td>
-		</tr>
-		<tr>
-			<td style="text-align:right;">3<sup>2</sup> <em>=</em> 3×3：</td>
-			<td>&nbsp;</td>
-			<td style="text-align:center;"><span class="mc-orig-large">4<sup>9</sup></span></td>
-		</tr>
-		<tr>
-			<td style="text-align:right;">4<sup>9</sup> <em>=</em> 4×4×4×4×4×4×4×4×4：</td>
-			<td>&nbsp;</td>
-			<td class="mc-orig-large mc-orig-center">262144</td>
-		</tr>
-	</table>
+<table style="border: 0; margin:auto;">
+<tr>
+<td style="text-align:right;">从下式开始：</td>
+<td>&nbsp;</td>
+<td style="text-align:center;"><span class="mc-orig-large">4<sup>3<sup>2</sup></sup></span></td>
+</tr>
+<tr>
+<td style="text-align:right;">3<sup>2</sup> <em>=</em> 3×3：</td>
+<td>&nbsp;</td>
+<td style="text-align:center;"><span class="mc-orig-large">4<sup>9</sup></span></td>
+</tr>
+<tr>
+<td style="text-align:right;">4<sup>9</sup> <em>=</em> 4×4×4×4×4×4×4×4×4：</td>
+<td>&nbsp;</td>
+<td class="mc-orig-large mc-orig-center">262144</td>
+</tr>
+</table>
 </div>
 <p>所以 4<sup>3<sup>2</sup></sup> <em>=</em> 4<sup>(3<sup>2</sup>)</sup>，不是 (4<sup>3</sup>)<sup><sup>2</sup></sup></p>
 <div class="mc-orig-gap"></div>

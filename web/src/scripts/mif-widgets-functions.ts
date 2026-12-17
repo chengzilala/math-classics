@@ -155,12 +155,18 @@ const clamp = (v: number, lo: number, hi: number): number => Math.max(lo, Math.m
 const round1 = (v: number): number => Math.round(v * 10) / 10;
 const round2 = (v: number): number => Math.round(v * 100) / 100;
 
-/* ---------------- 直线方程图象（原页 algebra/images/function-graph.js v1.196） ---------------- */
+/* ---------------- 函数图象（原页 algebra/images/function-graph.js v1.196） ---------------- */
 type CompiledFn = ((x: number, m: number, b: number) => number) | null;
 
-function compileFn(src: string): CompiledFn {
+/** alias：把自定义字母（如 P、r）映射到内部参数位 m、b */
+function compileFn(src: string, alias?: Record<string, string>): CompiledFn {
   let s = src.trim();
   if (!s) return null;
+  if (alias) {
+    for (const k of Object.keys(alias)) {
+      s = s.replace(new RegExp(`\\b${k}\\b`, 'g'), alias[k]);
+    }
+  }
   s = s.replace(/[−–—]/g, '-').replace(/[×·]/g, '*').replace(/\^/g, '**');
   s = s.replace(/([0-9.])([a-zA-Z(])/g, '$1*$2');
   s = s.replace(/\)([0-9a-zA-Z(])/g, ')*$1');
@@ -180,9 +186,18 @@ function compileFn(src: string): CompiledFn {
   }
 }
 
-function buildLineGrapher(box: Box): void {
+type GrapherVar = { ch: string; key: 'm' | 'b'; val: number; min: number; max: number };
+type GrapherOpts = {
+  fns: string[];
+  plane: { xStt: number; xEnd: number; yStt: number; yEnd: number };
+  vars: GrapherVar[];
+  alias?: Record<string, string>;
+};
+
+function buildFunctionGrapher(box: Box, opts: GrapherOpts): void {
   const W = 600;
   const H = 560;
+  const compileWithVars = (src: string): CompiledFn => compileFn(src, opts.alias);
   const GW = 598;
   const GH = 340;
   const fnColors = [
@@ -248,10 +263,10 @@ function buildLineGrapher(box: Box): void {
     const p: Plane = {
       wd: GW,
       ht: GH,
-      xStt: -5.294,
-      xEnd:5.259,
-      yStt: -1.447,
-      yEnd: 4.553,
+      xStt: opts.plane.xStt,
+      xEnd: opts.plane.xEnd,
+      yStt: opts.plane.yStt,
+      yEnd: opts.plane.yEnd,
       xScale: 1,
       yScale: 1,
     };
@@ -263,12 +278,15 @@ function buildLineGrapher(box: Box): void {
   let coords: Plane = { ...initCoords };
 
   type FnItem = { str: string; color: string };
-  let funcs: FnItem[] = [{ str: 'mx+b', color: fnColors[0] }];
-  let compiled: CompiledFn[] = [compileFn(funcs[0].str)];
-  const varVals: Record<string, number> = { m: 1, b: 1 };
+  let funcs: FnItem[] = opts.fns.map((str, i) => ({ str, color: fnColors[i % fnColors.length] }));
+  let compiled: CompiledFn[] = funcs.map((fn) => compileWithVars(fn.str));
+  const varVals: Record<string, number> = {};
+  opts.vars.forEach((v) => {
+    varVals[v.key] = v.val;
+  });
 
   const refreshCompiled = (i: number): void => {
-    compiled[i] = compileFn(funcs[i]?.str ?? '');
+    compiled[i] = compileWithVars(funcs[i]?.str ?? '');
   };
 
   const buildFnRows = (): void => {
@@ -321,54 +339,54 @@ function buildLineGrapher(box: Box): void {
       fn.color = fnColors[i % fnColors.length];
     });
     funcs = [...funcs];
-    compiled = funcs.map((fn) => compileFn(fn.str));
+    compiled = funcs.map((fn) => compileWithVars(fn.str));
     buildFnRows();
     redraw();
   };
 
-  // 变量滑块（照原页 Var：m、b，初值 1，范围 -5..5）
+  // 变量滑块（照原页 Var：如 m、b，或 P、r）
   type VarItem = { ch: string; slider: HTMLInputElement; label: HTMLElement };
   const varItems: VarItem[] = [];
-  const buildVarRow = (ch: string): void => {
+  const buildVarRow = (v: GrapherVar): void => {
+    const key = v.key;
     const row = el(
       'div',
       'margin:6px auto;padding:3px;width:390px;max-width:96%;border-radius:9px;font:20px Arial;box-shadow:0px 0px 6px 0px #2a5db0;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:10px;',
     );
     row.appendChild(
-      el('div', 'font:20px Arial;color:#2a5db0;width:50px;padding-right:10px;text-align:right;flex:none;', `${ch}:`),
+      el('div', 'font:20px Arial;color:#2a5db0;width:50px;padding-right:10px;text-align:right;flex:none;', `${v.ch}:`),
     );
     const slider = el('input', 'z-index:2;width:200px;height:10px;border:none;flex:none;') as HTMLInputElement;
     slider.type = 'range';
-    slider.min = '-5';
-    slider.max = '5';
+    slider.min = String(v.min);
+    slider.max = String(v.max);
     slider.step = '.01';
-    slider.value = String(varVals[ch]);
-    slider.setAttribute('aria-label', ch);
-    const label = el('div', 'width:50px;font:20px Arial;color:#2a5db0;text-align:center;flex:none;', varVals[ch].toPrecision(3));
+    slider.value = String(varVals[key]);
+    slider.setAttribute('aria-label', v.ch);
+    const label = el('div', 'width:50px;font:20px Arial;color:#2a5db0;text-align:center;flex:none;', varVals[key].toPrecision(3));
     slider.addEventListener('input', () => {
-      varVals[ch] = parseFloat(slider.value);
-      label.textContent = varVals[ch].toPrecision(3);
+      varVals[key] = parseFloat(slider.value);
+      label.textContent = varVals[key].toPrecision(3);
       redraw();
     });
     slider.addEventListener('change', () => {
-      const v = parseFloat(slider.value);
-      varVals[ch] = v;
+      const val = parseFloat(slider.value);
+      varVals[key] = val;
       // 原页 Var.reset(val, 80)：拖动结束后把滑块范围重新居中到当前值
-      const spread = Math.max(Math.abs(v) * 0.8, 1.0);
-      slider.min = String(v - spread);
-      slider.max = String(v + spread);
+      const spread = Math.max(Math.abs(val) * 0.8, 1.0);
+      slider.min = String(val - spread);
+      slider.max = String(val + spread);
       slider.step = String(spread / 100);
-      slider.value = String(v);
-      label.textContent = v.toPrecision(3);
+      slider.value = String(val);
+      label.textContent = val.toPrecision(3);
       redraw();
     });
     row.appendChild(slider);
     row.appendChild(label);
     varsWrap.appendChild(row);
-    varItems.push({ ch, slider, label });
+    varItems.push({ ch: v.ch, slider, label });
   };
-  buildVarRow('m');
-  buildVarRow('b');
+  opts.vars.forEach((v) => buildVarRow(v));
 
   // —— 绘图与缩放逻辑在下段补齐 ——
   let redraw = (): void => {};
@@ -419,6 +437,31 @@ function buildLineGrapher(box: Box): void {
   buildFnRows();
   fitScaled(box, inner, W, H);
   redraw();
+}
+
+/* 直线方程：y = mx + b（algebra/linear-functions 等页） */
+function buildLineGrapher(box: Box): void {
+  buildFunctionGrapher(box, {
+    fns: ['mx+b'],
+    plane: { xStt: -5.294, xEnd: 5.259, yStt: -1.447, yEnd: 4.553 },
+    vars: [
+      { ch: 'm', key: 'm', val: 1, min: -5, max: 5 },
+      { ch: 'b', key: 'b', val: 1, min: -5, max: 5 },
+    ],
+  });
+}
+
+/* 单利 vs 复利（money/interest.html）：fn0=P*(1+r*x)、fn1=P*((1+r)^x)、varP=1|0|5、varr=0.1|0|1 */
+function buildInterestGrapher(box: Box): void {
+  buildFunctionGrapher(box, {
+    fns: ['P*(1+r*x)', 'P*((1+r)^x)'],
+    plane: { xStt: -1.9, xEnd: 21, yStt: -1.5, yEnd: 12 },
+    vars: [
+      { ch: 'P', key: 'm', val: 1, min: 0, max: 5 },
+      { ch: 'r', key: 'b', val: 0.1, min: 0, max: 1 },
+    ],
+    alias: { P: 'm', r: 'b' },
+  });
 }
 
 type GrapherCtx = {
@@ -576,8 +619,20 @@ export function initFunctionsWidget(box: HTMLElement, kind: string): boolean {
     buildLineGrapher(box);
     return true;
   }
+  if (kind === 'interest-grapher') {
+    buildInterestGrapher(box);
+    return true;
+  }
   if (kind === 'line-slope') {
     buildLineSlope(box);
+    return true;
+  }
+  if (kind === 'waves-grapher') {
+    buildFunctionGrapher(box, {
+      fns: ['sin(x)+sin(2x)'],
+      plane: { xStt: -10, xEnd: 10, yStt: -5, yEnd: 5 },
+      vars: [],
+    });
     return true;
   }
   return false;

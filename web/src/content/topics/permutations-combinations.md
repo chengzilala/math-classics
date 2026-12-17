@@ -80,29 +80,29 @@ updated: "2026-12-17"
 
 <p>所以，在数学里我们用更<i>精确</i>的说法：</p>
 <ul class="mc-orig-larger">
-	<li>顺序无所谓时，它是<b>组合</b></li>
-	<li>顺序<b>有</b>所谓时，它是<b>排列</b></li>
+<li>顺序无所谓时，它是<b>组合</b></li>
+<li>顺序<b>有</b>所谓时，它是<b>排列</b></li>
 </ul>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td>
+<table style="border: 0; margin:auto;">
+<tr>
+<td>
 <p class="mc-orig-float-lt"><img src="/images/combinatorics/permutation-lock.jpg" alt="三位拨盘挂锁显示数字 4-7-2" height="121" width="150"></p>
 <div class="mc-orig-gap"></div>
 <p>所以，我们其实该叫它「排列锁」！</p></td>
-		</tr>
-	</table>
+</tr>
+</table>
 <p>换句话说：</p>
 <p class="mc-orig-center mc-orig-larger">排列就是一个<b>有序的</b>组合。</p>
 
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr>
-			<td ><img src="/images/style/thought-sm.svg" alt="思考气泡图标" height="59" width="53"></td>
-			<td >为了帮你记住，想一想「<b>P</b>ermutation……<b>P</b>osition（位置）」</td>
-		</tr>
-	</table>
+<table class="mc-orig-center">
+<tr>
+<td ><img src="/images/style/thought-sm.svg" alt="思考气泡图标" height="59" width="53"></td>
+<td >为了帮你记住，想一想「<b>P</b>ermutation……<b>P</b>osition（位置）」</td>
+</tr>
+</table>
 </div>
 
 <h2>排列</h2>
@@ -125,24 +125,24 @@ updated: "2026-12-17"
 <p class="mc-orig-center"><b>n × n × ...（r 次）= <span class="mc-orig-larger">n<sup>r</sup></span></b></p>
 
 <div class="mc-orig-example">
-	<p>例：上面的密码锁，有 10 个数字可选（0,1,2,3,4,5,6,7,8,9），我们选其中 3 个：</p>
-	<p class="mc-orig-center"><b>10 × 10 × ...（3 次）= 10<sup>3</sup> = 1,000 种排列</b></p>
+<p>例：上面的密码锁，有 10 个数字可选（0,1,2,3,4,5,6,7,8,9），我们选其中 3 个：</p>
+<p class="mc-orig-center"><b>10 × 10 × ...（3 次）= 10<sup>3</sup> = 1,000 种排列</b></p>
 </div>
 
 <p>所以，公式就是：</p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td class="mc-orig-larger mc-orig-center"><b>n<sup>r</sup></b></td>
-		</tr>
-		<tr>
-			<td class="mc-orig-center">其中 <i><b>n</b></i> 是可选择的事物数，<br>
+<table style="border: 0; margin:auto;">
+<tr>
+<td class="mc-orig-larger mc-orig-center"><b>n<sup>r</sup></b></td>
+</tr>
+<tr>
+<td class="mc-orig-center">其中 <i><b>n</b></i> 是可选择的事物数，<br>
 我们选其中 <i><b>r</b></i> 个，<br>
 允许重复，<br>
 且顺序有关。</td>
-		</tr>
-	</table>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-gap"></div>
@@ -152,16 +152,16 @@ updated: "2026-12-17"
 <p>这种情况下，我们每次都要<b>减少</b>可选的数目。</p>
 
 <div class="mc-orig-example">
-	<p class="mc-orig-float-rt"><img src="/images/combinatorics/pool-balls.jpg" alt="编号 1 到 15 的台球" height="80" width="300"></p>
+<p class="mc-orig-float-rt"><img src="/images/combinatorics/pool-balls.jpg" alt="编号 1 到 15 的台球" height="80" width="300"></p>
 
-	<h3>例：16 个台球可以排成多少种顺序？</h3>
+<h3>例：16 个台球可以排成多少种顺序？</h3>
 
-	<p>选过比如「14」号之后，就不能再选它了。</p>
-	<p>所以，第一次选择有 16 种可能，下一次选择有 15 种可能，然后 14、13、12、11……依此类推。总共有这些排列：</p>
-	<p class="mc-orig-center"><b>16 × 15 × 14 × 13 × ... = 20,922,789,888,000</b></p>
-	<div class="mc-orig-gap"></div>
+<p>选过比如「14」号之后，就不能再选它了。</p>
+<p>所以，第一次选择有 16 种可能，下一次选择有 15 种可能，然后 14、13、12、11……依此类推。总共有这些排列：</p>
+<p class="mc-orig-center"><b>16 × 15 × 14 × 13 × ... = 20,922,789,888,000</b></p>
+<div class="mc-orig-gap"></div>
 <p>但也许我们不想全选，<b>只选 3 个</b>，那就是：</p>
-	<p class="mc-orig-center"><b>16 × 15 × 14 = 3,360</b></p>
+<p class="mc-orig-center"><b>16 × 15 × 14 = 3,360</b></p>
 </div>
 
 <p>换句话说，从 16 个球里排 3 个台球，有 3,360 种不同的方式。</p>
@@ -172,21 +172,21 @@ updated: "2026-12-17"
 <p>可是这在数学上怎么写呢？答案：我们用<a href="https://www.mathsisfun.com/numbers/factorial.html" target="_blank" rel="noopener">阶乘函数</a>！</p>
 <div class="mc-orig-beach">
 
-	<table>
-		<tr>
-			<td ><span style="font:160px Georgia;">!</span></td>
-			<td >
+<table>
+<tr>
+<td ><span style="font:160px Georgia;">!</span></td>
+<td >
 <p><b>阶乘函数</b>（符号：<span class="mc-orig-largest">!</span>）的意思就是把一串递减的自然数相乘。例如：</p>
 <ul>
-	<li>4! = 4 × 3 × 2 × 1 = 24</li>
-	<li>7! = 7 × 6 × 5 × 4 × 3 × 2 × 1 = 5,040</li>
-	<li>1! = 1</li>
+<li>4! = 4 × 3 × 2 × 1 = 24</li>
+<li>7! = 7 × 6 × 5 × 4 × 3 × 2 × 1 = 5,040</li>
+<li>1! = 1</li>
 </ul></td>
-		</tr>
-		<tr>
-			<td colspan="2">注：大家普遍约定 <b>0! = 1</b>。一个数都不乘却得到 1 也许看着奇怪，但它能简化很多公式。</td>
-		</tr>
-	</table>
+</tr>
+<tr>
+<td colspan="2">注：大家普遍约定 <b>0! = 1</b>。一个数都不乘却得到 1 也许看着奇怪，但它能简化很多公式。</td>
+</tr>
+</table>
 </div>
 
 <p>所以，当我们要选<b>所有</b>台球时，排列数是：</p>
@@ -197,32 +197,32 @@ updated: "2026-12-17"
 <p>公式写作：</p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td class="mc-orig-center">
+<table style="border: 0; margin:auto;">
+<tr>
+<td class="mc-orig-center">
 <p class="mc-orig-center mc-orig-larger"><span class="mc-orig-f"><u>n!</u><em>(n − r)!</em></span></p></td>
-		</tr>
-		<tr>
-			<td class="mc-orig-center">其中 <i><b>n</b></i> 是可选择的事物数，<br>
+</tr>
+<tr>
+<td class="mc-orig-center">其中 <i><b>n</b></i> 是可选择的事物数，<br>
 我们选其中 <i><b>r</b></i> 个，<br>
 不重复，<br>
 且顺序有关。</td>
-		</tr>
-	</table>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-example">
-	<h3>例：我们的「16 个台球里排 3 个」例子就是：</h3><br>
+<h3>例：我们的「16 个台球里排 3 个」例子就是：</h3><br>
 
-	<div class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>16!</u><em>(16−3)!</em></span> = <span class="mc-orig-f"><u>16!</u><em>13!</em></span> = <span class="mc-orig-f"><u>20,922,789,888,000</u><em>6,227,020,800</em></span> = 3,360</div>
-	<p class="mc-orig-center">（这和 <b>16 × 15 × 14 = 3,360</b> 是一样的）</p>
+<div class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>16!</u><em>(16−3)!</em></span> = <span class="mc-orig-f"><u>16!</u><em>13!</em></span> = <span class="mc-orig-f"><u>20,922,789,888,000</u><em>6,227,020,800</em></span> = 3,360</div>
+<p class="mc-orig-center">（这和 <b>16 × 15 × 14 = 3,360</b> 是一样的）</p>
 </div>
 
 <div class="mc-orig-example">
-	<h3>例：10 个人里发第一名和第二名，有多少种方式？</h3><br>
+<h3>例：10 个人里发第一名和第二名，有多少种方式？</h3><br>
 
-	<div class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>10!</u><em>(10−2)!</em></span> = <span class="mc-orig-f"><u>10!</u><em>8!</em></span> = <span class="mc-orig-f"><u>3,628,800</u><em>40,320</em></span> = 90</div>
-	<p class="mc-orig-center">（这和 <b>10 × 9 = 90</b> 是一样的）</p>
+<div class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>10!</u><em>(10−2)!</em></span> = <span class="mc-orig-f"><u>10!</u><em>8!</em></span> = <span class="mc-orig-f"><u>3,628,800</u><em>40,320</em></span> = 90</div>
+<p class="mc-orig-center">（这和 <b>10 × 9 = 90</b> 是一样的）</p>
 </div>
 
 <h3>记号</h3>
@@ -231,13 +231,13 @@ updated: "2026-12-17"
 <div class="mc-orig-center mc-orig-large">P(n,r) = <sup>n</sup>P<sub>r</sub> = <sub>n</sub>P<sub>r</sub> = <span class="mc-orig-f"><u>n!</u><em>(n−r)!</em></span></div>
 
 <div class="mc-orig-example">
-	<h3>例子：</h3>
+<h3>例子：</h3>
 
-	<ul>
-		<li>P(10,2) = 90</li>
-		<li><sup>10</sup>P<sub>2</sub> = 90</li>
-		<li><sub>10</sub>P<sub>2</sub> = 90</li>
-	</ul>
+<ul>
+<li>P(10,2) = 90</li>
+<li><sup>10</sup>P<sub>2</sub> = 90</li>
+<li><sub>10</sub>P<sub>2</sub> = 90</li>
+</ul>
 </div>
 
 <h2>组合</h2>
@@ -256,32 +256,32 @@ updated: "2026-12-17"
 <p><a href="https://www.mathsisfun.com/data/lottery.html" target="_blank" rel="noopener">彩票</a>就是这样运作的。号码一个一个被抽出来，只要我们拿到那些幸运号码（不管什么顺序）就中奖！</p>
 <p>解释它最容易的办法是：</p>
 <ul>
-	<li>先假设顺序有关（即排列），</li>
-	<li>然后再调整它，让顺序<b>不</b>重要</li>
+<li>先假设顺序有关（即排列），</li>
+<li>然后再调整它，让顺序<b>不</b>重要</li>
 </ul>
 <p>回到我们的台球例子，假设我们只想知道选了哪 3 个台球，不在乎顺序。</p>
 <p>我们已经知道从 16 个里选 3 个有 3,360 种排列。</p>
 <p>但现在其中很多对我们来说是一样的，因为我们不在乎顺序！</p>
 
 <div class="mc-orig-example">
-	<p>例如，假设选中的是 1、2、3 号球。这些是可能的排列：</p>
-	<div class="mc-orig-beach">
+<p>例如，假设选中的是 1、2、3 号球。这些是可能的排列：</p>
+<div class="mc-orig-beach">
 
-	<table class="mc-orig-center">
-		<tr style="text-align:center;">
-			<td >顺序有关</td>
-			<td >顺序无关</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td > 1 2 3<br>
+<table class="mc-orig-center">
+<tr style="text-align:center;">
+<td >顺序有关</td>
+<td >顺序无关</td>
+</tr>
+<tr style="text-align:center;">
+<td > 1 2 3<br>
 1 3 2<br>
 2 1 3<br>
 2 3 1<br>
 3 1 2<br>
 3 2 1</td>
-			<td >1 2 3</td>
-		</tr>
-	</table>
+<td >1 2 3</td>
+</tr>
+</table>
 </div>
 
 <p>所以，排列的可能性是它的 6 倍。</p>
@@ -295,18 +295,18 @@ updated: "2026-12-17"
 <p>这个公式太重要了，常常就直接写在一对大括号里，像这样：</p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td class="mc-orig-center">
+<table style="border: 0; margin:auto;">
+<tr>
+<td class="mc-orig-center">
 <div class="mc-orig-center mc-orig-larger"><span class="mc-orig-f"><u>n!</u><em>r!(n−r)!</em></span> = <span class="mc-orig-binom"><span>(</span><span class="mc-orig-binom__s"><em>n</em><strong>r</strong></span><span>)</span></span></div></td>
-		</tr>
-		<tr>
-			<td class="mc-orig-center">其中 <i><b>n</b></i> 是可选择的事物数，<br>
+</tr>
+<tr>
+<td class="mc-orig-center">其中 <i><b>n</b></i> 是可选择的事物数，<br>
 我们选其中 <i><b>r</b></i> 个，<br>
 不重复，<br>
 顺序无关。</td>
-		</tr>
-	</table>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-words">
@@ -323,24 +323,24 @@ updated: "2026-12-17"
 <p class="mc-orig-center mc-orig-larger"><span class="mc-orig-f"><u>n!</u><em>r!(n − r)!</em></span></p>
 
 <div class="mc-orig-example">
-	<h3>例：台球（不考虑顺序）</h3>
+<h3>例：台球（不考虑顺序）</h3>
 
-	<p>那么，我们的台球例子（现在不考虑顺序）是：</p>
-	<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>16!</u><em>3!(16−3)!</em></span></p>
-	<p class="mc-orig-center mc-orig-large">= <span class="mc-orig-f"><u>16!</u><em>3! × 13!</em></span></p>
-	<p class="mc-orig-center mc-orig-large">= <span class="mc-orig-f"><u>20,922,789,888,000</u><em>6 × 6,227,020,800</em></span></p>
-	<p class="mc-orig-center mc-orig-large">= 560</p>
-	<p>注意公式 <span class="mc-orig-f"><u>16!</u><em>3! × 13!</em></span> 给出的答案和 <span class="mc-orig-f"><u>16!</u><em>13! × 3!</em></span> 一样</p>
-	<p>所以从 16 个里选 3 个球，或者从 16 个里选 13 个球，组合数是一样的：</p>
-	<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>16!</u><em>3!(16−3)!</em></span> = <span class="mc-orig-f"><u>16!</u><em>13!(16−13)!</em></span> = <span class="mc-orig-f"><u>16!</u><em>3! × 13!</em></span> = 560</p>
-	<p><br></p>
-	<p>事实上这个公式很<b>对称</b>：</p>
-	<div class="mc-orig-center mc-orig-larger"><span class="mc-orig-f"><u>n!</u><em>r!(n−r)!</em></span> = <span class="mc-orig-binom"><span>(</span><span class="mc-orig-binom__s"><em>n</em><strong>r</strong></span><span>)</span></span> = <span class="mc-orig-binom"><span>(</span><span class="mc-orig-binom__s"><em>n</em><strong>n−r</strong></span><span>)</span></span></div>
-	<p><br></p>
-	<p>另外，知道 16!/13! 可以约成 16×15×14，我们这样算可以省很多计算：</p>
-	<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>16×15×14</u><em>3×2×1</em></span></p>
-	<p class="mc-orig-center mc-orig-large">= <span class="mc-orig-f"><u>3360</u><em>6</em></span></p>
-	<p class="mc-orig-center mc-orig-large">= 560</p>
+<p>那么，我们的台球例子（现在不考虑顺序）是：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>16!</u><em>3!(16−3)!</em></span></p>
+<p class="mc-orig-center mc-orig-large">= <span class="mc-orig-f"><u>16!</u><em>3! × 13!</em></span></p>
+<p class="mc-orig-center mc-orig-large">= <span class="mc-orig-f"><u>20,922,789,888,000</u><em>6 × 6,227,020,800</em></span></p>
+<p class="mc-orig-center mc-orig-large">= 560</p>
+<p>注意公式 <span class="mc-orig-f"><u>16!</u><em>3! × 13!</em></span> 给出的答案和 <span class="mc-orig-f"><u>16!</u><em>13! × 3!</em></span> 一样</p>
+<p>所以从 16 个里选 3 个球，或者从 16 个里选 13 个球，组合数是一样的：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>16!</u><em>3!(16−3)!</em></span> = <span class="mc-orig-f"><u>16!</u><em>13!(16−13)!</em></span> = <span class="mc-orig-f"><u>16!</u><em>3! × 13!</em></span> = 560</p>
+<p><br></p>
+<p>事实上这个公式很<b>对称</b>：</p>
+<div class="mc-orig-center mc-orig-larger"><span class="mc-orig-f"><u>n!</u><em>r!(n−r)!</em></span> = <span class="mc-orig-binom"><span>(</span><span class="mc-orig-binom__s"><em>n</em><strong>r</strong></span><span>)</span></span> = <span class="mc-orig-binom"><span>(</span><span class="mc-orig-binom__s"><em>n</em><strong>n−r</strong></span><span>)</span></span></div>
+<p><br></p>
+<p>另外，知道 16!/13! 可以约成 16×15×14，我们这样算可以省很多计算：</p>
+<p class="mc-orig-center mc-orig-large"><span class="mc-orig-f"><u>16×15×14</u><em>3×2×1</em></span></p>
+<p class="mc-orig-center mc-orig-large">= <span class="mc-orig-f"><u>3360</u><em>6</em></span></p>
+<p class="mc-orig-center mc-orig-large">= 560</p>
 </div>
 
 <h3>帕斯卡三角形</h3>
@@ -362,9 +362,9 @@ updated: "2026-12-17"
 <p>我们可以要三球。会有多少种不同的搭配？</p>
 <p>我们用字母代表口味：{b, c, l, s, v}。例如可以选</p>
 <ul>
-	<li>{c, c, c}（3 球巧克力）</li>
-	<li>{b, l, v}（香蕉、柠檬、香草各一球）</li>
-	<li>{b, v, v}（一球香蕉，两球香草）</li>
+<li>{c, c, c}（3 球巧克力）</li>
+<li>{b, l, v}（香蕉、柠檬、香草各一球）</li>
+<li>{b, v, v}（一球香蕉，两球香草）</li>
 </ul>
 <p class="mc-orig-center">（说清楚一点：有 <b>n=5</b> 种东西可选，我们选 <b>r=3</b> 个，<br>
 顺序无关，而且<b>可以</b>重复！）</p>
@@ -379,38 +379,38 @@ updated: "2026-12-17"
 <p>我们可以把它写成 <img src="/images/combinatorics/acccaaa.gif" alt="一个箭头、三个圆和三个箭头，表示三球巧克力" height="17" width="127">（箭头表示<b>移动</b>，圆表示<b>一球</b>）。</p>
 <p>其实上面三个例子可以这样写：</p>
 
-	<table>
-		<tr>
-			<td >{c, c, c}（3 球巧克力）：</td>
-			<td ><img src="/images/combinatorics/acccaaa.gif" alt="一个箭头、三个圆和三个箭头，表示三球巧克力" height="17" width="127"></td>
-		</tr>
-		<tr>
-			<td >{b, l, v}（香蕉、柠檬和香草各一球）：</td>
-			<td ><img src="/images/combinatorics/caacaac.gif" alt="香蕉、柠檬和香草各一球的箭头与圆记号" height="17" width="128"></td>
-		</tr>
-		<tr>
-			<td >{b, v, v}（一球香蕉、两球香草）：</td>
-			<td ><img src="/images/combinatorics/caaaacc.gif" alt="一球香蕉、两球香草的圆、四箭头、两圆记号" height="17" width="129"></td>
-		</tr>
-	</table>
+<table>
+<tr>
+<td >{c, c, c}（3 球巧克力）：</td>
+<td ><img src="/images/combinatorics/acccaaa.gif" alt="一个箭头、三个圆和三个箭头，表示三球巧克力" height="17" width="127"></td>
+</tr>
+<tr>
+<td >{b, l, v}（香蕉、柠檬和香草各一球）：</td>
+<td ><img src="/images/combinatorics/caacaac.gif" alt="香蕉、柠檬和香草各一球的箭头与圆记号" height="17" width="128"></td>
+</tr>
+<tr>
+<td >{b, v, v}（一球香蕉、两球香草）：</td>
+<td ><img src="/images/combinatorics/caaaacc.gif" alt="一球香蕉、两球香草的圆、四箭头、两圆记号" height="17" width="129"></td>
+</tr>
+</table>
 <p>所以与其纠结不同口味，我们有一个<i><b>更简单</b></i>的问题：「箭头和圆有多少种不同的排法？」</p>
 <p>注意总是有 3 个圆（3 球冰淇淋）和 4 个箭头（我们需要移动 4 次，从第 1 个容器走到第 5 个容器）。</p>
 <p>所以（一般地说）有 <i><b>r + (n−1)</b></i> 个位置，我们要选其中 <i><b>r</b></i> 个放圆。</p>
 <p>这就像在说「我们有 <i><b>r + (n−1)</b></i> 个台球，要选其中 <i><b>r</b></i> 个」。换句话说，它现在就像台球问题，只是数字稍微变了。可以这样写：</p>
 <div class="mc-orig-simple-table">
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td class="mc-orig-center">
+<table style="border: 0; margin:auto;">
+<tr>
+<td class="mc-orig-center">
 <div class="mc-orig-center mc-orig-larger"><span class="mc-orig-f"><u>(r + n − 1)!</u><em>r!(n − 1)!</em></span> = <span class="mc-orig-binom"><span>(</span><span class="mc-orig-binom__s"><em>r + n − 1</em><strong>r</strong></span><span>)</span></span></div></td>
-		</tr>
-		<tr>
-			<td class="mc-orig-center">其中 <i><b>n</b></i> 是可选择的事物数，<br>
+</tr>
+<tr>
+<td class="mc-orig-center">其中 <i><b>n</b></i> 是可选择的事物数，<br>
 我们选其中 <i><b>r</b></i> 个<br>
 允许重复，<br>
 顺序无关。</td>
-		</tr>
-	</table>
+</tr>
+</table>
 </div>
 
 <p>有趣的是，我们也可以看箭头而不是圆，说「我们有 <i><b>r + (n−1)</b></i> 个位置，要选其中 <i><b>(n−1)</b></i> 个放箭头」，答案是一样的：</p>
@@ -427,24 +427,24 @@ updated: "2026-12-17"
 <p>但至少你现在知道了「顺序有关/无关」和「允许/不允许重复」这 4 种变体：</p>
 <div class="mc-orig-simple-table">
 
-	<table class="mc-orig-center">
-		<tr>
-			<td><br>
+<table class="mc-orig-center">
+<tr>
+<td><br>
 </td>
-			<th scope="col" class="mc-orig-center">允许重复</th>
-			<th scope="col" class="mc-orig-center">不允许重复</th>
-		</tr>
-		<tr>
-			<th scope="col" class="mc-orig-rt">排列（顺序有关）：</th>
-			<td class="mc-orig-center">n<sup>r</sup></td>
-			<td class="mc-orig-center"><span class="mc-orig-f"><u>n!</u><em>(n − r)!</em></span></td>
-		</tr>
-		<tr>
-			<th scope="col" class="mc-orig-rt">组合（顺序无关）：</th>
-			<td class="mc-orig-center"><span class="mc-orig-f"><u>(r + n − 1)!</u><em>r!(n − 1)!</em></span></td>
-			<td class="mc-orig-center"><span class="mc-orig-f"><u>n!</u><em>r!(n − r)!</em></span></td>
-		</tr>
-	</table>
+<th scope="col" class="mc-orig-center">允许重复</th>
+<th scope="col" class="mc-orig-center">不允许重复</th>
+</tr>
+<tr>
+<th scope="col" class="mc-orig-rt">排列（顺序有关）：</th>
+<td class="mc-orig-center">n<sup>r</sup></td>
+<td class="mc-orig-center"><span class="mc-orig-f"><u>n!</u><em>(n − r)!</em></span></td>
+</tr>
+<tr>
+<th scope="col" class="mc-orig-rt">组合（顺序无关）：</th>
+<td class="mc-orig-center"><span class="mc-orig-f"><u>(r + n − 1)!</u><em>r!(n − 1)!</em></span></td>
+<td class="mc-orig-center"><span class="mc-orig-f"><u>n!</u><em>r!(n − r)!</em></span></td>
+</tr>
+</table>
 </div>
 
 <div class="mc-orig-gap"></div>

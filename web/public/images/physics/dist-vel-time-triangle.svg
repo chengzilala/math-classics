@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="563.62994"
+   height="202.20039"
+   viewBox="0 0 563.62994 202.2004"
+   version="1.1"
+   id="svg10"
+   sodipodi:docname="dist-vel-time-triangle.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.4232152"
+     inkscape:cx="420.52671"
+     inkscape:cy="92.04511"
+     inkscape:window-width="1422"
+     inkscape:window-height="721"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg10"
+     showguides="false"
+     showgrid="false" />
+  <path
+     style="fill:#fff7d1;fill-opacity:1;stroke:none;stroke-width:1.35573"
+     d="m 560.93721,145.2011 h -88.12224 l -0.10698,-59.021342 51.6607,-0.12345 z"
+     id="path51" />
+  <path
+     style="fill:#e0efff;fill-opacity:1;stroke:none;stroke-width:1.35573"
+     d="M 227.33498,86.056308 278.81497,2.8497898 330.36869,86.056308 Z"
+     id="path41" />
+  <path
+     style="fill:#fff7d1;fill-opacity:1;stroke:none;stroke-width:1.35573"
+     d="M 39.334975,86.056308 90.814973,2.8497898 142.36869,86.056308 Z"
+     id="path13" />
+  <path
+     style="fill:#e0efff;fill-opacity:1;stroke:none;stroke-width:1.35573"
+     d="M 178.93721,145.2011 H 90.814973 l -0.10698,-59.021342 51.660697,-0.12345 z"
+     id="path12" />
+  <path
+     style="fill:#e0efff;fill-opacity:1;stroke:none;stroke-width:1.35573"
+     d="m 2.6927271,145.2011 36.6422479,-59.144792 51.373018,0.12345 0.10698,59.021342 H 2.6927271"
+     id="path11" />
+  <path
+     d="M 90.814973,2.8497898 178.93721,145.2011 H 2.6927271 Z"
+     fill="#f9f9f9"
+     stroke="#333333"
+     stroke-width="3"
+     id="path1"
+     style="fill:none" />
+  <line
+     x1="39.334976"
+     y1="86.056305"
+     x2="142.3687"
+     y2="86.056305"
+     stroke="#333333"
+     stroke-width="2.19893"
+     id="line1" />
+  <line
+     x1="90.707993"
+     y1="86.179764"
+     x2="90.707993"
+     y2="145.2011"
+     stroke="#333333"
+     stroke-width="1.89874"
+     id="line2" />
+  <text
+     x="90.814957"
+     y="57.756733"
+     font-size="28px"
+     fill="#d9534f"
+     id="text2"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#ff4141;stroke-width:0.677863">s</text>
+  <text
+     x="90.814957"
+     y="69.958267"
+     font-size="12px"
+     fill="#777777"
+     id="text3"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.2015px;font-family:Verdana;-inkscape-font-specification:Verdana;text-anchor:middle;fill:#ff4141;stroke-width:0.677863">Distance</text>
+  <text
+     x="55.566074"
+     y="130.96597"
+     font-size="12px"
+     fill="#777777"
+     id="text5"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.2015px;font-family:Verdana;-inkscape-font-specification:Verdana;text-anchor:middle;fill:#3071d8;stroke-width:0.677863">Velocity</text>
+  <text
+     x="125.41959"
+     y="118.76443"
+     font-size="28px"
+     fill="#5cb85c"
+     id="text6"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#50b450;stroke-width:0.677863">t</text>
+  <text
+     x="125.41959"
+     y="130.96597"
+     font-size="12px"
+     fill="#777777"
+     id="text7"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.2015px;font-family:Verdana;-inkscape-font-specification:Verdana;text-anchor:middle;fill:#50b450;stroke-width:0.677863">Time</text>
+  <text
+     x="56.921803"
+     y="118.76443"
+     font-size="28px"
+     fill="#5bc0de"
+     id="text4"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#3071d8;stroke-width:0.677863">v</text>
+  <text
+     x="47.619022"
+     y="184.7541"
+     font-size="28px"
+     fill="#d9534f"
+     id="text31"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#ff4141;stroke-width:0.677863">s</text>
+  <text
+     x="96.984169"
+     y="184.7541"
+     font-size="28px"
+     fill="#5bc0de"
+     id="text32"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#3071d8;stroke-width:0.677863">v</text>
+  <text
+     x="134.28748"
+     y="186.84528"
+     font-size="28px"
+     fill="#5cb85c"
+     id="text33"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#50b450;stroke-width:0.677863">t</text>
+  <text
+     x="69.930069"
+     y="187.04189"
+     font-size="28px"
+     fill="#d9534f"
+     id="text34"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#e5a50a;stroke:none;stroke-width:0.677863">=</text>
+  <text
+     x="117.8172"
+     y="187.04189"
+     font-size="28px"
+     fill="#d9534f"
+     id="text36"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#e5a50a;stroke:none;stroke-width:0.677863">×</text>
+  <text
+     x="303.18576"
+     y="172.07408"
+     font-size="28px"
+     fill="#d9534f"
+     id="text37"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#ff4141;stroke-width:0.677863">s</text>
+  <text
+     x="244.24428"
+     y="184.7541"
+     font-size="28px"
+     fill="#5bc0de"
+     id="text38"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#3071d8;stroke-width:0.677863">v</text>
+  <text
+     x="302.84616"
+     y="199.91441"
+     font-size="28px"
+     fill="#5cb85c"
+     id="text39"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#50b450;stroke-width:0.677863">t</text>
+  <text
+     x="268.6293"
+     y="187.04189"
+     font-size="28px"
+     fill="#d9534f"
+     id="text40"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#e5a50a;stroke:none;stroke-width:0.677863">=</text>
+  <path
+     style="fill:#e0efff;fill-opacity:1;stroke:#283cae;stroke-width:1.35573"
+     d="m 366.93721,145.2011 h -88.12224 l -0.10698,-59.021342 51.6607,-0.12345 z"
+     id="path42" />
+  <path
+     style="fill:#fff7d1;fill-opacity:1;stroke:none;stroke-width:1.35573"
+     d="m 190.69273,145.2011 36.64225,-59.144792 51.37301,0.12345 0.10698,59.021342 h -88.12224"
+     id="path43" />
+  <path
+     d="M 278.81497,2.8497898 366.93721,145.2011 H 190.69273 Z"
+     fill="#f9f9f9"
+     stroke="#333333"
+     stroke-width="3"
+     id="path44"
+     style="fill:none" />
+  <line
+     x1="227.33498"
+     y1="86.056305"
+     x2="330.36871"
+     y2="86.056305"
+     stroke="#333333"
+     stroke-width="2.19893"
+     id="line44" />
+  <line
+     x1="278.70801"
+     y1="86.179764"
+     x2="278.70801"
+     y2="145.2011"
+     stroke="#333333"
+     stroke-width="1.89874"
+     id="line45" />
+  <text
+     x="278.81494"
+     y="57.756733"
+     font-size="28px"
+     fill="#d9534f"
+     id="text45"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:24.4031px;line-height:normal;font-family:Arial, sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:middle;white-space:normal;opacity:1;vector-effect:none;fill:#ff4141;fill-opacity:1;stroke-width:0.677863;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1">s</text>
+  <text
+     x="278.81494"
+     y="69.958267"
+     font-size="12px"
+     fill="#777777"
+     id="text46"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.2015px;font-family:Verdana;-inkscape-font-specification:Verdana;text-anchor:middle;fill:#ff4141;stroke-width:0.677863">Distance</text>
+  <text
+     x="243.56607"
+     y="130.96597"
+     font-size="12px"
+     fill="#777777"
+     id="text47"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.2015px;font-family:Verdana;-inkscape-font-specification:Verdana;text-anchor:middle;fill:#3071d8;stroke-width:0.677863">Velocity</text>
+  <text
+     x="313.41959"
+     y="118.76443"
+     font-size="28px"
+     fill="#5cb85c"
+     id="text48"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#50b450;stroke-width:0.677863">t</text>
+  <text
+     x="313.41959"
+     y="130.96597"
+     font-size="12px"
+     fill="#777777"
+     id="text49"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.2015px;font-family:Verdana;-inkscape-font-specification:Verdana;text-anchor:middle;fill:#50b450;stroke-width:0.677863">Time</text>
+  <text
+     x="244.9218"
+     y="118.76443"
+     font-size="28px"
+     fill="#5bc0de"
+     id="text50"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#3071d8;stroke-width:0.677863">v</text>
+  <path
+     style="fill:#e0efff;fill-opacity:1;stroke:#283cae;stroke-width:1.35573"
+     d="M 421.33498,86.056308 472.81497,2.8497898 524.36869,86.056308 Z"
+     id="path50" />
+  <path
+     style="fill:#e0efff;fill-opacity:1;stroke:#283cae;stroke-width:1.35573"
+     d="m 384.69273,145.2011 36.64225,-59.144792 51.37301,0.12345 0.10698,59.021342 h -88.12224"
+     id="path52" />
+  <path
+     d="M 472.81497,2.8497898 560.93721,145.2011 H 384.69273 Z"
+     fill="#f9f9f9"
+     stroke="#333333"
+     stroke-width="3"
+     id="path53"
+     style="fill:none" />
+  <line
+     x1="421.33496"
+     y1="86.056305"
+     x2="524.36871"
+     y2="86.056305"
+     stroke="#333333"
+     stroke-width="2.19893"
+     id="line53" />
+  <line
+     x1="472.70801"
+     y1="86.179764"
+     x2="472.70801"
+     y2="145.2011"
+     stroke="#333333"
+     stroke-width="1.89874"
+     id="line54" />
+  <text
+     x="472.81494"
+     y="57.756733"
+     font-size="28px"
+     fill="#d9534f"
+     id="text54"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#ff4141;stroke-width:0.677863">s</text>
+  <text
+     x="472.81494"
+     y="69.958267"
+     font-size="12px"
+     fill="#777777"
+     id="text55"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.2015px;font-family:Verdana;-inkscape-font-specification:Verdana;text-anchor:middle;fill:#ff4141;stroke-width:0.677863">Distance</text>
+  <text
+     x="437.56604"
+     y="130.96597"
+     font-size="12px"
+     fill="#777777"
+     id="text56"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.2015px;font-family:Verdana;-inkscape-font-specification:Verdana;text-anchor:middle;fill:#3071d8;stroke-width:0.677863">Velocity</text>
+  <text
+     x="507.41956"
+     y="118.76443"
+     font-size="28px"
+     fill="#5cb85c"
+     id="text57"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#50b450;stroke-width:0.677863">t</text>
+  <text
+     x="507.41956"
+     y="130.96597"
+     font-size="12px"
+     fill="#777777"
+     id="text58"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.2015px;font-family:Verdana;-inkscape-font-specification:Verdana;text-anchor:middle;fill:#50b450;stroke-width:0.677863">Time</text>
+  <text
+     x="438.92181"
+     y="118.76443"
+     font-size="28px"
+     fill="#5bc0de"
+     id="text59"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#3071d8;stroke-width:0.677863">v</text>
+  <text
+     x="497.29636"
+     y="172.99533"
+     font-size="28px"
+     fill="#d9534f"
+     id="text60"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#ff4141;stroke-width:0.677863">s</text>
+  <text
+     x="497.07593"
+     y="197.91582"
+     font-size="28px"
+     fill="#5bc0de"
+     id="text61"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#3071d8;stroke-width:0.677863">v</text>
+  <text
+     x="437.92618"
+     y="186.84528"
+     font-size="28px"
+     fill="#5cb85c"
+     id="text62"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#50b450;stroke-width:0.677863">t</text>
+  <text
+     x="461.57962"
+     y="187.04189"
+     font-size="28px"
+     fill="#d9534f"
+     id="text63"
+     style="font-weight:bold;font-size:24.4031px;font-family:Arial, sans-serif;text-anchor:middle;fill:#e5a50a;stroke:none;stroke-width:0.677863">=</text>
+  <path
+     style="font-variation-settings:normal;opacity:1;fill:#3071d8;fill-opacity:1;stroke:#e5a50a;stroke-width:1.80214;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     d="m 287.88192,178.23884 h 30"
+     id="path64" />
+  <path
+     style="font-variation-settings:normal;opacity:1;fill:#3071d8;fill-opacity:1;stroke:#e5a50a;stroke-width:1.80214;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     d="m 481.99251,178.23884 h 30"
+     id="path65" />
+</svg>

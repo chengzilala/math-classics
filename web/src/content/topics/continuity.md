@@ -118,10 +118,10 @@ updated: "2026-12-17"
 <div class="mc-orig-gap"></div>
 
 <div class="mc-orig-example">
-	<h3>例：1/(x−1)</h3>
+<h3>例：1/(x−1)</h3>
 
-	<p>当 x=1 时，我们有：</p>
-	<div class="mc-orig-so"> 1/(1−1) <em>=</em> 1/0 <em>=</em> 无定义<br>
+<p>当 x=1 时，我们有：</p>
+<div class="mc-orig-so"> 1/(1−1) <em>=</em> 1/0 <em>=</em> 无定义<br>
 </div>
 
 <p>所以在 x=1 处有一个「间断」</p>
@@ -157,26 +157,26 @@ g(x) <em>=</em> 1/(x−1)，其中 <b>x&gt;1</b></p>
 f(x) 就越来越接近 f(c)」</p>
 <p>而且我们<b>必须从两个方向</b>都检查：</p>
 
-	<table style="border: 0; margin:auto;">
-		<tr>
-			<td style="text-align:right;">当 x 趋近 c（从左方）时<br>
+<table style="border: 0; margin:auto;">
+<tr>
+<td style="text-align:right;">当 x 趋近 c（从左方）时<br>
 f(x) 趋近 f(c)</td>
-			<td>&nbsp;</td>
-			<td><span class="mc-orig-center"><img src="/images/calculus/continuous-limit-graph.gif" alt="连续极限图" height="202" width="285"></span></td>
-		</tr>
-		<tr style="text-align:center;">
-			<td style="text-align:right;">&nbsp;</td>
-			<td>&nbsp;</td>
-			<td>&nbsp;</td>
-		</tr>
-		<tr style="text-align:center;">
-			<td style="text-align:right;">并且<br>
+<td>&nbsp;</td>
+<td><span class="mc-orig-center"><img src="/images/calculus/continuous-limit-graph.gif" alt="连续极限图" height="202" width="285"></span></td>
+</tr>
+<tr style="text-align:center;">
+<td style="text-align:right;">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr style="text-align:center;">
+<td style="text-align:right;">并且<br>
 当 x 趋近 c（从右方）时<br>
 f(x) 趋近 f(c)</td>
-			<td>&nbsp;</td>
-			<td><span class="mc-orig-center"><img src="/images/calculus/continuous-limit-graph2.gif" alt="连续极限图" height="203" width="283"></span></td>
-		</tr>
-	</table>
+<td>&nbsp;</td>
+<td><span class="mc-orig-center"><img src="/images/calculus/continuous-limit-graph2.gif" alt="连续极限图" height="203" width="283"></span></td>
+</tr>
+</table>
 <p>如果从左、右两边得到不同的值（一个「跳跃」），那么极限就不存在！</p>
 <p>记住：这必须对定义域里的<b>每一个</b>值 <b>c</b> 都成立。</p>
 
@@ -184,63 +184,63 @@ f(x) 趋近 f(c)</td>
 
 <p>确保对于所有的 <b>x</b> 值：</p>
 <ul>
-	<li><b>f(x)</b> 有定义</li>
-	<li>并且 <b>x</b> 处的极限等于 <b>f(x)</b></li>
+<li><b>f(x)</b> 有定义</li>
+<li>并且 <b>x</b> 处的极限等于 <b>f(x)</b></li>
 </ul>
 <p>下面是几个例子：</p>
 
 <div class="mc-orig-example">
-	<h3>例：f(x) <em>=</em> (x<sup>2</sup>−1)/(x−1)，对全体实数</h3>
+<h3>例：f(x) <em>=</em> (x<sup>2</sup>−1)/(x−1)，对全体实数</h3>
 
-	<p class="mc-orig-float-rt"><img src="/images/calculus/graph-x2-1-x-1.svg" alt="(x^2-1)/(x-1) 的图，带一个洞" height="147" width="137"></p>
-	<p>当 x=1 时，这个函数是<b>无定义的</b>：</p>
-	<p class="mc-orig-center">(x<sup>2</sup>−1)/(x−1) <em>=</em> (1<sup>2</sup>−1)/(1−1) <em>=</em> <b>0/0</b></p>
-	<p>所以它<b>不是</b>连续函数</p>
+<p class="mc-orig-float-rt"><img src="/images/calculus/graph-x2-1-x-1.svg" alt="(x^2-1)/(x-1) 的图，带一个洞" height="147" width="137"></p>
+<p>当 x=1 时，这个函数是<b>无定义的</b>：</p>
+<p class="mc-orig-center">(x<sup>2</sup>−1)/(x−1) <em>=</em> (1<sup>2</sup>−1)/(1−1) <em>=</em> <b>0/0</b></p>
+<p>所以它<b>不是</b>连续函数</p>
 </div>
 
 <p>让我们改一下定义域：</p>
 
 <div class="mc-orig-example">
-	<h3>例：g(x) <em>=</em> (x<sup>2</sup>−1)/(x−1)，在区间 x&lt;1 上</h3>
+<h3>例：g(x) <em>=</em> (x<sup>2</sup>−1)/(x−1)，在区间 x&lt;1 上</h3>
 
-	<p><b>几乎</b>是同一个函数，不过这次它所在的区间<b>不</b>包含 x=1。</p>
-	<p>所以现在它<b>是</b>连续函数（不包含那个「洞」）</p>
-	</div>
+<p><b>几乎</b>是同一个函数，不过这次它所在的区间<b>不</b>包含 x=1。</p>
+<p>所以现在它<b>是</b>连续函数（不包含那个「洞」）</p>
+</div>
 
 <div class="mc-orig-example">
-	<h3>例：这个<a href="https://www.mathsisfun.com/sets/functions-piecewise.html" target="_blank" rel="noopener">分段函数</a>怎么样：</h3>
+<h3>例：这个<a href="https://www.mathsisfun.com/sets/functions-piecewise.html" target="_blank" rel="noopener">分段函数</a>怎么样：</h3>
 
-	<p class="mc-orig-center"><img src="/images/calculus/continuous-jump-fn.svg" alt="当 x 小于或等于 1 时取 2，大于 1 时取 x 的图" height="61" width="190"></p>
-	<p>它画出来是这样的：</p>
-	<p class="mc-orig-center"><img class="img" src="/images/calculus/continuous-jump-graph.gif" alt="连续跳跃图" height="159" width="178"></p>
-	<p>它在 x=1 处<b>有定义</b>，因为 <b>h(1)=2</b>（没有「洞」）</p>
-	<p>但在 x=1 处<b>你说不出极限是什么</b>，因为有两个互相竞争的答案：</p>
-	<ul>
-		<li>从左边来是「2」，而且</li>
-		<li>从右边来是「1」</li>
-	</ul>
-	<p>所以事实上极限在 x=1 处不存在（有一个「跳跃」）</p>
-	<p>于是这个函数<b>不连续</b>。</p>
+<p class="mc-orig-center"><img src="/images/calculus/continuous-jump-fn.svg" alt="当 x 小于或等于 1 时取 2，大于 1 时取 x 的图" height="61" width="190"></p>
+<p>它画出来是这样的：</p>
+<p class="mc-orig-center"><img class="img" src="/images/calculus/continuous-jump-graph.gif" alt="连续跳跃图" height="159" width="178"></p>
+<p>它在 x=1 处<b>有定义</b>，因为 <b>h(1)=2</b>（没有「洞」）</p>
+<p>但在 x=1 处<b>你说不出极限是什么</b>，因为有两个互相竞争的答案：</p>
+<ul>
+<li>从左边来是「2」，而且</li>
+<li>从右边来是「1」</li>
+</ul>
+<p>所以事实上极限在 x=1 处不存在（有一个「跳跃」）</p>
+<p>于是这个函数<b>不连续</b>。</p>
 </div>
 
 <p>但是：</p>
 
 <div class="mc-orig-example">
-	<h3>例：<a href="https://www.mathsisfun.com/sets/function-absolute-value.html" target="_blank" rel="noopener">绝对值</a>分段函数怎么样：</h3>
+<h3>例：<a href="https://www.mathsisfun.com/sets/function-absolute-value.html" target="_blank" rel="noopener">绝对值</a>分段函数怎么样：</h3>
 
-	<p class="mc-orig-float-rt"><img src="/images/sets/function-absolute.svg" alt="绝对值函数" height="241" width="241"></p>
-	<p><br>
+<p class="mc-orig-float-rt"><img src="/images/sets/function-absolute.svg" alt="绝对值函数" height="241" width="241"></p>
+<p><br>
 <img src="/images/sets/function-absolute-b.svg" alt="绝对值函数定义" height="51" width="210"></p>
-	<p>在 x=0 处它有一个非常尖的转折！</p>
-	<p>但它在 x=0 处仍然<b>有定义</b>，因为 <b>f(0)=0</b>（所以没有「洞」），</p>
-	<p>而且当你（从任一侧）趋近 x=0 时，极限也是 <b>0</b>（所以没有「跳跃」），</p>
-	<p>所以它其实是<b>连续</b>的。</p>
-	<p>（但它在 x=0 处不<a href="https://www.mathsisfun.com/calculus/differentiable.html" target="_blank" rel="noopener">可导</a>）</p>
+<p>在 x=0 处它有一个非常尖的转折！</p>
+<p>但它在 x=0 处仍然<b>有定义</b>，因为 <b>f(0)=0</b>（所以没有「洞」），</p>
+<p>而且当你（从任一侧）趋近 x=0 时，极限也是 <b>0</b>（所以没有「跳跃」），</p>
+<p>所以它其实是<b>连续</b>的。</p>
+<p>（但它在 x=0 处不<a href="https://www.mathsisfun.com/calculus/differentiable.html" target="_blank" rel="noopener">可导</a>）</p>
 </div>
 
 <div class="mc-orig-gap"></div>
 
 <div class="mc-orig-related">
-	<a href="https://www.mathsisfun.com/calculus/differentiable.html" target="_blank" rel="noopener">可导</a>
-	<a href="/topics/calculus/">微积分索引</a><a class="mc-orig-related__src" href="https://www.mathsisfun.com/calculus/index.html" target="_blank" rel="noopener">原文↗</a>
+<a href="https://www.mathsisfun.com/calculus/differentiable.html" target="_blank" rel="noopener">可导</a>
+<a href="/topics/calculus/">微积分索引</a><a class="mc-orig-related__src" href="https://www.mathsisfun.com/calculus/index.html" target="_blank" rel="noopener">原文↗</a>
 </div>
