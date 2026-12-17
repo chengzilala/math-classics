@@ -1694,3 +1694,10 @@
   - `README.md`：顶部「当前状态」更新为 v0.71.0（155/157、186 页、169 文件 / 941 断言）；「下一步」改为「1:1 复刻收尾」（提交 → 部署 → 逐篇验收）；底部红线里过时的「不搬运 / 原创重写」改为 1:1 照录口径。
   - 未动版本号（仅文档，无代码 / 内容变更）；未 `git commit`、未部署（等用户确认）。
 - **可复用素材**：收尾盘点时把「旧口径残留」当检查项逐处 grep（如 `163/163`、`不搬运`、旧进度描述）——文档与代码不一致往往就藏在这几处。
+
+## 2026-12-17 会话条目：v0.70.0–v0.71.0 提交双推 + 部署上线
+
+- **已做**：提交 `8ec9463`（80 文件，数学活动 7 篇 + 活动素材 + `mif-widgets-activities.ts` + 收尾文档）→ Gitee 直推成功、GitHub 走本机系统代理 `127.0.0.1:7897`（`git -c http.proxy=...`）推送成功；`npm run build` 186 页 + `check:math` 169 文件 / 941 断言 → `rsync -az --delete --exclude '.DS_Store'` 到 `/srv/chesterlee/math/`。
+- **核验**：7 个活动页全部 200；首页含「155」；`images/activities/telescope-puzzle.gif` / `magic-square.swf` / `images/style/arrow-fletch.gif` 均 200；`coordinate-game` 挂载点存在；`health.sh math.chesterlee.cn` 全绿（证书剩 38d）。
+- **台账**：`04-资产中心/部署上线备案/README.md` §2.2 `math` 行更新为 v0.71.0（155/157）、§六 追加「补 17」。
+- **卡点**：直连 github 超时（SSL timeout / HTTP2 framing），改用本机系统代理推送；后续 push GitHub 若超时可复用同一写法。
