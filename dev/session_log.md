@@ -1712,3 +1712,9 @@
   - `Base.astro` 全局挂载；`global.css` 只留 `.mc-zoomable` 三行样式（去掉了全套 `.mc-imgzoom*` 全屏遮罩样式）；`web/package.json` 0.71.0 → 0.72.0；`README.md` v0.72.0 条目按最终方案写。
   - 验证：构建 186 页通过；CDP 新开标签页冒烟（本地静态服务 8766，挡掉 ps-auth.js 避免跳账户中心）：`paper-folding` 13 图 12 可放大（1 张链接缩略图排除），500 → 870px（栏宽）、比例正确、无 `.mc-imgzoom` 遮罩、再点回 500px 且 style 还原 `max-width:100%`；`puzzles` 13 图全在链接内 0 可放大；`accuracy-error` 10 图可放大、浮动图 209 → 805px、无横向溢出。
 - **可复用素材**：用户说「放大」时先问清是原位放大还是全屏灯箱——原位放大的关键是按栏宽等比放大 + 再点还原；验证用 CDP 新开 about:blank 后先 `Network.setBlockedURLs(['*ps-auth.js*'])` 再跳转，可避开本地预览被账户中心 SSO 跳走。
+
+## 2026-12-18 会话条目：v0.72.0 提交双推 + 上线（正文图片原地放大）
+
+- **已做**：提交 `a6d9262`（6 文件）→ Gitee / GitHub（走代理 `127.0.0.1:7897`）双推成功；`npm run build` 186 页 → rsync 到 `/srv/chesterlee/math/`。
+- **核验**：`health.sh math.chesterlee.cn` 全绿（证书剩 38d）；线上 `paper-folding` 用 Chrome CDP 实测：13 图 12 可放大、点击 500 → 870px、无 `.mc-imgzoom` 遮罩、再点回 500px。
+- **台账**：`04-资产中心/部署上线备案/README.md` §2.2 `math` 行更新为 v0.72.0、§六 追加「补 18」。
