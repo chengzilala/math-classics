@@ -1701,3 +1701,14 @@
 - **核验**：7 个活动页全部 200；首页含「155」；`images/activities/telescope-puzzle.gif` / `magic-square.swf` / `images/style/arrow-fletch.gif` 均 200；`coordinate-game` 挂载点存在；`health.sh math.chesterlee.cn` 全绿（证书剩 38d）。
 - **台账**：`04-资产中心/部署上线备案/README.md` §2.2 `math` 行更新为 v0.71.0（155/157）、§六 追加「补 17」。
 - **卡点**：直连 github 超时（SSL timeout / HTTP2 framing），改用本机系统代理推送；后续 push GitHub 若超时可复用同一写法。
+
+
+## 2026-12-18 会话条目：正文图片点击放大（在当前页面内放大，v0.72.0）
+
+- **目标**：用户要求「图片可以点击放大」；第一版做成全屏灯箱后被用户否掉——「在当前页面放大，不要搞全屏了」，遂改为原位放大。
+- **已做**：
+  - 新增 `web/src/scripts/image-zoom.ts`（`initImageZoom`）：正文独立 `<img>` 标记 `.mc-zoomable`（放大镜光标 + 键盘可聚焦 + `aria-pressed`），点击在原位按最近非浮动块级祖先的内容宽度（不超过视口）等比放大（`width: …px; height: auto`），再点一次还原原 style；窗口 resize 时重算已放大图宽度。
+  - 不接管：`<a><img>` 卡片 / 缩略图（保留原跳转）、`[data-mif-widget]` 内脚本生成图、`button/select/label`、`[data-no-zoom]`、长边 < 48px 的小图标、本来就撑满栏宽的图。
+  - `Base.astro` 全局挂载；`global.css` 只留 `.mc-zoomable` 三行样式（去掉了全套 `.mc-imgzoom*` 全屏遮罩样式）；`web/package.json` 0.71.0 → 0.72.0；`README.md` v0.72.0 条目按最终方案写。
+  - 验证：构建 186 页通过；CDP 新开标签页冒烟（本地静态服务 8766，挡掉 ps-auth.js 避免跳账户中心）：`paper-folding` 13 图 12 可放大（1 张链接缩略图排除），500 → 870px（栏宽）、比例正确、无 `.mc-imgzoom` 遮罩、再点回 500px 且 style 还原 `max-width:100%`；`puzzles` 13 图全在链接内 0 可放大；`accuracy-error` 10 图可放大、浮动图 209 → 805px、无横向溢出。
+- **可复用素材**：用户说「放大」时先问清是原位放大还是全屏灯箱——原位放大的关键是按栏宽等比放大 + 再点还原；验证用 CDP 新开 about:blank 后先 `Network.setBlockedURLs(['*ps-auth.js*'])` 再跳转，可避开本地预览被账户中心 SSO 跳走。

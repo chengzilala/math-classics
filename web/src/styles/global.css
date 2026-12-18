@@ -1550,3 +1550,16 @@ html[data-style="a"] .mc-footer {
     --line: var(--line-strong);
   }
 }
+
+
+/* 正文图片点击放大（scripts/image-zoom.ts）：在当前版面内放大 / 缩回，不弹全屏遮罩 */
+main img.mc-zoomable {
+  cursor: zoom-in;
+}
+main img.mc-zoomable.is-zoomed {
+  cursor: zoom-out;
+}
+main img.mc-zoomable:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
