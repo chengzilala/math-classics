@@ -603,7 +603,7 @@
   padding: calc(var(--nav-h) + 32px) 0;
 }
 
-/* 分类页头部：与主题页同一套居中排版，简笔画封面居中置顶 */
+/* 分类页头部：与主题页同一套居中排版，原站插图居中置顶 */
 .mc-section-page__head {
   display: flex;
   flex-direction: column;
@@ -620,9 +620,30 @@
 
 .mc-section-page__art {
   order: -1;
-  width: 96px;
-  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  max-width: min(100%, 240px);
+  height: 112px;
   color: var(--mc-ink);
+}
+
+.mc-section-page__art img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 112px;
+  object-fit: contain;
+}
+
+/* 原站导语：照数学乐大类索引页开头的话译成中文，放在本站 tagline 下方 */
+.mc-section-page__intro {
+  margin: 10px 0 0;
+  color: var(--mc-ink-soft);
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 .mc-section-page__body {
@@ -1480,8 +1501,12 @@
   }
 
   .mc-section-page__art {
-    width: 72px;
-    height: 72px;
+    max-width: min(100%, 200px);
+    height: 88px;
+  }
+
+  .mc-section-page__art img {
+    max-height: 88px;
   }
 }
 

@@ -1718,3 +1718,16 @@
 - **已做**：提交 `a6d9262`（6 文件）→ Gitee / GitHub（走代理 `127.0.0.1:7897`）双推成功；`npm run build` 186 页 → rsync 到 `/srv/chesterlee/math/`。
 - **核验**：`health.sh math.chesterlee.cn` 全绿（证书剩 38d）；线上 `paper-folding` 用 Chrome CDP 实测：13 图 12 可放大、点击 500 → 870px、无 `.mc-imgzoom` 遮罩、再点回 500px。
 - **台账**：`04-资产中心/部署上线备案/README.md` §2.2 `math` 行更新为 v0.72.0、§六 追加「补 18」。
+
+## 2026-12-18 会话条目：九大类索引页统一卡片版 + 原站插图导语（v0.72.1）
+
+- **目标**：用户发两张截图（`/topics/algebra/` 现有卡片风格 vs `/topics/numbers/` 原站复刻风格），问哪种更适合整站、能否保留原站风格图片；评估后建议「卡片骨架 + 原站首图与导语，课文正文继续 1:1，不全站照搬原站旧排版」，用户回复「按照推荐进行」。
+- **已做**：
+  - 新建 `web/src/data/section-intros.ts`：九大类各一条原站索引页导语中文 + 原站首图（路径 / alt / 宽高）；`money` 原站无导语留空。
+  - 重写 `web/src/pages/topics/[section].astro`：去掉 `faithfulIndex` 分支与 `SectionArt`，九类统一 `<article class="mc-section-page">` 卡片版式；头部居中竖排保留，手绘简笔换原站首图 `<img>`，tagline 下加 `.mc-section-page__intro` 原站导语；`numbers` 标题保留「数的世界」，卡片下方新增 `.mc-section-page__orig` 块完整保留 `NumbersIndex.astro` 原站目录（含原图，改版大于等于原页）；页脚注明「本页头部插图来自数学乐原页」。
+  - `web/src/styles/topics.css`：`.mc-section-page__art` 改为居中显示原图（`max-width: min(100%, 240px); height: 112px; object-fit: contain`，≤560px 高 88px），新增 `.mc-section-page__intro`。
+  - 补下 5 张原站图片到 `web/public/images/`（`measure/beaker.svg`、`data/data-graphs-pen.jpg`、`calculus/small-stones.jpg`、`money/coin-stack2.jpg`、`physics/light-bokeh.jpg`），复用已有 4 张。
+  - `web/package.json` `0.72.0 → 0.72.1`；`npm run build` 186 页通过；真 Chrome CDP 核对 1440 / 390：头图等比（代数 60×112、数 163×112、钱 83×112；390 高 88）、导语正常、`money` 无导语、`numbers` 原目录块渲染且无横向滚动。
+  - 文档同步：`README.md` v0.72.1 条目与当前状态；`DESIGN.md` 已定决议新增一条（注明 `SectionArt` 仅留给首页目录卡片）。
+- **卡点/注意**：预览静态服务 4620 需用非阻塞方式启动（`python3 -m http.server 4620 --bind 127.0.0.1 --directory web/dist`），`nohup &` 会随命令结束被回收；`numbers` 页因保留原站完整目录较长（原目录块高约 5300px），符合改版大于等于原页口径；未提交 Git、未部署（等用户确认）。
+- **可复用素材**：① 原站索引页的「首图 + 开头导语」是最有辨识度、成本最低的保留方式：把二者收进独立数据文件 `section-intros.ts`，再用统一 `max-height + object-fit: contain` 约束，既有原站味又不会把原站旧排版带进来；② 用户给两版截图问「哪种好」时，先明确两张图各自代表什么（现有卡片 vs 原站复刻），再给「骨架用新版、辨识元素取自原站」的折中方案，往往比二选一更贴合。

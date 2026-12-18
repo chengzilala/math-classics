@@ -125,6 +125,7 @@
 - 2026-12-17：**课程目录去掉搜索框与图例说明，首页顶栏搜索一并移除（v0.59.5）**——`TopicsHub.astro` 删 `.mc-topics__search` 搜索块、`.mc-topics__legend` 图例说明、`searchIndex`、`topic-index` JSON 与搜索 JS；`topics.css` 删搜索下拉样式；`Base.astro` 删首页 `.mc-topbar-search` 表单、`index.astro` 删提交脚本、`global.css` 删顶栏搜索样式与 ≤1300px 隐藏规则；章节进度数字与「待上线」胶囊保留。
 - 2026-12-17：**顶部导航栏居中（v0.59.4）**——用户截图指出导航栏「默认在左边」：`.mc-topbar` 由 flex `space-between` 改三栏网格 `minmax(0,1fr) auto minmax(0,1fr)`，`<nav class="mc-nav">` 移至中列并 `justify-self: center`（左右两栏等宽，导航栏中心 = 顶栏正中）；右侧 `.mc-topbar__end` 间距收到 `clamp(12px,1.4vw,20px)`，顶栏搜索输入宽 `clamp(90px,9vw,140px)`，搜索框在 ≤1300px 收起；≤960px 隐藏英文副标；≤760px 改 `auto minmax(0,1fr) auto`，中栏留给导航横向滚动。
 - 2026-12-17：**首页首屏整体上下左右居中（v0.59.2）**——用户要求「完全要居中」（澄清为整体上下左右居中）：`.mc-hero` 由 `justify-content: space-between` 改 `center`，`padding: 40px var(--mc-gutter) 36px`，首屏内容 + 四格统计作为一整块在视口内垂直居中；水平仍 1040 版心居中（左右各 200px，中心 720）。
+- 2026-12-18：**九大类索引页统一「卡片骨架 + 原站插图导语」（v0.72.1）**——用户对比 `/topics/algebra/` 卡片版与 `/topics/numbers/` 原站复刻版后确认按推荐进行：九大类索引页全部用现有卡片版式为骨架，头部居中竖排保留（不用原站旧版排版），手绘 `SectionArt` 换为原站索引页首图（约束 `max-width: min(100%, 240px) / height: 112px / object-fit: contain`，≤560px 缩到 88px），并在 tagline 下加原站导语（数据源 `web/src/data/section-intros.ts`；`money` 原站无导语则不渲染）；`numbers` 页面标题保留「数的世界」，卡片下方追加 `.mc-section-page__orig` 块照旧完整保留 `NumbersIndex.astro` 原站目录与原图（改版大于等于原页）；课文复刻页 `faithful: true` 不动。`SectionArt.astro` 仅保留给首页课程目录卡片使用。
 
 ## 内容页版式（2026-12-15 暂定）
 

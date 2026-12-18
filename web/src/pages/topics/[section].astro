@@ -1,11 +1,11 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import SectionArt from '../../components/SectionArt.astro';
 import NumbersIndex from '../../components/sections/NumbersIndex.astro';
 import '../../styles/topics.css';
 import { curriculum } from '../../data/curriculum';
 import { ORIGIN, topicSource, sectionSource } from '../../data/sources';
+import { SECTION_INTRO } from '../../data/section-intros';
 import { site } from '../../site';
 
 export async function getStaticPaths() {
@@ -37,146 +37,128 @@ const mineChapters = section.chapters
   }))
   .filter((chapter) => chapter.topics.length > 0);
 
-// 「数」大类页 = 数学乐 numbers/index.html 一级列表页 1:1 中文复刻。
-const faithfulIndex = section.slug === 'numbers';
-const faithfulTitle = '数的世界';
+// 九大类统一卡片版式；「数」保留原站标题「数的世界」，原站完整目录（含图片）照旧保留在卡片下方。
+const isNumbers = section.slug === 'numbers';
+const pageTitle = isNumbers ? '数的世界' : section.title;
 const faithfulDescription = '数字技能非常宝贵。计数。可涂色的数字表。跳过计数。数字积木自由玩。位值。';
+const intro = SECTION_INTRO[section.slug];
 ---
 
 <Base
-  title={faithfulIndex ? `${faithfulTitle} · 全部主题` : `${section.title} · 全部主题`}
-  description={faithfulIndex ? faithfulDescription : section.tagline}
+  title={`${pageTitle} · 全部主题`}
+  description={isNumbers ? faithfulDescription : section.tagline}
   full
 >
-  {
-    faithfulIndex ? (
-      <article class="mc-topic mc-section-faithful">
-        <nav class="mc-topic__crumbs" aria-label="面包屑">
-          <a href="/fun/">课程目录</a>
-          <span aria-hidden="true">/</span>
-          <span>{section.title}</span>
-        </nav>
+  <article class="mc-section-page">
+    <nav class="mc-topic__crumbs" aria-label="面包屑">
+      <a href="/fun/">课程目录</a>
+      <span aria-hidden="true">/</span>
+      <span>{section.title}</span>
+    </nav>
 
-        <header class="mc-topic__head">
-          <h1 class="mc-orig-center">{faithfulTitle}</h1>
-          <p class="mc-topic__source">
-            <a href={sectionSource(section.slug)} target="_blank" rel="noopener">
-              数学乐原文 · {faithfulTitle} ↗
-            </a>
-          </p>
-        </header>
-
-        <div
-          class="mc-section-mine"
-          data-section-mine
-          data-chapters={JSON.stringify(mineChapters)}
-          hidden
+    <header class="mc-topic__head mc-section-page__head">
+      <div class="mc-section-page__headtext">
+        <p class="mc-kicker">
+          {section.chapters.length} 章 · {topicCount} 个主题 · 已上线 {doneCount} · 待上线 {topicCount - doneCount}
+        </p>
+        <h1>{pageTitle}</h1>
+        <p class="mc-lead">{section.tagline}</p>
+        {intro.intro && <p class="mc-section-page__intro">{intro.intro}</p>}
+        <p class="mc-topic__source">
+          <a href={sectionSource(section.slug)} target="_blank" rel="noopener">
+            数学乐原文 · {pageTitle} ↗
+          </a>
+        </p>
+      </div>
+      <div class="mc-section-page__art">
+        <img
+          src={intro.image}
+          alt={intro.alt}
+          width={intro.width}
+          height={intro.height}
+          loading="eager"
+          decoding="async"
         />
+      </div>
+    </header>
 
-        <section class="mc-topic__block">
+    <div
+      class="mc-section-mine"
+      data-section-mine
+      data-chapters={JSON.stringify(mineChapters)}
+      hidden
+    />
+
+    <div class="mc-section-page__body">
+      {section.chapters.map((chapter) => {
+        const chapterDone = chapter.topics.filter((topic) => written.has(topic.slug)).length;
+        return (
+          <section class="mc-chapter" data-mine-chapter aria-labelledby={`ch-${chapter.slug}`}>
+            <header class="mc-chapter__head">
+              <h2 id={`ch-${chapter.slug}`}>{chapter.title}</h2>
+              <span class="mc-chapter__count">
+                {chapterDone}/{chapter.topics.length}
+              </span>
+            </header>
+            <ul class="mc-chapter__list">
+              {chapter.topics.map((topic) => (
+                <li class="mc-chapter__item">
+                  <a
+                    href={`/topics/${section.slug}/${topic.slug}/`}
+                    class:list={['mc-chapter__link', { 'is-done': written.has(topic.slug) }]}
+                    data-topic-slug={written.has(topic.slug) ? topic.slug : undefined}
+                  >
+                    <span class="mc-chapter__dot" aria-hidden="true" />
+                    {topic.title}
+                    {!written.has(topic.slug) && <span class="mc-chapter__badge">待上线</span>}
+                    <span class="mc-chapter__level">{topic.level}</span>
+                  </a>
+                  <a
+                    class="mc-chapter__source"
+                    href={topicSource(topic.slug, section.slug)}
+                    target="_blank"
+                    rel="noopener"
+                    aria-label={`${topic.title} 的数学乐原文`}
+                    title={`数学乐原文：${topic.title}`}
+                  >
+                    原文↗
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        );
+      })}
+    </div>
+
+    {
+      isNumbers && (
+        <section class="mc-topic__block mc-section-page__orig" aria-label="原站「数的世界」完整目录">
+          <h2>原站「数的世界」完整目录</h2>
+          <p class="mc-topic__note">数学乐原页的全部条目与原图，照原页保留。</p>
           <div class="mc-topic__prose mc-topic__prose--faithful mc-mif-index">
             <NumbersIndex />
           </div>
         </section>
+      )
+    }
 
-        <nav class="mc-topic__pager" aria-label="分类导航">
-          {prev ? <a href={`/topics/${prev.slug}/`}>← {prev.title}</a> : <span />}
-          {next ? <a href={`/topics/${next.slug}/`}>{next.title} →</a> : <span />}
-        </nav>
+    <nav class="mc-topic__pager" aria-label="分类导航">
+      {prev ? <a href={`/topics/${prev.slug}/`}>← {prev.title}</a> : <span />}
+      {next ? <a href={`/topics/${next.slug}/`}>{next.title} →</a> : <span />}
+    </nav>
 
-        <footer class="mc-topic__foot">
-          <p>
-            本站是 <a href={ORIGIN.enHome} target="_blank" rel="noopener">MathsIsFun</a> 的中文学习站，完全免费；
-            对应原文：<a href={sectionSource(section.slug)} target="_blank" rel="noopener">数学乐原文 · {faithfulTitle} ↗</a>
-          </p>
-          <p>本页图示来自数学乐原页。</p>
-          <p>
-            发现错漏？<a href={site.errataHref}>{site.errataLabel}</a>。
-          </p>
-        </footer>
-      </article>
-    ) : (
-      <article class="mc-section-page">
-        <nav class="mc-topic__crumbs" aria-label="面包屑">
-          <a href="/fun/">课程目录</a>
-          <span aria-hidden="true">/</span>
-          <span>{section.title}</span>
-        </nav>
-
-        <header class="mc-topic__head mc-section-page__head">
-          <div class="mc-section-page__headtext">
-            <p class="mc-kicker">
-              {section.chapters.length} 章 · {topicCount} 个主题 · 已上线 {doneCount} · 待上线 {topicCount - doneCount}
-            </p>
-            <h1>{section.title}</h1>
-            <p class="mc-lead">{section.tagline}</p>
-            <p class="mc-topic__source">
-              <a href={sectionSource(section.slug)} target="_blank" rel="noopener">
-                数学乐原文 · {section.title} ↗
-              </a>
-            </p>
-          </div>
-          <div class="mc-section-page__art" aria-hidden="true">
-            <SectionArt slug={section.slug} />
-          </div>
-        </header>
-
-        <div
-          class="mc-section-mine"
-          data-section-mine
-          data-chapters={JSON.stringify(mineChapters)}
-          hidden
-        />
-
-        <div class="mc-section-page__body">
-          {section.chapters.map((chapter) => {
-            const chapterDone = chapter.topics.filter((topic) => written.has(topic.slug)).length;
-            return (
-              <section class="mc-chapter" data-mine-chapter aria-labelledby={`ch-${chapter.slug}`}>
-                <header class="mc-chapter__head">
-                  <h2 id={`ch-${chapter.slug}`}>{chapter.title}</h2>
-                  <span class="mc-chapter__count">
-                    {chapterDone}/{chapter.topics.length}
-                  </span>
-                </header>
-                <ul class="mc-chapter__list">
-                  {chapter.topics.map((topic) => (
-                    <li class="mc-chapter__item">
-                      <a
-                        href={`/topics/${section.slug}/${topic.slug}/`}
-                        class:list={['mc-chapter__link', { 'is-done': written.has(topic.slug) }]}
-                        data-topic-slug={written.has(topic.slug) ? topic.slug : undefined}
-                      >
-                        <span class="mc-chapter__dot" aria-hidden="true" />
-                        {topic.title}
-                        {!written.has(topic.slug) && <span class="mc-chapter__badge">待上线</span>}
-                        <span class="mc-chapter__level">{topic.level}</span>
-                      </a>
-                      <a
-                        class="mc-chapter__source"
-                        href={topicSource(topic.slug, section.slug)}
-                        target="_blank"
-                        rel="noopener"
-                        aria-label={`${topic.title} 的数学乐原文`}
-                        title={`数学乐原文：${topic.title}`}
-                      >
-                        原文↗
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            );
-          })}
-        </div>
-
-        <nav class="mc-topic__pager" aria-label="分类导航">
-          {prev ? <a href={`/topics/${prev.slug}/`}>← {prev.title}</a> : <span />}
-          {next ? <a href={`/topics/${next.slug}/`}>{next.title} →</a> : <span />}
-        </nav>
-      </article>
-    )
-  }
+    <footer class="mc-topic__foot">
+      <p>
+        本站是 <a href={ORIGIN.enHome} target="_blank" rel="noopener">MathsIsFun</a> 的中文学习站，完全免费；
+        对应原文：<a href={sectionSource(section.slug)} target="_blank" rel="noopener">数学乐原文 · {pageTitle} ↗</a>
+      </p>
+      <p>本页头部插图来自数学乐原页。</p>
+      <p>
+        发现错漏？<a href={site.errataHref}>{site.errataLabel}</a>。
+      </p>
+    </footer>
+  </article>
 </Base>
 
 <script>
